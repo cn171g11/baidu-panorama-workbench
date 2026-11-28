@@ -61,7 +61,8 @@ test('release notes are versioned, ordered, and shipped with the site', async ()
   assert.match(script, /report-version/);
   assert.match(html, /id="summary-blue"/);
   assert.match(script, /blue-dots\/parts-manifest\.json/);
-  assert.match(script, /blue-dots-osm\/county-matched-manifest\.json/);
+  assert.match(script, /loadBlueCityManifest/);
+  assert.doesNotMatch(script, /blue-dots-osm\/county-matched-manifest\.json/);
   assert.doesNotMatch(script, /combinedReportTotal|national-catalog/);
   assert.match(html, /分类分别列出/);
 });

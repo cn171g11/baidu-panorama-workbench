@@ -57,10 +57,11 @@ try {
   const banner = await evaluate(`document.getElementById('report-version').textContent`);
   const releases = await evaluate(`[...document.querySelectorAll('#release-list .release-item')].map(li=>({version:li.querySelector('.release-version')?.textContent,date:li.querySelector('.release-date')?.textContent,title:li.querySelector('.release-title')?.textContent,changes:[...li.querySelectorAll('.release-changes li')].length,commit:li.querySelector('.release-commit')?.textContent||null}))`);
   const read = async relative => { const response = await fetch(new URL(relative, url)); assert(response.ok, relative); return response.json(); };
-  const [catalog, blueManifest, osm, notes, blueCities] = await Promise.all(['data/catalog.json', 'data/blue-dots/parts-manifest.json', 'data/blue-dots-osm/county-matched-manifest.json', '../config/release-notes.json', 'data/blue-dots-cities/city-manifest.json'].map(read));
+  const [catalog, notes, blueCities] = await Promise.all(['data/catalog.json', '../config/release-notes.json', 'data/blue-dots-cities/city-manifest.json'].map(read));
   const number = value => Number(value).toLocaleString('zh-CN');
-  const snapshot = await evaluate(`({summary:Object.fromEntries(['report-total','summary-total','summary-hidden','summary-regular','summary-time-machine','summary-unknown','summary-blue','blue-dot-osm'].map(id=>[id,document.getElementById(id).textContent])),state:window.__BAIDU_WORKBENCH__,rows:[...document.querySelectorAll('#province-groups tr[data-city]')].map(row=>({id:row.dataset.city,values:[...row.cells].map(cell=>cell.textContent.trim())})),coverage:document.getElementById('report-coverage').textContent,releaseText:document.getElementById('release-list').textContent})`);
-  const {summary,state,rows,coverage,releaseText} = snapshot;
+  const snapshot = await evaluate(`({summary:Object.fromEntries(['report-total','summary-total','summary-hidden','summary-regular','summary-time-machine','summary-unknown','summary-blue'].map(id=>[id,document.getElementById(id).textContent])),state:window.__BAIDU_WORKBENCH__,rows:[...document.querySelectorAll('#province-groups tr[data-city]')].map(row=>({id:row.dataset.city,values:[...row.cells].map(cell=>cell.textContent.trim())})),compact:!!document.querySelector('#summary-cards + #overall-bar + .report-controls + .report-fold-controls + #province-groups')&&!document.querySelector('#report-coverage,#report-time-summary,#report-county-summary,#blue-dot-osm,#entry-audit'),releaseText:document.getElementById('release-list').textContent})`);
+  const {summary,state,rows,compact,releaseText} = snapshot;
+  assert(compact,'Point-count filters and province list must follow the summary without explanatory panels');
   const published = catalog.collections.filter(item => item.count > 0);
   assert.equal(summary['report-total'], `已发布总点位 ${number(catalog.total+blueCities.total)}（街景 ${number(catalog.total)} 条 + 小蓝点 ${number(blueCities.total)} 个）`);
   assert.equal(state.total,catalog.total+blueCities.total);
@@ -74,16 +75,7 @@ try {
   for(const city of published)assert(rows.some(row=>row.id===city.id),'Missing published city '+city.id);
   assert(rows.some(row=>row.id.startsWith('blue:')),'Missing blue-only city');
   if (catalog.captureSummary) assert.deepEqual(state.captureSummary,catalog.captureSummary,'Capture coverage must be published-only');
-  assert(summary['blue-dot-osm'].includes(`唯一匹配 ${number(osm.stats?.matched??osm.total)}`));
-  assert(coverage.includes('不含未发布归档与国内旧常规点位'));
   assert(banner.includes(`v${notes.current.version}`));
-  if(notes.releases[0]?.auditCounts){
-    const audit=await read('../config/streetview-audit.json');
-    const panel=await evaluate(`({shown:!document.querySelector('#entry-audit').hidden,ready:document.querySelector('#entry-audit').dataset.ready,text:document.querySelector('#entry-audit-counts').textContent})`);
-    assert(panel.shown&&panel.ready==='true','Verified street-view audit not displayed');
-    for(const scope of ['catalog','uploads'])assert(panel.text.includes(number(audit[scope].rows)));
-    for(const key of ['user-confirmed-hidden','time-machine-history-only','regular-confirmed'])assert(panel.text.includes(number(audit.catalog.byStatus[key])));
-  }
   assert(releases.length >= 2 && releases.every(r=>r.changes>0&&r.title));
   assert.equal(releases[0].version,`v${notes.current.version}`);
   assert(Array.isArray(notes.releases[0].cityAdditions),'Current release needs explicit city additions');
@@ -93,8 +85,9 @@ try {
   assert.deepEqual(cityAdditions.rows.sort((a,b)=>a.id.localeCompare(b.id)),expectedAdditions.sort((a,b)=>a.id.localeCompare(b.id)));
   assert.doesNotMatch(releaseText,/1,899万|18,363,409/);
   assert.deepEqual(requests.filter(value=>/national-catalog\.json|\/points-\d+\.json|\.json\.gz(?:[?#]|$)/.test(value)),[],'Report must not download archival directories or point payloads');
+  assert.deepEqual(requests.filter(value=>/\/(?:streetview-audit|county-matched-manifest)\.json(?:[?#]|$)/.test(value)),[],'Report must not fetch data for removed explanatory panels');
   assert.equal(errors.length, 0, 'Browser exceptions: ' + JSON.stringify(errors));
-  report.checks = { banner, releases, summary, publishedCollections: rows.length, archiveOrPointRequests: 0, errors };
+  report.checks = { banner, releases, summary, compact, publishedCollections: rows.length, archiveOrPointRequests: 0, errors };
   const shot = await send('Page.captureScreenshot', { format: 'png' });
   await writeFile(path.join(results, 'report-version.png'), Buffer.from(shot.data, 'base64'));
   report.passed = true;

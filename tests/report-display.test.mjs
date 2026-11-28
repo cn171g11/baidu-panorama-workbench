@@ -27,6 +27,8 @@ test('report structure contains cards, collapsible groups, ratio bars, filter an
   const html = await (await import('node:fs/promises')).readFile(new URL('../city-viewer/report.html', import.meta.url), 'utf8');
   const css = await (await import('node:fs/promises')).readFile(new URL('../city-viewer/css/report.css', import.meta.url), 'utf8');
   assert.match(html, /summary-cards/); assert.match(html, /province-groups/); assert.match(html, /report-hidden-only/); assert.match(html, /data-sort="timeMachine"/);
+  assert.match(html, /id="overall-bar"><\/div>\s*<section class="report-controls"/);
+  assert.doesNotMatch(html, /id="(?:report-coverage|report-time-summary|report-county-summary|blue-dot-osm|entry-audit)"|街景入口证据审查|每个主 ID 在统计中只计一类|县\/区边界来自 OpenStreetMap/);
   assert.match(css, /province-card/); assert.match(css, /ratio-bar/); assert.match(css, /details/);
 });
 
@@ -45,5 +47,5 @@ test('report still renders when no blue-dot resources are published', async () =
   assert.match(js, /status===404\)return null/);
   assert.match(js, /loadBlueCityManifest\(\)\.catch\(\(\)=>null\)/);
   assert.match(js, /已发布街景 \$\{number\(catalog\.total\)\} 条/);
-  assert.match(js, /本站尚未发布小蓝点目录/);
+  assert.doesNotMatch(js, /streetview-audit|county-matched-manifest/);
 });

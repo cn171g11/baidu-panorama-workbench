@@ -1,19 +1,4 @@
 import { loadCatalog } from './data-store.js';
-import { validatePublicAudit } from './streetview-audit.js';
-
-export function auditBreakdown(group, schemaVersion = 3) {
-  const num=n=>(n??0).toLocaleString('zh-CN');
-  const source=group.bySource, status=group.byStatus;
-  return [
-    `来源分类字段 sourceType：隐藏 ${num(source.hidden)} · 时光机 ${num(source['time-machine'])} · 常规 ${num(source.regular)} · 待确认 ${num(source.unknown)} · 未标注 ${num(source.missing)}。`,
-    ...(schemaVersion===2 ? ['历史快照（v1.10.1 旧口径），未按原件 isHidden 布尔值重算，不能作为当前隐藏统计。'] : [
-      `隐藏：原件 isHidden 为布尔 true ${num(status['source-isHidden-true'])} · 已有人工确认 ${num(status['user-confirmed-hidden'])}。这两类不重复计数，不表示本次逐条检查官网蓝线。`,
-      `时光机：已有人工改判 ${num(status['time-machine-manual-confirmed'])} · 官网日期往返 ${num(status['time-machine-roundtrip'])} · 单向证据 ${num(status['time-machine-one-way'])} · 仅历史引用 ${num(status['time-machine-history-only'])}。`,
-    ]),
-    `确认常规 ${num(status['regular-confirmed'])} · 证据不足 ${num(status.unknown)} · 访问错误 ${num(status['access-error'])}。`,
-    ...(group.byBasis?.['supp23-overlap-user-confirmed'] ? [`确认常规中，有 ${num(group.byBasis['supp23-overlap-user-confirmed'])} 条来自 11.23 补充包交集的人工确认，不是本次官网逐点操作。`] : []),
-  ];
-}
 import { newCaptureSummary } from './panoid-time.js';
 import { loadBlueCityManifest, blueCityName } from './blue-city-data.js';
 function sumCapture(collections){
@@ -126,19 +111,7 @@ if(typeof document!=='undefined')try{
   // Blue-dot resources are optional: an empty or not-yet-published site reports street
   // rows only. A manifest that exists but is malformed still fails closed below.
   const optionalManifest=async file=>{const response=await fetch(new URL(file,base),{cache:'no-store'});if(response.status===404)return null;if(!response.ok)throw Error('目录不可用：'+file);return response.json();};
-  const [catalog,blue,osm,blueCities]=await Promise.all([loadCatalog(),optionalManifest('city-viewer/data/blue-dots/parts-manifest.json'),optionalManifest('city-viewer/data/blue-dots-osm/county-matched-manifest.json'),loadBlueCityManifest().catch(()=>null)]);
-  const auditSection=document.getElementById('entry-audit'), auditBody=document.getElementById('entry-audit-counts');
-  if(auditSection && auditBody)try{
-    const audit=await optionalManifest('config/streetview-audit.json');
-    if(audit){
-      validatePublicAudit(audit,catalog.publication?.sourcePanoids??catalog.total);
-      for(const [key,label] of [['catalog','全国归档主记录'],['uploads','11.25 本批原始输入']]){
-        const s=audit[key],heading=document.createElement('h3');heading.textContent=`${label}：${number(s.rows)} 条`;auditBody.append(heading);
-        for(const line of auditBreakdown(s,audit.schemaVersion)){const p=document.createElement('p');p.className='report-note';p.textContent=line;auditBody.append(p);}
-      }
-      auditSection.hidden=false;auditSection.dataset.ready='true';
-    }
-  }catch(error){auditBody.textContent='审查摘要未通过校验，无法显示。';auditSection.hidden=false;auditSection.dataset.ready='false';}
+  const [catalog,blue,blueCities]=await Promise.all([loadCatalog(),optionalManifest('city-viewer/data/blue-dots/parts-manifest.json'),loadBlueCityManifest().catch(()=>null)]);
   const published=catalog.collections.filter(item=>item.count>0);
   const groups=aggregate(published), container=document.getElementById('province-groups');
   if(groups.total.total!==catalog.total || (catalog.importSummary?.uniquePanoids!==undefined && catalog.importSummary.uniquePanoids!==catalog.total))throw Error('已发布分类与唯一点位总数不符');
@@ -181,17 +154,10 @@ if(typeof document!=='undefined')try{
   document.getElementById('report-collapse').addEventListener('click',()=>{open.clear();countyOpen.clear();search.value='';hiddenOnly.checked=false;render();});
   for(const key of ['total','regular','hidden','timeMachine','unknown','blue'])document.getElementById(`summary-${key==='timeMachine'?'time-machine':key}`).textContent=number(groups.total[key]);
   const dates=sumCapture(published);
-  document.getElementById('report-time-summary').textContent=`时间覆盖：源文件明确 ${number(dates.source)} · panoid 编码解析 ${number(dates.panoid)} · 未知 ${number(dates.unknown)} · ${dates.earliest||'—'} 至 ${dates.latest||'—'}。编码包含时分秒/毫秒字段但不包含时区；不是逐条官网认证。`;
   document.getElementById('overall-bar').innerHTML=bar(groups.total);
-  document.getElementById('report-coverage').textContent=`本报告仅统计 ${number(published.length)} 个有已发布街景的集合；不含未发布归档与国内旧常规点位。小蓝点按市级唯一目录计入合计。`;
-  const countyReports=groups.provinces.flatMap(group=>group.cities).filter(city=>city.countyReport),partitionTotals={matched:0,unmatched:0,ambiguous:0,total:0};let countyCount=0;
-  for(const city of countyReports){countyCount+=city.countyReport.countyCount;for(const key of Object.keys(partitionTotals))partitionTotals[key]+=city.countyReport.partition[key];}
-  document.getElementById('report-county-summary').textContent=countyReports.length?`县级分区覆盖 ${countyReports.length} 城 · ${number(countyCount)} 个OSM县/区（不含非县区分区） · 单一匹配 ${number(partitionTotals.matched)} · 未匹配 ${number(partitionTotals.unmatched)} · 歧义 ${number(partitionTotals.ambiguous)} · 分区合计 ${number(partitionTotals.total)}。分区是城市点位子集，不额外计入顶部汇总；点击城市加载全城已发布点位，可继续按县/区筛选。`:'本目录尚未发布县级分区；仅显示城市目录统计。';
   const total=document.getElementById('report-total');
   total.textContent=blueTotal?`已发布总点位 ${number(groups.total.total)}（街景 ${number(catalog.total)} 条 + 小蓝点 ${number(blueTotal)} 个）`:`已发布街景 ${number(catalog.total)} 条`;
   total.dataset.ready='true';
-  const stats=osm ? osm.stats || {} : null;
-  document.getElementById('blue-dot-osm').textContent=stats?`小蓝点 OSM县/区唯一匹配 ${number(stats.matched??osm.total)} · 边界未覆盖 ${number(stats.unclassified??stats.noBoundary??0)} · 未匹配 ${number(stats.unmatched||0)} · 歧义 ${number(stats.ambiguous||0)}。`:'本站尚未发布小蓝点目录。';
   document.querySelector('#report-source span:last-child').textContent=`已发布 ${number(published.length)} 个集合 · 百度街景`;
   render();window.__BAIDU_WORKBENCH__=Object.freeze({provider:'baidu',ready:true,total:groups.total.total,streetTotal:catalog.total,blueTotal,collections:groups.provinces.reduce((n,g)=>n+g.cities.length,0),counts:groups.total,captureSummary:dates,source:'published-catalog-summary'});
   try{

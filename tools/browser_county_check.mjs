@@ -272,7 +272,8 @@ async function main() {
   await until(() => evaluate("document.querySelector('#report-total')?.dataset.ready==='true'"));
   await click('#report-expand');
   await fill('#report-search', county.kind === 'unmatched' ? county.id : county.name); await delay(300);
-  const reportCounty = await evaluate(`(()=>{const city=document.querySelector('tr[data-city=${JSON.stringify(city.id)}]'),county=document.querySelector('.report-county-details[data-city=${JSON.stringify(city.id)}] .report-county-row[data-county=${JSON.stringify(county.id)}]');return {cityFound:!!city,countyFound:!!county,countyText:county?.textContent,href:county?.querySelector('th a')?.href,cityHref:city?.querySelector('a')?.href,total:document.querySelector('#summary-total').textContent,summary:document.querySelector('#report-county-summary').textContent};})()`);
+  const reportCounty = await evaluate(`(()=>{const city=document.querySelector('tr[data-city=${JSON.stringify(city.id)}]'),county=document.querySelector('.report-county-details[data-city=${JSON.stringify(city.id)}] .report-county-row[data-county=${JSON.stringify(county.id)}]');return {cityFound:!!city,countyFound:!!county,countyText:county?.textContent,href:county?.querySelector('th a')?.href,cityHref:city?.querySelector('a')?.href,total:document.querySelector('#summary-total').textContent,countyTotal:county?.cells[5]?.textContent};})()`);
+  assert.equal(Number(reportCounty.countyTotal?.replaceAll(',', '')),county.count,'County point count differs from the catalog');
   assert(reportCounty.cityFound && reportCounty.countyFound && reportCounty.countyText.includes(county.kind === 'unmatched' ? '未归属' : county.name), 'County report search did not find enclosing city');
   // 报告合计已包含小蓝点；县级分区仍是街景子集，不能重复计入。
   const reportState = await evaluate('window.__BAIDU_WORKBENCH__');

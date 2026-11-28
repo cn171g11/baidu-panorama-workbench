@@ -22,6 +22,6 @@
 
 ## 入口证据和内存
 
-原始上传全部标为 `hidden` 且仅做过 `metadata-only` 采集。原始标签保留在 `extra.originalRecord`，与新增归档行的 `sourceType: unknown` 分开。`timeLine` 不复制到道路 `links`；正移动计数不推断道路方向。见[官网证据与审查方式](<panorama-access-audit.md>)。网页报告使用[公开审查汇总](<../config/streetview-audit.json>)，独立列出归档主记录和上传输入；两份分母不可相加。
+原始上传全部标为 `hidden` 且仅做过 `metadata-only` 采集。原始标签保留在 `extra.originalRecord`，与新增归档行的 `sourceType: unknown` 分开。`timeLine` 不复制到道路 `links`；正移动计数不推断道路方向。见[官网证据与审查方式](<panorama-access-audit.md>)。[公开审查汇总](<../config/streetview-audit.json>)独立列出归档主记录和上传输入；两份分母不可相加。
 
 [导入器](<../tools/import_crawler_1125.mjs>)逐条读取 JSON / JSONL，在私有 SQLite 内完成归属查找、去重和观察合并。整包、全库 IDs 和整市分片不进入内存，写出按 64 KiB 批次。未改分片按字节复制；对需要改写的分片先按实际生成的字节数检查上限，再顺序写出、重新验证。生产导入在 128 MiB JS 堆下完成，峰值进程 RSS 为 210 MiB。[独立逐行核验器](<../tools/check_crawler_stage.mjs>)在同样堆上限下将 255,422 个原件与暂存结果逐条比对，峰值 RSS 为 196 MiB；315 对旧分片经 SHA-256 确认为相同，只解析有变化的分片。二者串行，不将峰值相加。应用前另备份更改目标，蓝点与其他本地项目不在变更清单中。
