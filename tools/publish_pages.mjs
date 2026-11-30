@@ -6,6 +6,7 @@ import { createHash } from 'node:crypto';
 import { isDeepStrictEqual } from 'node:util';
 import { overlapReview, isOverlapReview, verifyOverlapCity } from './supp23_manual_review.mjs';
 import { publishBlueCities } from './blue-dots/city-publication.mjs';
+import { publishProvinceTransfer } from './blue-dots/province-transfer.mjs';
 import { buildSite, PROJECT_ROOT } from './build_site.mjs';
 import { publishTimeShard } from './publish_time_shard.mjs';
 import { publishCountyCity } from './counties/publish.mjs';
@@ -105,6 +106,9 @@ export function sourcePolicyForSnapshot(notes,receipt){
   const policy=release.hiddenPolicy;
   if(!policy||policy.policy!==SOURCE_HIDDEN_POLICY||receipt?.policy!==policy.policy||receipt?.state!=='verified'||receipt.schemaVersion!==1)throw Error('Unknown or unverified source hidden policy');
   if(!Number.isSafeInteger(policy.hiddenCount)||policy.hiddenCount<0||policy.hiddenCount!==receipt.hiddenCount)throw Error('Source hidden policy count mismatch');
+  if (policy.idsSha256 !== undefined && (!/^[a-f0-9]{64}$/.test(policy.idsSha256) || policy.idsSha256 !== receipt.idsSha256)) {
+    throw Error('Source hidden policy fingerprint mismatch');
+  }
   const object=v=>v!==null&&typeof v==='object'&&!Array.isArray(v);
   if(!object(receipt.cities)||!object(receipt.crawlerHiddenCounts)||!object(receipt.retainedUnknownIds))throw Error('Incomplete source hidden receipt');
   let count=0;
@@ -251,7 +255,10 @@ export async function publishPages({root=PROJECT_ROOT,output='dist/pages',commit
   try{
   const initial=await buildSite({root,output:stage,commit});
   const target=initial.output;
-     const blueSource=path.join(root,'data/blue-dots');if(await access(path.join(blueSource,'parts-manifest.json')).then(()=>true,()=>false)){const blueData=path.join(target,'city-viewer/data/blue-dots');await mkdir(blueData,{recursive:true});await copyFile(path.join(blueSource,'parts-manifest.json'),path.join(blueData,'parts-manifest.json'));for(const entry of await readdir(blueSource)){if(entry.endsWith('.json.gz'))await copyFile(path.join(blueSource,entry),path.join(blueData,entry));}}
+  const blueSource = path.join(root, 'data/blue-dots');
+  if (await access(path.join(blueSource, 'parts-manifest.json')).then(() => true, () => false)) {
+    await publishProvinceTransfer(blueSource, path.join(target, 'city-viewer/data/blue-dots'));
+  }
       const osmBlueSource=path.join(root,'data/blue-dots-osm');if(await access(path.join(osmBlueSource,'county-matched-manifest.json')).then(()=>true,()=>false)){const osmBlueData=path.join(target,'city-viewer/data/blue-dots-osm');await mkdir(osmBlueData,{recursive:true});for(const entry of await readdir(osmBlueSource)){if(entry.endsWith('.json.gz')||entry.endsWith('.json'))await copyFile(path.join(osmBlueSource,entry),path.join(osmBlueData,entry));}}
       const nearestSource=path.join(root,'data/blue-dots-nearest-unverified');if(await access(path.join(nearestSource,'nearest-unverified-manifest.json')).then(()=>true,()=>false)){const nearestData=path.join(target,'city-viewer/data/blue-dots-nearest-unverified');await mkdir(nearestData,{recursive:true});for(const entry of await readdir(nearestSource)){if(entry.endsWith('.json.gz')||entry==='nearest-unverified-manifest.json')await copyFile(path.join(nearestSource,entry),path.join(nearestData,entry));}}
    const publicData=path.join(target,'city-viewer/data');

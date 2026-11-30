@@ -22,12 +22,23 @@ test('release notes are versioned, ordered, and shipped with the site', async ()
     assert(Array.isArray(release.changes) && release.changes.length > 0);
     assert(release.changes.every(change => typeof change === 'string' && change.trim()));
   }
-  const policy = notes.releases.find(r=>r.hiddenPolicy?.policy==='source-isHidden-boolean-v1');
+  const policy = notes.releases.find(r=>r.version==='1.11.0');
+  const currentPolicy = notes.releases.find(r=>r.hiddenPolicy?.policy==='source-isHidden-boolean-v1');
   const flagReceipt = JSON.parse(await readFile(path.join(root,'config/reviews/source-hidden-flags.json'),'utf8'));
   const currentAudit = JSON.parse(await readFile(path.join(root,'config/streetview-audit.json'),'utf8'));
   assert.equal(policy.version,'1.11.0'); assert.deepEqual(policy.cityAdditions,[]);
-  assert.equal(policy.hiddenPolicy.hiddenCount,flagReceipt.hiddenCount); assert.equal(policy.hiddenPolicy.idsSha256,flagReceipt.idsSha256);
-  assert.equal(policy.hiddenPolicy.changed,265060); assert.equal(policy.auditCounts.catalog.byCategory.hidden,currentAudit.catalog.byCategory.hidden);
+  assert.equal(policy.hiddenPolicy.hiddenCount,344388); assert.equal(policy.hiddenPolicy.changed,265060);
+  assert.equal(policy.hiddenPolicy.idsSha256,'8fb69883b7a5c40ac635bddb2e177128d070da6da650f425ea27930d201518d8');
+  assert.equal(policy.auditCounts.catalog.byCategory.hidden,policy.hiddenPolicy.hiddenCount);
+  assert.equal(currentPolicy.hiddenPolicy.hiddenCount,flagReceipt.hiddenCount);
+  assert.equal(currentPolicy.hiddenPolicy.idsSha256,flagReceipt.idsSha256);
+  assert.equal(flagReceipt.hiddenCount,currentAudit.catalog.byCategory.hidden);
+  const fullPackage = notes.releases.find(r=>r.version==='1.12.0');
+  assert.equal(fullPackage.importCounts.packageRecords,1804031);
+  assert.equal(fullPackage.importCounts.uniquePanoids,1467194);
+  assert.equal(fullPackage.cityAdditions.reduce((n,c)=>n+c.added,0),1467194);
+  assert.equal(fullPackage.cityAdditions.reduce((n,c)=>n+c.merged,0),fullPackage.importCounts.existingObservations);
+  assert(!fullPackage.cityAdditions.some(c=>c.id==='990030'),'All boundary points have real city assignments');
   const review = notes.releases.find(r=>r.version==='1.10.1');
   const receipt = JSON.parse(await readFile(path.join(root,'config/reviews/supp23-hidden-overlap.json'),'utf8'));
   assert.equal(review.version,'1.10.1'); assert.deepEqual(review.cityAdditions,[]);

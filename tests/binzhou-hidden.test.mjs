@@ -13,16 +13,23 @@ test('Baidu hidden panorama hash URL uses supplied BD09MC and pose metadata',()=
 
 test('Binzhou hidden audit records preserve sourceType, timeLine, verification and BD09MC',async()=>{
  const catalog=JSON.parse(await readFile('data/catalog.json','utf8')), city=catalog.collections.find(c=>c.id==='371600');
- const release=JSON.parse(await readFile('config/release-notes.json','utf8')).releases.find(r=>r.version==='1.10.0');
- const expectedAdded=release?.cityAdditions.find(c=>c.id==='371600')?.added??0;
- let old=0,added=0,hidden=0,timeMachine=0,audited=0,timeline=0,hasOldObservation=false,first;
+ const {releases}=JSON.parse(await readFile('config/release-notes.json','utf8'));
+ const expectedAdded=releases.find(r=>r.version==='1.10.0').cityAdditions.find(c=>c.id===city.id).added;
+ const current=releases.find(r=>r.version==='1.12.0').cityAdditions.find(c=>c.id===city.id);
+ const batch='baidu-crawler-20261130';
+ const checkCurrent=row=>{const m=row[9],raw=m.extra.originalRecord;assert.equal(raw.panoId,row[0]);assert.equal(raw.isHidden,true);assert.equal(m.sourceType,'hidden');assert.equal(m.isHidden,true);assert.equal(m.originalMetadataOnly,true);assert.equal(m.cityAssignment.id,city.id);};
+ let old=0,added=0,added1130=0,merged1130=0,hidden=0,timeMachine=0,audited=0,timeline=0,hasOldObservation=false,first;
  for(const file of city.files)for await(const {row} of streamRows('data/'+file)){
-   const m=row[9]; if(m?.extra?.sourceBatch==='baidu-crawler-20261125'){assert.equal(m.extra.originalRecord.panoId,row[0]);assert.equal(m.extra.originalRecord.isHidden,true);assert.equal(m.sourceType,'hidden');assert.equal(m.isHidden,true);assert.equal(m.originalMetadataOnly,true);added++;continue;}
+   const m=row[9];
+   for(const observation of m?.observations??[]){if(observation.variant?.[9]?.extra?.sourceBatch===batch){assert.equal(observation.variant[0],row[0]);checkCurrent(observation.variant);merged1130++;}}
+   if(m?.extra?.sourceBatch===batch){checkCurrent(row);added1130++;continue;}
+   if(m?.extra?.sourceBatch==='baidu-crawler-20261125'){assert.equal(m.extra.originalRecord.panoId,row[0]);assert.equal(m.extra.originalRecord.isHidden,true);assert.equal(m.sourceType,'hidden');assert.equal(m.isHidden,true);assert.equal(m.originalMetadataOnly,true);added++;continue;}
    first??=m;old++;hidden+=Number(m?.isHidden===true);timeMachine+=Number(m?.sourceType==='time-machine');audited+=Number(!!m?.extra?.mobilityAudit);timeline+=Number(m?.extra?.mobilityAudit?.evidence==='timeline-only');
    assert.notEqual(m?.extra?.mobilityAudit?.evidence,'direct-links');if(m?.observations?.some(o=>o.sourceFile==='百度滨州.json'&&o.variant?.sourceType==='time-machine'))hasOldObservation=true;
  }
  assert.deepEqual([old,added,hidden,timeMachine,audited,timeline,hasOldObservation],[57530,expectedAdded,7439,91,7439,427,true]);
- assert.equal(city.count,old+added);assert(first.verification);assert(Array.isArray(first.timeLine));assert(Number.isFinite(first.x));assert.equal(first.source,'baidu');
+ assert.deepEqual([added1130,merged1130],[current.added,current.merged]);
+ assert.equal(city.count,old+added+added1130);assert(first.verification);assert(Array.isArray(first.timeLine));assert(Number.isFinite(first.x));assert.equal(first.source,'baidu');
 });
 
 test('hidden audit precedence does not collapse time-machine records into hidden',()=>{

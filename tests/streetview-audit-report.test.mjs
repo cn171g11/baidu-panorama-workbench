@@ -20,11 +20,17 @@ test('public audit distinguishes literal source flags from manual decisions',()=
 });
 test('checked-in public counters reconcile; old release semantics are historical only',async()=>{
   const s=JSON.parse(await readFile('config/streetview-audit.json','utf8'));
-  validatePublicAudit(s,18936803);
+  const catalog=JSON.parse(await readFile('data/catalog.json','utf8'));
+  validatePublicAudit(s,catalog.total);
+  assert.equal(s.catalog.collections,catalog.collections.length);
+  assert.equal(s.catalog.files,catalog.collections.reduce((sum,city)=>sum+city.files.length,0));
   assert.equal(s.catalog.byBasis['supp23-overlap-user-confirmed'],150762);
   assert.equal(s.catalog.byBasis['tumushuke-user-confirmed-source'],11796);
   assert.equal(s.catalog.byBasis['binzhou-user-confirmed-source'],7418);
-  assert.equal(s.uploads.rows,255422);
+  const notes=JSON.parse(await readFile('config/release-notes.json','utf8'));
+  const auditedRelease=notes.releases.find(r=>r.auditCounts?.uploads);
+  assert.equal(s.uploads.rows,auditedRelease.auditCounts.uploads.rows);
+  assert.deepEqual(s.uploads.byStatus,auditedRelease.auditCounts.uploads.byStatus);
   if(s.schemaVersion===2){
     assert.equal(s.catalog.byStatus['time-machine-history-only'],80636);
   } else {

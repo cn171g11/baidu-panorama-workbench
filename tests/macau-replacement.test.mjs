@@ -47,7 +47,16 @@ test('090063 records moved to Zhuhai keep coordinates and unique global ownershi
   const catalog = JSON.parse(await readFile('data/catalog.json', 'utf8'));
   assert.equal(catalog.total, catalog.collections.reduce((total, city) => total + city.count, 0));
   const macau = catalog.collections.find(c => c.id === '820000');
-  assert.equal(macau.count, 24796); assert.equal(catalog.collections.find(c => c.id === '440400').count, 102720);
+  const zhuhai = catalog.collections.find(c => c.id === '440400');
+  const notes = JSON.parse(await readFile('config/release-notes.json', 'utf8'));
+  const addition = notes.releases.find(r => r.version === '1.12.0').cityAdditions.find(c => c.id === zhuhai.id);
+  let newZhuhai = 0;
+  for (const rel of zhuhai.files.slice(1)) for await (const {row} of streamRows('data/'+rel)) {
+    assert.equal(row[9].extra.sourceBatch, 'baidu-crawler-20261130');
+    assert.equal(row[9].cityAssignment.id, zhuhai.id);
+    assert(!macauIds.has(row[0])); newZhuhai++;
+  }
+  assert.equal(macau.count, 24796); assert.equal(newZhuhai, addition.added); assert.equal(zhuhai.count, zhuhaiCount + newZhuhai);
   assert.equal(macau.sourceExclusions.count, 4107); assert.equal(macau.sourceExclusions.restoredCollection, '440400');
   const summary = JSON.parse(await readFile('data/imports/source-summary.json', 'utf8'));
   assert.deepEqual(summary, { schemaVersion: 1, provider: 'baidu', ...catalog.importSummary });

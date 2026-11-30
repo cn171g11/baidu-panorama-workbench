@@ -152,6 +152,9 @@ test('browser snapshot: v1.10.0 keeps old regular baseline; v1.10.1 requires all
   const patch={current:{version:'1.11.1'},releases:[{version:'1.11.1'},...modern.releases]};assert.equal(checkDomesticSnapshot(patch,cities,receipt),true);
   assert.throws(()=>checkDomesticSnapshot({...modern,releases:[{version:'1.11.0'},...next.releases]},cities,receipt),/Missing source hidden policy/);
   assert.throws(()=>checkDomesticSnapshot(modern,cities,{...receipt,policy:'unrecognized'}),/unverified/);
+  const newer={current:{version:'1.12.0'},releases:[{version:'1.12.0',hiddenPolicy:{...gate.hiddenPolicy,idsSha256:'a'.repeat(64)}},...modern.releases]};
+  assert.throws(()=>checkDomesticSnapshot(newer,cities,{...receipt,idsSha256:'b'.repeat(64)}),/fingerprint/);
+  assert.equal(checkDomesticSnapshot(newer,cities,{...receipt,idsSha256:'a'.repeat(64)}),true);
   cities[0].displayCounts.hidden--;assert.throws(()=>checkDomesticSnapshot(modern,cities,receipt),/Domestic hidden/);cities[0].displayCounts.hidden++;
   cities[0].displayCounts.unknown++;assert.throws(()=>checkDomesticSnapshot(modern,cities,receipt),/Domestic unknown/);
 });
