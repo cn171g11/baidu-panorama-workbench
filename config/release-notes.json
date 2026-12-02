@@ -2,13 +2,1277 @@
   "schemaVersion": 1,
   "project": "baidu-panorama-workbench",
   "current": {
-    "version": "1.12.0",
-    "date": "2026-11-30",
+    "version": "1.13.0",
+    "date": "2026-12-02",
     "highlights": [
-      "11 月 30 日全量采集包新增 1,467,194 个街景，已有街景另收录 2,663 条观察。"
+      "12 月 2 日百度隐藏街景采集包新增 307,529 个主记录，已有滨州 ID 追加 242 条来源观察。"
     ]
   },
   "releases": [
+    {
+      "version": "1.13.0",
+      "date": "2026-12-02",
+      "title": "12 月 2 日百度隐藏街景采集包归档",
+      "cityAdditions": [
+        {
+          "id": "110000",
+          "name": "北京市",
+          "added": 1417,
+          "merged": 0
+        },
+        {
+          "id": "120000",
+          "name": "天津市",
+          "added": 4687,
+          "merged": 0
+        },
+        {
+          "id": "130100",
+          "name": "石家庄市",
+          "added": 3540,
+          "merged": 0
+        },
+        {
+          "id": "130200",
+          "name": "唐山市",
+          "added": 10,
+          "merged": 0
+        },
+        {
+          "id": "140100",
+          "name": "太原市",
+          "added": 269,
+          "merged": 0
+        },
+        {
+          "id": "140300",
+          "name": "阳泉市",
+          "added": 67,
+          "merged": 0
+        },
+        {
+          "id": "140500",
+          "name": "晋城市",
+          "added": 880,
+          "merged": 0
+        },
+        {
+          "id": "140600",
+          "name": "朔州市",
+          "added": 539,
+          "merged": 0
+        },
+        {
+          "id": "140800",
+          "name": "运城市",
+          "added": 589,
+          "merged": 0
+        },
+        {
+          "id": "140900",
+          "name": "忻州市",
+          "added": 1059,
+          "merged": 0
+        },
+        {
+          "id": "141000",
+          "name": "临汾市",
+          "added": 74,
+          "merged": 0
+        },
+        {
+          "id": "150100",
+          "name": "呼和浩特市",
+          "added": 629,
+          "merged": 0
+        },
+        {
+          "id": "210200",
+          "name": "大连市",
+          "added": 80,
+          "merged": 0
+        },
+        {
+          "id": "220100",
+          "name": "长春市",
+          "added": 1283,
+          "merged": 0
+        },
+        {
+          "id": "220700",
+          "name": "松原市",
+          "added": 1765,
+          "merged": 0
+        },
+        {
+          "id": "310000",
+          "name": "上海市",
+          "added": 52618,
+          "merged": 0
+        },
+        {
+          "id": "320100",
+          "name": "南京市",
+          "added": 1619,
+          "merged": 0
+        },
+        {
+          "id": "320200",
+          "name": "无锡市",
+          "added": 2439,
+          "merged": 0
+        },
+        {
+          "id": "320300",
+          "name": "徐州市",
+          "added": 5945,
+          "merged": 0
+        },
+        {
+          "id": "320400",
+          "name": "常州市",
+          "added": 13906,
+          "merged": 0
+        },
+        {
+          "id": "320500",
+          "name": "苏州市",
+          "added": 7800,
+          "merged": 0
+        },
+        {
+          "id": "320600",
+          "name": "南通市",
+          "added": 145,
+          "merged": 0
+        },
+        {
+          "id": "320700",
+          "name": "连云港市",
+          "added": 4152,
+          "merged": 0
+        },
+        {
+          "id": "320800",
+          "name": "淮安市",
+          "added": 6201,
+          "merged": 0
+        },
+        {
+          "id": "320900",
+          "name": "盐城市",
+          "added": 164,
+          "merged": 0
+        },
+        {
+          "id": "321000",
+          "name": "扬州市",
+          "added": 686,
+          "merged": 0
+        },
+        {
+          "id": "321100",
+          "name": "镇江市",
+          "added": 3051,
+          "merged": 0
+        },
+        {
+          "id": "321200",
+          "name": "泰州市",
+          "added": 410,
+          "merged": 0
+        },
+        {
+          "id": "321300",
+          "name": "宿迁市",
+          "added": 3717,
+          "merged": 0
+        },
+        {
+          "id": "330100",
+          "name": "杭州市",
+          "added": 3613,
+          "merged": 0
+        },
+        {
+          "id": "330200",
+          "name": "宁波市",
+          "added": 1419,
+          "merged": 0
+        },
+        {
+          "id": "330300",
+          "name": "温州市",
+          "added": 57,
+          "merged": 0
+        },
+        {
+          "id": "330400",
+          "name": "嘉兴市",
+          "added": 1989,
+          "merged": 0
+        },
+        {
+          "id": "330500",
+          "name": "湖州市",
+          "added": 1752,
+          "merged": 0
+        },
+        {
+          "id": "330800",
+          "name": "衢州市",
+          "added": 1148,
+          "merged": 0
+        },
+        {
+          "id": "330900",
+          "name": "舟山市",
+          "added": 1029,
+          "merged": 0
+        },
+        {
+          "id": "331100",
+          "name": "丽水市",
+          "added": 153,
+          "merged": 0
+        },
+        {
+          "id": "340100",
+          "name": "合肥市",
+          "added": 742,
+          "merged": 0
+        },
+        {
+          "id": "340200",
+          "name": "芜湖市",
+          "added": 790,
+          "merged": 0
+        },
+        {
+          "id": "340300",
+          "name": "蚌埠市",
+          "added": 2703,
+          "merged": 0
+        },
+        {
+          "id": "340400",
+          "name": "淮南市",
+          "added": 304,
+          "merged": 0
+        },
+        {
+          "id": "340500",
+          "name": "马鞍山市",
+          "added": 1,
+          "merged": 0
+        },
+        {
+          "id": "340600",
+          "name": "淮北市",
+          "added": 2947,
+          "merged": 0
+        },
+        {
+          "id": "340700",
+          "name": "铜陵市",
+          "added": 129,
+          "merged": 0
+        },
+        {
+          "id": "340800",
+          "name": "安庆市",
+          "added": 371,
+          "merged": 0
+        },
+        {
+          "id": "341100",
+          "name": "滁州市",
+          "added": 54,
+          "merged": 0
+        },
+        {
+          "id": "341200",
+          "name": "阜阳市",
+          "added": 1744,
+          "merged": 0
+        },
+        {
+          "id": "341300",
+          "name": "宿州市",
+          "added": 24,
+          "merged": 0
+        },
+        {
+          "id": "341500",
+          "name": "六安市",
+          "added": 156,
+          "merged": 0
+        },
+        {
+          "id": "341600",
+          "name": "亳州市",
+          "added": 337,
+          "merged": 0
+        },
+        {
+          "id": "341700",
+          "name": "池州市",
+          "added": 671,
+          "merged": 0
+        },
+        {
+          "id": "341800",
+          "name": "宣城市",
+          "added": 662,
+          "merged": 0
+        },
+        {
+          "id": "350100",
+          "name": "福州市",
+          "added": 1020,
+          "merged": 0
+        },
+        {
+          "id": "350200",
+          "name": "厦门市",
+          "added": 514,
+          "merged": 0
+        },
+        {
+          "id": "350300",
+          "name": "莆田市",
+          "added": 1751,
+          "merged": 0
+        },
+        {
+          "id": "350400",
+          "name": "三明市",
+          "added": 113,
+          "merged": 0
+        },
+        {
+          "id": "350500",
+          "name": "泉州市",
+          "added": 4566,
+          "merged": 0
+        },
+        {
+          "id": "350600",
+          "name": "漳州市",
+          "added": 2269,
+          "merged": 0
+        },
+        {
+          "id": "350700",
+          "name": "南平市",
+          "added": 332,
+          "merged": 0
+        },
+        {
+          "id": "350800",
+          "name": "龙岩市",
+          "added": 82,
+          "merged": 0
+        },
+        {
+          "id": "350900",
+          "name": "宁德市",
+          "added": 27,
+          "merged": 0
+        },
+        {
+          "id": "360100",
+          "name": "南昌市",
+          "added": 990,
+          "merged": 0
+        },
+        {
+          "id": "360300",
+          "name": "萍乡市",
+          "added": 112,
+          "merged": 0
+        },
+        {
+          "id": "360600",
+          "name": "鹰潭市",
+          "added": 331,
+          "merged": 0
+        },
+        {
+          "id": "360900",
+          "name": "宜春市",
+          "added": 566,
+          "merged": 0
+        },
+        {
+          "id": "361000",
+          "name": "抚州市",
+          "added": 352,
+          "merged": 0
+        },
+        {
+          "id": "361100",
+          "name": "上饶市",
+          "added": 481,
+          "merged": 0
+        },
+        {
+          "id": "370100",
+          "name": "济南市",
+          "added": 3435,
+          "merged": 0
+        },
+        {
+          "id": "370200",
+          "name": "青岛市",
+          "added": 5099,
+          "merged": 0
+        },
+        {
+          "id": "370300",
+          "name": "淄博市",
+          "added": 959,
+          "merged": 0
+        },
+        {
+          "id": "370500",
+          "name": "东营市",
+          "added": 437,
+          "merged": 0
+        },
+        {
+          "id": "370600",
+          "name": "烟台市",
+          "added": 7225,
+          "merged": 0
+        },
+        {
+          "id": "370700",
+          "name": "潍坊市",
+          "added": 5201,
+          "merged": 0
+        },
+        {
+          "id": "370800",
+          "name": "济宁市",
+          "added": 324,
+          "merged": 0
+        },
+        {
+          "id": "370900",
+          "name": "泰安市",
+          "added": 2364,
+          "merged": 0
+        },
+        {
+          "id": "371000",
+          "name": "威海市",
+          "added": 17,
+          "merged": 0
+        },
+        {
+          "id": "371100",
+          "name": "日照市",
+          "added": 959,
+          "merged": 0
+        },
+        {
+          "id": "371300",
+          "name": "临沂市",
+          "added": 217,
+          "merged": 0
+        },
+        {
+          "id": "371400",
+          "name": "德州市",
+          "added": 3792,
+          "merged": 0
+        },
+        {
+          "id": "371500",
+          "name": "聊城市",
+          "added": 5,
+          "merged": 0
+        },
+        {
+          "id": "371600",
+          "name": "滨州市",
+          "added": 243,
+          "merged": 242
+        },
+        {
+          "id": "371700",
+          "name": "菏泽市",
+          "added": 127,
+          "merged": 0
+        },
+        {
+          "id": "410100",
+          "name": "郑州市",
+          "added": 10256,
+          "merged": 0
+        },
+        {
+          "id": "410200",
+          "name": "开封市",
+          "added": 132,
+          "merged": 0
+        },
+        {
+          "id": "410300",
+          "name": "洛阳市",
+          "added": 2950,
+          "merged": 0
+        },
+        {
+          "id": "410400",
+          "name": "平顶山市",
+          "added": 2413,
+          "merged": 0
+        },
+        {
+          "id": "410500",
+          "name": "安阳市",
+          "added": 741,
+          "merged": 0
+        },
+        {
+          "id": "410600",
+          "name": "鹤壁市",
+          "added": 69,
+          "merged": 0
+        },
+        {
+          "id": "410700",
+          "name": "新乡市",
+          "added": 2448,
+          "merged": 0
+        },
+        {
+          "id": "410800",
+          "name": "焦作市",
+          "added": 4142,
+          "merged": 0
+        },
+        {
+          "id": "410900",
+          "name": "濮阳市",
+          "added": 1719,
+          "merged": 0
+        },
+        {
+          "id": "411000",
+          "name": "许昌市",
+          "added": 1408,
+          "merged": 0
+        },
+        {
+          "id": "411100",
+          "name": "漯河市",
+          "added": 378,
+          "merged": 0
+        },
+        {
+          "id": "411200",
+          "name": "三门峡市",
+          "added": 1693,
+          "merged": 0
+        },
+        {
+          "id": "411300",
+          "name": "南阳市",
+          "added": 2412,
+          "merged": 0
+        },
+        {
+          "id": "411400",
+          "name": "商丘市",
+          "added": 51,
+          "merged": 0
+        },
+        {
+          "id": "411500",
+          "name": "信阳市",
+          "added": 21,
+          "merged": 0
+        },
+        {
+          "id": "411600",
+          "name": "周口市",
+          "added": 519,
+          "merged": 0
+        },
+        {
+          "id": "419001",
+          "name": "济源市",
+          "added": 1700,
+          "merged": 0
+        },
+        {
+          "id": "420100",
+          "name": "武汉市",
+          "added": 531,
+          "merged": 0
+        },
+        {
+          "id": "420200",
+          "name": "黄石市",
+          "added": 121,
+          "merged": 0
+        },
+        {
+          "id": "420300",
+          "name": "十堰市",
+          "added": 834,
+          "merged": 0
+        },
+        {
+          "id": "420500",
+          "name": "宜昌市",
+          "added": 2189,
+          "merged": 0
+        },
+        {
+          "id": "420800",
+          "name": "荆门市",
+          "added": 173,
+          "merged": 0
+        },
+        {
+          "id": "420900",
+          "name": "孝感市",
+          "added": 77,
+          "merged": 0
+        },
+        {
+          "id": "421200",
+          "name": "咸宁市",
+          "added": 201,
+          "merged": 0
+        },
+        {
+          "id": "429006",
+          "name": "天门市",
+          "added": 126,
+          "merged": 0
+        },
+        {
+          "id": "430100",
+          "name": "长沙市",
+          "added": 382,
+          "merged": 0
+        },
+        {
+          "id": "430300",
+          "name": "湘潭市",
+          "added": 1421,
+          "merged": 0
+        },
+        {
+          "id": "430400",
+          "name": "衡阳市",
+          "added": 2717,
+          "merged": 0
+        },
+        {
+          "id": "430700",
+          "name": "常德市",
+          "added": 612,
+          "merged": 0
+        },
+        {
+          "id": "430800",
+          "name": "张家界市",
+          "added": 445,
+          "merged": 0
+        },
+        {
+          "id": "431100",
+          "name": "永州市",
+          "added": 818,
+          "merged": 0
+        },
+        {
+          "id": "431300",
+          "name": "娄底市",
+          "added": 531,
+          "merged": 0
+        },
+        {
+          "id": "433100",
+          "name": "湘西土家族苗族自治州",
+          "added": 627,
+          "merged": 0
+        },
+        {
+          "id": "440100",
+          "name": "广州市",
+          "added": 4558,
+          "merged": 0
+        },
+        {
+          "id": "440200",
+          "name": "韶关市",
+          "added": 278,
+          "merged": 0
+        },
+        {
+          "id": "440300",
+          "name": "深圳市",
+          "added": 223,
+          "merged": 0
+        },
+        {
+          "id": "440500",
+          "name": "汕头市",
+          "added": 196,
+          "merged": 0
+        },
+        {
+          "id": "440600",
+          "name": "佛山市",
+          "added": 490,
+          "merged": 0
+        },
+        {
+          "id": "440700",
+          "name": "江门市",
+          "added": 1540,
+          "merged": 0
+        },
+        {
+          "id": "440800",
+          "name": "湛江市",
+          "added": 1982,
+          "merged": 0
+        },
+        {
+          "id": "440900",
+          "name": "茂名市",
+          "added": 2484,
+          "merged": 0
+        },
+        {
+          "id": "441200",
+          "name": "肇庆市",
+          "added": 612,
+          "merged": 0
+        },
+        {
+          "id": "441300",
+          "name": "惠州市",
+          "added": 3101,
+          "merged": 0
+        },
+        {
+          "id": "441400",
+          "name": "梅州市",
+          "added": 623,
+          "merged": 0
+        },
+        {
+          "id": "441600",
+          "name": "河源市",
+          "added": 419,
+          "merged": 0
+        },
+        {
+          "id": "441700",
+          "name": "阳江市",
+          "added": 1802,
+          "merged": 0
+        },
+        {
+          "id": "441800",
+          "name": "清远市",
+          "added": 580,
+          "merged": 0
+        },
+        {
+          "id": "441900",
+          "name": "东莞市",
+          "added": 2904,
+          "merged": 0
+        },
+        {
+          "id": "442000",
+          "name": "中山市",
+          "added": 64,
+          "merged": 0
+        },
+        {
+          "id": "445100",
+          "name": "潮州市",
+          "added": 194,
+          "merged": 0
+        },
+        {
+          "id": "445200",
+          "name": "揭阳市",
+          "added": 59,
+          "merged": 0
+        },
+        {
+          "id": "445300",
+          "name": "云浮市",
+          "added": 1015,
+          "merged": 0
+        },
+        {
+          "id": "450100",
+          "name": "南宁市",
+          "added": 329,
+          "merged": 0
+        },
+        {
+          "id": "450300",
+          "name": "桂林市",
+          "added": 246,
+          "merged": 0
+        },
+        {
+          "id": "450400",
+          "name": "梧州市",
+          "added": 1025,
+          "merged": 0
+        },
+        {
+          "id": "450500",
+          "name": "北海市",
+          "added": 2165,
+          "merged": 0
+        },
+        {
+          "id": "450700",
+          "name": "钦州市",
+          "added": 486,
+          "merged": 0
+        },
+        {
+          "id": "450800",
+          "name": "贵港市",
+          "added": 294,
+          "merged": 0
+        },
+        {
+          "id": "450900",
+          "name": "玉林市",
+          "added": 1711,
+          "merged": 0
+        },
+        {
+          "id": "451000",
+          "name": "百色市",
+          "added": 1065,
+          "merged": 0
+        },
+        {
+          "id": "451100",
+          "name": "贺州市",
+          "added": 169,
+          "merged": 0
+        },
+        {
+          "id": "500000",
+          "name": "重庆市",
+          "added": 3284,
+          "merged": 0
+        },
+        {
+          "id": "510100",
+          "name": "成都市",
+          "added": 232,
+          "merged": 0
+        },
+        {
+          "id": "510400",
+          "name": "攀枝花市",
+          "added": 158,
+          "merged": 0
+        },
+        {
+          "id": "510600",
+          "name": "德阳市",
+          "added": 1972,
+          "merged": 0
+        },
+        {
+          "id": "510700",
+          "name": "绵阳市",
+          "added": 992,
+          "merged": 0
+        },
+        {
+          "id": "510800",
+          "name": "广元市",
+          "added": 378,
+          "merged": 0
+        },
+        {
+          "id": "511100",
+          "name": "乐山市",
+          "added": 80,
+          "merged": 0
+        },
+        {
+          "id": "511400",
+          "name": "眉山市",
+          "added": 97,
+          "merged": 0
+        },
+        {
+          "id": "511800",
+          "name": "雅安市",
+          "added": 158,
+          "merged": 0
+        },
+        {
+          "id": "511900",
+          "name": "巴中市",
+          "added": 587,
+          "merged": 0
+        },
+        {
+          "id": "513200",
+          "name": "阿坝藏族羌族自治州",
+          "added": 303,
+          "merged": 0
+        },
+        {
+          "id": "513400",
+          "name": "凉山彝族自治州",
+          "added": 984,
+          "merged": 0
+        },
+        {
+          "id": "520100",
+          "name": "贵阳市",
+          "added": 567,
+          "merged": 0
+        },
+        {
+          "id": "520300",
+          "name": "遵义市",
+          "added": 517,
+          "merged": 0
+        },
+        {
+          "id": "520400",
+          "name": "安顺市",
+          "added": 1154,
+          "merged": 0
+        },
+        {
+          "id": "520600",
+          "name": "铜仁市",
+          "added": 15,
+          "merged": 0
+        },
+        {
+          "id": "522300",
+          "name": "黔西南布依族苗族自治州",
+          "added": 3345,
+          "merged": 0
+        },
+        {
+          "id": "522600",
+          "name": "黔东南苗族侗族自治州",
+          "added": 1114,
+          "merged": 0
+        },
+        {
+          "id": "522700",
+          "name": "黔南布依族苗族自治州",
+          "added": 620,
+          "merged": 0
+        },
+        {
+          "id": "530100",
+          "name": "昆明市",
+          "added": 384,
+          "merged": 0
+        },
+        {
+          "id": "530300",
+          "name": "曲靖市",
+          "added": 277,
+          "merged": 0
+        },
+        {
+          "id": "530400",
+          "name": "玉溪市",
+          "added": 1199,
+          "merged": 0
+        },
+        {
+          "id": "530500",
+          "name": "保山市",
+          "added": 524,
+          "merged": 0
+        },
+        {
+          "id": "530700",
+          "name": "丽江市",
+          "added": 1982,
+          "merged": 0
+        },
+        {
+          "id": "530800",
+          "name": "普洱市",
+          "added": 2303,
+          "merged": 0
+        },
+        {
+          "id": "530900",
+          "name": "临沧市",
+          "added": 2304,
+          "merged": 0
+        },
+        {
+          "id": "532900",
+          "name": "大理白族自治州",
+          "added": 1167,
+          "merged": 0
+        },
+        {
+          "id": "533100",
+          "name": "德宏傣族景颇族自治州",
+          "added": 1935,
+          "merged": 0
+        },
+        {
+          "id": "533400",
+          "name": "迪庆藏族自治州",
+          "added": 2664,
+          "merged": 0
+        },
+        {
+          "id": "610100",
+          "name": "西安市",
+          "added": 4198,
+          "merged": 0
+        },
+        {
+          "id": "610300",
+          "name": "宝鸡市",
+          "added": 614,
+          "merged": 0
+        },
+        {
+          "id": "610400",
+          "name": "咸阳市",
+          "added": 366,
+          "merged": 0
+        },
+        {
+          "id": "610500",
+          "name": "渭南市",
+          "added": 54,
+          "merged": 0
+        },
+        {
+          "id": "610700",
+          "name": "汉中市",
+          "added": 972,
+          "merged": 0
+        },
+        {
+          "id": "610900",
+          "name": "安康市",
+          "added": 1489,
+          "merged": 0
+        },
+        {
+          "id": "611000",
+          "name": "商洛市",
+          "added": 24,
+          "merged": 0
+        },
+        {
+          "id": "620100",
+          "name": "兰州市",
+          "added": 563,
+          "merged": 0
+        },
+        {
+          "id": "630100",
+          "name": "西宁市",
+          "added": 242,
+          "merged": 0
+        },
+        {
+          "id": "632200",
+          "name": "海北藏族自治州",
+          "added": 262,
+          "merged": 0
+        },
+        {
+          "id": "632300",
+          "name": "黄南藏族自治州",
+          "added": 101,
+          "merged": 0
+        },
+        {
+          "id": "632800",
+          "name": "海西蒙古族藏族自治州",
+          "added": 178,
+          "merged": 0
+        },
+        {
+          "id": "640100",
+          "name": "银川市",
+          "added": 1640,
+          "merged": 0
+        },
+        {
+          "id": "640200",
+          "name": "石嘴山市",
+          "added": 1096,
+          "merged": 0
+        },
+        {
+          "id": "640300",
+          "name": "吴忠市",
+          "added": 1378,
+          "merged": 0
+        },
+        {
+          "id": "640400",
+          "name": "固原市",
+          "added": 329,
+          "merged": 0
+        },
+        {
+          "id": "640500",
+          "name": "中卫市",
+          "added": 810,
+          "merged": 0
+        }
+      ],
+      "importCounts": {
+        "rawRecords": 307771,
+        "uniquePanoids": 307529,
+        "existingIds": 242,
+        "exactDuplicates": 0,
+        "differingDuplicates": 242,
+        "invalidRecords": 0,
+        "existingObservations": 242,
+        "sourceFiles": 30,
+        "packageRecords": 307771,
+        "packageFiles": 30,
+        "packageExistingIds": 242,
+        "packageZipSha256": "781c80a04aa486662e646056708c07d0d8f33af08956ddb0925afafc6af13c31"
+      },
+      "hiddenPolicy": {
+        "policy": "source-isHidden-boolean-v1",
+        "hiddenCount": 2119407,
+        "idsSha256": "f717325c33e98c1e094f57328add39cb9589bb21adb98acf5342e1ad2ba4dd35",
+        "reviewedCollections": 351,
+        "added": 307529,
+        "reclassified": 0
+      },
+      "changes": [
+        "12 月 2 日采集包共 30 份 JSON、307,771 条主记录；全部来源为百度，原件布尔 isHidden:true，坐标按用户确认的 BD-09 归档，x/y 为 BD09MC。",
+        "本批新增 307,529 个主记录；242 个已有 ID 均为滨州人工隐藏基线，仅追加 242 条来源观察，不替换主记录、人工分类或既有验证证据。",
+        "城市归属使用已指纹的 DataV 区域快照；52 条边界例外采用唯一 OSM 面内证据，30 条无 OSM 命中者按 DataV 最近边界并保留距离与候选。",
+        "全国归档现有 20,711,526 条，其中隐藏 2,119,407 条；公开审计将归档主记录与本批上传输入分开统计，不能相加。"
+      ],
+      "auditCounts": {
+        "catalog": {
+          "rows": 20711526,
+          "byCategory": {
+            "hidden": 2119407,
+            "unknown": 18349515,
+            "time-machine": 80045,
+            "regular": 162559
+          },
+          "byStatus": {
+            "source-isHidden-true": 2111772,
+            "unknown": 18349515,
+            "user-confirmed-hidden": 7635,
+            "time-machine-manual-confirmed": 233,
+            "regular-confirmed": 162559,
+            "time-machine-history-only": 79812
+          },
+          "bySource": {
+            "hidden": 2119407,
+            "missing": 18142376,
+            "time-machine": 115068,
+            "regular": 322369,
+            "unknown": 12306
+          },
+          "byBasis": {
+            "source-isHidden-true": 2111772,
+            "insufficient-evidence": 18349515,
+            "alxa-user-directed-hidden-batch": 216,
+            "user-directed-time-machine": 233,
+            "binzhou-user-confirmed-source": 7418,
+            "binzhou-official-browser": 1,
+            "xinxiang-user-directed-hidden": 1,
+            "supp23-overlap-user-confirmed": 150762,
+            "source-parent-history-reference": 79812,
+            "tumushuke-user-confirmed-source": 11796
+          },
+          "sourceByStatus": {
+            "hidden": {
+              "source-isHidden-true": 2111772,
+              "user-confirmed-hidden": 7635
+            },
+            "missing": {
+              "unknown": 18142375,
+              "regular-confirmed": 1
+            },
+            "time-machine": {
+              "time-machine-manual-confirmed": 233,
+              "unknown": 35023,
+              "time-machine-history-only": 79812
+            },
+            "regular": {
+              "unknown": 159811,
+              "regular-confirmed": 162558
+            },
+            "unknown": {
+              "unknown": 12306
+            }
+          },
+          "collections": 395,
+          "files": 652
+        },
+        "uploads": {
+          "rows": 307771,
+          "byCategory": {
+            "hidden": 307771
+          },
+          "byStatus": {
+            "source-isHidden-true": 307529,
+            "user-confirmed-hidden": 242
+          },
+          "bySource": {
+            "hidden": 307771
+          },
+          "byBasis": {
+            "source-isHidden-true": 307529,
+            "binzhou-user-confirmed-source": 242
+          },
+          "sourceByStatus": {
+            "hidden": {
+              "source-isHidden-true": 307529,
+              "user-confirmed-hidden": 242
+            }
+          },
+          "timelineEmpty": 0,
+          "timelineSingle": 206891,
+          "timelineMultiple": 100880,
+          "timelineMissing": 0,
+          "movementZero": 303856,
+          "movementPositive": 3915,
+          "movementMissing": 0,
+          "movementInvalid": 0,
+          "metadataOnly": 307771,
+          "files": 30
+        }
+      }
+    },
     {
       "version": "1.12.0",
       "date": "2026-11-30",
