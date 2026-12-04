@@ -193,6 +193,10 @@ export async function publishPages({root=PROJECT_ROOT,output='dist/pages',commit
   const all=config.cities.length===1&&config.cities[0]==='all';
   if(!all&&config.cities.some(city=>typeof city!=='string'||!CITY_ID.test(city)))throw Error('Pages city IDs must be six-digit strings');
   for(const key of ['hiddenOnly','countyShards','domesticSupplementOnly'])if(config[key]!==undefined&&typeof config[key]!=='boolean')throw Error(key+' must be a boolean');
+  const countySelection=config.countySelection??'supplementary';
+  if(!['supplementary','all'].includes(countySelection))throw Error('countySelection must be supplementary or all');
+  if(countySelection==='all'&&config.countyShards!==true)throw Error('countySelection=all requires countyShards');
+  const allCountyRows=countySelection==='all';
   const supplementOnly=config.domesticSupplementOnly===true;
   const notes=supplementOnly&&await readConfigJSON(root,'release-notes.json',!!selection&&root!==PROJECT_ROOT);
   const declared=notes?.releases?.some(r=>Object.hasOwn(r,'hiddenPolicy'));
@@ -243,8 +247,8 @@ export async function publishPages({root=PROJECT_ROOT,output='dist/pages',commit
   const hiddenOnlyCities=config.hiddenOnlyCities===undefined?null:new Set(config.hiddenOnlyCities);
   const cityHiddenOnly=id=>hiddenOnly&&(hiddenOnlyCities===null||hiddenOnlyCities.has(id));
   const isOverseas=id=>overseas?.id===id;
-  const rowFilterFor=id=>cityHiddenOnly(id)?(row=>categoryFor(row)==='hidden'):supplementOnly&&!isOverseas(id)?(row=>supplementaryRow(row,regularOverrides.get(id),sourcePolicy)):null;
-  const selectionFor=id=>cityHiddenOnly(id)?'hidden-only':supplementOnly&&!isOverseas(id)?(regularOverrides.has(id)?'supplement-with-reviewed-regular-and-batch-unknown':'hidden-time-machine-and-batch-unknown'):'all';
+  const rowFilterFor=id=>cityHiddenOnly(id)?(row=>categoryFor(row)==='hidden'):allCountyRows&&!isOverseas(id)?null:supplementOnly&&!isOverseas(id)?(row=>supplementaryRow(row,regularOverrides.get(id),sourcePolicy)):null;
+  const selectionFor=id=>cityHiddenOnly(id)?'hidden-only':allCountyRows&&!isOverseas(id)?'county-all':supplementOnly&&!isOverseas(id)?(regularOverrides.has(id)?'supplement-with-reviewed-regular-and-batch-unknown':'hidden-time-machine-and-batch-unknown'):'all';
   // First create only the already-whitelisted app and its verified national asset descriptors.
   // An isolated output is used by CLI/CI; the caller uploads only after all checks below succeed.
   const desired=path.resolve(root,output),dist=path.join(root,'dist');
@@ -280,7 +284,7 @@ export async function publishPages({root=PROJECT_ROOT,output='dist/pages',commit
     });
     for(const source of city.sourceFiles)sources[source.path]=source;
   }
-  if(hiddenOnly||supplementOnly){
+  if((hiddenOnly||supplementOnly)&&!allCountyRows){
     for(const city of selected){
       const cityFilter=rowFilterFor(city.id);
       if(!cityFilter)continue;
@@ -318,7 +322,7 @@ export async function publishPages({root=PROJECT_ROOT,output='dist/pages',commit
   }
   for(const city of selected){
      const cityRowFilter=rowFilterFor(city.id);
-     const useCounty=config.countyShards===true&&!isOverseas(city.id)&&(!hiddenOnly||cityHiddenOnly(city.id))&&(!supplementOnly||await hasCountySnapshot(root,city.id));
+     const useCounty=config.countyShards===true&&!isOverseas(city.id)&&(!hiddenOnly||cityHiddenOnly(city.id))&&(allCountyRows||!supplementOnly||await hasCountySnapshot(root,city.id));
      if(useCounty){
       const folder=path.join(root,'config/osm-counties'),metaPath=path.join(folder,city.id+'.json'),geometryPath=path.join(folder,city.id+'.geojson');
       for(const file of [metaPath,geometryPath])if(await realpath(file)!==file||!(await lstat(file)).isFile())throw Error('Unsafe county boundary snapshot');
@@ -372,7 +376,7 @@ export async function publishPages({root=PROJECT_ROOT,output='dist/pages',commit
   const total=sum(selected,'count');
   const filteredCities=selected.filter(city=>!!rowFilterFor(city.id));
   const completeImportSummary=files.length>0&&sum(files,'uniquePanoids')===total&&sum(files,'rawRecords')===total+sum(files,'exactDuplicates')+sum(files,'differingDuplicates')+sum(files,'invalidRecords');
-  const summarySelection=supplementOnly?'domestic-reviewed-supplement-and-batch-unknown':filteredCities.length?(filteredCities.length===selected.length?'hidden-only':'mixed-hidden-only'):'published-rows';
+  const summarySelection=allCountyRows?'county-all':supplementOnly?'domestic-reviewed-supplement-and-batch-unknown':filteredCities.length?(filteredCities.length===selected.length?'hidden-only':'mixed-hidden-only'):'published-rows';
   const summary=filteredCities.length||(fullCatalog.importSummary&&!completeImportSummary)?{
     schemaVersion:1,provider:'baidu',scope:'published-rows',sourceFiles:selected.filter(city=>city.count>0).length,rawRecords:total,uniquePanoids:total,exactDuplicates:0,differingDuplicates:0,invalidRecords:0,archiveCoordinateSystem:'BD-09',selection:summarySelection,
     [supplementOnly?'domesticSupplementCities':'hiddenOnlyCities']:filteredCities.map(city=>city.id),note:'Derived published-row counts, not original import provenance; duplicate counts refer only to this unique published snapshot.',

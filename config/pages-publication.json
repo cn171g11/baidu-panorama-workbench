@@ -3,6 +3,7 @@
   "provider": "baidu",
   "mode": "pages-gzip",
   "countyShards": true,
+  "countySelection": "all",
   "domesticSupplementOnly": true,
   "cities": [
     "110000",
