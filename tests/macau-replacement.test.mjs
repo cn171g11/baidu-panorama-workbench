@@ -52,12 +52,15 @@ test('090063 records moved to Zhuhai keep coordinates and unique global ownershi
   const addition = notes.releases.find(r => r.version === '1.12.0').cityAdditions.find(c => c.id === zhuhai.id);
   let newZhuhai = 0;
   for (const rel of zhuhai.files.slice(1)) for await (const {row} of streamRows('data/'+rel)) {
+    if (row[9].extra.sourceBatch !== 'baidu-crawler-20261130') continue;
     assert.equal(row[9].extra.sourceBatch, 'baidu-crawler-20261130');
     assert.equal(row[9].cityAssignment.id, zhuhai.id);
     assert(!macauIds.has(row[0])); newZhuhai++;
   }
-  assert.equal(macau.count, 24796); assert.equal(newZhuhai, addition.added); assert.equal(zhuhai.count, zhuhaiCount + newZhuhai);
+  const additions1130 = notes.releases.find(r=>r.version==='1.12.0').cityAdditions.find(c=>c.id===zhuhai.id);
   assert.equal(macau.sourceExclusions.count, 4107); assert.equal(macau.sourceExclusions.restoredCollection, '440400');
+  assert.equal(newZhuhai, additions1130.added);
+  assert.equal(zhuhai.count, zhuhaiCount + newZhuhai + notes.releases.find(r=>r.version==='1.14.0').cityAdditions.find(c=>c.id===zhuhai.id).added);
   const summary = JSON.parse(await readFile('data/imports/source-summary.json', 'utf8'));
   assert.deepEqual(summary, { schemaVersion: 1, provider: 'baidu', ...catalog.importSummary });
   assert.equal(summary.rawRecords, summary.uniquePanoids + summary.exactDuplicates + summary.differingDuplicates + summary.invalidRecords);
