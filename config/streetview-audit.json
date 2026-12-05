@@ -2,31 +2,31 @@
   "schemaVersion": 3,
   "scope": "canonical-and-input-rows-separate",
   "catalog": {
-    "rows": 21112150,
+    "rows": 21316212,
     "byCategory": {
-      "hidden": 2520079,
-      "unknown": 18349467,
+      "hidden": 2724172,
+      "unknown": 18349436,
       "time-machine": 80045,
       "regular": 162559
     },
     "byStatus": {
-      "source-isHidden-true": 2512444,
-      "unknown": 18349467,
+      "source-isHidden-true": 2716537,
+      "unknown": 18349436,
       "user-confirmed-hidden": 7635,
       "time-machine-manual-confirmed": 233,
       "regular-confirmed": 162559,
       "time-machine-history-only": 79812
     },
     "bySource": {
-      "hidden": 2520079,
+      "hidden": 2724172,
       "missing": 18142376,
       "time-machine": 115068,
       "regular": 322369,
-      "unknown": 12258
+      "unknown": 12227
     },
     "byBasis": {
-      "source-isHidden-true": 2512444,
-      "insufficient-evidence": 18349467,
+      "source-isHidden-true": 2716537,
+      "insufficient-evidence": 18349436,
       "alxa-user-directed-hidden-batch": 216,
       "user-directed-time-machine": 233,
       "binzhou-user-confirmed-source": 7418,
@@ -38,7 +38,7 @@
     },
     "sourceByStatus": {
       "hidden": {
-        "source-isHidden-true": 2512444,
+        "source-isHidden-true": 2716537,
         "user-confirmed-hidden": 7635
       },
       "missing": {
@@ -55,43 +55,40 @@
         "regular-confirmed": 162558
       },
       "unknown": {
-        "unknown": 12258
+        "unknown": 12227
       }
     },
     "collections": 396,
-    "files": 660
+    "files": 662
   },
   "uploads": {
-    "rows": 401083,
+    "rows": 204093,
     "byCategory": {
-      "hidden": 401083
+      "hidden": 204093
     },
     "byStatus": {
-      "source-isHidden-true": 400672,
-      "user-confirmed-hidden": 411
+      "source-isHidden-true": 204093
     },
     "bySource": {
-      "hidden": 401083
+      "hidden": 204093
     },
     "byBasis": {
-      "source-isHidden-true": 400672,
-      "binzhou-user-confirmed-source": 411
+      "source-isHidden-true": 204093
     },
     "sourceByStatus": {
       "hidden": {
-        "source-isHidden-true": 400672,
-        "user-confirmed-hidden": 411
+        "source-isHidden-true": 204093
       }
     },
     "timelineEmpty": 0,
-    "timelineSingle": 261867,
-    "timelineMultiple": 139216,
+    "timelineSingle": 129029,
+    "timelineMultiple": 75064,
     "timelineMissing": 0,
-    "movementZero": 393872,
-    "movementPositive": 7211,
+    "movementZero": 200467,
+    "movementPositive": 3626,
     "movementMissing": 0,
     "movementInvalid": 0,
-    "metadataOnly": 401083,
-    "files": 49
+    "metadataOnly": 204093,
+    "files": 24
   }
 }

@@ -11,7 +11,9 @@ test('Tumushuke user-confirmed regular correction preserves supplement provenanc
   const linked = rows.filter(row => Array.isArray(row[9]?.links) && row[9].links.length > 0);
   assert.equal(regular.length, 11796);
   assert.equal(timeMachine.length, 0);
-  assert.equal(hidden.length, 0);
+  assert.equal(hidden.length, 4);
+  assert(hidden.every(row => row[9]?.extra?.sourceBatch === 'baidu-crawler-20261205' && row[9]?.originalMetadataOnly === true && row[9]?.isHidden === true));
+  assert.equal(regular.length + hidden.length + timeMachine.length, rows.length);
   assert.equal(inherited.length, 1461);
   assert.equal(linked.length, 1592);
   assert(regular.every(row => row[9]?.isHidden !== true));

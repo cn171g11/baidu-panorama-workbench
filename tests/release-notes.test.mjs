@@ -24,7 +24,7 @@ test('release notes are versioned, ordered, and shipped with the site', async ()
   }
   const policy = notes.releases.find(r=>r.version==='1.11.0');
   const currentPolicy = notes.releases.find(r=>r.hiddenPolicy?.policy==='source-isHidden-boolean-v1');
-  assert.equal(notes.current.version,'1.14.0');
+  assert.equal(notes.current.version,'1.15.0');
   assert.equal(currentPolicy.version,notes.current.version);
   const flagReceipt = JSON.parse(await readFile(path.join(root,'config/reviews/source-hidden-flags.json'),'utf8'));
   const currentAudit = JSON.parse(await readFile(path.join(root,'config/streetview-audit.json'),'utf8'));
@@ -57,8 +57,8 @@ test('release notes are versioned, ordered, and shipped with the site', async ()
   assert.equal(batch1202.auditCounts.uploads.byStatus['source-isHidden-true'],307529);
   assert.equal(batch1202.auditCounts.uploads.byStatus['user-confirmed-hidden'],242);
   assert.equal(flagReceipt.byBasis['binzhou-user-confirmed-source'],7418);
-  assert.equal(flagReceipt.archiveRows,21112150);
-  assert.equal(flagReceipt.hiddenCount,2520079);
+  assert.equal(flagReceipt.archiveRows,21316212);
+  assert.equal(flagReceipt.hiddenCount,2724172);
   const batch1204 = notes.releases.find(r=>r.version==='1.14.0');
   assert.equal(batch1204.importCounts.rawRecords,401083);
   assert.equal(batch1204.importCounts.uniquePanoids,400624);
@@ -74,6 +74,15 @@ test('release notes are versioned, ordered, and shipped with the site', async ()
   assert.equal(batch1204.auditCounts.uploads.byStatus['source-isHidden-true'],400672);
   assert.equal(batch1204.auditCounts.uploads.byStatus['user-confirmed-hidden'],411);
   assert.equal(flagReceipt.cities['371600'].count>7418,true);
+  const batch1205 = notes.releases.find(r=>r.version==='1.15.0');
+  assert.equal(batch1205.importCounts.rawRecords,204093);
+  assert.equal(batch1205.importCounts.uniquePanoids,204062);
+  assert.equal(batch1205.importCounts.existingIds,31);
+  assert.equal(batch1205.importCounts.existingObservations,31);
+  assert.equal(batch1205.cityAdditions.reduce((n,c)=>n+c.added,0),204062);
+  assert.equal(batch1205.cityAdditions.reduce((n,c)=>n+c.merged,0),31);
+  assert.equal(batch1205.hiddenPolicy.reclassified,31);
+  assert.equal(batch1205.auditCounts.uploads.byStatus['source-isHidden-true'],204093);
   const review = notes.releases.find(r=>r.version==='1.10.1');
   const receipt = JSON.parse(await readFile(path.join(root,'config/reviews/supp23-hidden-overlap.json'),'utf8'));
   assert.equal(review.version,'1.10.1'); assert.deepEqual(review.cityAdditions,[]);
