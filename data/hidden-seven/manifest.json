@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "provider": "baidu",
+  "coordinateSystem": "BD-09",
+  "total": 356,
+  "cars": [
+    "5Q",
+    "5R",
+    "6P",
+    "7N",
+    "GA",
+    "HK",
+    "HQ"
+  ],
+  "dates": [
+    "20160310",
+    "20190403",
+    "20200227",
+    "20200304",
+    "20211229",
+    "20220424",
+    "20231226"
+  ],
+  "files": [
+    {
+      "path": "data/hidden-seven/points.json",
+      "count": 356,
+      "bytes": 174171,
+      "sha256": "a98f29e5d8891667ae0987d384b8f38e47f17383a9f45e456242426d871962e6"
+    }
+  ],
+  "source": "user-provided hidden_map_seven_mobile.html (embedded DATA array)",
+  "note": "隐藏点位为源页面自身标注；本站未逐条复核官网入口。坐标字段保留 BD-09 及 GCJ-02/WGS84/BD09MC 换算值，均为源页面提供。"
+}

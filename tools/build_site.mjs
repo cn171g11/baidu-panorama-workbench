@@ -47,7 +47,7 @@ export async function buildSite({ root = PROJECT_ROOT, output = 'dist/pages', co
   await mkdir(stage);
   let oldMoved = false;
   try {
-    for (const file of ['index.html','favicon.svg','city-viewer/index.html','city-viewer/report.html']) await copyFile(root, stage, file);
+    for (const file of ['index.html','favicon.svg','city-viewer/index.html','city-viewer/report.html','city-viewer/tools/hidden-map-seven-mobile.html','city-viewer/hidden-seven/index.html']) await copyFile(root, stage, file);
     for (const file of PUBLIC_MODULES) await copyFile(root, stage, 'city-viewer/js/' + file);
     const releasesSource = path.join(root, 'config/release-notes.json');
     if (await exists(releasesSource)) await copyFile(root, stage, 'config/release-notes.json');
@@ -85,6 +85,14 @@ export async function buildSite({ root = PROJECT_ROOT, output = 'dist/pages', co
     }
     for (const rel of ['city-viewer/vendor/leaflet/leaflet.js','city-viewer/vendor/leaflet/leaflet.css','city-viewer/vendor/leaflet/LICENSE','city-viewer/vendor/leaflet/images/layers.png','city-viewer/vendor/leaflet/images/layers-2x.png','city-viewer/vendor/leaflet/images/marker-icon.png','city-viewer/vendor/leaflet/images/marker-icon-2x.png','city-viewer/vendor/leaflet/images/marker-shadow.png']) {
       if (await exists(path.join(root, rel))) await copyFile(root, stage, rel);
+    }
+    const hiddenSevenDir = path.join(root, 'data/hidden-seven');
+    if (await exists(hiddenSevenDir)) {
+      const targetDir = path.join(stage, 'data/hidden-seven'); await mkdir(targetDir, { recursive: true });
+      for (const entry of await readdir(hiddenSevenDir, { withFileTypes: true })) {
+        if (entry.isSymbolicLink()) throw new Error('Symlinked hidden-seven data denied.');
+        if (entry.isFile() && /^(?:points|manifest)\.json$/.test(entry.name)) await copyFile(root, stage, 'data/hidden-seven/' + entry.name);
+      }
     }
     await writeFile(path.join(stage, '.nojekyll'), '');
     const publicData = path.join(stage, 'city-viewer/data'); await mkdir(publicData, { recursive: true });
