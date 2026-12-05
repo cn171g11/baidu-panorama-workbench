@@ -23,7 +23,7 @@ function relativeInside(parent,file){const rel=path.relative(parent,file);return
  * Only one city's polygons/64KiB per-county buffers are resident; source data is read-only.
  * geometry is a validated FeatureCollection. No polygon -> explicit unmatched fragment.
  */
-export async function publishCountyCity({root,city,verifiedFiles,geometry,parentGeometry=null,requireParent=false,publicData,workRoot,sourceInfo={},maxShardRows=COUNTY_SHARD_ROWS,rowFilter=null}={}) {
+export async function publishCountyCity({root,city,verifiedFiles,geometry,parentGeometry=null,requireParent=false,publicData,workRoot,sourceInfo={},maxShardRows=COUNTY_SHARD_ROWS,rowFilter=null,nearestAttribution=false}={}) {
   if(!/^\d{6}$/.test(city?.id)||!Number.isSafeInteger(maxShardRows)||maxShardRows<1||maxShardRows>COUNTY_SHARD_ROWS)throw Error('Invalid county publication parameters');
   root=await realpath(path.resolve(root));
   const dist=path.join(root,'dist');workRoot=path.resolve(workRoot);publicData=path.resolve(publicData);
@@ -33,7 +33,7 @@ export async function publishCountyCity({root,city,verifiedFiles,geometry,parent
   const parentMatcher=parentGeometry?prepareCountyMatcher([parentGeometry]):null;
   await mkdir(publicData,{recursive:true});if(await realpath(publicData)!==publicData)throw Error('Symlinked public data directory denied');
   const stage=path.join(workRoot,'county-spool-'+randomUUID());await mkdir(stage);
-  const partitionSummary={matched:0,unmatched:0,ambiguous:0,total:0};
+  const partitionSummary={matched:0,unmatched:0,ambiguous:0,nearest:0,total:0};
   const cityDisplay=displayCounts(),cityTime=newCaptureSummary();
   const buckets=new Map();
   for(const property of matcher.districts)buckets.set(property.id,{descriptor:{...property,cityId:city.id,kind:'county',coordinateSystem:'BD-09',count:0,bounds:null,files:[],displayCounts:displayCounts(),captureSummary:newCaptureSummary()},part:null,parts:[]});
@@ -55,13 +55,24 @@ export async function publishCountyCity({root,city,verifiedFiles,geometry,parent
       for await(const {row:input}of streamRows(source,{onChunk(chunk){bytes+=chunk.length;hash.update(chunk);}})){
         const row=validateRows([input])[0];if(rowFilter&&!rowFilter(row))continue;const wgs=convertCoordinate(row[1],row[2],'BD-09','WGS84');
         const insideParent=parentMatcher?.assign(wgs[0],wgs[1]).status==='matched';
-        const assignment=(requireParent&&!insideParent)?{county:null,status:'unmatched'}:matcher.assign(wgs[0],wgs[1]);
+        let assignment=(requireParent&&!insideParent)?{county:null,status:'unmatched'}:matcher.assign(wgs[0],wgs[1]);
+        let nearestBoundary=null;
+        // Unknown rows that no unique county polygon covers are attributed to the nearest
+        // county ring segment, with the measured distance kept for audit. Other categories
+        // and every existing matched/ambiguous assignment keep their previous semantics.
+        if(assignment.status!=='matched'&&categoryFor(row)==='unknown'&&nearestAttribution){
+          const nearest=matcher.nearest(wgs[0],wgs[1]);
+          if(nearest&&nearest.county){
+            assignment={county:nearest.county,status:'nearest'};
+            nearestBoundary={distanceMeters:Math.round(nearest.distance*100)/100,unit:'m',tieCount:nearest.tieCount,basis:'nearest-county-ring-segment',approximate:true};
+          }
+        }
         const bucket=buckets.get(assignment.county?.id||'unmatched');
         partitionSummary[assignment.status]++;partitionSummary.total++;count++;
         const descriptor=bucket.descriptor;descriptor.count++;descriptor.bounds=addBounds(descriptor.bounds,row);
         addCounts(descriptor.displayCounts,row);addCounts(cityDisplay,row);addCaptureSummary(descriptor.captureSummary,row);addCaptureSummary(cityTime,row);
         const derived=enrichCapturedRow(row).slice(0,10);
-        derived[9]={...(derived[9]||{}),administrativeArea:{source:'OpenStreetMap',level:'county',cityId:city.id,countyId:assignment.county?.id||null,countyName:assignment.county?.name||null,osmRelationId:assignment.county?.osmRelationId||null,match:assignment.status,boundaryDate:sourceInfo.timestamp||null,...(row[9]&&Object.prototype.hasOwnProperty.call(row[9],'administrativeArea')?{sourceValue:row[9].administrativeArea}:{})}};
+        derived[9]={...(derived[9]||{}),administrativeArea:{source:'OpenStreetMap',level:'county',cityId:city.id,countyId:assignment.county?.id||null,countyName:assignment.county?.name||null,osmRelationId:assignment.county?.osmRelationId||null,match:assignment.status,boundaryDate:sourceInfo.timestamp||null,...(nearestBoundary?{nearestBoundary}:{}),...(row[9]&&Object.prototype.hasOwnProperty.call(row[9],'administrativeArea')?{sourceValue:row[9].administrativeArea}:{})}};
         let part=bucket.part;if(!part)part=await openPart(bucket);
         part.batch+=(part.count++?',\n':'')+JSON.stringify(derived);
         if(part.batch.length>=64*1024)await flush(part);

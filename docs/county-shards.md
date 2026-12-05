@@ -2,7 +2,7 @@
 
 ## 发布模式
 
-Pages 配置中的 `countySelection` 控制街景县级分片范围：`supplementary`（默认）只发布国内补充口径允许的街景行；`all` 发布选定城市的全部街景分类，包括常规、隐藏、时光机和未知。两种模式都使用同一 OSM 县界与未匹配分区，分类统计必须在县、市两级闭合。小蓝点继续使用独立的 `data/blue-dots-osm/` 清单和资产，不进入街景县级分片。
+Pages 配置中的 `countySelection` 控制街景县级分片范围：`supplementary`（默认）只发布国内补充口径允许的街景行；`all` 发布选定城市的全部街景分类，包括常规、隐藏、时光机和未知。两种模式都使用同一 OSM 县界与未匹配分区，分类统计必须在县、市两级闭合。启用 `countyUnknownNearest` 时，未被唯一县面覆盖的**未知**分类行按最近的县级边界线段归属，`administrativeArea.match` 记为 `nearest`，并保留 `nearestBoundary.distanceMeters` 与候选并列数；这是按查询纬度计算的近似米制距离，不是测地线或权属认证。其他分类和已匹配/歧义结果不变。小蓝点继续使用独立的 `data/blue-dots-osm/` 清单和资产，不进入街景县级分片。
 
 ## 查看方式
 

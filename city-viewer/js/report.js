@@ -39,7 +39,8 @@ function countySummary(item,cityCounts=countFor(item)){
   }
   if(Object.keys(counts).some(key=>counts[key]!==cityCounts[key]))throw Error('县级分区分类合计与城市不符');
   const partition=item.partitionSummary;
-  if(!partition||['matched','unmatched','ambiguous','total'].some(key=>!Number.isSafeInteger(partition[key])||partition[key]<0)||partition.total!==item.count||partition.matched+partition.unmatched+partition.ambiguous!==partition.total||partition.matched!==matched||partition.unmatched+partition.ambiguous!==unassigned)throw Error('空间匹配统计与城市/未归属分区不符');
+  const nearest=partition&&partition.nearest!==undefined?partition.nearest:0;
+  if(!partition||['matched','unmatched','ambiguous','total'].some(key=>!Number.isSafeInteger(partition[key])||partition[key]<0)||!Number.isSafeInteger(nearest)||nearest<0||partition.total!==item.count||partition.matched+partition.unmatched+partition.ambiguous+nearest!==partition.total||partition.matched+nearest!==matched||partition.unmatched+partition.ambiguous!==unassigned)throw Error('空间匹配统计与城市/未归属分区不符');
   const captureSummary=sumCapture(item.counties);
   if(item.captureSummary){const cityCapture=sumCapture([item]);if(['source','panoid','unknown','total','earliest','latest'].some(key=>captureSummary[key]!==cityCapture[key]))throw Error('县级分区时间摘要合计与城市不符');}
   return {counties,countyCount,partition,captureSummary};

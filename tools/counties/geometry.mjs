@@ -383,5 +383,34 @@ export function prepareCountyMatcher(features) {
     }
     return { county: match, status: match === null ? "unmatched" : "matched" };
   }
-  return Object.freeze({ assign, districts });
+  // Nearest county ring segment, used only for explicit nearest-boundary attribution
+  // of otherwise unknown rows. Equirectangular metres at the query latitude; this is
+  // a local approximation, not a geodesic or cadastral measurement. Ties keep the
+  // earlier county in input order and report tieCount so callers can audit them.
+  function nearest(lng, lat) {
+    validateCoordinate(lng, lat, "query point");
+    const kx = 111320 * Math.cos(lat * Math.PI / 180), ky = 110540;
+    let best = null;
+    for (let index = 0; index < counties.length; index++) {
+      const county = counties[index];
+      for (let component = 0; component < county.polygons.length; component++) {
+        const polygon = county.polygons[component];
+        for (let ringIndex = 0; ringIndex < polygon.rings.length; ringIndex++) {
+          const ring = polygon.rings[ringIndex], coords = ring.coords;
+          for (let edge = 0; edge < ring.size; edge++) {
+            const current = edge * 2, next = edge + 1 === ring.size ? 0 : current + 2;
+            const ax = (coords[current] - lng) * kx, ay = (coords[current + 1] - lat) * ky;
+            const bx = (coords[next] - lng) * kx, by = (coords[next + 1] - lat) * ky;
+            const dx = bx - ax, dy = by - ay, length = dx * dx + dy * dy;
+            const t = length ? Math.max(0, Math.min(1, -(ax * dx + ay * dy) / length)) : 0;
+            const distance = Math.hypot(ax + dx * t, ay + dy * t);
+            if (best === null || distance < best.distance - 1e-9) best = { county: county.properties, distance, tieCount: 1 };
+            else if (Math.abs(distance - best.distance) <= 1e-9) best.tieCount++;
+          }
+        }
+      }
+    }
+    return best;
+  }
+  return Object.freeze({ assign, nearest, districts });
 }

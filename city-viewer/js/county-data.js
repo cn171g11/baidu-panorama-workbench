@@ -22,7 +22,8 @@ export function validateCountyCatalog(city) {
   }
   if(total!==city.count||flat.length!==city.files.length||flat.some((file,i)=>file!==city.files[i]))throw Error('County totals do not reconcile with city');
   const p=city.partitionSummary;
-  if(!p||['matched','unmatched','ambiguous','total'].some(k=>!Number.isSafeInteger(p[k])||p[k]<0)||p.total!==city.count||p.matched+p.unmatched+p.ambiguous!==p.total)throw Error('County assignment summary mismatch');
+  const nearest=p&&p.nearest!==undefined?p.nearest:0;
+  if(!p||['matched','unmatched','ambiguous','total'].some(k=>!Number.isSafeInteger(p[k])||p[k]<0)||!Number.isSafeInteger(nearest)||nearest<0||p.total!==city.count||p.matched+p.unmatched+p.ambiguous+nearest!==p.total)throw Error('County assignment summary mismatch');
   const unmatched=city.counties.find(county=>county.id==='unmatched');
   if((unmatched?.count||0)!==p.unmatched+p.ambiguous)throw Error('Unmatched rows are not preserved');
   return city;

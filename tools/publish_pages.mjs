@@ -196,6 +196,8 @@ export async function publishPages({root=PROJECT_ROOT,output='dist/pages',commit
   const countySelection=config.countySelection??'supplementary';
   if(!['supplementary','all'].includes(countySelection))throw Error('countySelection must be supplementary or all');
   if(countySelection==='all'&&config.countyShards!==true)throw Error('countySelection=all requires countyShards');
+  if(config.countyUnknownNearest!==undefined&&typeof config.countyUnknownNearest!=='boolean')throw Error('countyUnknownNearest must be a boolean');
+  if(config.countyUnknownNearest===true&&config.countyShards!==true)throw Error('countyUnknownNearest requires countyShards');
   const allCountyRows=countySelection==='all';
   const supplementOnly=config.domesticSupplementOnly===true;
   const notes=supplementOnly&&await readConfigJSON(root,'release-notes.json',!!selection&&root!==PROJECT_ROOT);
@@ -338,7 +340,7 @@ export async function publishPages({root=PROJECT_ROOT,output='dist/pages',commit
         if(parentBytes.length>16*1024*1024||check.sha256!==boundaryInfo.parentSha256||check.bytes!==boundaryInfo.parentBytes)throw Error('Parent boundary integrity mismatch');
         parentGeometry=JSON.parse(parentBytes.toString('utf8'));
       }
-      const published=await publishCountyCity({root,city:{...city,files:sourcePaths.get(city.id)},verifiedFiles:new Map(city.sourceFiles.map(source=>[source.path,source])),geometry,parentGeometry,requireParent:true,publicData,workRoot:path.join(dist,'county-work'),sourceInfo:boundaryInfo,rowFilter:cityRowFilter});
+      const published=await publishCountyCity({root,city:{...city,files:sourcePaths.get(city.id)},verifiedFiles:new Map(city.sourceFiles.map(source=>[source.path,source])),geometry,parentGeometry,requireParent:true,publicData,workRoot:path.join(dist,'county-work'),sourceInfo:boundaryInfo,rowFilter:cityRowFilter,nearestAttribution:config.countyUnknownNearest===true});
       Object.assign(city,{partition:COUNTY_PARTITION,files:published.files,counties:published.counties,partitionSummary:published.partitionSummary,boundaryInfo,displayCounts:published.displayCounts,captureSummary:published.captureSummary});
       validateCountyCatalog(city);
       for(const [logical,asset] of Object.entries(published.assets))assets[logical]=supplementOnly?{...asset,selection:selectionFor(city.id)}:asset;
@@ -386,8 +388,8 @@ export async function publishPages({root=PROJECT_ROOT,output='dist/pages',commit
     exactDuplicates:sum(files,'exactDuplicates'),differingDuplicates:sum(files,'differingDuplicates'),invalidRecords:sum(files,'invalidRecords'),files,
   }:undefined;
   const partitioned=selected.filter(city=>city.partition===COUNTY_PARTITION);
-  const countyPublication=config.countyShards===true?{partition:COUNTY_PARTITION,maxShardRows:25000,partitionedCities:partitioned.length,partitionedPanoids:sum(partitioned,'count'),regularCities:selected.length-partitioned.length,regularPanoids:total-sum(partitioned,'count'),counties:partitioned.reduce((n,city)=>n+(city.counties||[]).filter(county=>county.kind==='county').length,0),citiesWithCountyGeometry:partitioned.filter(city=>(city.counties||[]).some(county=>county.kind==='county')).length,matched:sum(partitioned.map(city=>city.partitionSummary),'matched'),unmatched:sum(partitioned.map(city=>city.partitionSummary),'unmatched'),ambiguous:sum(partitioned.map(city=>city.partitionSummary),'ambiguous')}:null;
-  if(countyPublication&&countyPublication.matched+countyPublication.unmatched+countyPublication.ambiguous!==countyPublication.partitionedPanoids)throw Error('County publication totals do not reconcile');
+  const countyPublication=config.countyShards===true?{partition:COUNTY_PARTITION,maxShardRows:25000,partitionedCities:partitioned.length,partitionedPanoids:sum(partitioned,'count'),regularCities:selected.length-partitioned.length,regularPanoids:total-sum(partitioned,'count'),counties:partitioned.reduce((n,city)=>n+(city.counties||[]).filter(county=>county.kind==='county').length,0),citiesWithCountyGeometry:partitioned.filter(city=>(city.counties||[]).some(county=>county.kind==='county')).length,matched:sum(partitioned.map(city=>city.partitionSummary),'matched'),unmatched:sum(partitioned.map(city=>city.partitionSummary),'unmatched'),ambiguous:sum(partitioned.map(city=>city.partitionSummary),'ambiguous'),nearest:sum(partitioned.map(city=>city.partitionSummary),'nearest')}:null;
+  if(countyPublication&&countyPublication.matched+countyPublication.unmatched+countyPublication.ambiguous+countyPublication.nearest!==countyPublication.partitionedPanoids)throw Error('County publication totals do not reconcile');
   const publication={mode:'pages-gzip',hostedCities:selected.length,hostedPanoids:total,sourceCities:directory.length,sourcePanoids:fullCatalog.total,remainingCities:directory.length-selected.length,cityIds:selected.map(city=>city.id),...(overseas?{overseas:{cityId:overseas.id,sourceGroups:overseasSources.length,panoids:overseas.count}}:{}),...(countyPublication?{county:countyPublication}:{})};
   const catalog={...fullCatalog,total,collections:selected,publication,captureSummary};
   if(summary)catalog.importSummary=summary;

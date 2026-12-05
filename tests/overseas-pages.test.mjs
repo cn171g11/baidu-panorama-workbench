@@ -74,10 +74,10 @@ test('mixed Pages filters listed domestic cities into county shards and retains 
   const {data,catalog,manifest,rows}=await readPublication(result);verifyAggregates(catalog,rows);
   assert.equal(catalog.total,7);assert.equal(catalog.publication.sourcePanoids,11);
   const city=id=>catalog.collections.find(c=>c.id===id);
-  assert.deepEqual(city('371600').partitionSummary,{matched:1,unmatched:1,ambiguous:0,total:2});
+  assert.deepEqual(city('371600').partitionSummary,{matched:1,unmatched:1,ambiguous:0,nearest:0,total:2});
   assert.equal(city('820000').count,0);assert.deepEqual(city('820000').files,[]);assert.equal(city('820000').sourceFiles.length,1);
   for(const id of ['191001','191002']){assert.equal(city(id).partition,undefined);assert.equal(city(id).count,f.batches[id].length);assert(city(id).files.every(file=>!file.includes('/counties/')));assert.deepEqual(city(id).files.flatMap(file=>rows.get(file)).map(r=>r[0]),f.batches[id].map(r=>r[0]));await assert.rejects(access(path.join(f.root,'config/osm-counties',id+'.json')));}
-  assert.deepEqual(catalog.publication.county,{partition:COUNTY_PARTITION,maxShardRows:25000,partitionedCities:2,partitionedPanoids:2,regularCities:2,regularPanoids:5,counties:2,citiesWithCountyGeometry:2,matched:1,unmatched:1,ambiguous:0});
+  assert.deepEqual(catalog.publication.county,{partition:COUNTY_PARTITION,maxShardRows:25000,partitionedCities:2,partitionedPanoids:2,regularCities:2,regularPanoids:5,counties:2,citiesWithCountyGeometry:2,matched:1,unmatched:1,ambiguous:0,nearest:0});
   assert.equal(Object.keys(manifest.sources).length,f.archives.size);let sourceBytes=0;
   for(const [logical,raw] of f.archives){sourceBytes+=Buffer.byteLength(raw);assert.deepEqual(manifest.sources[logical],{path:logical,bytes:Buffer.byteLength(raw),sha256:hash(raw)});assert.equal(await readFile(path.join(f.root,'data',logical),'utf8'),raw);}
   assert.equal(result.sourceDataBytes,sourceBytes);assert.equal(city('371600').sourceFiles.length,3);
