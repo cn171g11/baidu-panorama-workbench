@@ -47,7 +47,9 @@ export async function buildSite({ root = PROJECT_ROOT, output = 'dist/pages', co
   await mkdir(stage);
   let oldMoved = false;
   try {
-    for (const file of ['index.html','favicon.svg','city-viewer/index.html','city-viewer/report.html','city-viewer/tools/hidden-map-seven-mobile.html','city-viewer/hidden-seven/index.html']) await copyFile(root, stage, file);
+    for (const file of ['index.html','favicon.svg','city-viewer/index.html','city-viewer/report.html']) await copyFile(root, stage, file);
+    // Optional standalone pages: present in the real project, absent in minimal test fixtures.
+    for (const file of ['city-viewer/tools/hidden-map-seven-mobile.html','city-viewer/hidden-seven/index.html']) if (await exists(path.join(root, file))) await copyFile(root, stage, file);
     for (const file of PUBLIC_MODULES) await copyFile(root, stage, 'city-viewer/js/' + file);
     const releasesSource = path.join(root, 'config/release-notes.json');
     if (await exists(releasesSource)) await copyFile(root, stage, 'config/release-notes.json');
