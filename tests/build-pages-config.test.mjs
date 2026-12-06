@@ -21,8 +21,8 @@ test('checked-in Pages policy cannot serve conventional domestic batches or sepa
   const cities = new Map(canonical.collections.map(city => [city.id, city]));
   assert.equal(config.domesticSupplementOnly, true);
   assert.equal(config.countyShards, true);
-  assert.equal(config.countySelection, 'all');
-  assert.equal(config.countyUnknownNearest, true);
+  assert.equal(config.countySelection, undefined);
+  assert.equal(config.countyUnknownNearest, undefined);
   assert(!config.cities.includes('all'));
   assert(config.cities.includes('371600'), 'Existing Binzhou hidden coverage must remain selected');
   assert(config.cities.every(id => cities.has(id)));
