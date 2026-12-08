@@ -24,21 +24,18 @@ test('checked-in public counters reconcile; old release semantics are historical
   validatePublicAudit(s,catalog.total);
   assert.equal(s.catalog.collections,catalog.collections.length);
   assert.equal(s.catalog.files,catalog.collections.reduce((sum,city)=>sum+city.files.length,0));
-  assert.equal(s.catalog.byBasis['supp23-overlap-user-confirmed'],150762);
-  assert.equal(s.catalog.byBasis['tumushuke-user-confirmed-source'],11796);
-  assert.equal(s.catalog.byBasis['binzhou-user-confirmed-source'],7418);
   const notes=JSON.parse(await readFile('config/release-notes.json','utf8'));
-  const auditedRelease=notes.releases.find(r=>r.auditCounts?.uploads);
-  assert.equal(s.uploads.rows,auditedRelease.auditCounts.uploads.rows);
-  assert.deepEqual(s.uploads.byStatus,auditedRelease.auditCounts.uploads.byStatus);
-  if(s.schemaVersion===2){
-    assert.equal(s.catalog.byStatus['time-machine-history-only'],80636);
-  } else {
-    assert.equal(s.catalog.byStatus['time-machine-manual-confirmed'],233);
-    assert(s.catalog.byStatus['source-isHidden-true']>0);
-    assert.equal(s.catalog.byStatus['source-isHidden-true'],s.catalog.byBasis['source-isHidden-true']);
-    assert.equal(s.catalog.byBasis['alxa-user-directed-hidden-batch'],216);
-    assert.equal(s.catalog.byBasis['xinxiang-user-directed-hidden'],1);
-    assert.equal(s.uploads.byStatus['source-isHidden-true'],s.uploads.byBasis['source-isHidden-true']);
-  }
+  const release=notes.releases.find(r=>r.version===notes.current.version);
+  // The current snapshot follows the sdata four-field audit; the receipt and the archive must agree.
+  const audit=JSON.parse(await readFile('config/reviews/hidden-four-field-audit.json','utf8'));
+  assert.equal(audit.policy,'sdata-four-field-2026-12-06');
+  assert.equal(s.policy,'sdata-four-field-2026-12-06');
+  assert.equal(release.hiddenPolicy.policy,'sdata-four-field-2026-12-06');
+  assert.equal(release.hiddenPolicy.hiddenCount,audit.hiddenCount);
+  assert.equal(release.hiddenPolicy.idsSha256,audit.idsSha256);
+  assert.equal(s.catalog.byStatus['source-isHidden-true'],audit.hiddenCount);
+  assert.equal(s.catalog.byCategory.hidden,audit.hiddenCount);
+  assert.equal(s.catalog.byBasis['sdata-four-field-confirmed'],audit.hiddenCount);
+  assert.equal(s.catalog.byStatus['time-machine-manual-confirmed'],s.catalog.byBasis['sdata-four-field-time-machine']);
+  assert.equal(s.catalog.byCategory.regular,s.catalog.byStatus['regular-confirmed']);
 });

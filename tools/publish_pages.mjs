@@ -15,6 +15,7 @@ import {newCaptureSummary,PANOID_TIME_ENCODING} from '../city-viewer/js/panoid-t
 import {categoryFor} from '../city-viewer/js/classification.js';
 import {embeddedSourceIsHidden} from '../city-viewer/js/hidden-flag.js';
 import { verifyHiddenCitySet } from './verified_source_hidden.mjs';
+import { verifyFourFieldCitySet } from './verified_hidden_four_field.mjs';
 import { validateRows } from '../city-viewer/js/metadata.js';
 import { streamRows, fileFingerprint } from './stream_rows.mjs';
 
@@ -93,6 +94,7 @@ export async function readRegularOverrides(root,{optional=false}={}) {
 }
 
 const SOURCE_HIDDEN_POLICY='source-isHidden-boolean-v1';
+const FOUR_FIELD_HIDDEN_POLICY='sdata-four-field-2026-12-06';
 export function sourcePolicyForSnapshot(notes,receipt){
   const release=notes?.releases?.find(r=>Object.hasOwn(r,'hiddenPolicy'));
   const version=notes?.current?.version;
@@ -104,6 +106,23 @@ export function sourcePolicyForSnapshot(notes,receipt){
   }
   if(!needsPolicy||notes.releases[0]?.version!==version)throw Error('Source hidden policy and snapshot version disagree');
   const policy=release.hiddenPolicy;
+  // The four-field audit supersedes the archived boolean label.
+  if(policy?.policy===FOUR_FIELD_HIDDEN_POLICY){
+    if(receipt?.policy!==policy.policy||receipt?.state!=='verified'||receipt.schemaVersion!==1)throw Error('Unknown or unverified four-field hidden policy');
+    if(!Number.isSafeInteger(policy.hiddenCount)||policy.hiddenCount<0||policy.hiddenCount!==receipt.hiddenCount)throw Error('Four-field hidden policy count mismatch');
+    if(!/^[a-f0-9]{64}$/.test(policy.idsSha256??'')||policy.idsSha256!==receipt.idsSha256)throw Error('Four-field hidden policy fingerprint mismatch');
+    const object=v=>v!==null&&typeof v==='object'&&!Array.isArray(v);
+    if(!object(receipt.cities))throw Error('Incomplete four-field hidden receipt');
+    let count=0;
+    for(const [city,v] of Object.entries(receipt.cities)){
+      // A collection may legitimately confirm zero hidden rows (for example the merged overseas
+      // group); the total is still checked against hiddenCount below.
+      if(!CITY_ID.test(city)||!Number.isSafeInteger(v?.count)||v.count<0||!/^[a-f0-9]{64}$/.test(v.idsSha256))throw Error('Invalid four-field hidden city receipt: '+city);
+      count+=v.count;
+    }
+    if(count!==receipt.hiddenCount)throw Error('Four-field hidden receipt city counts differ from total');
+    return receipt;
+  }
   if(!policy||policy.policy!==SOURCE_HIDDEN_POLICY||receipt?.policy!==policy.policy||receipt?.state!=='verified'||receipt.schemaVersion!==1)throw Error('Unknown or unverified source hidden policy');
   if(!Number.isSafeInteger(policy.hiddenCount)||policy.hiddenCount<0||policy.hiddenCount!==receipt.hiddenCount)throw Error('Source hidden policy count mismatch');
   if (policy.idsSha256 !== undefined && (!/^[a-f0-9]{64}$/.test(policy.idsSha256) || policy.idsSha256 !== receipt.idsSha256)) {
@@ -202,8 +221,11 @@ export async function publishPages({root=PROJECT_ROOT,output='dist/pages',commit
   const supplementOnly=config.domesticSupplementOnly===true;
   const notes=supplementOnly&&await readConfigJSON(root,'release-notes.json',!!selection&&root!==PROJECT_ROOT);
   const declared=notes?.releases?.some(r=>Object.hasOwn(r,'hiddenPolicy'));
-  const sourcePolicy=sourcePolicyForSnapshot(notes,declared?await readConfigJSON(root,'reviews/source-hidden-flags.json'):null);
-  const batchByCity=sourcePolicy?crawlerAdditions(notes,sourcePolicy):null;
+  const declaredPolicy=notes?.releases?.find(r=>Object.hasOwn(r,'hiddenPolicy'))?.hiddenPolicy;
+  const policyFile=declaredPolicy?(declaredPolicy.policy===FOUR_FIELD_HIDDEN_POLICY?'reviews/hidden-four-field-audit.json':'reviews/source-hidden-flags.json'):null;
+  const sourcePolicy=sourcePolicyForSnapshot(notes,policyFile?await readConfigJSON(root,policyFile):null);
+  const fourFieldPolicy=sourcePolicy?.policy===FOUR_FIELD_HIDDEN_POLICY;
+  const batchByCity=sourcePolicy&&!fourFieldPolicy?crawlerAdditions(notes,sourcePolicy):null;
   const overseasIds=config.overseasSourceCities;
   const regularOverrides=await readRegularOverrides(root,{optional:!!selection&&root!==PROJECT_ROOT});
   if(supplementOnly&&(all||config.hiddenOnly!==undefined||config.hiddenOnlyCities!==undefined))throw Error('domesticSupplementOnly requires an explicit city list without hiddenOnly settings');
@@ -304,7 +326,7 @@ export async function publishPages({root=PROJECT_ROOT,output='dist/pages',commit
               if(hiddenIds.length>=(sourcePolicy.cities[city.id]?.count??0))throw Error('Too many source hidden IDs: '+city.id);
               hiddenIds.push(row[0]);
             }
-            if((m?.extra?.sourceBatch??m?.sourceBatch)===METADATA_ONLY_SOURCE_BATCH){crawlerRows++;if(kind==='hidden')crawlerHidden++;}
+            if((m?.extra?.sourceBatch??m?.sourceBatch)===METADATA_ONLY_SOURCE_BATCH&&!fourFieldPolicy){crawlerRows++;if(kind==='hidden')crawlerHidden++;}
           }
           totals.bounds=mergeBounds(totals.bounds,[row[1],row[2],row[1],row[2]]);
           totals.count++;
@@ -314,8 +336,12 @@ export async function publishPages({root=PROJECT_ROOT,output='dist/pages',commit
       }
       gate?.finish();
       if(sourcePolicy){
-        verifyHiddenCitySet(city.id,hiddenIds,sourcePolicy);
-        if(crawlerRows!==(batchByCity.get(city.id)??0)||crawlerHidden!==(sourcePolicy.crawlerHiddenCounts[city.id]??0))throw Error('Published 11.25 primary scope differs: '+city.id);
+        if(fourFieldPolicy){
+          verifyFourFieldCitySet(city.id,hiddenIds,sourcePolicy);
+        }else{
+          verifyHiddenCitySet(city.id,hiddenIds,sourcePolicy);
+          if(crawlerRows!==(batchByCity.get(city.id)??0)||crawlerHidden!==(sourcePolicy.crawlerHiddenCounts[city.id]??0))throw Error('Published 11.25 primary scope differs: '+city.id);
+        }
       }
       city.count=totals.count;city.bounds=totals.bounds;
       city.summary={sourceFiles:totals.count?1:0,rawRecords:totals.count,uniquePanoids:totals.count,exactDuplicates:0,differingDuplicates:0,invalidRecords:0,scope:'published-rows',selection:selectionFor(city.id)};

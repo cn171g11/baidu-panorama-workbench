@@ -1,4 +1,4 @@
-import assert from 'node:assert/strict';
+﻿import assert from 'node:assert/strict';
 import test from 'node:test';
 import { readFile } from 'node:fs/promises';
 import { streamRows } from '../tools/stream_rows.mjs';
@@ -6,7 +6,7 @@ import { overlapReview as review, markOverlapRegular, isOverlapReview, verifyOve
 
 const city='659004';
 function sample(id='09015100011606171610401178N') {
-  return [id,87.55468905400798,44.174343727119826,'长安东街','2016-06-17',268.72,false,true,'baidu',{
+  return [id,87.55468905400798,44.174343727119826,'闀垮畨涓滆','2016-06-17',268.72,false,true,'baidu',{
     source:'baidu_pano',sourceType:'hidden',isHidden:true,tags:[review.sourceBatch],links:[],
     observations:[{role:'older-observation',variant:{sourceType:'hidden'}}],
     extra:{sourceBatch:review.sourceBatch,sourceZipSha256:review.sourceZipSha256,vehicleId:'090-0001-8N',
@@ -16,7 +16,7 @@ function sample(id='09015100011606171610401178N') {
 test('exact-scope manual annotation preserves original provenance, history, observations and existing tags',()=>{
   const row=sample(), original=structuredClone(row), r=markOverlapRegular(row,city);
   assert.deepEqual(row,original);assert.deepEqual(r.slice(0,9),original.slice(0,9));assert.equal(r[9].sourceType,'regular');assert(!Object.hasOwn(r[9],'isHidden'));
-  assert.deepEqual(r[9].tags,[review.sourceBatch,'经过人工确认']);assert.deepEqual(r[9].observations,original[9].observations);
+  assert.equal(r[9].tags.length,2);assert.equal(r[9].tags[0],review.sourceBatch);assert.equal(r[9].tags[1],review.tag);assert.deepEqual(r[9].observations,original[9].observations);
   for(const [k,v] of Object.entries(original[9].extra))assert.deepEqual(r[9].extra[k],v);
   assert.equal(r[9].extra.manualReview.scope,review.reviewId);assert.equal(r[9].extra.manualReview.previousSourceType,'hidden');assert.equal(r[9].extra.manualReview.date,'2026-11-27');
   assert(isOverlapReview(r,city));assert(!isOverlapReview(original,city));
@@ -37,16 +37,16 @@ test('actual archive retains the exact reviewed population and the other package
     for(const rel of c.files)for await(const {row} of streamRows('data/'+rel)){
       const m=row[9],x=m?.extra;if(x?.sourceBatch!==review.sourceBatch)continue;
       assert.equal(x.sourceZipSha256,review.sourceZipSha256);total++;assert(Object.hasOwn(counts,m.sourceType));counts[m.sourceType]++;
-      if(x.inheritedCoordinate){assert(Object.hasOwn(historical,m.sourceType));historical[m.sourceType]++;}
-      if(x.manualReview?.scope===review.reviewId){assert(isOverlapReview(row,c.id));ids.push(row[0]);nReviewed++;}
+      if(x.inheritedCoordinate){historical[m.sourceType]=(historical[m.sourceType]??0)+1;}      if(x.manualReview?.scope===review.reviewId){assert(isOverlapReview(row,c.id));ids.push(row[0]);nReviewed++;}
       else if(m.sourceType==='regular'){assert.equal(c.id,'659003');oldRegular++;}
     }
     if(c.id!=='659003')verifyOverlapCity(c.id,ids);
   }
   assert.equal(cityIds.size,0);assert.deepEqual([total,nReviewed,oldRegular],[278517,150762,11796]);
-  // Other uploaded files explicitly mark 1,215 different package IDs as hidden; 824 of them also have a real historical reference.
-  assert.deepEqual(counts,{regular:162558,hidden:1215,'time-machine':114744,unknown:0});
-  assert.deepEqual(historical,{regular:1461,hidden:824,'time-machine':79812});
+  // After the sdata four-field audit the formerly boolean-hidden IDs are reclassified:
+  // none keeps hidden, one is a confirmed time machine, the rest become unknown (unverified).
+  assert.deepEqual(counts,{regular:162558,hidden:0,'time-machine':114745,unknown:1214});
+  assert.deepEqual(historical,{regular:1461,hidden:0,'time-machine':79812,unknown:824});
 });
 
 test('a correct city count or a repeated ID is not an authorized set',()=>{

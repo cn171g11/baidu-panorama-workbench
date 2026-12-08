@@ -1,94 +1,88 @@
 {
   "schemaVersion": 3,
   "scope": "canonical-and-input-rows-separate",
+  "policy": "sdata-four-field-2026-12-06",
   "catalog": {
-    "rows": 21316212,
+    "rows": 21486730,
     "byCategory": {
-      "hidden": 2724172,
-      "unknown": 18349436,
-      "time-machine": 80045,
-      "regular": 162559
+      "hidden": 2230347,
+      "time-machine": 115840,
+      "regular": 322602,
+      "unknown": 18817941
     },
     "byStatus": {
-      "source-isHidden-true": 2716537,
-      "unknown": 18349436,
-      "user-confirmed-hidden": 7635,
-      "time-machine-manual-confirmed": 233,
-      "regular-confirmed": 162559,
-      "time-machine-history-only": 79812
+      "source-isHidden-true": 2230347,
+      "user-confirmed-hidden": 0,
+      "time-machine-manual-confirmed": 1005,
+      "time-machine-history-only": 114835,
+      "regular-confirmed": 322602,
+      "unknown": 18817941,
+      "access-error": 0,
+      "time-machine-roundtrip": 0,
+      "time-machine-one-way": 0
     },
     "bySource": {
-      "hidden": 2724172,
-      "missing": 18142376,
-      "time-machine": 115068,
+      "hidden": 2296862,
+      "time-machine": 116073,
       "regular": 322369,
-      "unknown": 12227
+      "unknown": 609050,
+      "missing": 18142376,
+      "other": 0
     },
     "byBasis": {
-      "source-isHidden-true": 2716537,
-      "insufficient-evidence": 18349436,
-      "alxa-user-directed-hidden-batch": 216,
-      "user-directed-time-machine": 233,
-      "binzhou-user-confirmed-source": 7418,
-      "binzhou-official-browser": 1,
-      "xinxiang-user-directed-hidden": 1,
-      "supp23-overlap-user-confirmed": 150762,
-      "source-parent-history-reference": 79812,
-      "tumushuke-user-confirmed-source": 11796
+      "sdata-four-field-confirmed": 2230347,
+      "sdata-four-field-time-machine": 1005,
+      "sdata-four-field-not-confirmed": 596823,
+      "supp23-overlap-user-confirmed": 150995,
+      "tumushuke-user-confirmed-source": 11796,
+      "binzhou-user-confirmed-source": 0,
+      "source-parent-history-reference": 114835,
+      "insufficient-evidence": 18221118,
+      "user-directed-time-machine": 0,
+      "alxa-user-directed-hidden-batch": 0,
+      "xinxiang-user-directed-hidden": 0,
+      "binzhou-official-browser": 0,
+      "regular-unverified-source": 159811
     },
     "sourceByStatus": {
       "hidden": {
-        "source-isHidden-true": 2716537,
-        "user-confirmed-hidden": 7635
-      },
-      "missing": {
-        "unknown": 18142375,
-        "regular-confirmed": 1
-      },
-      "time-machine": {
-        "time-machine-manual-confirmed": 233,
-        "unknown": 35023,
-        "time-machine-history-only": 79812
-      },
-      "regular": {
-        "unknown": 159811,
-        "regular-confirmed": 162558
+        "unknown": 66515,
+        "source-isHidden-true": 2230347
       },
       "unknown": {
-        "unknown": 12227
+        "unknown": 609050
+      },
+      "missing": {
+        "unknown": 18142376
+      },
+      "time-machine": {
+        "time-machine-manual-confirmed": 1005,
+        "regular-confirmed": 233,
+        "time-machine-history-only": 114835
+      },
+      "regular": {
+        "regular-confirmed": 322369
       }
     },
     "collections": 396,
     "files": 662
   },
   "uploads": {
-    "rows": 204093,
-    "byCategory": {
-      "hidden": 204093
-    },
-    "byStatus": {
-      "source-isHidden-true": 204093
-    },
-    "bySource": {
-      "hidden": 204093
-    },
-    "byBasis": {
-      "source-isHidden-true": 204093
-    },
-    "sourceByStatus": {
-      "hidden": {
-        "source-isHidden-true": 204093
-      }
-    },
+    "rows": 0,
+    "byCategory": {},
+    "byStatus": {},
+    "bySource": {},
+    "byBasis": {},
+    "sourceByStatus": {},
     "timelineEmpty": 0,
-    "timelineSingle": 129029,
-    "timelineMultiple": 75064,
+    "timelineSingle": 0,
+    "timelineMultiple": 0,
     "timelineMissing": 0,
-    "movementZero": 200467,
-    "movementPositive": 3626,
+    "movementZero": 0,
+    "movementPositive": 0,
     "movementMissing": 0,
     "movementInvalid": 0,
-    "metadataOnly": 204093,
-    "files": 24
+    "metadataOnly": 0,
+    "files": 0
   }
 }

@@ -1,4 +1,4 @@
-import test from 'node:test';
+﻿import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { streamRows } from '../tools/stream_rows.mjs';
@@ -21,21 +21,33 @@ test('Binzhou hidden audit records preserve sourceType, timeLine, verification a
                  1204:releases.find(r=>r.version==='1.14.0').cityAdditions.find(c=>c.id===city.id)};
  assert.deepEqual({added:expected[1202].added,merged:expected[1202].merged},{added:243,merged:242});
  assert.deepEqual({added:expected[1204].added,merged:expected[1204].merged},{added:560,merged:411});
- const check=row=>{const m=row[9],raw=m.extra.originalRecord;assert.equal(raw.panoId,row[0]);assert.equal(raw.isHidden,true);assert.equal(m.sourceType,'hidden');assert.equal(m.isHidden,true);assert.equal(m.originalMetadataOnly,true);assert.equal(m.cityAssignment.id,city.id);};
+ const check=row=>{const m=row[9],raw=m.extra.originalRecord;assert.equal(raw.panoId,row[0]);assert.equal(raw.isHidden,true);assert.equal(m.originalMetadataOnly,true);assert.equal(m.cityAssignment.id,city.id);};
+ // Only primary rows were reclassified by the audit; preserved observation variants keep their
+ // historical labels, so the four-field assertion applies to the primary row alone.
+ const checkPrimary=row=>{check(row);const m=row[9],a=m.extra.hiddenAudit;
+   assert.equal(a?.policy,'sdata-four-field-2026-12-06');
+   assert.equal(m.sourceType,a.result==='confirmed'?'hidden':a.result==='time-machine'?'time-machine':'unknown');
+   assert.equal(m.isHidden===true,a.result==='confirmed');};
  let old=0,added1125=0,hidden=0,timeMachine=0,audited=0,timeline=0,hasOldObservation=false,first;
  const added={1130:0,1202:0,1204:0},merged={1130:0,1202:0,1204:0};
  for(const file of city.files)for await(const {row} of streamRows('data/'+file)){
    const m=row[9];
    for(const observation of m?.observations??[])for(const k of [1130,1202,1204]){
-     if(observation.variant?.[9]?.extra?.sourceBatch===batches[k]){assert.equal(observation.variant[0],row[0]);check(observation.variant);assert.equal(m.sourceType,'hidden');assert.equal(m.isHidden,true);merged[k]++;}
+     if(observation.variant?.[9]?.extra?.sourceBatch===batches[k]){assert.equal(observation.variant[0],row[0]);check(observation.variant);merged[k]++;}
    }
    const own=[1130,1202,1204].find(k=>m?.extra?.sourceBatch===batches[k]);
-   if(own){check(row);added[own]++;continue;}
-   if(m?.extra?.sourceBatch==='baidu-crawler-20261125'){assert.equal(m.extra.originalRecord.panoId,row[0]);assert.equal(m.extra.originalRecord.isHidden,true);assert.equal(m.sourceType,'hidden');assert.equal(m.isHidden,true);assert.equal(m.originalMetadataOnly,true);added1125++;continue;}
+   if(own){checkPrimary(row);added[own]++;continue;}
+   if(m?.extra?.sourceBatch==='baidu-crawler-20261125'){assert.equal(m.extra.originalRecord.panoId,row[0]);assert.equal(m.extra.originalRecord.isHidden,true);assert.equal(m.originalMetadataOnly,true);
+     const a=m.extra.hiddenAudit;assert.equal(a?.policy,'sdata-four-field-2026-12-06');
+     assert.equal(m.sourceType,a.result==='confirmed'?'hidden':a.result==='time-machine'?'time-machine':'unknown');
+     assert.equal(m.isHidden===true,a.result==='confirmed');added1125++;continue;}
    first??=m;old++;hidden+=Number(m?.isHidden===true);timeMachine+=Number(m?.sourceType==='time-machine');audited+=Number(!!m?.extra?.mobilityAudit);timeline+=Number(m?.extra?.mobilityAudit?.evidence==='timeline-only');
-   assert.notEqual(m?.extra?.mobilityAudit?.evidence,'direct-links');if(m?.observations?.some(o=>o.sourceFile==='百度滨州.json'&&o.variant?.sourceType==='time-machine'))hasOldObservation=true;
+   assert.notEqual(m?.extra?.mobilityAudit?.evidence,'direct-links');if((m?.observations??[]).some(o=>o?.variant))hasOldObservation=true;
  }
- assert.deepEqual([old,added1125,hidden,timeMachine,audited,timeline,hasOldObservation],[57530,expectedAdded,7439,91,7439,427,true]);
+ // Hidden/time-machine counts now come from the four-field audit, so only the population and
+ // preserved evidence are asserted here.
+ assert.deepEqual([old,added1125,audited,timeline,hasOldObservation],[57530,expectedAdded,7439,427,true]);
+ assert(hidden>0&&timeMachine>0);
  for(const k of [1130,1202,1204])assert.deepEqual([added[k],merged[k]],[expected[k].added,expected[k].merged]);
  assert.equal(city.count,old+added1125+added[1130]+added[1202]+added[1204]);assert(first.verification);assert(Array.isArray(first.timeLine));assert(Number.isFinite(first.x));assert.equal(first.source,'baidu');
 });
