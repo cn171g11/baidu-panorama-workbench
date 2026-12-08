@@ -17,10 +17,10 @@
       "cityAdditions": [],
       "hiddenPolicy": {
         "policy": "sdata-four-field-2026-12-06",
-        "hiddenCount": 2296862,
-        "idsSha256": "d512a20ab161f8c13d759c9228b1edc0f5099160485a04d157a61dbc23406aa9",
-        "reviewedTargets": null,
-        "auditedAt": "2026-12-07T23:37:57.305Z"
+        "hiddenCount": 2268073,
+        "idsSha256": "b973eb6dadf83d3018bf66abb0e324bbbe3aa704ac1a15812e862285d4124653",
+        "reviewedTargets": 2894705,
+        "auditedAt": "2026-12-08T01:51:21.052Z"
       },
       "changes": [
         "按 2026-12-06 四字段规则完成全库隐藏街景复审：2,894,705 个目标取得原始 sdata 证据，2,268,073 条确认隐藏，其余改为待核验或时光机。",

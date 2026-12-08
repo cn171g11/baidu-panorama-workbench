@@ -5,39 +5,39 @@
   "catalog": {
     "rows": 21486730,
     "byCategory": {
-      "hidden": 2230347,
-      "time-machine": 115840,
+      "hidden": 2268073,
+      "time-machine": 115848,
       "regular": 322602,
-      "unknown": 18817941
+      "unknown": 18780207
     },
     "byStatus": {
-      "source-isHidden-true": 2230347,
+      "source-isHidden-true": 2268073,
       "user-confirmed-hidden": 0,
-      "time-machine-manual-confirmed": 1005,
+      "time-machine-manual-confirmed": 1013,
       "time-machine-history-only": 114835,
       "regular-confirmed": 322602,
-      "unknown": 18817941,
+      "unknown": 18780207,
       "access-error": 0,
       "time-machine-roundtrip": 0,
       "time-machine-one-way": 0
     },
     "bySource": {
-      "hidden": 2296862,
+      "hidden": 2268073,
       "time-machine": 116073,
       "regular": 322369,
-      "unknown": 609050,
+      "unknown": 637839,
       "missing": 18142376,
       "other": 0
     },
     "byBasis": {
-      "sdata-four-field-confirmed": 2230347,
-      "sdata-four-field-time-machine": 1005,
-      "sdata-four-field-not-confirmed": 596823,
+      "sdata-four-field-confirmed": 2268073,
+      "sdata-four-field-time-machine": 1013,
+      "sdata-four-field-not-confirmed": 625619,
       "supp23-overlap-user-confirmed": 150995,
       "tumushuke-user-confirmed-source": 11796,
       "binzhou-user-confirmed-source": 0,
       "source-parent-history-reference": 114835,
-      "insufficient-evidence": 18221118,
+      "insufficient-evidence": 18154588,
       "user-directed-time-machine": 0,
       "alxa-user-directed-hidden-batch": 0,
       "xinxiang-user-directed-hidden": 0,
@@ -45,12 +45,12 @@
       "regular-unverified-source": 159811
     },
     "sourceByStatus": {
-      "hidden": {
-        "unknown": 66515,
-        "source-isHidden-true": 2230347
-      },
       "unknown": {
-        "unknown": 609050
+        "unknown": 637831,
+        "time-machine-manual-confirmed": 8
+      },
+      "hidden": {
+        "source-isHidden-true": 2268073
       },
       "missing": {
         "unknown": 18142376
