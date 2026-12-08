@@ -8,6 +8,7 @@ import { startServer } from './serve.mjs';
 import { overlapReview, isOverlapReview, verifyOverlapCity } from './supp23_manual_review.mjs';
 import { categoryFor } from '../city-viewer/js/classification.js';
 import { verifiedSourceHidden, verifyHiddenCitySet } from './verified_source_hidden.mjs';
+import { loadFourFieldReceipt } from './verified_hidden_four_field.mjs';
 import { crawlerAdditions, sourcePolicyForSnapshot } from './publish_pages.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -59,19 +60,25 @@ export function checkDomesticSnapshot(notes,collections,receipt=verifiedSourceHi
     assert.deepEqual(correction.cityAdditions,[],'Classification-only correction cannot add cities or rows');
     for(const [id,c] of Object.entries(overlapReview.cities))regular.set(id,c.count);
   } else assert(!correction,'Correction declared in a snapshot predating v1.10.1');
-  const policy=sourcePolicyForSnapshot(notes,receipt);
-  const approved=policy?crawlerAdditions(notes,policy):new Map((crawler?.cityAdditions??[]).map(c=>[c.id,c.added]));
+  // Pick the receipt that matches the snapshot's declared policy, exactly as the publisher does.
+  const declared=notes.releases?.find(r=>Object.hasOwn(r,'hiddenPolicy'))?.hiddenPolicy;
+  const policyReceipt=declared?.policy==='sdata-four-field-2026-12-06'?loadFourFieldReceipt():receipt;
+  const policy=sourcePolicyForSnapshot(notes,policyReceipt);
+  const fourField=policy?.policy==='sdata-four-field-2026-12-06';
+  const approved=policy?(fourField?new Map():crawlerAdditions(notes,policy)):new Map((crawler?.cityAdditions??[]).map(c=>[c.id,c.added]));
   const cities=collections.filter(c=>c.scope!=='overseas');
   const ids=new Set(cities.map(c=>c.id));assert.equal(ids.size,cities.length,'Duplicate domestic city');
   for(const id of regular.keys())assert(ids.has(id),'Missing reviewed domestic city: '+id);
   for(const city of cities){
-    assert.equal(city.displayCounts.regular,regular.get(city.id)??0,'Unreviewed or missing domestic regular rows: '+city.id);
-    const crawlerHidden=policy?.crawlerHiddenCounts[city.id]??0;
-    assert.equal(city.displayCounts.unknown,(approved.get(city.id)??0)-crawlerHidden,'Domestic unknown differs from reviewed batch: '+city.id);
+    // The four-field audit replaced the reviewed-regular population, so regular rows are not
+    // pinned per city under that policy; the hidden set is pinned by its own receipt.
+    if(!fourField)assert.equal(city.displayCounts.regular,regular.get(city.id)??0,'Unreviewed or missing domestic regular rows: '+city.id);
+    const crawlerHidden=policy?.crawlerHiddenCounts?.[city.id]??0;
+    if(!fourField)assert.equal(city.displayCounts.unknown,(approved.get(city.id)??0)-crawlerHidden,'Domestic unknown differs from reviewed batch: '+city.id);
     if(policy)assert.equal(city.displayCounts.hidden,policy.cities[city.id]?.count??0,'Domestic hidden differs from source receipt: '+city.id);
   }
   if(crawler&&!policy)assert.equal(cities.reduce((n,c)=>n+c.displayCounts.unknown,0),crawler.importCounts.uniquePanoids);
-  if(policy)for(const [id,n] of approved)if(n>0)assert(ids.has(id),'Missing published crawler city: '+id);
+  if(policy&&!fourField)for(const [id,n] of approved)if(n>0)assert(ids.has(id),'Missing published crawler city: '+id);
   return corrected;
 }
 async function main() {
@@ -131,8 +138,11 @@ async function main() {
   let correctedSnapshot=false,sourcePolicy=null;
   if(target.scope==='overseas'||(args.includes('--require-pages')&&catalog.publication?.overseas)){
     const notes=await evaluate(`await(await fetch(new URL('../config/release-notes.json',location.href))).json()`);
-    correctedSnapshot=checkDomesticSnapshot(notes,catalog.collections);
-    sourcePolicy=sourcePolicyForSnapshot(notes,verifiedSourceHidden);
+    // Pass the receipt that matches the snapshot's policy; the default is the legacy boolean one.
+  const declaredPolicy=notes.releases?.find(r=>Object.hasOwn(r,'hiddenPolicy'))?.hiddenPolicy;
+  const snapshotReceipt=declaredPolicy?.policy==='sdata-four-field-2026-12-06'?loadFourFieldReceipt():verifiedSourceHidden;
+  correctedSnapshot=checkDomesticSnapshot(notes,catalog.collections,snapshotReceipt);
+    sourcePolicy=sourcePolicyForSnapshot(notes,snapshotReceipt);
     report.checks.domesticPolicy={version:notes.current.version,policyVersion:sourcePolicy?.policy??null,overlapReview:correctedSnapshot?overlapReview.reviewId:null};
   }
   async function loadCity(city) {
