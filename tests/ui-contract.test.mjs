@@ -15,7 +15,7 @@ test('root route leads to the Baidu-only viewer', async () => {
 
 test('viewer exposes stable accessible controls and local privacy language', async () => {
   const html = await read('city-viewer/index.html');
-  for (const id of ['source-state', 'province-filter', 'city-filter', 'county-filter', 'shard-filter', 'load-city', 'search-input', 'road-filter', 'date-filter', 'result-count', 'empty-state', 'record-list', 'record-rows', 'detail-panel', 'open-import', 'import-dialog', 'import-format', 'coordinate-system', 'import-file', 'import-text', 'confirm-baidu', 'confirm-import', 'import-message', 'clear-local', 'reload-data', 'export-data']) {
+  for (const id of ['source-state', 'province-filter', 'city-filter', 'county-filter', 'shard-filter', 'load-city', 'search-input', 'road-filter', 'date-filter', 'result-count', 'empty-state', 'record-list', 'record-rows', 'detail-panel', 'open-import', 'import-dialog', 'import-format', 'coordinate-system', 'import-file', 'import-text', 'confirm-baidu', 'confirm-import', 'import-message', 'import-summary', 'import-progress', 'clear-local', 'reload-data', 'export-data']) {
     assert.match(html, new RegExp(`id=["']${id}["']`), `missing #${id}`);
   }
   assert.match(html, /不会自动上传/);
@@ -28,7 +28,9 @@ test('viewer exposes stable accessible controls and local privacy language', asy
 
 test('app uses metadata and isolated local storage APIs with bounded pagination', async () => {
   const app = await read('city-viewer/js/app.js');
-  assert.match(app, /parseImport/);
+  assert.match(app, /local-import-worker\.js/);
+  const worker = await read('city-viewer/js/local-import-worker.js');
+  assert.match(worker, /parseLocalImport/);
   assert.match(app, /importSummary/);
   const viewer = await read('city-viewer/index.html');
   assert.match(viewer, /id="catalog-summary"/);
@@ -47,8 +49,12 @@ test('app uses metadata and isolated local storage APIs with bounded pagination'
   assert.match(app, /window\.__BAIDU_WORKBENCH__/);
   assert.match(app, /getState: \(\) => Object\.freeze/);
   assert.match(app, /rows: state\.visibleRows\.length/);
-  assert.match(app, /incoming\.length > 10000/);
-  assert.match(app, /catch \(error\) \{ setMessage\(error\.message/);
+  assert.match(app, /result\.rows/);
+  // 重复导入必须如实报 0 新增，且不得重写存储或把全量重复当作新记录。
+  assert.match(app, /const \{ merged, additions, localDuplicates \} = mergeLocalRows\(/);
+  assert.match(app, /if \(additions\.length\) \{[\s\S]{0,200}saveLocalRows\('local', merged, \{ signal \}\)/);
+  assert.match(app, /与本地已有数据重复/);
+  assert.match(app, /catch \(error\) \{[\s\S]{0,160}operation\.signal\.aborted \|\| pendingImport\.dismissOnDone[\s\S]{0,80}setMessage\(error\?\.message/);
   assert.match(app, /baiduPanoramaUrl\(row\[0\]/);
   assert.match(app, /loadFeedback\.fail\(token, error\)/);
   assert.match(app, /collectionRequest/);

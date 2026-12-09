@@ -2,13 +2,13 @@
 
 ## 当前方式
 
-当前源归档为321集合 / 18,325,109唯一panoid。发布配置选择33集合：5个国内集合只发布源标注hidden、使用县级分片；28个海外集合的97条记录全量发布普通时间分片。`hiddenOnlyCities`是**要过滤的国内城市列表**，不是豁免列表；省蓝点资源独立发布。此前ad0ac9d部署在真实县级浏览器门禁失败，不能据其push声称海外已上线。修复说明与真实加载回归见[城市加载反馈](<loading-feedback.md>)。下方旧批次数量是历史记录，不代表当前快照。
+[归档目录](<../data/catalog.json>)记录全部主键；查看器的点数以当次发布快照为准。国内按[发布配置](<../config/pages-publication.json>)托管经审计的隐藏街景、时光机和政策明确允许的其他记录。新入库的待核验记录不因原件标为 `isHidden` 就公开为隐藏。28 个非中国集合（97 条）保留原始归档，不出现在 Pages 目录、来源清单、分片或查看器入口。小蓝点是独立图层。
 
 根 `data/` 保留完整百度元数据，构建不会删除或改写。`.github/workflows/pages.yml` 用 `tools/publish_pages.mjs` 生成本站同源城市分片；不再仅发布指向 GitHub Raw 的链接。
 
-[发布配置](<../config/pages-publication.json>) 控制实际发布城市。澳门归属修正后保留24,796条；阿拉善盟、滨州、澳门112,521条已有线上验收。2026-11-19按用户无人值守请求加入香港与拉萨并用本地panoid补齐：香港403,873条、拉萨133,284条，累计5集合 / **649,678条**；全国293集合 / 19,356,607唯一ID。7个已属深圳的重复ID保留原归属。香港父界严格校验失败，完整点位暂以未匹配分片发布；拉萨采用8县区真实OSM边界。详情见 [香港拉萨导入](<hk-lhasa-import-20261119.md>) 和 [澳门修正](<macau-import-20261117.md>)。构建清单未经实际线上验收不得称为已上线。
+[发布配置](<../config/pages-publication.json>) 控制实际发布城市。**历史批次（非当前快照）：** 澳门归属修正后保留24,796条；阿拉善盟、滨州、澳门112,521条已有线上验收。2026-11-19按用户无人值守请求加入香港与拉萨并用本地panoid补齐：香港403,873条、拉萨133,284条，累计5集合 / **649,678条**；全国293集合 / 19,356,607唯一ID。7个已属深圳的重复ID保留原归属。香港父界严格校验失败，完整点位暂以未匹配分片发布；拉萨采用8县区真实OSM边界。详情见 [香港拉萨导入](<hk-lhasa-import-20261119.md>) 和 [澳门修正](<macau-import-20261117.md>)。构建清单未经实际线上验收不得称为已上线。
 
-缩减清单时Pages每次部署整体替换旧快照，旧城市gzip不会残留。CI以滨州验证国内县级街景，以鹿儿岛验证海外普通分片，另外用微型合成HTTP分段body检查加载框/取消/失败反馈，并验证山西蓝点像素和数据报告；不能仅凭其中一种检查证明所有新功能正确。
+缩减清单时Pages每次部署整体替换旧快照，旧城市gzip不会残留。CI验证国内县级街景、国内蓝点像素与数据报告，并检查28个archive-only海外ID及其分片路径不进入发布catalog/manifest；海外影像入口检查已移除。
 
 ## 增加城市
 
@@ -29,6 +29,14 @@ npm run build:pages
 node tools/browser_data_check.mjs --site-root dist/pages --require-pages --result-dir dist/check-new-batch
 ```
 
+蓝点未变且本机有受信任的上次完整市级快照时，可单独指定 `--blue-city-cache`；要求缓存为 `dist` 内非链接的独立目录，构建仍核对每个来源的字节、每片 gzip 和解压 SHA。指纹不符时必须正常重建。示例（输出使用新目录）：
+
+```powershell
+npm run build:pages -- --output dist/pages-candidate-118 --blue-city-cache dist/blue-cache-118/blue-dots-cities
+node tools/verify_domestic_snapshot.mjs dist/pages-candidate-118 $env:GITHUB_SHA dist/intake-pages-118.json
+node tools/browser_province_counties.mjs --site-root dist/pages-candidate-118 --result-dir dist/province-counties-118
+```
+
 3. 检查构建输出 `total`、`collections`、`compressedDataBytes` 和实际大小；默认上限900MB。
 4. 只提交发布配置/构建代码/必要页面改动。不要提交 `dist`、APK、签名材料、本地AI记录或原始下载包。
 5. 推送后等待 workflow `build`、`deploy` 均成功，再核对线上 `build.json`、`publication.json` 和真实城市 `.json.gz`，浏览器须没有GitHub Raw请求。可完整核验当前已发布所有城市：
@@ -37,18 +45,17 @@ node tools/browser_data_check.mjs --site-root dist/pages --require-pages --resul
 node tools/verify_pages.mjs --commit <完整Git提交SHA> --output dist/verified-batch.json
 ```
 
-[完整线上核验工具](<../tools/verify_pages.mjs>)支持普通与 `counties/<id>/points-NNN.json.gz` 县级路径，逐资产核对压缩/解压SHA、大小与计数。仍须结合 [县级真实浏览器](<../tools/browser_county_check.mjs>) 与 [海外普通城市浏览器](<../tools/browser_data_check.mjs>) 的交互检查；只通过下载核验不能证明载入入口、进度框和地图绘制正常。
+[分片核验工具](<../tools/verify_pages.mjs>)支持普通分片与县级分片，核对压缩和解压后的 SHA、大小与计数。本地完整快照还须通过[各省级区域的浏览器验收](<../tools/browser_province_counties.mjs>)：按目录选县，检查隐藏筛选、地图像素、列表中的 ID 和实际请求；没有县级覆盖与没有发布街景分开记录，不当作显示成功。
 6. 成功后再扩下一批。失败时保留完整源数据；恢复上次成功发布的城市清单并重新部署。Pages每次部署是整体快照，不能靠省略旧文件累积文件，必须把已成功城市继续包含在清单中。
 
 ## 尝试全量
 
-将 `cities` 暂设为 `["all"]` 可以构建完整280城市。约792MB gzip仍符合Pages的1GB容量上限，但先前两次部署在服务端同步阶段超过deploy-pages最大10分钟，因此优先先少量城市再逐批扩大。若再次超时，不删除任何记录以“成功”；改回上次成功批次。
+独立试验配置可用 `cities: ["all"]` 表示所有**可发布的国内集合**，不包含仅存档的海外数据。正式的 `domesticSupplementOnly` 策略要求显式国内白名单。历史全量部署曾因服务端同步超时而失败；不要通过删除原始记录来缩小产物。
 
 ## 发布安全和计数
 
 - manifest为 `codec: "gzip"`、`source: "github-pages"`，URL只允许本站相对路径 `baidu/<id>/points-NNN.json.gz`。
 - 分片gzip压缩前核对全库验证SHA，写后回读并解压逐字节比对。
 - 浏览器核对gzip前后的大小与SHA，并验证百度来源、重复ID和条数。
-- `catalog.total`、`collections` 和统计只计当前已发布批次；`catalog.publication` 保存全国源总量与剩余城市。
-- 当前根源目录321集合、18,325,109唯一ID；历史280城/18,991,223是最初输入基线。站点的部分发布不表示删除未发布源数据。
+- `catalog.total` 与 `publication.hostedPanoids` 是实际托管的街景数，`publication.sourcePanoids` 是国内归档范围，蓝点另计。完整归档（含本地留存的非中国来源）见[根目录](<../data/catalog.json>)。未发布不等于从归档删除。
 - GitHub Pages本身仍不保证中国大陆所有网络可达；此方案减少对独立GitHub Raw域名的依赖，不是国内CDN保证。

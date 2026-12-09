@@ -147,6 +147,10 @@ tbody tr:hover, tbody tr[aria-selected="true"] { background: #222a33; }
 .confirm-check { display: flex; align-items: flex-start; gap: 8px; color: #bec8d2; font-size: 11px; }
 .confirm-check input { margin: 2px 0 0; accent-color: #cf4650; }
 .form-message { min-height: 18px; margin: 8px 0; color: #e1ac64; font-size: 11px; }
+.import-summary { display: grid; gap: 4px; margin: 0 0 12px; padding: 8px 10px; border: 1px solid #2b333e; border-radius: 4px; background: #10151b; color: #aab4c0; font-size: 11px; line-height: 1.6; overflow-wrap: anywhere; }
+.import-summary strong { color: #e5eaf0; font-weight: 600; }
+.import-summary .import-summary-note { color: #e1ac64; }
+.import-progress { width: 100%; height: 6px; margin: 0 0 10px; accent-color: #4da3ff; }
 .form-message.error { color: #f27b82; }
 .form-message.success { color: #70c2a8; }
 .dialog-actions { display: flex; align-items: center; gap: 8px; padding-top: 13px; border-top: 1px solid #2b333e; }

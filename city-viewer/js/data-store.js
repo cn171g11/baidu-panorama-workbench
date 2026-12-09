@@ -2,7 +2,8 @@ import { validateRows } from "./metadata.js";
 import { fetchBytes, fetchJson, nextPaint } from './transfer.js';
 import { COUNTY_PARTITION, validateCountyCatalog, selectCountyFiles } from './county-data.js';
 
-const LOCAL_STORAGE_PREFIX = "baidu-panorama-workbench:v1:";
+import { isArchiveOnlyCollection } from './archive-only-collections.js';
+
 const CATALOG_URL = new URL("../data/catalog.json", import.meta.url);
 const MANIFEST_URL = new URL("../data/asset-manifest.json", import.meta.url);
 const ID_PATTERN = /^\d{6}$/;
@@ -14,14 +15,8 @@ function collectionShardMaxRows(collection) {
   return maxRows;
 }
 
-function isOverseasCollection(collection) {
-  return collection.id === '191001' && collection.adcode === '191001' && collection.scope === 'overseas' && collection.province === '海外' && !collection.partition && !collection.counties;
-}
-
 function validFlatShardCount(collection, maxRows) {
-  const minimum = Math.ceil(collection.count / maxRows);
-  if (isOverseasCollection(collection)) return collection.files.length >= minimum && collection.files.length <= Math.min(collection.count, 1000);
-  return collection.files.length === minimum;
+  return collection.files.length === Math.ceil(collection.count / maxRows);
 }
 
 function assertCatalog(catalog) {
@@ -33,6 +28,7 @@ function assertCatalog(catalog) {
   let total = 0;
   for (const item of catalog.collections) {
     if (!item || !ID_PATTERN.test(item.id) || !ID_PATTERN.test(item.adcode) || item.coordinateSystem !== "BD-09") throw new Error("Invalid Baidu collection identity");
+    if (isArchiveOnlyCollection(item)) throw new Error(`Archive-only collection cannot be loaded by the viewer: ${item.id}`);
     if (collectionIds.has(item.id)) throw new Error(`Duplicate collection id: ${item.id}`);
     collectionIds.add(item.id);
     if (typeof item.name !== "string" || typeof item.province !== "string" || !Number.isInteger(item.count) || item.count < 0 || !Array.isArray(item.files)) throw new Error(`Invalid collection metadata: ${item.id}`);
@@ -71,6 +67,7 @@ async function loadCatalog({ signal } = {}) {
 async function loadCollection(collection, {county='all',part='all',signal,onProgress}={}) {
   signal?.throwIfAborted();
   if (!collection || !ID_PATTERN.test(collection.id) || !ID_PATTERN.test(collection.adcode) || collection.coordinateSystem !== "BD-09" || !Number.isSafeInteger(collection.count) || collection.count < 0 || !Array.isArray(collection.files)) throw new Error("Invalid Baidu collection identity");
+  if (isArchiveOnlyCollection(collection)) throw new Error(`Archive-only collection cannot be loaded by the viewer: ${collection.id}`);
   const maxRows = collectionShardMaxRows(collection);
   let selection;
   if(collection.partition===COUNTY_PARTITION)selection=selectCountyFiles(collection,county,part);
@@ -96,7 +93,6 @@ async function loadCollection(collection, {county='all',part='all',signal,onProg
   for (const path of shardPaths) {
     const asset = manifest.assets[path];
     if (!asset || !Number.isSafeInteger(asset.bytes) || asset.bytes < 0 || !/^[0-9a-f]{64}$/i.test(asset.sha256)) throw new Error(`Invalid manifest entry: ${path}`);
-    if (isOverseasCollection(collection) && (!Number.isSafeInteger(asset.count) || asset.count < 1 || asset.count > maxRows)) throw new Error(`Invalid overseas shard count: ${path}`);
     const isGzip = manifest.codec === 'gzip';
     if (isGzip && (asset.url !== `${path}.gz` || !Number.isSafeInteger(asset.compressedBytes) || asset.compressedBytes < 0 || !/^[0-9a-f]{64}$/i.test(asset.compressedSha256))) throw new Error(`Invalid gzip manifest entry: ${path}`);
     if (!isGzip) {
@@ -163,27 +159,5 @@ async function decompressGzip(bytes) {
   throw new Error("Gzip decompression is unavailable in this browser");
 }
 
-function storage() {
-  try { return globalThis.localStorage; } catch { return null; }
-}
-function validLocalCollectionId(collectionId) { return collectionId === "local" || ID_PATTERN.test(collectionId); }
-function saveLocalRows(collectionId, rows) {
-  if (!validLocalCollectionId(collectionId)) throw new Error("Invalid local collection id");
-  const valid = validateRows(rows);
-  const store = storage();
-  if (!store) throw new Error("Local storage is unavailable");
-  store.setItem(`${LOCAL_STORAGE_PREFIX}${collectionId}`, JSON.stringify(valid));
-  return valid;
-}
-function loadLocalRows(collectionId) {
-  if (!validLocalCollectionId(collectionId)) throw new Error("Invalid local collection id");
-  const store = storage();
-  const text = store?.getItem(`${LOCAL_STORAGE_PREFIX}${collectionId}`);
-  return text === null || text === undefined ? null : validateRows(JSON.parse(text));
-}
-function clearLocalRows(collectionId) {
-  if (!validLocalCollectionId(collectionId)) throw new Error("Invalid local collection id");
-  storage()?.removeItem(`${LOCAL_STORAGE_PREFIX}${collectionId}`);
-}
-
-export { LOCAL_STORAGE_PREFIX, clearLocalRows, loadCatalog, loadCollection, loadLocalRows, saveLocalRows };
+export { LOCAL_STORAGE_PREFIX, clearLocalRows, loadLocalRows, saveLocalRows } from './local-row-storage.js';
+export { loadCatalog, loadCollection };

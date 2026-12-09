@@ -131,16 +131,20 @@ try {
   assert.equal(loaded.visibleCount, 0, 'Blue dots must not enter the ordinary list count');
   assert.equal(loaded.blueCount, expectedRows, 'Loaded blue count differs from selected manifest count');
   if (requestedCounty) {
-    const countyOptions = await evaluate(`[...document.querySelectorAll('#county-filter option')].map(o=>o.textContent)`);
-    assert(countyOptions.some(text => text.includes(requestedCounty)), 'Requested blue county option missing: ' + requestedCounty);
-    const name=JSON.stringify('blue:'+requestedCounty);
-    assert(await evaluate(`(()=>{const s=document.querySelector('#county-filter');if(![...s.options].some(o=>o.value===${name}&&!o.disabled))return false;s.value=${name};s.dispatchEvent(new Event('change',{bubbles:true}));return true})()`),'Requested blue county unavailable');
-    await until(() => evaluate('window.__BAIDU_WORKBENCH__.getState().mapRenderedCount>0'), 30000, 'county blue map render');
+    const provinceCountyPart = osmProvince.find(part => {
+      const [,city,county]=part.key.split('|');
+      return county===requestedCounty&&(!requestedCity||blueCityName(city)===blueCityName(requestedCity));
+    });
+    assert(provinceCountyPart, 'No OSM county shard for requested county: ' + requestedCounty);
+    // A mixed street/blue county has one ordinary division ID; a blue-only county has a blue: value.
+    const countyOptions = await evaluate(`[...document.querySelectorAll('#county-filter option')].filter(o=>!o.disabled&&o.dataset.countyName===${JSON.stringify(requestedCounty)}).map(o=>o.value)`);
+    assert.equal(countyOptions.length,1,'Expected one selectable exact county: '+requestedCounty);
+    const selectedCounty=countyOptions[0];
+    await evaluate(`(()=>{const s=document.querySelector('#county-filter');s.value=${JSON.stringify(selectedCounty)};s.dispatchEvent(new Event('change',{bubbles:true}));return true})()`);
+    await until(() => evaluate(`(()=>{const s=window.__BAIDU_WORKBENCH__.getState();return !s.loading&&s.county===${JSON.stringify(selectedCounty)}&&s.blueVisibleCount===${provinceCountyPart.rows}&&s.blueRenderedCount===${provinceCountyPart.rows};})()`), 30000, 'selected county blue map render');
     const countyState = await evaluate('window.__BAIDU_WORKBENCH__.getState()');
     assert.equal(countyState.visibleCount, 0, 'County blue points must remain outside ordinary street-view list');
     assert.ok(countyState.mapRenderedCount > 0, 'Selected OSM county has no visible blue points');
-    const provinceCountyPart = osmProvince.find(part => part.key.endsWith(`|${requestedCounty}`)&&(!requestedCity||blueCityName(part.key.split('|')[1])===blueCityName(requestedCity)));
-    assert(provinceCountyPart, 'No OSM county shard for requested county: ' + requestedCounty);
     assert.equal(countyState.mapRenderedCount, provinceCountyPart.rows, 'OSM county map count does not match manifest');
     await evaluate(`document.querySelector('#fit-city').click()`); await delay(300);
   } else {

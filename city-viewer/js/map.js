@@ -46,9 +46,12 @@ function frameFor(state){
 function pixelFor(point,frame){let x=(frame.useGcj?point.gcjWorldX:point.worldX)*frame.scale-frame.originX;x+=Math.round((frame.width/2-x)/frame.worldWidth)*frame.worldWidth;return {x,y:(frame.useGcj?point.gcjWorldY:point.worldY)*frame.scale-frame.originY,point};}
 function inside(pixel,frame){return pixel.x>=0&&pixel.x<=frame.width&&pixel.y>=0&&pixel.y<=frame.height;}
 function drawBatch(ctx,pixels,color,radius,outline=false){
+  // Stroke first. In dense clusters, stroking hundreds of overlapping rings last
+  // can cover every red centre even though both the list and drawn count are correct.
+  const finish=()=>{if(outline){ctx.strokeStyle='#fff';ctx.lineWidth=1.3;ctx.stroke();}ctx.fill();};
   ctx.fillStyle=color;ctx.beginPath();let count=0;
-  for(const pixel of pixels){ctx.moveTo(pixel.x+radius,pixel.y);ctx.arc(pixel.x,pixel.y,radius,0,Math.PI*2);if(++count%20000===0){ctx.fill();if(outline){ctx.strokeStyle='#fff';ctx.lineWidth=1.3;ctx.stroke();}ctx.beginPath();}}
-  ctx.fill();if(outline){ctx.strokeStyle='#fff';ctx.lineWidth=1.3;ctx.stroke();}
+  for(const pixel of pixels){ctx.moveTo(pixel.x+radius,pixel.y);ctx.arc(pixel.x,pixel.y,radius,0,Math.PI*2);if(++count%20000===0){finish();ctx.beginPath();}}
+  finish();
 }
 export function createMap(container){
   if(!globalThis.L||!container)return null;
@@ -73,8 +76,8 @@ export function createMap(container){
         for(const point of state.points){const p=pixelFor(point,frame);if(!inside(p,frame))continue;state.renderedCount++;if(state.mode==='density')addToGrid(state.grid,p,GRID_SIZE);if(!useGrid)groups[point.color].push(p);}
         for(const point of state.bluePoints){const p=pixelFor(point,frame);if(!inside(p,frame))continue;state.renderedCount++;if(useGrid)addToGrid(state.blueGrid,p,GRID_SIZE);else bluePixels.push(p);}
         if(!useGrid){
-          for(const key of ['regular','unknown','time-machine','hidden']){drawBatch(ctx,groups[key],POINT_COLORS[key],key==='hidden'?3:2,key==='hidden');state.drawnSymbols+=groups[key].length;}drawBatch(ctx,groups.blue,POINT_COLORS.blue,3.5,true);state.drawnSymbols+=groups.blue.length;
-          // Small blue dots are drawn last so they stay visible on top of overlapping records.
+          for(const key of ['regular','unknown','time-machine','hidden']){drawBatch(ctx,groups[key],POINT_COLORS[key],key==='hidden'?(bluePixels.length?5:3):2,key==='hidden');state.drawnSymbols+=groups[key].length;}drawBatch(ctx,groups.blue,POINT_COLORS.blue,3.5,true);state.drawnSymbols+=groups.blue.length;
+          // At a shared coordinate, the blue centre is drawn last inside the hidden point's larger red halo.
           for(const p of bluePixels){ctx.beginPath();ctx.arc(p.x,p.y,2.5,0,Math.PI*2);ctx.fillStyle=POINT_COLORS.blue;ctx.fill();ctx.strokeStyle='#fff';ctx.lineWidth=1;ctx.stroke();}state.drawnSymbols+=bluePixels.length;
         }else{
           const blueStripWidth=8;

@@ -4,6 +4,7 @@ import assert from 'node:assert/strict';
 import { mkdir, readFile, realpath, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { isArchiveOnlyCollection } from '../city-viewer/js/archive-only-collections.js';
 
 const ROOT = fileURLToPath(new URL('../', import.meta.url));
 const DEFAULT_OUTPUT = 'dist/crawler-1125-release-plan';
@@ -91,8 +92,8 @@ export function planCrawlerRelease({ report, publication, notes, audit, version 
   assert(publication?.schemaVersion === 1 && publication.provider === 'baidu' && publication.mode === 'pages-gzip'
     && publication.domesticSupplementOnly === true && !('hiddenOnly' in publication) && !('hiddenOnlyCities' in publication), 'Expected cumulative domestic supplement Pages policy');
   const domestic = idList(publication.cities, 'cities');
-  const overseas = idList(publication.overseasSourceCities, 'overseasSourceCities');
-  assert(overseas.has('191001') && [...overseas].every(id => !domestic.has(id)), 'Invalid or overlapping overseas selection');
+  assert([...domestic].every(id=>!isArchiveOnlyCollection({id})), 'Archive-only overseas ID in domestic publication list');
+  assert(publication.overseasSourceCities===undefined,'Overseas source cities are archive-only and must not be configured for Pages');
   assert(notes?.schemaVersion === 1 && notes.current?.version === '1.9.0' && notes.releases?.[0]?.version === '1.9.0', 'This batch must follow the 1.9.0 baseline');
   assert(typeof version === 'string' && /^(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)$/.test(version)
     && version.split('.').map(Number).every(count), 'Invalid release version');
@@ -104,11 +105,11 @@ export function planCrawlerRelease({ report, publication, notes, audit, version 
   const { totals, rows } = publicDelta(report);
   const auditCounts = audit === undefined ? null : publicAudit(audit, report);
   for (const { id, added } of rows) {
-    assert(!overseas.has(id), `Domestic batch unexpectedly touches overseas city ${id}`);
+    assert(!isArchiveOnlyCollection({id}), `Archive-only overseas collection cannot enter a domestic batch: ${id}`);
     // A match alone changes provenance, not the owner's classification or eligibility for publication.
     if (added > 0) domestic.add(id);
   }
-  const policy = { ...publication, cities: [...domestic], note: '国内发布原补充来源标注的 hidden / time-machine、经人工确认的 regular 及 11.25 批次明确标为 metadata-only 的 unknown；其他国内旧常规或待确认记录不随城市加入而开放。海外来源仍合并到 191001；小蓝点独立发布。' };
+  const policy = { ...publication, cities: [...domestic], note: '国内发布原补充来源标注的 hidden / time-machine、经人工确认的 regular 及明确标为 metadata-only 的 unknown；其他国内旧常规或待确认记录不随城市加入而开放。全球非中国街景仅保留本地归档，不进入 Pages。小蓝点独立发布。' };
   const highlights = [`11.25 爬虫批次新增 ${fmt(totals.uniquePanoids)} 个待确认街景；匹配已有 panoid 的 ${fmt(totals.existingIds)} 条记录不重复计点。`];
   const release = {
     version, date, title: '11.25 爬虫街景归档与入口证据说明',

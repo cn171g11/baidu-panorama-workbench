@@ -161,6 +161,22 @@ async function main() {
   assert.equal(manifest.provider, 'baidu'); assert.equal(manifest.source, 'github-pages'); assert.equal(manifest.codec, 'gzip');
   const city = catalog.collections.find(item => item.id === report.city);
   assert(city && city.partition === 'osm-county-wgs84-v1', 'Requested city has no published county partition');
+  if (city.count === 0) {
+    assert.equal(city.counties.reduce((n,item)=>n+item.count,0),0,'Zero-row city must not expose nonempty county shards');
+    await fill('#province-filter',city.province); await fill('#city-filter',city.id);
+    const sample=options['--county']?city.counties.find(c=>c.id===options['--county']):city.counties.find(c=>c.kind==='county');
+    if(options['--county'])assert(sample,'Requested empty county must exist');
+    if(sample)await fill('#county-filter',sample.id);
+    await fill('#kind-filter','hidden');await click('#toggle-list');
+    await until(()=>evaluate('!window.__BAIDU_WORKBENCH__.getState().loading'));
+    const observed=await evaluate(`(()=>{const s=window.__BAIDU_WORKBENCH__.getState();return {city:document.getElementById('city-filter').value,county:s.county,kind:s.kind,visibleCount:s.visibleCount,mapCount:s.mapRenderedCount,listItems:document.querySelectorAll('#record-rows tr').length,visibleList:!document.getElementById('records-panel').hidden,note:document.getElementById('list-empty').textContent,error:s.loadFeedback.error};})()`);
+    assert.equal(observed.city,city.id);if(sample)assert.equal(observed.county,sample.id);
+    assert.equal(observed.kind,'hidden');assert.equal(observed.visibleCount,0);assert.equal(observed.listItems,0);assert.equal(observed.mapCount,0);assert(observed.visibleList&&!observed.error);if(sample)assert.match(observed.note,/暂无已发布街景/);
+    assert.deepEqual(errors,[]);assertNoPoints(0,'user-selected zero-row county and hidden list');
+    report.checks.countySelection={status:'empty-published-scope',...observed};
+    report.limitation='已操作并验证该范围零条发布记录；不计为成功显示隐藏街景。';
+    report.passed=true;await writeFile(path.join(results,'report.json'),JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report,null,2));return;
+  }
   const counties = city.counties.filter(item => item.count > 0 && item.files.length > 0);
   const county = options['--county'] ? counties.find(item => item.id === options['--county']) : counties.find(item => item.kind === 'county') || counties[0];
   assert(county, 'Requested county must be published and have >0 rows');
@@ -201,6 +217,17 @@ async function main() {
   assert.equal(inspected.count, expectedCount(county, defaultPart(county))); assert(inspected.allBaidu && inspected.allCounty, 'Published row provider/county provenance mismatch');
   const sample = inspected.sample, area = sample[9]?.administrativeArea;
   assert(area && area.source === 'OpenStreetMap' && area.countyId === countyID, 'Missing county provenance');
+  // Compare the actual rendered hidden list to an independent read of exactly this part.
+  const hidden=await evaluate(`(async()=>{const {categoryFor}=await import('./js/classification.js');const rows=window.__COUNTY_CHECK_ROWS__.filter(row=>categoryFor(row)==='hidden');return {count:rows.length,firstIds:rows.slice(0,50).map(row=>row[0])};})()`);
+  if(defaultPart(county)==='all')assert.equal(hidden.count,county.displayCounts.hidden,'County catalog hidden total differs from its actual shard');
+  await fill('#kind-filter','hidden');await click('#toggle-list');
+  await until(()=>evaluate(`window.__BAIDU_WORKBENCH__.getState().visibleCount===${hidden.count}`));
+  const actualIds=await evaluate("[...document.querySelectorAll('#record-rows .row-secondary')].map(n=>n.textContent)");
+  assert.deepEqual(actualIds,hidden.firstIds,'Hidden list must contain only the selected county in shard order');
+  if(hidden.count)await until(()=>evaluate('window.__BAIDU_WORKBENCH__.getState().mapRenderedCount>0'));
+  assert(await evaluate("!document.getElementById('records-panel').hidden&&window.__BAIDU_WORKBENCH__.getState().blueMapCount===0"));
+  report.checks.countyKinds={hiddenCount:hidden.count,hiddenPageIds:actualIds,status:hidden.count?'hidden-visible':'no-hidden-in-selected-part'};
+  await click('#close-list');await fill('#kind-filter','all');
   if(county.kind==='unmatched')assert(area.boundaryDate===null||(typeof area.boundaryDate==='string'&&area.boundaryDate),'Invalid unmatched boundary date');
   else assert(typeof area.boundaryDate === 'string' && area.boundaryDate, 'Missing county boundary provenance');
   assert(county.kind === 'unmatched' ? ['unmatched', 'ambiguous'].includes(area.match) : area.match === 'matched', 'County assignment status mismatch');

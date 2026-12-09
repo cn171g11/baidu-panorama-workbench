@@ -16,7 +16,7 @@
     <a class="brand" href="./" aria-label="百度街景工作台首页">百度街景 <span class="provider-pill">仅百度</span></a>
     <label class="toolbar-field province-field"><span class="sr-only">省份</span><select id="province-filter" title="省级行政区"><option value="">全部省份</option></select></label>
     <label class="toolbar-field city-field"><span class="sr-only">城市</span><select id="city-filter" title="城市" disabled><option value="">先选省份</option></select></label>
-    <label class="toolbar-field county-field"><span class="sr-only">县区</span><select id="county-filter" title="按OSM边界分区" disabled><option value="">先选择城市</option></select></label>
+    <label class="toolbar-field county-field"><span class="sr-only">县区</span><select id="county-filter" title="按县区筛选街景和蓝点；没有县级归属的全市街景不会计入县内" disabled><option value="">先选择城市</option></select></label>
     <label class="toolbar-field shard-field"><span class="sr-only">县级分片</span><select id="shard-filter" title="最多25,000点/片" disabled><option value="all">全部分片</option></select></label>
     <button class="button button-primary" id="load-city" type="button" disabled title="载入所选县区分片">载入</button>
     <label class="toolbar-field search-field"><span class="sr-only">搜索街道或 panoid</span><input id="search-input" type="search" placeholder="搜索 panoid / 路名 / 日期 / 坐标" autocomplete="off"></label>
@@ -25,7 +25,6 @@
     <div class="segmented" role="group" aria-label="地图显示模式"><button type="button" class="segment active" data-map-mode="points" aria-pressed="true">散点</button><button type="button" class="segment" data-map-mode="density" aria-pressed="false">密度</button></div>
     <label class="toolbar-field kind-field"><span class="sr-only">点位类型</span><select id="kind-filter" title="源数据标注类型，含独立小蓝点图层"><option value="all">全部类型</option><option value="regular">常规</option><option value="hidden">隐藏 · 源标注</option><option value="time-machine">时光机 · 源标注</option><option value="unknown">未知</option><option value="blue">小蓝点</option></select></label>
     <nav class="top-actions" aria-label="主导航">
-      <button class="button" id="load-global" type="button" aria-pressed="false" hidden>全球（非中国）</button>
       <button class="button" id="fit-city" type="button" title="回到当前城市或筛选结果范围" disabled>全览</button>
       <button class="button" id="toggle-list" type="button" aria-expanded="false" aria-controls="records-panel" title="展开点位列表">列表</button>
       <a class="button nav-link" href="./report.html">数据报告</a>
@@ -59,7 +58,7 @@
     </section>
     <section id="empty-state" class="empty-state viewer-gate" hidden aria-live="polite">
       <h1 id="empty-title">选择省份与城市</h1>
-      <p id="empty-description">选择省份、城市或全球集合后载入对应的百度街景，不自动下载全国点位。</p>
+      <p id="empty-description">选择省份或城市后载入对应的百度街景，不自动下载全国点位。</p>
       <button class="button button-primary" id="empty-load" type="button" hidden>载入所选城市</button>
       <button class="button" id="empty-import" type="button">导入本地数据</button>
       <small>本地导入和保存只作用于当前浏览器，不会自动上传网站。</small>
@@ -84,11 +83,13 @@
     <form method="dialog" class="dialog-head"><h2 id="import-title">导入百度元数据</h2><button class="icon-button" value="cancel" aria-label="关闭导入窗口">×</button></form>
     <div class="dialog-content"><p class="local-notice">文件仅在本地浏览器解析和保存，不会自动上传至网站。</p>
       <div class="field-grid import-options"><label class="field"><span>数据格式</span><select id="import-format"><option value="json">JSON</option><option value="jsonl">JSONL</option><option value="csv">CSV</option></select></label><label class="field"><span>源坐标系</span><select id="coordinate-system"><option value="BD-09">BD-09</option><option value="GCJ-02">GCJ-02</option><option value="WGS84">WGS84</option></select></label></div>
-      <p class="format-help">支持明确百度来源的 JSON / JSONL / CSV。九字段依次为 panoid、经度、纬度、道路、日期、方向、缩略图标记、街景标记、baidu；可保留第十字段 extras。</p>
+      <p class="format-help">支持明确百度来源的 JSON / JSONL / CSV，也支持百度导出包装的 <code>customCoordinates</code> 或 <code>rows/points/panoramas</code>。九字段依次为 panoid、经度、纬度、道路、日期、方向、缩略图标记、街景标记、baidu；可保留第十字段 extras。文件只在后台线程解析，大文件不会把内容贴进输入框。</p>
       <label class="field file-field"><span>选择本地文件（可选）</span><input id="import-file" type="file" accept=".json,.jsonl,.csv,application/json,text/csv,text/plain"></label>
-      <label class="field"><span>或粘贴数据</span><textarea id="import-text" rows="8" spellcheck="false" placeholder='{"provider":"baidu","coordinateSystem":"BD-09","rows":[]}'></textarea></label>
+      <div id="import-summary" class="import-summary" hidden></div>
+      <label class="field"><span>或粘贴少量数据</span><textarea id="import-text" rows="8" spellcheck="false" placeholder='{"provider":"baidu","coordinateSystem":"BD-09","rows":[]}'></textarea></label>
       <label class="confirm-check"><input id="confirm-baidu" type="checkbox"><span>我确认这些记录来自百度，不含其他来源</span></label>
       <p id="import-message" class="form-message" role="status" aria-live="polite"></p>
+      <progress id="import-progress" class="import-progress" max="1" hidden></progress>
       <div class="dialog-actions"><button class="button button-quiet" id="clear-local" type="button">删除本地导入</button><span class="action-spacer"></span><button class="button button-quiet" id="cancel-import" type="button">取消</button><button class="button button-primary" id="confirm-import" type="button">验证并导入</button></div>
     </div>
   </dialog>

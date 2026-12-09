@@ -16,9 +16,9 @@
 
 ## 发布契约
 
-Pages现在按 `config/pages-publication.json` 选择实际托管的城市，由 `tools/publish_pages.mjs` 生成本站 `.json.gz` 分片与 `source:github-pages` 清单。每次构建都是完整发布快照，因此追加批次时必须保留前面已成功的城市；不能省略旧城来假装增量累积。全量数据约792MB曾两次同步超时，故先5个城市，再验证后扩大。gzip压缩前后的SHA、字节数和回读解压均严格核对。线上catalog只计当前发布城市，`publication.sourceCities/sourcePanoids`保留完整全国规模，根 `data/` 不删除不修改。详细操作见 `docs/pages-batches.md`。`tools/build_site.mjs`仍保留轻量GitHub Raw固定SHA备用方案，但正式Pages workflow不依赖该外部数据源。
+Pages 按[发布配置](<../config/pages-publication.json>)构建完整的同源 gzip 快照。`catalog.total` 是实际托管的街景数，`publication.sourceCities/sourcePanoids` 是国内源目录的规模；28 个非中国集合仍在完整归档中，不在查看器或 GitHub Raw 备选站点列出。构建只读归档，校验 gzip 与明文字节数和 SHA，成功后再替换旧站点。详细操作见[分批发布](<pages-batches.md>)。
 
-县级查看已接入：正式Pages可启用 `countyShards:true`，按已提交的OSM县界与父市界WGS84空间归属生成最多25,000点的县级gzip，所有未匹配/歧义点独立保留。原城市归档不变；发布城市 `files` 为县片扁平目录，`sourceFiles`/manifest `sources`保留原归档SHA。报告只读县级摘要，选市不下载点位，选县默认单片，快速切换取消旧请求。规则与许可见 `docs/county-shards.md`。
+县级分片用 OSM 父市界和县界在 WGS84 下对 BD-09 街景做空间归属。选市载入该市已发布的街景；有县界时可限到一个县/区，未匹配不冒充县内点。县选择、隐藏类型筛选和蓝点图层各有明确的范围，参见[县级规则](<county-shards.md>)。
 
 ## 地图、报告与官网入口
 
@@ -30,7 +30,7 @@ Pages现在按 `config/pages-publication.json` 选择实际托管的城市，由
 
 - `city-viewer/js/coordinates.js`: `convertCoordinate(lng, lat, from, to) -> [lng,lat]`、`toWgs84(lng,lat,from="BD-09")`；严格验证有限值与已知坐标系。
 - `city-viewer/js/metadata.js`: `parseImport(text, {format, confirmedBaidu, coordinateSystem}) -> rows`（支持 JSON / JSONL / CSV /参考九字段行，完整批次验证后才返回）；`validateRows(rows) -> rows`；`filterRows(rows, {query, road, date}) -> rows`；`baiduPanoramaUrl(panoid) -> official URL`；`mergeRows(existing,incoming) -> 去重后的 rows`。
-- `city-viewer/js/data-store.js`: `loadCatalog() -> catalog`、`loadCollection(collection,{county:"all",part:"all",signal}) -> rows`；`LOCAL_STORAGE_PREFIX="baidu-panorama-workbench:v1:"`、`saveLocalRows(collectionId,rows)`、`loadLocalRows(collectionId) -> rows|null`、`clearLocalRows(collectionId)`。catalog、asset manifest、rows 均须验证；没有 manifest 不能执行远端脚本或改读腾讯路径。
+- `city-viewer/js/data-store.js` 校验目录、清单与分片；`loadCollection(collection,{county,part,signal})` 仅返回所选范围。浏览器导入在模块 Worker 验证，`loadLocalRows`、`saveLocalRows`、`clearLocalRows` 是异步本地操作；IndexedDB 用一个事务替换该集合的清单与全部分块。只有保存成功才切离原地图范围，失败或取消保留旧数据和选区。详见[本地数据格式](<data-format.md>)。
 - `tools/import_baidu.mjs`: CLI 显式指定行政区/城市/省份、源坐标系与（缺来源时）百度确认。默认合并现有数据并在全库去重，成功后原子更新百度分片与目录。任何失败不得留下半批数据；禁止把用户输入当 JS 执行。
 - `tools/validate_data.mjs`: `validateCatalog(root,{includeRows:false})` 返回 `{catalog,files:[{path,count,bounds,bytes,sha256}],indexPath,cacheHit}`。按文件读取，使用私有 SQLite owner index 避免全国 Set/Map 限制；缓存键含 catalog SHA 和所有 file SHA，绝不只用 mtime。小 fixture 显式 includeRows；索引、缓存与 payload 绝不发布。
 - `tools/import_directory.mjs`: 读取 customCoordinates，显式源坐标，文件 SHA 与审计清单核对，按源文件 SQLite transaction、按城市排序输出；只允许全新暂存目录，验证通过后再切换正式源。完全相同重复计数并保留来源成员；同 ID 差异保留旧/新 observations、合并 links，不丢有效信息。

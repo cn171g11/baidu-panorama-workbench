@@ -10,6 +10,7 @@ import { pipeline } from 'node:stream/promises';
 import { pathToFileURL } from 'node:url';
 import { createGunzip } from 'node:zlib';
 import { categoryFor } from '../city-viewer/js/classification.js';
+import { isArchiveOnlyCollection } from '../city-viewer/js/archive-only-collections.js';
 import { binzhouSourceIds, streamRecords } from './audit_uploaded_streetview.mjs';
 import { streamCrawlerRecords } from './crawler_input_stream.mjs';
 
@@ -128,11 +129,11 @@ function checkDirectory(build,catalog,manifest,policy,prior,blue,report,expected
   assert(build.publishedDataSource==='github-pages' && manifest.source==='github-pages' && manifest.codec==='gzip' && manifest.revision===build.commit,'Manifest/build revision mismatch');
   assert(policy.mode==='pages-gzip' && policy.domesticSupplementOnly===true && !('hiddenOnly' in policy),'Domestic publication policy');
   const old=unique(prior.cities,'baseline cities'),hosted=unique(policy.cities,'configured cities');
-  assert([...hosted,...old].every(id=>typeof id==='string'&&ID.test(id)) && !hosted.has('191001'),'Invalid domestic IDs');
-  sameSet(policy.overseasSourceCities,prior.overseasSourceCities,'Overseas baseline');
+  assert([...hosted,...old].every(id=>typeof id==='string'&&ID.test(id)&&!isArchiveOnlyCollection({id})),'Invalid domestic IDs');
+  assert(policy.overseasSourceCities===undefined,'Overseas source cities are archive-only');
   sameSet([...hosted],[...new Set([...old,...Object.entries(report.cities).filter(([,c])=>c.added>0).map(([id])=>id)])],'Cumulative domestic selection');
   const collections=catalog.collections, ids=collections.map(c=>c.id), pub=catalog.publication;
-  assert.deepEqual(build.publication,pub,'Build/catalog publication'); sameSet(ids,[...hosted,'191001'],'Configured vs hosted'); sameSet(ids,pub.cityIds,'Listed vs hosted');
+  assert.deepEqual(build.publication,pub,'Build/catalog publication'); sameSet(ids,[...hosted],'Configured vs hosted'); sameSet(ids,pub.cityIds,'Listed vs hosted');
   assert(pub.mode==='pages-gzip' && build.total===catalog.total && build.collections===collections.length && pub.hostedPanoids===build.total && pub.hostedCities===build.collections && pub.sourcePanoids===report.total,'Build/catalog totals');
   const files=[],sources=[]; let compressed=0,plain=0;
   for (const c of collections) {
@@ -140,7 +141,7 @@ function checkDirectory(build,catalog,manifest,policy,prior,blue,report,expected
     const delta=report.cities[c.id]; assert(c.displayCounts.unknown>=(delta?.added??0),`Missing new unknowns: ${c.id}`);
     assert(Array.isArray(c.sourceFiles)&&c.sourceFiles.length,`Missing canonical source descriptors: ${c.id}`);
     for(const f of c.sourceFiles) {
-      const owner=sourcePath.exec(f.path)?.[1]; assert(owner && (c.id==='191001'?policy.overseasSourceCities.includes(owner):owner===c.id) && n(f.bytes)&&f.bytes>0&&SHA.test(f.sha256),`Invalid archive fingerprint: ${c.id}`);
+      const owner=sourcePath.exec(f.path)?.[1]; assert(owner && owner===c.id && n(f.bytes)&&f.bytes>0&&SHA.test(f.sha256),`Invalid archive fingerprint: ${c.id}`);
       assert.deepEqual(manifest.sources?.[f.path],f,`Archive fingerprint mismatch: ${c.id}`); sources.push(f.path);
     }
     let rows=0;

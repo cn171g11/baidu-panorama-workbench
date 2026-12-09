@@ -237,17 +237,19 @@ test('blue layer filtering stays consistent across province, city and county sco
   assert.equal(snapshot().blueVisibleCount, 2, 'blue rows remain loaded, only the layer is filtered out');
 
   // County scope then 清除筛选 returns to a neutral all-types view of the current scope.
+  // The fixture's blue rows carry no OSM county identity, so a county scope must not show them:
+  // showing province-level blue points inside one county is the bug this regression guards.
   get('county-filter').value = county;
   get('county-filter').fire('change');
   await until(() => !snapshot().loading && snapshot().visibleCount === 1);
   kind.value = 'blue';
   kind.fire('change');
   assert.equal(snapshot().visibleCount, 0);
-  assert.equal(snapshot().blueMapCount, 2);
+  assert.equal(snapshot().blueMapCount, 0, 'county scope must not borrow city-wide blue points');
   get('clear-filters').fire('click');
   assert.equal(snapshot().kind, 'all');
   assert.equal(snapshot().blueLayerVisible, true);
-  assert.equal(snapshot().blueMapCount, 2);
+  assert.equal(snapshot().blueMapCount, 0, 'county blue scope is preserved after 清除筛选');
   assert.equal(snapshot().visibleCount, 1, 'county street scope preserved after 清除筛选');
 });
 

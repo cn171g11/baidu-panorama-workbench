@@ -7,10 +7,10 @@
 - 280 city collections and **18,991,223 unique Baidu panoids**, imported from 281 user-supplied JSON files containing 19,012,500 records.
 - The source coordinate system was confirmed by the user as **GCJ-02**. Stored coordinates are converted to BD-09. The original files are not modified.
 - 21,276 exact duplicate records are counted and deduplicated. One panoid has differing neighbor-link metadata; both source variants and their memberships are preserved.
-- Explicit `imageDate`, `country`, links, heading, pitch, zoom, source and source extras are preserved. Dates are never inferred from a panoid.
+- Explicit `imageDate`, `country`, links, heading, pitch, zoom, source and source extras are preserved. Where applicable, a separate display date is derived from the documented panoid encoding without overwriting a source date.
 - No images are downloaded or stored. Panorama links open Baidu's official map viewer.
 
-The national point files stay in this repository at `data/baidu/<adcode>/points-001.json`; no Tencent point data is included. GitHub Pages deploys only a **small site and catalog**. When a viewer selects a city, its data is fetched from `raw.githubusercontent.com` at the exact Git commit pinned in the site manifest, then verified using byte length and SHA-256. The production Pages artifact is under 1 MB instead of copying the ~792 MB point corpus to Pages. The source files remain available in the public repository.
+The viewer serves selected Chinese street-view collections as same-origin gzip shards and verifies their byte lengths and SHA-256 hashes. The 28 non-China collections (97 records) remain in the source archive but have no viewer entry, published shards or manifest URLs. Blue points are a separate layer. See the [publication policy](<config/pages-publication.json>) and [county coverage rules](<docs/county-shards.md>).
 
 ## Local verification
 
@@ -28,7 +28,7 @@ npm run test:data-browser
 
 ## Importing more Baidu metadata
 
-The browser's import/export is local to that browser and never uploads. Use the SQLite-backed directory importer for the national customCoordinates format. Do not run the importer against the tracked `data/` directory: stage into a new directory first, validate, then deliberately activate the result.
+Browser imports stay on this device. Choose the file and its actual source coordinate system, confirm the Baidu source, and select **验证并导入**. Large files are not copied into the preview textarea; imports over 10,000 rows require confirmation. Validation and duplicate detection precede an atomic IndexedDB save. A validation error or cancellation leaves existing rows intact. See [the local data format](<docs/data-format.md>). To add data to the shared catalog instead, stage and verify it with the archive importer before publication.
 
 ```powershell
 npm run import:directory -- --source "D:\path\baidu-city-files" --output-root dist\import-stage\data --cities config\cities.json --coordinate-system GCJ-02 --index dist\import-stage\index.sqlite

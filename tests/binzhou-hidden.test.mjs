@@ -1,6 +1,7 @@
-﻿import test from 'node:test';
+import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
+import { recentIntakes } from './helpers/intake-registry.mjs';
 import { streamRows } from '../tools/stream_rows.mjs';
 import { baiduPanoramaUrl, validateRows } from '../city-viewer/js/metadata.js';
 
@@ -30,9 +31,11 @@ test('Binzhou hidden audit records preserve sourceType, timeLine, verification a
    assert.equal(m.isHidden===true,a.result==='confirmed');};
  let old=0,added1125=0,hidden=0,timeMachine=0,audited=0,timeline=0,hasOldObservation=false,first;
  const added={1130:0,1202:0,1204:0},merged={1130:0,1202:0,1204:0};
+ const intake=await recentIntakes(city);
  for(const file of city.files)for await(const {row} of streamRows('data/'+file)){
+   const {added:isNew,historicObservations}=intake.observe(row);if(isNew)continue;
    const m=row[9];
-   for(const observation of m?.observations??[])for(const k of [1130,1202,1204]){
+   for(const observation of historicObservations)for(const k of [1130,1202,1204]){
      if(observation.variant?.[9]?.extra?.sourceBatch===batches[k]){assert.equal(observation.variant[0],row[0]);check(observation.variant);merged[k]++;}
    }
    const own=[1130,1202,1204].find(k=>m?.extra?.sourceBatch===batches[k]);
@@ -42,14 +45,14 @@ test('Binzhou hidden audit records preserve sourceType, timeLine, verification a
      assert.equal(m.sourceType,a.result==='confirmed'?'hidden':a.result==='time-machine'?'time-machine':'unknown');
      assert.equal(m.isHidden===true,a.result==='confirmed');added1125++;continue;}
    first??=m;old++;hidden+=Number(m?.isHidden===true);timeMachine+=Number(m?.sourceType==='time-machine');audited+=Number(!!m?.extra?.mobilityAudit);timeline+=Number(m?.extra?.mobilityAudit?.evidence==='timeline-only');
-   assert.notEqual(m?.extra?.mobilityAudit?.evidence,'direct-links');if((m?.observations??[]).some(o=>o?.variant))hasOldObservation=true;
+   assert.notEqual(m?.extra?.mobilityAudit?.evidence,'direct-links');if(historicObservations.some(o=>o?.variant))hasOldObservation=true;
  }
  // Hidden/time-machine counts now come from the four-field audit, so only the population and
  // preserved evidence are asserted here.
  assert.deepEqual([old,added1125,audited,timeline,hasOldObservation],[57530,expectedAdded,7439,427,true]);
  assert(hidden>0&&timeMachine>0);
  for(const k of [1130,1202,1204])assert.deepEqual([added[k],merged[k]],[expected[k].added,expected[k].merged]);
- assert.equal(city.count,old+added1125+added[1130]+added[1202]+added[1204]);assert(first.verification);assert(Array.isArray(first.timeLine));assert(Number.isFinite(first.x));assert.equal(first.source,'baidu');
+ assert.equal(city.count,old+added1125+added[1130]+added[1202]+added[1204]+intake.finish());assert(first.verification);assert(Array.isArray(first.timeLine));assert(Number.isFinite(first.x));assert.equal(first.source,'baidu');
 });
 
 test('hidden audit precedence does not collapse time-machine records into hidden',()=>{

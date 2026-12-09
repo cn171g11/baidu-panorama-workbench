@@ -1,6 +1,7 @@
-﻿import test from 'node:test';
+import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
+import { recentIntakes } from './helpers/intake-registry.mjs';
 import { streamRows, fileFingerprint } from '../tools/stream_rows.mjs';
 import { validateRows, parseImport } from '../city-viewer/js/metadata.js';
 import { captureInfo } from '../city-viewer/js/panoid-time.js';
@@ -32,9 +33,11 @@ test('090063 records moved to Zhuhai keep coordinates and unique global ownershi
   for await (const { row } of streamRows('data/baidu/820000/points-001.json')) macauIds.add(row[0]);
   let zhuhaiCount = 0, moved = 0, verified = 0, untouched = 0;
   const zhuhaiEntry = JSON.parse(await readFile('data/catalog.json','utf8')).collections.find(c=>c.id==='440400');
+  const intake=await recentIntakes(zhuhaiEntry);
   for (const rel of zhuhaiEntry.files) for await (const { row } of streamRows('data/'+rel)) {
     assert(!macauIds.has(row[0]), 'Panoid must not remain in both cities');
     zhuhaiCount++;
+    const {added}=intake.observe(row);if(added)continue;
     if (!row[0].startsWith('090063')) continue;
     const observation = row[9]?.observations?.find(o => o.previousCollection === '820000');
     if (!observation) { untouched++; assert.equal(row[9]?.observations, undefined, 'Untouched Zhuhai row must not gain observations'); continue; }
@@ -44,6 +47,8 @@ test('090063 records moved to Zhuhai keep coordinates and unique global ownershi
     assert.equal(observation.variant[9].extra.sourceSha256, SOURCE_SHA);
     verified++;
   }
+  const recentCount=intake.finish();
+  assert.equal(zhuhaiCount-recentCount,111860,'Zhuhai archive before the 12.8/12.9 intakes');
   assert.equal(zhuhaiCount, zhuhaiEntry.count); assert.equal(moved, 2720); assert.equal(verified, 2720);
   const catalog = JSON.parse(await readFile('data/catalog.json', 'utf8'));
   assert.equal(catalog.total, catalog.collections.reduce((total, city) => total + city.count, 0));

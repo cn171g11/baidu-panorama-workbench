@@ -33,6 +33,11 @@ test('the public module whitelist includes every local viewer dependency',async(
     const source=await readFile(path.join(PROJECT_ROOT,'city-viewer/js',entry),'utf8');
     for(const [,dep] of source.matchAll(/(?:\bfrom\s*|\bimport\s*\(?\s*)['"]\.\/([^'"]+\.js)['"]/g))assert(modules.has(dep),`${entry} needs ${dep} in PUBLIC_MODULES`);
   }
+  // 大文件本地导入在模块 Worker 中解析，并写入 IndexedDB：两者都必须随站点发布。
+  assert(modules.has('local-import-worker.js'),'Local import Worker must be published');
+  assert(modules.has('local-row-storage.js'),'IndexedDB local storage module must be published');
+  const app=await readFile(path.join(PROJECT_ROOT,'city-viewer/js/app.js'),'utf8');
+  for(const [,worker] of app.matchAll(/new Worker\(new URL\(\s*['"]\.\/([^'"]+)['"]/g))assert(modules.has(worker),`Worker entry ${worker} must be in PUBLIC_MODULES`);
 });
 
 test('publication derives source categories from verified rows, not stale input summaries',async()=>{

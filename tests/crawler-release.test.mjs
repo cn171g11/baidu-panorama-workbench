@@ -21,7 +21,7 @@ function fixture() {
     },
     publication: {
       schemaVersion: 1, provider: 'baidu', mode: 'pages-gzip', domesticSupplementOnly: true, countyShards: true,
-      cities: ['371600', '110000'], overseasSourceCities: ['191001', '191002'], maxPublishedBytes: 900000000,
+      cities: ['371600', '110000'], maxPublishedBytes: 900000000,
     },
     notes: {
       schemaVersion: 1, current: { version: '1.9.0', date: '2026-11-25', highlights: ['人工复核'] }, project: 'baidu-panorama-workbench',
@@ -87,10 +87,11 @@ test('rejects invalid or unreconciled report rather than silently dropping or pr
     [f => { f.report.cities['110000'].merged = 1.5; }, /added\/merged/],
     [f => { f.report.cities['110000'].name = 'D:\\Downloads\\SECRET.json'; }, /public city name/],
     [f => { f.report.cities['12345'] = { name: '无效', added: 0, merged: 0 }; }, /report city/],
-    [f => { f.report.cities['191002'] = f.report.cities['310000']; delete f.report.cities['310000']; }, /overseas city/],
+    [f => { f.report.cities['191002'] = f.report.cities['310000']; delete f.report.cities['310000']; }, /Archive-only overseas collection/],
     [f => { f.publication.cities.push('all'); }, /six-digit/],
     [f => { f.publication.cities.push('110000'); }, /distinct/],
-    [f => { f.publication.cities.push('191002'); }, /overlapping overseas/],
+    [f => { f.publication.cities.push('191002'); }, /Archive-only overseas ID/],
+    [f => { f.publication.overseasSourceCities = ['191002']; }, /archive-only/],
     [f => { f.publication.domesticSupplementOnly = false; }, /domestic supplement/],
     [f => { f.version = '1.8.1'; }, /later than/],
     [f => { f.notes.current.version = '1.10.0'; }, /1.9.0 baseline/],

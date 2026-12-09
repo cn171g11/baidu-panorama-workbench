@@ -1,6 +1,7 @@
-﻿import test from 'node:test';
+import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
+import { recentIntakes } from './helpers/intake-registry.mjs';
 import { streamRows } from '../tools/stream_rows.mjs';
 import { normalizeCitySource } from '../tools/imports/baidu-city-source.mjs';
 const specs = [
@@ -12,13 +13,15 @@ for(const spec of specs)test('Published-source archive '+spec.id+' supplements l
   const {releases}=JSON.parse(await readFile('config/release-notes.json','utf8'));
   const added=releases.find(r=>r.version==='1.10.0')?.cityAdditions?.find(c=>c.id===spec.id)?.added??0;
   const batch='baidu-crawler-20261130',current=releases.find(r=>r.version==='1.12.0').cityAdditions.find(c=>c.id===spec.id);
-  assert.equal(city.count,city.files.reduce((n,f)=>n+0,0)||city.count);assert(city.count>0);assert.equal(city.shardMaxRows,75000);assert.equal(city.files.length,spec.shards);
+  const intake=await recentIntakes(city);
+  assert.equal(city.shardMaxRows,75000);assert.equal(city.files.length,spec.shards);
   let count=0,local=0,observed=0,source=0,newBatch=0,crawler1125=0,crawler1130=0,merged1130=0,previousId=null;
   const check1130=(r,id)=>{const m=r[9];assert.equal(r[0],id);assert.equal(m.extra.originalRecord.panoId,id);assert.equal(m.extra.originalRecord.isHidden,true);assert.equal(m.originalMetadataOnly,true);assert.equal(m.cityAssignment.id,spec.id);const a=m.extra.hiddenAudit;assert.equal(a?.policy,'sdata-four-field-2026-12-06');assert.equal(m.sourceType,a.result==='confirmed'?'hidden':a.result==='time-machine'?'time-machine':'unknown');assert.equal(m.isHidden===true,a.result==='confirmed');};
   for(const file of city.files){let n=0;for await(const {row}of streamRows('data/'+file)){
     n++;
+    const {added:isNew,historicObservations}=intake.observe(row);if(isNew)continue;
     if(row[9]?.extra?.sourceBatch===batch){check1130(row,row[0]);crawler1130++;continue;}
-    const allObservations=row[9]?.observations??[],recent=allObservations.filter(o=>o.variant?.[9]?.extra?.sourceBatch===batch);
+    const allObservations=historicObservations,recent=allObservations.filter(o=>o.variant?.[9]?.extra?.sourceBatch===batch);
     for(const o of recent){const vm=o.variant[9];assert.equal(o.variant[0],row[0]);assert.equal(vm.extra.originalRecord.panoId,row[0]);assert.equal(vm.extra.originalRecord.isHidden,true);merged1130++;}
     // Retain the older observations when verifying byte-for-byte provenance. A later observation must not replace the old source.
     const priorObservations=allObservations.filter(o=>!recent.includes(o));
@@ -44,6 +47,7 @@ for(const spec of specs)test('Published-source archive '+spec.id+' supplements l
     }else local++;
   }assert(n<=75000);}
   assert(count>0);assert.equal(local,spec.localOnly);assert.equal(observed,spec.overlap);assert.equal(source,spec.sourceCount);assert.equal(newBatch,spec.newBatch);assert.equal(crawler1125,added);
+  assert.equal(city.count,spec.count+intake.finish(),spec.id+' historical population plus verified new primary rows');
   assert.deepEqual([crawler1130,merged1130],[current.added,current.merged]);
 });
 test('Hong Kong unusable native parent is fail-closed while Lhasa county boundaries are valid',async()=>{

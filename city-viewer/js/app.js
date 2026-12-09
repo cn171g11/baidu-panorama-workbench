@@ -1,3 +1,4 @@
+import { isArchiveOnlyCollection } from './archive-only-collections.js';
 import { loadBlueCityManifest, loadBlueCity, blueCityName, normalizeBluePoint } from './blue-city-data.js';
 import { createLoadFeedback } from './load-feedback.js';
 import { fetchBytes, fetchJson, nextPaint } from './transfer.js';
@@ -5,13 +6,12 @@ import { COUNTY_PARTITION, selectCountyFiles } from './county-data.js';
 import { captureInfo, enrichCapturedRow, panoidCaptured } from './panoid-time.js';
 import { categoryFor, countCategories } from './classification.js';
 import { embeddedSourceIsHidden } from './hidden-flag.js';
-import { parseImport, validateRows, filterRows, baiduPanoramaUrl, mergeRows } from './metadata.js';
+import { filterRows, baiduPanoramaUrl } from './metadata.js';
 import { loadCatalog, loadCollection, saveLocalRows, loadLocalRows, clearLocalRows } from './data-store.js';
 import { createMap, renderMap, bindMapInteractions, highlightRow, fitRows, setBasemap, openRowPopup, closeRowPopup } from './map.js';
 
 const PAGE_SIZE = 50;
-const GLOBAL_COLLECTION_ID = '191001';
-const isOverseasCollection = city => city.province === '海外';
+const isOverseasCollection = city => isArchiveOnlyCollection(city) || city.province === '海外' || city.scope === 'overseas';
 // The type filter drives two independent layers: street rows (source labels) and the
 // separate 小蓝点 layer. `blue` is a layer scope, never a street category.
 const KIND_LABELS = Object.freeze({ all: '全部类型', regular: '常规', hidden: '隐藏 · 源标注', 'time-machine': '时光机 · 源标注', unknown: '未知', blue: '小蓝点' });
@@ -22,7 +22,8 @@ const elements = {
   summaryCities: $('summary-cities'), summaryRaw: $('summary-raw'), summaryUnique: $('summary-unique'), summaryDuplicates: $('summary-duplicates'),
   source: $('source-state'), province: $('province-filter'), city: $('city-filter'), county:$('county-filter'), shard:$('shard-filter'), search: $('search-input'), road: $('road-filter'), date: $('date-filter'),
   count: $('result-count'), mapCount: $('map-result-count'), mapEmpty: $('map-empty'), empty: $('empty-state'), list: $('record-list'), rows: $('record-rows'), pageSummary: $('page-summary'), pageNumber: $('page-number'),
-  prev: $('page-prev'), next: $('page-next'), detail: $('detail-panel'), export: $('export-data'), dialog: $('import-dialog'), importMessage: $('import-message'), importText: $('import-text'), importFile: $('import-file'), format: $('import-format'), coordinate: $('coordinate-system'), confirmBaidu: $('confirm-baidu'), live: $('live-message')
+  prev: $('page-prev'), next: $('page-next'), detail: $('detail-panel'), export: $('export-data'), dialog: $('import-dialog'), importMessage: $('import-message'), importText: $('import-text'), importFile: $('import-file'), format: $('import-format'), coordinate: $('coordinate-system'), confirmBaidu: $('confirm-baidu'), live: $('live-message'),
+  importSummary: $('import-summary'), importProgress: $('import-progress'), importConfirm: $('confirm-import'), importCancel: $('cancel-import'), importClear: $('clear-local')
 };
 const state = { catalog: null, blueManifestTotal: 0, blueOsmManifest: null, blueCountyDirectory: null, publishedRows: [], localRows: [], visibleRows: [], blueRows: [], selected: null, page: 0, mode: 'points', mapModeManual: false, map: null, collectionById: new Map(), loadedCollection: null, totalPublished: 0, ready: false, listOpen: false, loading: false, loadedSelection:null };
 const cityCache = new Map();
@@ -84,7 +85,8 @@ function updateStatus() {
   const counts=countCategories(state.visibleRows), blueVisible=blueRowsVisible().length, hints=[];
   if(state.visibleRows.length)hints.push(`${state.visibleRows.length.toLocaleString()} 个匹配街景点 · 常规 ${counts.regular.toLocaleString()} / 隐藏 ${counts.hidden.toLocaleString()} / 时光机 ${counts.timeMachine.toLocaleString()}`);
   if(blueVisible)hints.push(`小蓝点 ${blueVisible.toLocaleString()} 个`);
-  $('map-hint').textContent=hints.length?`${hints.join(' · ')} · 点击地图查看最近点`:`选择省份、城市或全球集合；选县区可缩小街景范围`;
+  const coverage=countyCoverageNote();if(coverage)hints.push(coverage);
+  $('map-hint').textContent=hints.length?hints.join(' · ')+(state.visibleRows.length||blueVisible?' · 点击地图查看最近点':''):'选择省份或城市；选县区可缩小街景范围';
 }
 // Keep the legend and its note explicit about which layers the current type filter shows.
 function updateKindChrome(){
@@ -111,7 +113,7 @@ function refreshSnapshot() {
     provider: 'baidu',
     getState: () => Object.freeze({
       ready: state.ready, rows: state.visibleRows.length, total: state.totalPublished,
-      source: 'published-catalog', currentCollection: state.globalSelected ? GLOBAL_COLLECTION_ID : elements.city.value || elements.province.value || null,
+      source: 'published-catalog', currentCollection: elements.city.value || elements.province.value || null,
       loadedCollection: state.loadedCollection, loadedSelection:state.loadedSelection, county:elements.county.value||null, shard:elements.shard.value, localCount: state.localRows.length,
       visibleCount: state.visibleRows.length, page: state.page + 1, pageSize: PAGE_SIZE,
       selectedPanoid: state.selected?.[0] || null, mapAvailable: Boolean(state.map), mapMode: state.mode,
@@ -154,7 +156,7 @@ async function loadPublishedCollectionsNow(collections) {
   });
   const total = requests.reduce((sum, item) => sum + item.selection.count, 0);
   const filesTotal = requests.reduce((sum, item) => sum + item.selection.files.length, 0);
-  const label = elements.city.value || state.globalSelected ? collections[0].name : elements.province.value;
+  const label = elements.city.value ? collections[0].name : elements.province.value;
   const token = loadFeedback.start('street', `${label} · 街景`, {
     cancel: () => { if(activeController!==controller)return; ++collectionRequest; controller.abort(); activeController=null; activeLoad=null; updateView(); announce('街景加载已取消，可点击载入重试'); },
     retry: () => { void loadPublishedSelection(); },
@@ -201,54 +203,106 @@ async function loadPublishedCollectionsNow(collections) {
 }
 
 const BLUE_DOT_PROVINCES = ['北京市','天津市','河北省','山西省','内蒙古自治区','辽宁省','吉林省','黑龙江省','上海市','江苏省','浙江省','安徽省','福建省','江西省','山东省','河南省','湖北省','湖南省','广东省','广西壮族自治区','海南省','重庆市','四川省','贵州省','云南省','西藏自治区','陕西省','甘肃省','青海省','宁夏回族自治区','新疆维吾尔自治区'];
+const MUNICIPALITIES = new Set(['北京市','天津市','上海市','重庆市']);
+function isMunicipalCity(city) { return !!city && MUNICIPALITIES.has(city.province) && blueCityName(city.name)===blueCityName(city.province); }
+const countyName = value => String(value || '').normalize('NFKC').trim(); // Never strip 县/区/市 or match on a substring.
+const countyScopes = new Map();
+let countyScopesParent = null;
+function chosenCounty(){ return countyScopes.get(elements.county.value) || null; }
 function populateFilters() {
-  const provinces = new Set([...state.catalog.collections.filter(city=>!isOverseasCollection(city)).map(city=>city.province), ...BLUE_DOT_PROVINCES]);
+  const provinces = new Set([...state.catalog.collections.filter(city=>!isOverseasCollection(city)).map(city=>city.province), ...BLUE_DOT_PROVINCES, '台湾省','香港特别行政区','澳门特别行政区']);
   elements.province.innerHTML = '<option value="">全部省份</option>';
   [...provinces].filter(Boolean).sort((a, b) => a.localeCompare(b, 'zh-CN')).forEach(name => elements.province.add(new Option(name, name)));
-  $('load-global').hidden = !globalCollection()?.count;
   syncCities();
 }
 function syncCities() {
   const previousCity = elements.city.value;
   const province = elements.province.value;
   const cities = province ? provinceCollections(province) : [];
-  const blueCities = province ? (state.blueCityManifest
+  // Blue-city shards for the four municipalities are named after districts, not prefectures.
+  // Offer the actual municipality as the city and those source labels in its county control.
+  const municipalParent=cities.some(isMunicipalCity);
+  const blueCities = province && !municipalParent ? (state.blueCityManifest
     ? state.blueCityManifest.collections.filter(city=>city.province===province).map(city=>city.name)
     : [...new Set([...state.blueRows.filter(row=>row.__province===province).map(row=>row.__blueCity).filter(Boolean), ...osmBlueCities(province)])]
   ).sort((a,b)=>a.localeCompare(b,'zh-CN')) : [];
-  elements.city.innerHTML = `<option value="">${province ? (cities.length || blueCities.length ? '选择城市' : '该省暂未发布街景或蓝点') : '选择省份后载入'}</option>`;
+  elements.city.innerHTML = `<option value="">${province ? (cities.length || blueCities.length ? '选择城市' : '该省级范围暂无已发布街景或蓝点') : '选择省份后载入'}</option>`;
   cities.forEach((c) => elements.city.add(new Option(c.name, c.id)));
   const blueNames=new Set();
   blueCities.filter(name => !cities.some(city => blueCityName(city.name) === blueCityName(name))).forEach(name=>{const key=blueCityName(name);if(!blueNames.has(key)){blueNames.add(key);elements.city.add(new Option(name, `blue:${name}`));}});
   if ([...elements.city.options].some(option => option.value === previousCity)) elements.city.value = previousCity;
-  else if(previousCity.startsWith('blue:')) {
-    const replacement = [...elements.city.options].find(option=>option.value.startsWith('blue:') && blueCityName(option.value.slice(5))===blueCityName(previousCity.slice(5)));
-    if(replacement)elements.city.value=replacement.value;
-  }
   elements.city.disabled = !province || (!cities.length && !blueCities.length);
   syncCounties();
 }
+// Match like identifiers first (OSM relation or division code), then an exact unique name
+// *inside the selected city*. An explicitly conflicting identifier defeats a name match.
+function countyIdentities(area={}) {
+  const id=String(area.id||area.countyId||'');
+  return { relation:String(area.osmRelationId || (/^osm-r(\d+)$/.exec(id)?.[1]) || ''), code:String(area.adcode || (/^\d{6}$/.test(id)?id:'')) };
+}
+function sameCountyIdentity(left,right) {
+  const a=countyIdentities(left),b=countyIdentities(right);
+  const relation=a.relation&&b.relation, code=a.code&&b.code;
+  if(relation&&a.relation!==b.relation||code&&a.code!==b.code)return false;
+  return relation||code?true:null;
+}
+function matchingStreetCounty(counties,area){
+  const candidates=counties.filter(c=>c.kind==='county');
+  const identified=candidates.filter(c=>sameCountyIdentity(c,area)===true);
+  if(identified.length)return identified.length===1?identified[0]:null;
+  const named=candidates.filter(c=>countyName(c.name)===countyName(area.name||area.county));
+  return named.length===1&&sameCountyIdentity(named[0],area)!==false?named[0]:null;
+}
 function syncCounties(){
-  const previousCounty = elements.county.value;
-  const city=state.collectionById.get(elements.city.value);
-  const normalizeCity = name => name.replace(/市$/,'');
-  const blueCity=elements.city.value.startsWith('blue:') ? normalizeCity(elements.city.value.slice(5)) : (city?.province===elements.province.value ? normalizeCity(city.name) : '');
-  const streetCounties=city?.partition===COUNTY_PARTITION;
-  const blueCounties=blueCity?blueCountyOptions(blueCity):[];
-  const blueRows=state.blueRows.filter(row=>normalizeCity(row.__blueCity||'')===blueCity);
-  const hasUnmatched=blueRows.some(row=>['unmatched','ambiguous','no-boundary'].includes(row[9]?.administrativeArea?.match));
-  const hasBlue=blueCounties.length>0||blueRows.length>0;
-  const prompt=streetCounties?'选择县 / 区（街景按需载入）':hasBlue?'全部蓝点县区（可筛选）':city?'整市街景数据':state.blueLoading?'蓝点正在加载，可取消或等待':'先选择城市';
-  elements.county.replaceChildren(new Option(prompt,''));
-  if(streetCounties){
-    const allOption=new Option(`全部街景县区 · ${city.count.toLocaleString()}点（较大）`,'all');allOption.disabled=city.count===0;elements.county.add(allOption);
-    for(const county of city.counties){const option=new Option(`${county.name} · 街景 ${county.count.toLocaleString()}点`,county.id);option.disabled=county.count===0;elements.county.add(option);}
+  const parent=JSON.stringify([elements.province.value,elements.city.value]);
+  // Preserve a user's county during directory/blue refreshes in the SAME city only.
+  // A successful local import clears the parent controls without a county change event.
+  const sameParent=countyScopesParent===parent;
+  const previous=sameParent?elements.county.value:'', priorScope=countyScopes.get(previous), city=state.collectionById.get(elements.city.value);
+  if(!sameParent)state.unavailableCounty=null;
+  countyScopesParent=parent;
+  const name=selectedBlueCity(), street=city?.partition===COUNTY_PARTITION?city.counties:[];
+  countyScopes.clear();
+  for(const c of street)countyScopes.set(c.id,{value:c.id,name:c.name,street:c,blueNames:new Set(),districtShard:null,unmatched:c.kind==='unmatched'});
+  for(const blue of name?blueCountyOptions(name,city):[]){
+    const match=matchingStreetCounty(street,blue), value=match?.id||`blue:${blue.name}`;
+    const scope=countyScopes.get(value)||{value,name:blue.name,street:null,blueNames:new Set(),districtShard:null};
+    scope.blueNames.add(countyName(blue.name));
+    if(blue.districtShard)scope.districtShard=blue.districtShard;
+    if(blue.verified)scope.hasOsmBlue=true;
+    countyScopes.set(value,scope);
   }
-  for(const name of blueCounties)elements.county.add(new Option(`${name}（OSM蓝点）`,`blue:${name}`));
-  if(hasUnmatched)elements.county.add(new Option('未匹配 / 边界歧义（OSM蓝点）','blue:__unmatched__'));
-  if ([...elements.county.options].some(option => option.value === previousCounty)) elements.county.value = previousCounty;
-  elements.county.disabled=!streetCounties&&!blueCounties.length&&!hasUnmatched;
+  const blueRows=name?state.blueRows.filter(row=>row.__province===elements.province.value&&(isMunicipalCity(city)||blueCityName(row.__blueCity)===blueCityName(name))):[];
+  if(blueRows.some(row=>['unmatched','ambiguous','no-boundary'].includes(row[9]?.administrativeArea?.match))&&!countyScopes.has('unmatched')){
+    countyScopes.set('blue:__unmatched__',{value:'blue:__unmatched__',name:'未归属 / 歧义（非县区）',street:null,blueNames:new Set(),unmatched:true});
+  }
+  const partition=city?.partition===COUNTY_PARTITION;
+  elements.county.replaceChildren(new Option(partition?'选择县 / 区':city?'全市街景（无已发布县级归属）':name?'选择蓝点县 / 区':'先选择城市',''));
+  if(partition)elements.county.add(new Option(`全部县区 · 全市街景 ${city.count.toLocaleString()} 点`,'all'));
+  // A late directory/transfer must never reset a selected county to the city. Old
+  // blue:<name> links can migrate only to a single county of this city.
+  let restore=previous;
+  if(previous.startsWith('blue:')&&!countyScopes.has(previous)){
+    const n=countyName(previous.slice(5)), aliases=[...countyScopes.values()].filter(s=>s.blueNames.has(n)||countyName(s.name)===n);
+    if(aliases.length===1)restore=aliases[0].value;
+  }
+  const unavailable=state.unavailableCounty?.city===elements.city.value?state.unavailableCounty.value:null;
+  const missing=restore===previous&&priorScope&&!countyScopes.has(previous)?previous:unavailable;
+  if(missing&&missing!=='all'&&!countyScopes.has(missing)&&restore===previous){
+    countyScopes.set(missing,{value:missing,name:priorScope?.name||'所请求的县区',street:null,blueNames:new Set(),unavailable:true});
+  }
+  for(const scope of countyScopes.values()){
+    const c=scope.street, streetLabel=c?`街景 ${c.count.toLocaleString()}`:(city?.count?'街景未分县 / 无该县街景分片':'暂无已发布街景');
+    const blueLabel=scope.districtShard?' · 蓝点（源行政区）':scope.hasOsmBlue?' · OSM蓝点':'';
+    const option=new Option(`${scope.name} · ${streetLabel}${blueLabel}`,scope.value);
+    option.dataset.countyName=scope.name;elements.county.add(option);
+  }
+  if ([...elements.county.options].some(option=>option.value===restore))elements.county.value=restore;
+  elements.county.disabled=!countyScopes.size;
   syncShards();
+  if(restore!==previous&&chosenCounty()?.street){
+    state.unavailableCounty=null;clearPublishedSelection();void loadPublishedSelection();
+  }
 }
 function syncShards(){
   const previousShard = elements.shard.value;
@@ -258,28 +312,26 @@ function syncShards(){
     county.files.forEach((file,index)=>elements.shard.add(new Option(`第${index+1}/${county.files.length}片 · ${Math.min(25000,county.count-index*25000).toLocaleString()}点`,String(index))));
     elements.shard.add(new Option(`全部${county.files.length}片（较大）`,'all'));elements.shard.disabled=false;
   }else{elements.shard.add(new Option('全部分片','all'));elements.shard.disabled=true;}
-  if ([...elements.shard.options].some(option => option.value === previousShard)) elements.shard.value = previousShard;
-  const blueSelection=elements.city.value.startsWith('blue:')||elements.county.value.startsWith('blue:');
+  elements.shard.value=[...elements.shard.options].some(o=>o.value===previousShard)?previousShard:(county?.files.length>1?'0':'all');
+  const blueSelection=elements.city.value.startsWith('blue:')||!!chosenCounty()&&!chosenCounty().street;
   $('load-city').disabled=blueSelection?!elements.province.value:!selectedStreetCollections().length;
   $('load-city').textContent=blueSelection?'重试蓝点':'载入街景';
   $('load-city').title=blueSelection?'只读取当前所选城市的蓝点分片':'载入当前范围的已发布街景分片';
-}
-function globalCollection(){
-  const city=state.collectionById.get(GLOBAL_COLLECTION_ID);
-  return city?.scope==='overseas' && isOverseasCollection(city) ? city : null;
 }
 function provinceCollections(province){
   return state.catalog.collections.filter(city=>!isOverseasCollection(city)&&city.province===province);
 }
 function selectedStreetCollections(){
-  if(elements.city.value.startsWith('blue:')||elements.county.value.startsWith('blue:'))return [];
-  if(state.globalSelected)return [globalCollection()].filter(city=>city?.count>0);
-  const city=state.collectionById.get(elements.city.value);
-  if(city)return city.count>0?[city]:[];
+  const city=state.collectionById.get(elements.city.value), scope=chosenCounty();
+  if(elements.city.value){
+    if(!city||!city.count)return [];
+    if(elements.county.value&&elements.county.value!=='all')return scope?.street?.count>0?[city]:[];
+    return [city];
+  }
   return elements.province.value ? provinceCollections(elements.province.value).filter(city=>city.count>0) : [];
 }
 function streetSelection(city){
-  const county=city.partition===COUNTY_PARTITION&&elements.city.value===city.id&&!elements.county.value.startsWith('blue:') ? elements.county.value||'all' : 'all';
+  const county=elements.city.value===city.id&&chosenCounty()?.street?.id||'all';
   return {county,part:county==='all'?'all':elements.shard.value};
 }
 function selectedKey(city){
@@ -314,8 +366,16 @@ function selectedBlueCity(){
   return city&&city.province===elements.province.value?city.name:'';
 }
 function loadBlueDotsForSelection(){
-  const city=selectedBlueCity();
-  return city?loadBlueDotsForCity(elements.province.value||'',city):loadBlueDotsForProvince(elements.province.value||'');
+  const city=state.collectionById.get(elements.city.value), province=elements.province.value||'', name=selectedBlueCity();
+  if(isMunicipalCity(city)){
+    const scope=chosenCounty();
+    if(!scope)return loadBlueDotsForProvince(province); // Here the municipality *is* the province.
+    if(scope.unmatched||scope.unavailable){cancelBlueDotLoad();resetBlueScope();updateView();return Promise.resolve([]);}
+    // For a direct deep link the city manifest may still be in flight. The strict loader
+    // will test this exact district name after it arrives, never load the whole province.
+    return loadBlueDotsScope(province,scope.districtShard||scope.name,{allowAbsent:true});
+  }
+  return name?loadBlueDotsScope(province,name,{allowAbsent:!!city}):loadBlueDotsForProvince(province);
 }
 function loadNationalCountyDirectory(){if(!blueNationalCountyPromise)blueNationalCountyPromise=fetchJson(new URL('../data/blue-dots-osm/national-county-directory.json',import.meta.url),{fetchOptions:{cache:'force-cache'}}).catch(e=>{blueNationalCountyPromise=null;throw e;});return blueNationalCountyPromise;}
 function loadBlueOsmManifest(){
@@ -381,7 +441,7 @@ export async function loadBlueDotsForProvince(province) {
 export async function loadBlueDotsForCity(province,city) {
   return loadBlueDotsScope(province,city);
 }
-async function loadBlueDotsScope(province,city) {
+async function loadBlueDotsScope(province,city,{allowAbsent=false}={}) {
   if (!state.catalog) throw new Error('目录尚未加载');
   // Abort before the first await, including a province transfer still reading its body.
   cancelBlueDotLoad();
@@ -404,7 +464,8 @@ async function loadBlueDotsScope(province,city) {
         const manifest=state.blueCityManifest||await readBlueCityManifest();
         controller.signal.throwIfAborted();
         state.blueCityManifest=manifest;
-        next=await loadBlueCity(province,city,{manifest,signal:controller.signal,onProgress:progress});
+        const published=manifest.collections.some(item=>item.province===province&&blueCityName(item.name)===blueCityName(city));
+        next=!published&&allowAbsent?[]:await loadBlueCity(province,city,{manifest,signal:controller.signal,onProgress:progress});
       }else next=await fetchBlueDots(province,controller.signal,progress);
       if(controller.signal.aborted||blueDotController!==controller)return null;
       blueDotCache.set(key,next);while(blueDotCache.size>1)blueDotCache.delete(blueDotCache.keys().next().value);
@@ -433,12 +494,14 @@ function resetBlueScope(){
 }
 
 
-function filtered(rows) {
-  rows = filterRows(rows, { query: elements.search.value.trim(), road: elements.road.value.trim(), date: elements.date.value });
-  if (state.globalSelected) rows = rows.filter(row=>row.__collectionId===GLOBAL_COLLECTION_ID);
+function streetRowsForScope(rows) {
   if (elements.province.value) rows = rows.filter(row=>row.__province===elements.province.value);
   if (elements.city.value) rows = rows.filter(row=>row.__collectionId===elements.city.value);
-  if(elements.county.value&&elements.county.value!=='all')rows=rows.filter(row=>row.__countyId===elements.county.value);
+  if(elements.county.value&&elements.county.value!=='all'){const id=chosenCounty()?.street?.id;rows=id?rows.filter(row=>row.__countyId===id):[];}
+  return rows;
+}
+function filtered(rows) {
+  rows = filterRows(rows, { query: elements.search.value.trim(), road: elements.road.value.trim(), date: elements.date.value });
   // The 小蓝点 option is a layer scope: it shows the separate blue layer and hides street rows.
   const kind=currentKind();
   if(kind==='blue')return [];
@@ -463,36 +526,55 @@ function updateMapButtons() {
   });
 }
 function blueRowsForSelection() {
-  let rows = state.blueRows;
-  if (elements.province.value) rows = rows.filter(row => row.__province === elements.province.value);
-  if (elements.city.value.startsWith('blue:')) {const city=blueCityName(elements.city.value.slice(5));rows=rows.filter(row=>row.__blueDot&&(blueCityName(row[9]?.administrativeArea?.city)===city||blueCityName(row.__blueCity)===city));}
-  else if(elements.city.value) {
-    const collection=state.collectionById.get(elements.city.value);
-    const cityName=blueCityName(collection?.name);
-    if(cityName) rows=rows.filter(row=>row.__blueDot && (blueCityName(row[9]?.administrativeArea?.city)===cityName || blueCityName(row.__blueCity)===cityName));
-  }
-  if (elements.county.value.startsWith('blue:')) {
-    const county=elements.county.value.slice(5);
-    rows = rows.filter(row => county==='__unmatched__' ? ['unmatched','ambiguous','no-boundary'].includes(row[9]?.administrativeArea?.match) : row[9]?.administrativeArea?.county===county);
-  }
-  return rows;
+  const province=elements.province.value, name=selectedBlueCity(), city=state.collectionById.get(elements.city.value), municipal=isMunicipalCity(city), scope=chosenCounty();
+  let rows=state.blueRows;
+  if(province)rows=rows.filter(row=>row.__province===province);
+  if(name&&!municipal)rows=rows.filter(row=>blueCityName(row.__blueCity)===blueCityName(name));
+  if(!scope)return rows;
+  return rows.filter(row=>{
+    const area=row[9]?.administrativeArea;
+    if(scope.unmatched)return ['unmatched','ambiguous','no-boundary'].includes(area?.match);
+    // A municipality's exact source district label is useful for blue points only;
+    // it never provides a county assignment for a street panorama.
+    if(municipal&&scope.districtShard&&row.__blueCity===scope.districtShard)return true;
+    if(area?.source!=='OpenStreetMap'||area.match!=='matched'||area.province!==province||blueCityName(area.city)!==blueCityName(name))return false;
+    if(scope.street){
+      const ident=sameCountyIdentity(scope.street,area);
+      if(ident!==null)return ident;
+    }
+    return scope.blueNames.has(countyName(area.county));
+  });
 }
-// Rows that actually reach the map/匹配点 counter: the layer scope must be enabled first.
 function blueRowsVisible(){return blueLayerShown()?blueRowsForSelection():[];}
-function blueCountyOptions(city) {
-  const normalizedCity=name=>String(name||'').replace(/市$/,'');
-  const rows = state.blueRows.filter(row => normalizedCity(row.__blueCity) === normalizedCity(city));
-  const matched = new Map();
-  for (const row of rows) {
-    const area = row[9]?.administrativeArea;
-    if (area?.source === 'OpenStreetMap' && area.match === 'matched' && area.county) matched.set(area.county, area);
+function blueCountyOptions(name,city) {
+  const province=elements.province.value, municipal=isMunicipalCity(city), matched=new Map();
+  const add=(n,info={})=>{n=countyName(n);if(n)matched.set(n,{...matched.get(n),...info,name:n});};
+  const inCity=which=>blueCityName(which)===blueCityName(name);
+  const directory=(state.blueCountyDirectory?.cities||[]).find(item=>item.province===province&&inCity(item.name));
+  for(const item of directory?.counties||[])add(item.name,item);
+  for(const part of state.blueOsmManifest?.parts||[]){const [p,c,n]=part.key.split('|');if(p===province&&inCity(c))add(n,{verified:true});}
+  for(const row of state.blueRows){
+    const area=row[9]?.administrativeArea;
+    if(area?.source==='OpenStreetMap'&&area.match==='matched'&&area.province===province&&inCity(area.city))add(area.county,{...area,verified:true});
   }
-  const manifestNames=(state.blueOsmManifest?.parts||[]).filter(part=>part.key.split('|')[0]===elements.province.value&&normalizedCity(part.key.split('|')[1])===normalizedCity(city)).map(part=>part.key.split('|')[2]).filter(Boolean);
-  const directoryNames=(state.blueCountyDirectory?.cities||[]).find(item=>item.province===elements.province.value&&normalizedCity(item.name)===normalizedCity(city))?.counties?.map(item=>item.name)||[];
-  return [...new Set([...matched.keys(),...manifestNames,...directoryNames])].sort((a,b)=>a.localeCompare(b,'zh-CN'));
+  if(municipal){
+    for(const item of state.blueCityManifest?.collections||[]){
+      if(item.province===province&&/(?:区|县|旗|自治县)$/.test(item.name))add(item.name,{districtShard:item.name});
+    }
+  }
+  return [...matched.values()].sort((a,b)=>a.name.localeCompare(b.name,'zh-CN'));
+}
+function countyCoverageNote(){
+  const scope=chosenCounty();if(!scope)return '';
+  const city=state.collectionById.get(elements.city.value);
+  if(scope.unavailable)return '此县级分区未收录，不显示全市点位。';
+  if(!city?.count)return '当前范围暂无已发布街景。';
+  if(!scope.street)return '当前县缺少已发布的街景县级归属；全市街景不会计入本县。';
+  if(!scope.street.count)return city.boundaryInfo?.parentUsable===false?'县界未覆盖：无可靠父界，已发布街景保留在未归属分区。':'此县暂无已发布街景。';
+  return '';
 }
 function updateView() {
-  const rows = allRows();
+  const rows = streetRowsForScope(allRows());
   const kind=currentKind(), blueScopedRows=blueRowsForSelection(), blueVisibleRows=blueRowsVisible();
   state.blueVisibleCount=blueScopedRows.length;
   state.blueMapCount=blueVisibleRows.length;
@@ -500,14 +582,14 @@ function updateView() {
   state.page = Math.min(state.page, Math.max(0, Math.ceil(state.visibleRows.length / PAGE_SIZE) - 1));
   const count = state.visibleRows.length;
   if (!state.mapModeManual) state.mode = count + blueVisibleRows.length > 20000 ? 'density' : 'points';
-  $('load-global').setAttribute('aria-pressed',String(Boolean(state.globalSelected)));
+  // The global (non-China) collection is no longer offered; nothing to reflect on a button.
   updateMapButtons();
   elements.count.textContent = String(count);
   elements.export.disabled = count === 0;
   const localError = $('empty-title').dataset.localError;
   const hasBlueLoaded = state.blueRows.length > 0;
   const hasBlueVisible = blueVisibleRows.length > 0;
-  const blueHiddenByKind = hasBlueLoaded && !blueLayerShown();
+  const blueHiddenByKind = hasBlueLoaded && !blueLayerShown(), coverage=countyCoverageNote();
   let title, description;
   if (localError && !rows.length) {
     title = '本地保存数据无法读取';
@@ -516,6 +598,8 @@ function updateView() {
     // 仅有小蓝点（或筛选为小蓝点）：不要用“请选择城市”的遮罩盖住蓝点。
     title = kind==='blue' ? `小蓝点 ${blueVisibleRows.length.toLocaleString()} 个（仅小蓝点图层）` : `小蓝点 ${blueVisibleRows.length.toLocaleString()} 个`;
     description = `${elements.province.value}${state.blueCity?' / '+state.blueCity:''} 当前显示小蓝点。选市会停止省级加载，只下载所选市的完整蓝点分片；街景与蓝点独立显示。`;
+  } else if(coverage&&!count){
+    title='当前县暂无可显示的街景';description=coverage;
   } else if (blueHiddenByKind && !count) {
     title = `当前筛选（${kindLabel()}）隐藏了小蓝点`;
     description = '要查看小蓝点请选择“全部类型”或“小蓝点”。街景类型筛选只作用于街景图层，不影响已加载的蓝点数据。';
@@ -526,7 +610,7 @@ function updateView() {
     title = '当前范围暂无已发布点位';
     description = '可以选择其他省份或城市查看已发布的街景与小蓝点。';
   } else if (!rows.length && state.totalPublished > 0) {
-    title = '选择省份、城市或全球集合';
+    title = '选择省份或城市';
     description = `网站已发布 ${state.totalPublished.toLocaleString()} 条百度街景元数据。选择范围后自动载入对应分片，不自动下载全国点位。`;
   } else if (rows.length) {
     title = '没有符合条件的记录';
@@ -540,7 +624,7 @@ function updateView() {
   elements.empty.hidden = count > 0 || hasBlueVisible || state.loading || Boolean(state.loadFeedback?.error);
   elements.list.hidden = count === 0;
   $('list-empty').hidden=count>0;
-  $('list-empty').textContent = kind==='blue' ? '小蓝点只显示在地图上，不进入街景列表；切回“全部类型”或其他类型查看街景记录。' : '没有匹配点位。请选择城市或调整筛选。';
+  $('list-empty').textContent = kind==='blue' ? '小蓝点只显示在地图上，不进入街景列表；切回“全部类型”或其他类型查看街景记录。' : coverage||'没有匹配点位。请选择城市或调整筛选。';
   elements.mapEmpty.hidden = true;
   $('empty-load').hidden=!selectedStreetCollections().length||count>0;
   $('empty-load').disabled=$('load-city').disabled;
@@ -620,9 +704,13 @@ function showDetail(row, focusMap = true) {
   $('copy-panoid').addEventListener('click', async () => copyText(String(row[0]), '已复制 panoid'));
   $('copy-url').addEventListener('click', async () => copyText(url, '已复制百度街景链接'));
   $('copy-coordinate').addEventListener('click', async () => copyText(`${row[1]}, ${row[2]}`, '已复制 BD-09 坐标'));
-  $('remove-local-row')?.addEventListener('click', () => {
-    try { const next = state.localRows.filter((r) => r !== row); saveLocalRows('local', next); state.localRows = next; showDetail(null); updateView(); }
-    catch (error) { announce(`删除失败，记录未更改：${error.message}`); }
+  $('remove-local-row')?.addEventListener('click', async (event) => {
+    const button = event.currentTarget;
+    if (button.disabled) return;
+    button.disabled = true;
+    const next = state.localRows.filter((r) => r !== row);
+    try { await saveLocalRows('local', next, {}); state.localRows = next; showDetail(null); updateView(); announce('已删除该本地记录'); }
+    catch (error) { announce(`删除失败，记录未更改：${error.message}`); button.disabled = false; }
   });
   openRowPopup(state.map,row,elements.detail);
   updateSelection(); refreshSnapshot();
@@ -644,16 +732,17 @@ async function loadData() {
   elements.summaryDuplicates.textContent = Number.isFinite(summary.exactDuplicates) ? summary.exactDuplicates.toLocaleString() : '—';
   elements.source.querySelector('.state-dot').style.background = state.catalog.collections.length ? '#5cc49d' : '#d4a850';
   state.totalPublished = Number(state.catalog.total) || 0;
-  state.globalSelected=false;
   state.blueManifestTotal=0;state.blueOsmManifest=null;state.blueCountyDirectory=null;state.blueCityManifest=null;resetBlueScope();
   populateFilters();
   let local = null, localError = '';
-  try { local = loadLocalRows('local'); }
+  try { local = await loadLocalRows('local'); }
   catch (error) { localError = error.message; announce(`本地保存数据无法读取：${error.message}。缓存未删除，可在导入窗口选择“删除本地导入”后重新导入。`); }
-  state.localRows = local ? validateRows(local).map((r) => Object.assign(r, { __collectionId: 'local', __city: '本地导入' })) : [];
+  // loadLocalRows 返回的已是校验过的规范行；大文件不再在主线程重复全量校验。
+  state.localRows = local ? local.map((r) => Object.assign(r, { __collectionId: 'local', __city: '本地导入' })) : [];
   $('empty-title').dataset.localError = localError;
   state.publishedRows = [];state.blueRows = [];state.loadedCollection = null;state.loadedSelection = null;
   state.ready = true;
+  // 本地记录在异步读取期间可能已被删除：这时不要再把旧快照写回界面。
   updateView();
   const catalog=state.catalog;
   if(window.__BAIDU_BLUE_DOTS_DISABLED__)return;
@@ -668,37 +757,269 @@ async function loadData() {
   apply(loadNationalCountyDirectory(),directory=>{state.blueCountyDirectory=directory;});
 }
 
-function openImport() { setMessage(''); elements.importText.value = ''; elements.importFile.value = ''; elements.dialog.showModal(); }
-async function importRows() {
-  setMessage('正在验证完整数据批次…');
+// --- 本地导入：后台 Worker 解析 + 异步存储 -------------------------------------
+// 原实现把整份文件读进 <textarea> 再在主线程 JSON.parse/逐行校验，大文件会冻结页面。
+// 现在文件只交给 Worker 读取一次，主线程仅拼接已验证行、去重并显示进度。
+const LARGE_IMPORT_ROWS = 10000;
+const LOCAL_IMPORT_WORKER_TIMEOUT_MS = 10 * 60 * 1000;
+// controller: 解析中的 Worker 任务；reader: 文件读取；operation: 从验证到保存完成的整个导入事务。
+// 关闭弹窗或点取消会中止 operation，保证不会在用户取消后仍写入本地记录。
+const pendingImport = { jobId: 0, controller: null, reader: null, operation: null, busy: false, dismissOnDone: false };
+let importWorker = null;
+const formatNumber = value => Number(value || 0).toLocaleString('zh-CN');
+function setImportBusy(busy) {
+  pendingImport.busy = busy;
+  elements.importConfirm.disabled = busy;
+  elements.importClear.disabled = busy;
+  // 取消必须始终可用：大文件解析时用户要能立刻中止。
+  elements.importCancel.disabled = false;
+  elements.importFile.disabled = busy;
+  elements.importText.disabled = busy;
+  elements.importProgress.hidden = !busy;
+  if (!busy) elements.importProgress.value = 0;
+}
+function setImportSummary(lines = []) {
+  elements.importSummary.hidden = !lines.length;
+  elements.importSummary.replaceChildren(...lines.map(([label, value]) => {
+    const row = document.createElement('span');
+    const key = document.createElement('strong'); key.textContent = `${label}：`;
+    row.append(key, document.createTextNode(String(value)));
+    return row;
+  }));
+}
+function cancelImportJob() {
+  const controller = pendingImport.controller, operation = pendingImport.operation;
+  if (!controller && !operation) return false;
+  pendingImport.dismissOnDone = true;
+  pendingImport.reader?.abort();
+  if (!operation?.signal.aborted) operation?.abort();
+  if (controller && !controller.signal.aborted) controller.abort();
+  return true;
+}
+function throwIfImportCancelled() {
+  const operation = pendingImport.operation;
+  if (!operation) throw new Error('导入已取消');
+  operation.signal.throwIfAborted();
+}
+function disposeImportWorker() {
+  const worker = importWorker;
+  importWorker = null;
+  worker?.terminate();
+}
+function ensureImportWorker() {
+  if (importWorker) return importWorker;
+  if (typeof Worker !== 'function') return null;
   try {
-    let text = elements.importText.value;
-    if (elements.importFile.files[0]) text = await elements.importFile.files[0].text();
-    if (!text.trim()) throw new Error('请选择文件或粘贴数据。');
-    if ($('empty-title').dataset.localError) throw new Error('本地缓存有误且尚未删除，请先明确清理异常本地导入后再导入新文件。');
-    const incoming = parseImport(text, { format: elements.format.value, confirmedBaidu: elements.confirmBaidu.checked, coordinateSystem: elements.coordinate.value });
-    if (incoming.length > 10000 && !window.confirm(`即将载入 ${incoming.length.toLocaleString()} 条记录，可能占用较多浏览器内存。继续吗？`)) { setMessage('已取消导入，现有记录未更改。'); return; }
-    const publishedIds = new Set(state.publishedRows.map((row) => row[0]));
-    const duplicates = incoming.filter((row) => publishedIds.has(row[0])).length;
-    const additions = incoming.filter((row) => !publishedIds.has(row[0]));
-    const merged = mergeRows(state.localRows, additions);
-    saveLocalRows('local', merged);
-    state.localRows = merged.map((r) => Object.assign(r, { __collectionId: 'local', __city: '本地导入' }));
-    ++collectionRequest;cancelActiveLoad();cancelBlueDotLoad();
-    if (additions.length) {
-      state.globalSelected=false;resetBlueScope();
-      elements.province.value = ''; syncCities();
-      elements.search.value = ''; elements.road.value = ''; elements.date.value = '';
-      cityCache.clear();state.publishedRows = []; state.loadedCollection = null; state.loadedSelection=null;
+    const worker = new Worker(new URL('./local-import-worker.js', import.meta.url), { type: 'module', name: 'baidu-local-import' });
+    worker.onmessage = event => handleWorkerMessage(event.data || {});
+    worker.onerror = event => {
+      event.preventDefault?.();
+      const message = '本地解析线程无法启动（可能不是通过 http(s) 打开，或浏览器不支持模块 Worker）。请用本地服务器或线上站点打开后再导入。';
+      if (pendingImport.controller) { pendingImport.controller.abort(new Error(message)); return; }
+      setMessage(message, 'error');
+    };
+    importWorker = worker;
+    return worker;
+  } catch {
+    return null;
+  }
+}
+function handleWorkerMessage(data) {
+  const controller = pendingImport.controller;
+  if (!controller || data.jobId !== pendingImport.jobId) return;
+  if (data.ok) controller.deliver(data); else controller.fail(new Error(data.error || '数据验证失败'));
+}
+function parseInWorker(source, options) {
+  const worker = ensureImportWorker();
+  if (!worker) return Promise.reject(new Error('当前浏览器不支持后台解析线程，无法安全导入大文件。'));
+  const jobId = ++pendingImport.jobId;
+  const controller = new AbortController();
+  controller.deliver = null; controller.fail = null;
+  pendingImport.controller = controller;
+  const promise = new Promise((resolve, reject) => {
+    const timer = setTimeout(() => finish(new Error('本地解析超过 10 分钟，已取消；现有记录未更改。')), LOCAL_IMPORT_WORKER_TIMEOUT_MS);
+    const onAbort = () => finish(controller.signal.reason || new Error('导入已取消'));
+    function finish(error, result) {
+      clearTimeout(timer);
+      controller.signal.removeEventListener('abort', onAbort);
+      if (pendingImport.controller === controller) pendingImport.controller = null;
+      // 已超时/取消的 Worker 仍在处理旧任务：终止它，下一次导入使用新的 Worker。
+      if (error) disposeImportWorker();
+      if (error) reject(error); else resolve(result);
     }
+    controller.deliver = result => finish(null, result);
+    controller.fail = error => finish(error);
+    controller.signal.addEventListener('abort', onAbort, { once: true });
+  });
+  try {
+    worker.postMessage({ jobId, text: source, options });
+  } catch (error) {
+    disposeImportWorker();
+    controller.fail(error);
+  }
+  return promise;
+}
+// 文件只读取一次（每次点“验证并导入”读一次）；取消或关闭弹窗都会中止这次读取。
+async function readImportFile(file) {
+  if (!file) return '';
+  const controller = new AbortController();
+  pendingImport.reader = controller;
+  const size = formatNumber(file.size);
+  const name = String(file.name || '本地文件');
+  setImportSummary([['文件', `${name}（${size} 字节）`]]);
+  setMessage(`正在读取 ${name}…`);
+  elements.importProgress.hidden = false;
+  elements.importProgress.value = 0;
+  // 大文件用流式读取让出主线程并显示真实字节进度；小文件一次读完。
+  const readStream = async () => {
+    const reader = file.stream().getReader(), decoder = new TextDecoder('utf-8'), chunks = [];
+    let read = 0;
+    while (true) {
+      const { done, value } = await reader.read();
+      controller.signal.throwIfAborted();
+      if (done) break;
+      read += value.byteLength;
+      chunks.push(decoder.decode(value, { stream: true }));
+      if (file.size) elements.importProgress.value = Math.min(1, read / file.size);
+    }
+    chunks.push(decoder.decode());
+    return chunks.join('');
+  };
+  let text;
+  try {
+    if (file.size > 4 * 1024 * 1024 && typeof file.stream === 'function') text = await readStream();
+    else if (typeof file.text === 'function') { text = await file.text(); controller.signal.throwIfAborted(); }
+    else text = await new Response(file).text();
+  } catch (error) {
+    if (controller.signal.aborted) return '';
+    setImportSummary([]);
+    setMessage(`读取文件失败：${error.message}`, 'error');
+    return '';
+  } finally {
+    if (pendingImport.reader === controller) pendingImport.reader = null;
+  }
+  elements.importProgress.value = 0;
+  const summary = [['文件', `${name}（${size} 字节）`]];
+  try { summary.push(['检测', detectImportFormat(text)]); } catch { /* 格式检测失败留给验证阶段报错 */ }
+  setImportSummary(summary);
+  setMessage(`已读取 ${name}，勾选下方确认后点“验证并导入”。`);
+  return text;
+}
+// 只检查开头一小段，绝不在这里 JSON.parse 整份文件（大文件会冻结主线程）。
+function detectImportFormat(text) {
+  const head = String(text || '').replace(/^\uFEFF/, '').slice(0, 4096).trimStart();
+  if (head.startsWith('{') || head.startsWith('[')) {
+    const match = /"(customCoordinates|rows|points|panoramas)"\s*:\s*\[/.exec(head);
+    return match ? `JSON 包装 ${match[1]}（完整校验在后台线程进行）` : 'JSON（完整校验在后台线程进行）';
+  }
+  const first = head.split(/\r?\n/, 1)[0] || '';
+  return first.split(',').length >= 8 && /panoid|streetviewid/i.test(first) ? 'CSV（带表头）' : 'JSONL / CSV（按所选格式验证）';
+}
+async function importRows() {
+  if (pendingImport.busy) return;
+  if ($('empty-title').dataset.localError) { setMessage('本地缓存有误且尚未删除，请先明确清理异常本地导入后再导入新文件。', 'error'); return; }
+  const file = elements.importFile.files?.[0] || null;
+  const pasted = elements.importText.value;
+  if (!file && !pasted.trim()) { setMessage('请选择文件或粘贴数据。'); return; }
+  const operation = new AbortController();
+  pendingImport.operation = operation;
+  pendingImport.dismissOnDone = false;
+  setImportBusy(true);
+  setMessage('正在后台解析并验证数据批次…');
+  try {
+    const source = file ? await readImportFile(file) : pasted;
+    if (operation.signal.aborted) throw operation.signal.reason;
+    if (!source || !source.trim()) throw new Error('请选择文件或粘贴数据。');
+    const result = await parseInWorker(source, {
+      format: elements.format.value, confirmedBaidu: elements.confirmBaidu.checked, coordinateSystem: elements.coordinate.value,
+      fileName: file?.name || '', fileSize: file?.size ?? null,
+    });
+    operation.signal.throwIfAborted();
+    await applyImportedRows(result, file, operation.signal);
+  } catch (error) {
+    // 用户取消/关闭弹窗时不覆盖界面上的错误或已清空的消息。
+    if (operation.signal.aborted || pendingImport.dismissOnDone) return;
+    setMessage(error?.message || '数据验证失败，已有记录未更改。', 'error');
+  } finally {
+    if (pendingImport.operation === operation) pendingImport.operation = null;
+    if (!pendingImport.dismissOnDone) setImportBusy(false);
+  }
+}
+async function applyImportedRows(result, file, signal) {
+  signal.throwIfAborted();
+  const incoming = result.rows;
+  const declared = result.summary?.declaredFormat;
+  if (declared && elements.format.value !== 'jsonl' && declared !== elements.format.value) {
+    throw new Error(`文件声明为 ${declared.toUpperCase()}，请把“数据格式”改为对应格式后重试。`);
+  }
+  if (incoming.length > LARGE_IMPORT_ROWS && !window.confirm(`即将载入 ${formatNumber(incoming.length)} 条记录，保存到本浏览器并绘制地图可能占用较多内存。继续吗？`)) {
+    setMessage('已取消导入，现有记录未更改。');
+    return;
+  }
+  setMessage(`已解析 ${formatNumber(result.inputCount)} 条，正在与已加载数据去重并保存…`);
+  await nextPaint();
+  signal.throwIfAborted();
+  const publishedIds = new Set(state.publishedRows.map(row => row[0]));
+  const publishedDuplicates = incoming.filter(row => publishedIds.has(row[0])).length;
+  const notPublished = incoming.filter(row => !publishedIds.has(row[0]));
+  const { merged, additions, localDuplicates } = mergeLocalRows(state.localRows, notPublished);
+  signal.throwIfAborted();
+  // 整档重复导入时没有新记录：不重写存储、不刷新界面，也不把全量误报成“本次新增”。
+  if (additions.length) {
+    // 传入 signal：若用户在 IndexedDB 事务提交前取消，事务必须整体中止而不是留下半批记录。
+    await saveLocalRows('local', merged, { signal });
+    signal.throwIfAborted();
+    state.localRows = merged.map(row => Object.assign(row, { __collectionId: 'local', __city: '本地导入' }));
+    ++collectionRequest; cancelActiveLoad(); cancelBlueDotLoad();
+    resetBlueScope();
+    elements.province.value = ''; syncCities();
+    elements.search.value = ''; elements.road.value = ''; elements.date.value = '';
+    $('kind-filter').value = 'all'; state.page = 0;
+    cityCache.clear(); state.publishedRows = []; state.loadedCollection = null; state.loadedSelection = null;
     $('empty-title').dataset.localError = '';
-    if (duplicates) announce(`跳过 ${duplicates} 条与已发布数据 panoid 重复的本地记录`);
-    elements.confirmBaidu.checked = false;
-    setMessage(`验证成功，已在本浏览器保存 ${additions.length} 条百度记录${duplicates ? `，跳过 ${duplicates} 条与已发布数据重复的记录` : ''}；没有上传网站。`, 'success');
-    announce(`本地导入完成，共 ${merged.length} 条`);
-    updateView();
-    setTimeout(() => elements.dialog.close(), 800);
-  } catch (error) { setMessage(error.message || '数据验证失败，已有记录未更改。', 'error'); }
+  }
+  const duplicateTotal = (result.duplicateCount || 0) + publishedDuplicates + localDuplicates;
+  if (duplicateTotal) announce(`跳过 ${formatNumber(duplicateTotal)} 条重复 panoid 的记录`);
+  elements.confirmBaidu.checked = false;
+  elements.importFile.value = '';
+  elements.importText.value = '';
+  const summary = [
+    ['文件', file ? `${file.name}（${formatNumber(result.summary?.fileSize ?? file.size)} 字节）` : '粘贴数据'],
+    ['解析记录', `${formatNumber(result.inputCount)} 条`],
+    ['本次新增', `${formatNumber(additions.length)} 条`],
+    ['本批重复', `${formatNumber(result.duplicateCount || 0)} 条（保留首条）`],
+    ['与已发布数据重复', `${formatNumber(publishedDuplicates)} 条（跳过）`],
+    ['与本地已有数据重复', `${formatNumber(localDuplicates)} 条（跳过）`],
+    ['本地合计', `${formatNumber(merged.length)} 条`],
+  ];
+  if (result.headingNormalized) summary.push(['方向角修正', `${formatNumber(result.headingNormalized)} 条 360° 按 0° 等价处理`]);
+  setImportSummary(summary);
+  const message = additions.length
+    ? `验证成功，已在本浏览器新增 ${formatNumber(additions.length)} 条百度记录${duplicateTotal ? `，跳过 ${formatNumber(duplicateTotal)} 条重复记录` : ''}；没有上传网站。`
+    : `验证成功，但 ${formatNumber(duplicateTotal || result.inputCount)} 条记录都已存在，本地数据未更改（仍为 ${formatNumber(merged.length)} 条）；没有上传网站。`;
+  setMessage(message, 'success');
+  announce(additions.length ? `本地导入完成，共 ${formatNumber(merged.length)} 条` : '没有新记录，本地数据未更改');
+  updateView();
+  setTimeout(() => { if (!pendingImport.busy && elements.dialog.open) elements.dialog.close(); }, 1200);
+}
+// 同 ID 保留已有本地记录，只把真正的新 panoid 追加进去；重复数量用于如实提示。
+function mergeLocalRows(existing, incoming) {
+  const ids = new Set(existing.map(row => row[0]));
+  const additions = [];
+  let localDuplicates = 0;
+  for (const row of incoming) {
+    if (ids.has(row[0])) { localDuplicates++; continue; }
+    ids.add(row[0]); additions.push(row);
+  }
+  return { merged: additions.length ? [...existing, ...additions] : existing.slice(), additions, localDuplicates };
+}
+function openImport() {
+  // 打开时丢弃上一轮残留状态；进行中的任务不会被这里静默打断。
+  cancelImportJob();
+  pendingImport.dismissOnDone = false;
+  setMessage(''); setImportSummary([]); setImportBusy(false);
+  elements.importText.value = ''; elements.importFile.value = '';
+  elements.dialog.showModal();
 }
 function exportRows() {
   const chunks=['{"provider":"baidu","coordinateSystem":"BD-09","schemaVersion":1,"rows":['];
@@ -717,7 +1038,17 @@ $('open-import').addEventListener('click', openImport);
 $('empty-import').addEventListener('click', openImport);
 $('cancel-import').addEventListener('click', () => elements.dialog.close());
 $('confirm-import').addEventListener('click', importRows);
-$('clear-local').addEventListener('click', () => { try { clearLocalRows('local'); state.localRows = []; $('empty-title').dataset.localError = ''; showDetail(null); updateView(); setMessage('本地导入记录已删除；已发布数据未更改。', 'success'); } catch (error) { setMessage(error.message, 'error'); } });
+$('clear-local').addEventListener('click', async () => {
+  if (pendingImport.busy) return;
+  if (pendingImport.controller || pendingImport.operation) cancelImportJob();
+  try {
+    await clearLocalRows('local', {});
+    state.localRows = []; $('empty-title').dataset.localError = '';
+    setImportSummary([]);
+    showDetail(null); updateView();
+    setMessage('本地导入记录已删除；已发布数据未更改。', 'success');
+  } catch (error) { setMessage(error.message, 'error'); }
+});
 $('export-data').addEventListener('click', exportRows);
 $('reload-data').addEventListener('click', async () => { state.ready = false; try { await loadData(); announce('已重新读取目录与本地保存数据'); } catch (error) { announce(error.message); } });
 $('toggle-list').addEventListener('click',()=>{setListOpen(!state.listOpen);refreshSnapshot();});
@@ -735,29 +1066,19 @@ $('loading-close').addEventListener('click',()=>{loadFeedback.close();updateView
 $('page-prev').addEventListener('click', () => { state.page--; updateView(); });
 $('page-next').addEventListener('click', () => { state.page++; updateView(); });
 function clearPublishedSelection(){++collectionRequest;cancelActiveLoad();cityCache.clear();state.publishedRows=[];state.loadedCollection=null;state.loadedSelection=null;state.page=0;}
-function selectScope({global=false}={}) {
-  // Stop both province jobs synchronously before updating the filters or scheduling city I/O.
+function selectScope() {
   cancelBlueDotLoad();
   clearPublishedSelection();
-  state.globalSelected=global;
   resetBlueScope();
   $('kind-filter').value='all';
-  elements.county.value='';
+  state.unavailableCounty=null;elements.county.value='';
   elements.shard.value='all';
 }
 function loadCurrentScope(){
   updateView();
-  if(!state.globalSelected)void loadBlueDotsForSelection().catch(error=>announce(`小蓝点无法加载：${error.message}`));
+  void loadBlueDotsForSelection().catch(error=>announce(`小蓝点无法加载：${error.message}`));
   void loadPublishedSelection();
 }
-function openGlobalCollection(){
-  if(!globalCollection()?.count)return;
-  selectScope({global:true});
-  elements.province.value='';
-  syncCities();
-  loadCurrentScope();
-}
-$('load-global').addEventListener('click',openGlobalCollection);
 elements.province.addEventListener('change',()=>{
   selectScope();
   elements.city.value='';
@@ -771,10 +1092,14 @@ elements.city.addEventListener('change',()=>{
   if(city?.count>0&&city.partition===COUNTY_PARTITION){elements.county.value='all';syncShards();}
   loadCurrentScope();
 });
-elements.county.addEventListener('change',()=>{clearPublishedSelection();syncShards();updateView();void loadPublishedSelection();});
+elements.county.addEventListener('change',()=>{
+  clearPublishedSelection();elements.shard.value='';syncShards();
+  if(isMunicipalCity(state.collectionById.get(elements.city.value)))void loadBlueDotsForSelection();
+  updateView();void loadPublishedSelection();
+});
 elements.shard.addEventListener('change',()=>{clearPublishedSelection();updateView();void loadPublishedSelection();});
 $('load-city').addEventListener('click', async () => {
-  if(elements.city.value.startsWith('blue:')||elements.county.value.startsWith('blue:')){await loadBlueDotsForSelection();return;}
+  if(!selectedStreetCollections().length){await loadBlueDotsForSelection();return;}
   await loadPublishedSelection();
 });
 let filterTimer;
@@ -785,7 +1110,27 @@ let filterTimer;
 }));
 document.querySelectorAll('[data-map-mode]').forEach((button) => button.addEventListener('click', () => { state.mapModeManual = true; state.mode = button.dataset.mapMode; updateView(); }));
 document.addEventListener('baidu:select', (event) => showDetail(event.detail, false));
-elements.importFile.addEventListener('change', async () => { const file = elements.importFile.files[0]; if (file) { elements.importText.value = await file.text(); const ext = file.name.split('.').pop().toLowerCase(); elements.format.value = ext === 'jsonl' ? 'jsonl' : ext === 'csv' ? 'csv' : 'json'; setMessage(`已载入文件：${file.name}`); } });
+// 选文件时绝不再把整份内容塞进 <textarea>：那会让大文件直接冻结页面。
+// 这里只预填格式、清空粘贴区，真正读取交给验证时的 Worker。
+elements.importFile.addEventListener('change', () => {
+  const file = elements.importFile.files?.[0];
+  if (!file) { setImportSummary([]); setMessage(''); return; }
+  const ext = String(file.name).split('.').pop().toLowerCase();
+  elements.format.value = ext === 'jsonl' ? 'jsonl' : ext === 'csv' ? 'csv' : 'json';
+  elements.importText.value = '';
+  setImportSummary([['文件', `${file.name}（${formatNumber(file.size)} 字节）`], ['状态', '尚未读取；勾选确认后点“验证并导入”在后台解析']]);
+  setMessage(`已选择 ${file.name}。确认来源后点“验证并导入”。`);
+});
+// 取消按钮与对话框关闭都要中止仍在进行的解析/读取/保存，且关闭后不留下迟到写入。
+$('cancel-import').addEventListener('click', () => {
+  if (!cancelImportJob()) { elements.dialog.close(); return; }
+  setMessage('正在取消导入…');
+});
+elements.dialog.addEventListener('close', () => {
+  cancelImportJob();
+  pendingImport.dismissOnDone = false;
+  setImportBusy(false);
+});
 document.addEventListener('baidu:popupclosed',()=>{state.selected=null;highlightRow(state.map,null);elements.detail.hidden=true;$('detail-host').append(elements.detail);updateSelection();refreshSnapshot();});
 state.map = createMap($('map'));
 bindMapInteractions(state.map);
@@ -802,17 +1147,17 @@ loadData().then(async()=>{
   const kind=KIND_VALUES.includes(requested)?requested:'all';
   if(KIND_VALUES.includes(requested))$('kind-filter').value=kind;
   const collection=state.collectionById.get(id);
-  if(collection && collection===globalCollection()){
-    openGlobalCollection();
-    if(KIND_VALUES.includes(requested))$('kind-filter').value=kind;
-  } else if(collection && !isOverseasCollection(collection)){
+  if(collection && !isOverseasCollection(collection)){
     elements.province.value=collection.province;syncCities();elements.city.value=collection.id;syncCounties();
-    if(collection.partition===COUNTY_PARTITION&&collection.count>0){
-      const county=params.get('county');
-      elements.county.value=county&&[...elements.county.options].some(option=>option.value===county&&!option.disabled)?county:'all';
-      syncShards();
-      const shard=params.get('part');if(shard&&[...elements.shard.options].some(option=>option.value===shard))elements.shard.value=shard;
-    }
+    const county=params.get('county');
+    if(county&&county!=='all'){
+      const alias=county.startsWith('blue:')?[...countyScopes.values()].filter(scope=>scope.blueNames.has(countyName(county.slice(5)))||scope.name===countyName(county.slice(5))):[];
+      if(countyScopes.has(county))elements.county.value=county;
+      else if(alias.length===1)elements.county.value=alias[0].value;
+      else {state.unavailableCounty={city:collection.id,value:county};syncCounties();elements.county.value=county;}
+    }else if(collection.partition===COUNTY_PARTITION)elements.county.value='all';
+    syncShards();
+    const shard=params.get('part');if(shard&&[...elements.shard.options].some(option=>option.value===shard))elements.shard.value=shard;
     loadCurrentScope();
   } else if(KIND_VALUES.includes(kind)) {
     // Deep link asked for a type scope only: apply it to the current catalogue view.

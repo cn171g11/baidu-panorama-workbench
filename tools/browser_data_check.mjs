@@ -7,9 +7,10 @@ import { spawn } from 'node:child_process';
 import { startServer } from './serve.mjs';
 import { overlapReview, isOverlapReview, verifyOverlapCity } from './supp23_manual_review.mjs';
 import { categoryFor } from '../city-viewer/js/classification.js';
+import { isArchiveOnlyCollection } from '../city-viewer/js/archive-only-collections.js';
 import { verifiedSourceHidden, verifyHiddenCitySet } from './verified_source_hidden.mjs';
-import { loadFourFieldReceipt } from './verified_hidden_four_field.mjs';
-import { crawlerAdditions, sourcePolicyForSnapshot } from './publish_pages.mjs';
+import { loadFourFieldReceipt, verifyFourFieldCitySet } from './verified_hidden_four_field.mjs';
+import { crawlerAdditions, snapshotPolicyDeclaration, sourcePolicyForSnapshot } from './publish_pages.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2);
@@ -43,7 +44,7 @@ async function chooseBrowser() {
   throw Error('No test browser available');
 }
 // The policy is selected from the snapshot under test, not the local checkout's pending version.
-export function checkDomesticSnapshot(notes,collections,receipt=verifiedSourceHidden) {
+export function checkDomesticSnapshot(notes,collections,receipt) {
   const current=notes.current?.version;
   assert.equal(notes.releases?.[0]?.version,current,'Current release mismatch');
   assert.match(current,/^\d+\.\d+\.\d+$/);
@@ -61,12 +62,12 @@ export function checkDomesticSnapshot(notes,collections,receipt=verifiedSourceHi
     for(const [id,c] of Object.entries(overlapReview.cities))regular.set(id,c.count);
   } else assert(!correction,'Correction declared in a snapshot predating v1.10.1');
   // Pick the receipt that matches the snapshot's declared policy, exactly as the publisher does.
-  const declared=notes.releases?.find(r=>Object.hasOwn(r,'hiddenPolicy'))?.hiddenPolicy;
-  const policyReceipt=declared?.policy==='sdata-four-field-2026-12-06'?loadFourFieldReceipt():receipt;
+  const declared=snapshotPolicyDeclaration(notes);
+  const policyReceipt=receipt??(declared?.policy==='sdata-four-field-2026-12-06'?loadFourFieldReceipt():verifiedSourceHidden);
   const policy=sourcePolicyForSnapshot(notes,policyReceipt);
   const fourField=policy?.policy==='sdata-four-field-2026-12-06';
   const approved=policy?(fourField?new Map():crawlerAdditions(notes,policy)):new Map((crawler?.cityAdditions??[]).map(c=>[c.id,c.added]));
-  const cities=collections.filter(c=>c.scope!=='overseas');
+  const cities=collections.filter(c=>!isArchiveOnlyCollection(c));
   const ids=new Set(cities.map(c=>c.id));assert.equal(ids.size,cities.length,'Duplicate domestic city');
   for(const id of regular.keys())assert(ids.has(id),'Missing reviewed domestic city: '+id);
   for(const city of cities){
@@ -129,41 +130,35 @@ async function main() {
   }
   report.checks.catalog = { total: catalog.total, cities: catalog.collections.length, input: catalog.importSummary?.rawRecords, exactDuplicates: catalog.importSummary?.exactDuplicates, differingDuplicates: catalog.importSummary?.differingDuplicates, noInitialShardDownloads: true, source:manifest.source, publication:catalog.publication||null };
   const code = arg('--city', null);
-  const target = code ? catalog.collections.find(city => city.id === code) : catalog.collections.find(city => city.id === '542500' && city.count > 0) || catalog.collections.find(city => city.count > 0 && city.count <= 5000) || catalog.collections[0];
+  const domestic=city=>!isArchiveOnlyCollection(city);
+  const target = code ? catalog.collections.find(city => city.id === code && domestic(city)) : catalog.collections.find(city => domestic(city)&&city.id === '542500' && city.count > 0) || catalog.collections.find(city => domestic(city)&&city.count > 0 && city.count <= 5000) || catalog.collections.find(domestic);
   assert(target, 'No real collection found');
-  if (target.scope === 'overseas') {
-    assert.deepEqual(catalog.collections.filter(city=>city.scope==='overseas').map(city=>city.id),['191001']);
-    assert.equal(target.count,97);assert.equal(target.files.length,28);
-  }
+  assert(!catalog.collections.some(city=>city.scope==='overseas'||isArchiveOnlyCollection(city)),'Overseas street-view collection must not be published');
   let correctedSnapshot=false,sourcePolicy=null;
-  if(target.scope==='overseas'||(args.includes('--require-pages')&&catalog.publication?.overseas)){
+  if(manifest.source==='github-pages'){
     const notes=await evaluate(`await(await fetch(new URL('../config/release-notes.json',location.href))).json()`);
-    // Pass the receipt that matches the snapshot's policy; the default is the legacy boolean one.
-  const declaredPolicy=notes.releases?.find(r=>Object.hasOwn(r,'hiddenPolicy'))?.hiddenPolicy;
-  const snapshotReceipt=declaredPolicy?.policy==='sdata-four-field-2026-12-06'?loadFourFieldReceipt():verifiedSourceHidden;
-  correctedSnapshot=checkDomesticSnapshot(notes,catalog.collections,snapshotReceipt);
+    const declaredPolicy=snapshotPolicyDeclaration(notes);
+    const snapshotReceipt=declaredPolicy?.policy==='sdata-four-field-2026-12-06'?loadFourFieldReceipt():verifiedSourceHidden;
+    correctedSnapshot=checkDomesticSnapshot(notes,catalog.collections,snapshotReceipt);
     sourcePolicy=sourcePolicyForSnapshot(notes,snapshotReceipt);
     report.checks.domesticPolicy={version:notes.current.version,policyVersion:sourcePolicy?.policy??null,overlapReview:correctedSnapshot?overlapReview.reviewId:null};
   }
   async function loadCity(city) {
     await fill('#search-input', '');
-    if (city.scope === 'overseas') {
-      assert.equal(city.id,'191001');assert.equal(city.name,'全球（非中国）');
-      await click('#load-global');
-    } else {
-      await fill('#province-filter', city.province); await fill('#city-filter', city.id);
-      if (city.partition === 'osm-county-wgs84-v1') {
-        await until(() => evaluate(`[...document.querySelectorAll('#county-filter option')].some(option=>option.value==='all')`));
-        await fill('#county-filter', 'all');
-      }
-      await until(() => evaluate(`!document.querySelector('#load-city').disabled`));
-      await click('#load-city');
+    await fill('#province-filter', city.province); await fill('#city-filter', city.id);
+    if (city.partition === 'osm-county-wgs84-v1') {
+      await until(() => evaluate(`[...document.querySelectorAll('#county-filter option')].some(option=>option.value==='all')`));
+      await fill('#county-filter', 'all');
     }
+    await until(() => evaluate(`!document.querySelector('#load-city').disabled`));
+    await click('#load-city');
     await until(() => evaluate(`window.__BAIDU_WORKBENCH__.getState().loadedCollection===${JSON.stringify(city.id)}&&window.__BAIDU_WORKBENCH__.getState().visibleCount===${city.count}`));
     await until(() => evaluate('window.__BAIDU_WORKBENCH__.getState().mapRenderedCount>0'));
     const rows = await evaluate(`await(await import(new URL('js/data-store.js',location.href))).loadCollection(${JSON.stringify(city)})`);
     assert.equal(rows.length, city.count); assert(rows.every(row => row[8] === 'baidu'));
-    if(sourcePolicy&&city.scope!=='overseas'){
+    if(sourcePolicy&&sourcePolicy.policy==='sdata-four-field-2026-12-06'){
+      verifyFourFieldCitySet(city.id,rows.filter(row=>categoryFor(row)==='hidden').map(row=>row[0]),sourcePolicy);
+    }else if(sourcePolicy){
       verifyHiddenCitySet(city.id,rows.filter(row=>categoryFor(row)==='hidden').map(row=>row[0]),sourcePolicy);
       const oldUnknown=rows.filter(row=>categoryFor(row)==='unknown'&&(row[9]?.extra?.sourceBatch??row[9]?.sourceBatch)!=='baidu-crawler-20261125');
       assert.equal(oldUnknown.length,0,'Unapproved unknown rows: '+city.id);

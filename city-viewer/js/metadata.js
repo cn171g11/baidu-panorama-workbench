@@ -61,36 +61,40 @@ function normalizeRow(row) {
   return normalized;
 }
 
-function validateRows(rows) {
-  if (!Array.isArray(rows)) fail("Rows must be an array");
-  const ids = new Set();
-  return rows.map((input, index) => {
-    let row;
-    try { row = normalizeRow(input); } catch (error) { fail(`Row ${index + 1}: ${error.message}`); }
-    const [panoid, lng, lat, road, captured, heading, hasThumb, hasPano, provider, extras] = row;
-    if (typeof panoid !== "string" || !/^[\x21-\x7e]{1,256}$/.test(panoid)) fail(`Row ${index + 1}: panoid must be a non-empty printable ASCII string of at most 256 characters`);
-    if (ids.has(panoid)) fail(`Duplicate panoid in batch: ${panoid}`);
-    ids.add(panoid);
-    if (provider !== undefined && !isBaiduProvider(provider)) fail(`Row ${index + 1}: provider must be Baidu`);
-    if (provider === undefined) fail(`Row ${index + 1}: missing provider marker`);
-    row[8] = "baidu";
-    if (!Number.isFinite(lng) || !Number.isFinite(lat) || lng < -180 || lng > 180 || lat < -90 || lat > 90) fail(`Row ${index + 1}: invalid coordinates`);
-    if (typeof road !== "string" || typeof captured !== "string") fail(`Row ${index + 1}: road and captured must be strings`);
-    if (captured && (!/^\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2}:\d{2}(?:\.\d+)?(?:Z|[+-]\d{2}:\d{2})?)?$/.test(captured) || !isRealIsoDate(captured))) fail(`Row ${index + 1}: captured must be an actual ISO date/time`);
-    if (heading !== null && (!Number.isFinite(heading) || heading < 0 || heading >= 360)) fail(`Row ${index + 1}: heading must be null or in [0, 360)`);
-    if (typeof hasThumb !== "boolean" || typeof hasPano !== "boolean") fail(`Row ${index + 1}: hasThumb and hasPano must be booleans`);
-    if (extras !== undefined) {
-      inspectProvenance(extras);
-      for (const key of Object.keys(extras)) if (!["district", "links", "history", "source", "pitch", "zoom", "extra", "tags", "observations", "variant", "timeLine", "verification", "sourceType", "isHidden", "gapId", "x", "y"].includes(key)) { if (!/^[A-Za-z][A-Za-z0-9_.-]{0,63}$/.test(key)) fail(`Unsupported extras field: ${key}`); }
-      if (extras.district !== undefined && typeof extras.district !== "string") fail("extras.district must be a string");
-      if (extras.links !== undefined && !(Array.isArray(extras.links) || (extras.links && typeof extras.links === "object"))) fail("extras.links must be an array or object");
-      if (extras.links !== undefined) {
-        const serialized = JSON.stringify(extras.links);
-        if (serialized.length > 20000 || /tencent|qq\.com|map\.qq/i.test(serialized)) fail("extras.links contains forbidden or excessive content");
-      }
-      if (extras.history !== undefined && !(Array.isArray(extras.history) || (extras.history && typeof extras.history === "object"))) fail("extras.history must be an array or object");
-      if (extras.history !== undefined && JSON.stringify(extras.history).length > 20000) fail("extras.history is too large");
+function validateRow(input, index) {
+  let row;
+  try { row = normalizeRow(input); } catch (error) { fail(`Row ${index + 1}: ${error.message}`); }
+  const [panoid, lng, lat, road, captured, heading, hasThumb, hasPano, provider, extras] = row;
+  if (typeof panoid !== "string" || !/^[\x21-\x7e]{1,256}$/.test(panoid)) fail(`Row ${index + 1}: panoid must be a non-empty printable ASCII string of at most 256 characters`);
+  if (provider !== undefined && !isBaiduProvider(provider)) fail(`Row ${index + 1}: provider must be Baidu`);
+  if (provider === undefined) fail(`Row ${index + 1}: missing provider marker`);
+  row[8] = "baidu";
+  if (!Number.isFinite(lng) || !Number.isFinite(lat) || lng < -180 || lng > 180 || lat < -90 || lat > 90) fail(`Row ${index + 1}: invalid coordinates`);
+  if (typeof road !== "string" || typeof captured !== "string") fail(`Row ${index + 1}: road and captured must be strings`);
+  if (captured && (!/^\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2}:\d{2}(?:\.\d+)?(?:Z|[+-]\d{2}:\d{2})?)?$/.test(captured) || !isRealIsoDate(captured))) fail(`Row ${index + 1}: captured must be an actual ISO date/time`);
+  if (heading !== null && (!Number.isFinite(heading) || heading < 0 || heading >= 360)) fail(`Row ${index + 1}: heading must be null or in [0, 360)`);
+  if (typeof hasThumb !== "boolean" || typeof hasPano !== "boolean") fail(`Row ${index + 1}: hasThumb and hasPano must be booleans`);
+  if (extras !== undefined) {
+    inspectProvenance(extras);
+    for (const key of Object.keys(extras)) if (!/^[A-Za-z][A-Za-z0-9_.-]{0,63}$/.test(key)) fail(`Unsupported extras field: ${key}`);
+    if (extras.district !== undefined && typeof extras.district !== "string") fail("extras.district must be a string");
+    if (extras.links !== undefined && !(Array.isArray(extras.links) || (extras.links && typeof extras.links === "object"))) fail("extras.links must be an array or object");
+    if (extras.links !== undefined) {
+      const serialized = JSON.stringify(extras.links);
+      if (serialized.length > 20000 || /tencent|qq\.com|map\.qq/i.test(serialized)) fail("extras.links contains forbidden or excessive content");
     }
+    if (extras.history !== undefined && !(Array.isArray(extras.history) || (extras.history && typeof extras.history === "object"))) fail("extras.history must be an array or object");
+    if (extras.history !== undefined && JSON.stringify(extras.history).length > 20000) fail("extras.history is too large");
+  }
+  return row;
+}
+
+function validateRows(rows, { seen = new Set(), offset = 0 } = {}) {
+  if (!Array.isArray(rows)) fail("Rows must be an array");
+  return Array.from(rows, (input, index) => {
+    const row = validateRow(input, offset + index);
+    if (seen.has(row[0])) fail(`Duplicate panoid in batch: ${row[0]}`);
+    seen.add(row[0]);
     return row;
   });
 }
@@ -168,56 +172,99 @@ function parseReference(text) {
   });
 }
 
-function parseImport(text, { format, confirmedBaidu = false, coordinateSystem } = {}) {
+// In this export schema source is a provider marker (not a file/observation label).
+const CUSTOM_BASE_KEYS = new Set(['panoId', 'lng', 'lat', 'heading', 'source', 'provider', 'coordinateSystem', 'links', 'pitch', 'zoom', 'extra']);
+function customCoordinateRow(record) {
+  if (record.source !== undefined && !isBaiduProvider(record.source)) fail('customCoordinates source must be Baidu');
+  const { panoId, lng, lat, heading, source, links, pitch, zoom, extra } = record;
+  if (extra !== undefined && (!extra || typeof extra !== 'object' || Array.isArray(extra))) fail('customCoordinates.extra must be an object');
+  for (const [key, value] of [['pitch', pitch], ['zoom', zoom]]) {
+    if (value != null && !Number.isFinite(value)) fail(`customCoordinates.${key} must be finite or null`);
+  }
+  const extras = {};
+  for (const [key, value] of Object.entries({ source, links, pitch, zoom })) if (value !== undefined) extras[key] = value;
+  // Preserve original fields (including the compact date), not just their display forms.
+  const rest = { ...extra };
+  for (const [key, value] of Object.entries(record)) {
+    if (CUSTOM_BASE_KEYS.has(key)) continue;
+    if (!/^[A-Za-z][A-Za-z0-9_.-]{0,63}$/.test(key)) fail(`Unsupported source field: ${key}`);
+    if (own(rest, key)) fail(`Ambiguous customCoordinates.extra field: ${key}`);
+    rest[key] = value;
+  }
+  if (heading === 360) rest.originalHeading = 360;
+  if (extra !== undefined || Object.keys(rest).length) extras.extra = rest;
+  let captured = record.imageDate ?? extra?.imageDate ?? record.date ?? '';
+  if (typeof captured === 'string') captured = captured.replace(/^(\d{4})(\d{2})(\d{2})$/, '$1-$2-$3');
+  return [panoId, lng, lat, '', captured, heading === 360 ? 0 : heading ?? null, false, true, 'baidu', extras];
+}
+
+const ROW_KEYS = ['rows', 'points', 'panoramas', 'customCoordinates'];
+function importBatch(text, { format, confirmedBaidu = false, coordinateSystem } = {}, skipDuplicates) {
   if (typeof text !== "string") fail("Import content must be text");
   text = text.replace(/^\uFEFF/, "");
-  if (!coordinateSystem || !["BD-09", "GCJ-02", "WGS84"].includes(coordinateSystem)) fail("Declare coordinateSystem as BD-09, GCJ-02, or WGS84");
-  if (!confirmedBaidu) fail("Confirm that the source is Baidu metadata before importing");
-  let parsed;
+  if (!["BD-09", "GCJ-02", "WGS84"].includes(coordinateSystem)) fail("Declare coordinateSystem as BD-09, GCJ-02, or WGS84");
+  if (confirmedBaidu !== true) fail("Confirm that the source is Baidu metadata before importing");
+  let payload;
   try {
-    if (format === "json") parsed = JSON.parse(text);
-    else if (format === "jsonl") parsed = parseJsonLines(text);
-    else if (format === "csv") parsed = parseCsv(text);
-    else if (format === "reference") parsed = parseReference(text);
+    if (format === "json") payload = JSON.parse(text);
+    else if (format === "jsonl") payload = parseJsonLines(text);
+    else if (format === "csv") payload = parseCsv(text);
+    else if (format === "reference") payload = parseReference(text);
     else fail(`Unsupported import format: ${format}`);
   } catch (error) {
     if (error instanceof SyntaxError) fail(`Invalid ${format.toUpperCase()} syntax: ${error.message}`);
     throw error;
   }
-  if (!Array.isArray(parsed)) {
-    if (parsed && typeof parsed === "object") {
-      if (parsed.provider !== undefined && !isBaiduProvider(parsed.provider)) fail(`Import provider must be Baidu, got ${parsed.provider}`);
-      if (parsed.source !== undefined) inspectProvenance({ source: parsed.source }, "source");
-      if (parsed.coordinateSystem !== undefined && parsed.coordinateSystem !== coordinateSystem) fail("Declared import coordinateSystem conflicts with supplied option");
-      if (parsed.sourceUrl !== undefined) inspectProvenance({ url: parsed.sourceUrl }, "sourceUrl");
-      if (parsed.rows !== undefined) parsed = parsed.rows;
-      else if (parsed.points !== undefined) parsed = parsed.points;
-      else if (parsed.panoramas !== undefined) parsed = parsed.panoramas;
-      else fail("JSON import object must contain rows, points, or panoramas");
-    } else fail("JSON import must be an array or a rows/points/panoramas object");
+  let records = payload, custom = false;
+  if (!Array.isArray(payload)) {
+    if (!payload || typeof payload !== 'object') fail('JSON import must be an array or a record envelope');
+    const keys = ROW_KEYS.filter(key => own(payload, key));
+    if (keys.length !== 1 || !Array.isArray(payload[keys[0]])) fail('JSON import object must contain exactly one rows, points, panoramas or customCoordinates array');
+    custom = keys[0] === 'customCoordinates';
+    if (payload.provider !== undefined && !isBaiduProvider(payload.provider)) fail('Import provider must be Baidu');
+    if (custom && payload.source !== undefined && !isBaiduProvider(payload.source)) fail('customCoordinates source must be Baidu');
+    if (payload.coordinateSystem !== undefined && payload.coordinateSystem !== coordinateSystem) fail('Declared import coordinateSystem conflicts with supplied option');
+    for (const key of Object.keys(payload)) if (key !== keys[0]) inspectProvenance({ [key]: payload[key] });
+    records = payload[keys[0]];
   }
-  const rows = parsed.map((value, index) => {
-    if (Array.isArray(value)) {
-      if (value.length < 8) fail(`Row ${index + 1}: expected at least eight fields`);
-      if (value[8] !== undefined && !isBaiduProvider(value[8])) fail(`Row ${index + 1}: provider marker must be Baidu`);
-      if (value[8] === undefined && !confirmedBaidu) fail(`Row ${index + 1}: missing provider marker requires Baidu confirmation`);
-      return [...value.slice(0, 8), "baidu", ...value.slice(9)];
+  const ids = new Set(), rows = [];
+  let duplicateCount = 0, headingNormalized = 0;
+  for (let index = 0; index < records.length; index++) {
+    const value = records[index];
+    try {
+      let input;
+      if (!custom && Array.isArray(value)) {
+        if (value.length < 8 || value.length > 10) fail('Panorama arrays must have eight data fields, provider, and optional extras');
+        if (value[8] !== undefined && !isBaiduProvider(value[8])) fail('provider marker must be Baidu');
+        input = value[8] === undefined ? [...value, 'baidu'] : value;
+      } else {
+        assertPlainBaiduRecord(value);
+        if (value.coordinateSystem !== undefined && value.coordinateSystem !== coordinateSystem) fail('coordinateSystem conflicts with supplied option');
+        if (value.provider !== undefined && !isBaiduProvider(value.provider)) fail('provider marker must be Baidu');
+        if (!custom) inspectProvenance(value); // Also inspect fields that normalization will discard.
+        input = custom ? customCoordinateRow(value) : { ...value, provider: 'baidu' };
+      }
+      const row = validateRow(input, index);
+      if (coordinateSystem !== 'BD-09') {
+        [row[1], row[2]] = convertCoordinate(row[1], row[2], coordinateSystem, 'BD-09');
+        if (Math.abs(row[1]) > 180 || Math.abs(row[2]) > 90) fail('Converted coordinates are out of range');
+      }
+      // Even a duplicate must pass every validation check; imports are all or nothing.
+      if (custom && value.heading === 360) headingNormalized++;
+      if (ids.has(row[0])) {
+        if (!skipDuplicates) fail(`Duplicate panoid in batch: ${row[0]}`);
+        duplicateCount++;
+      } else { ids.add(row[0]); rows.push(row); }
+    } catch (error) {
+      if (/^Row \d+:/.test(error.message)) throw error;
+      fail(`Row ${index + 1}: ${error.message}`);
     }
-    assertPlainBaiduRecord(value);
-    if (value.coordinateSystem !== undefined && value.coordinateSystem !== coordinateSystem) fail(`Row ${index + 1}: coordinateSystem conflicts with supplied option`);
-    if (value.provider !== undefined && !isBaiduProvider(value.provider)) fail(`Row ${index + 1}: provider marker must be Baidu`);
-    if (value.provider === undefined && !confirmedBaidu) fail(`Row ${index + 1}: missing provider marker requires Baidu confirmation`);
-    return { ...value, provider: "baidu" };
-  });
-  const validated = validateRows(rows);
-  return validated.map((row, index) => {
-    const sourceRow = rows[index];
-    if (!Array.isArray(sourceRow) && sourceRow.coordinateSystem !== undefined && sourceRow.coordinateSystem !== coordinateSystem) fail(`Row ${index + 1}: coordinateSystem conflicts with supplied option`);
-    const converted = convertCoordinate(row[1], row[2], coordinateSystem, "BD-09");
-    if (converted[0] < -180 || converted[0] > 180 || converted[1] < -90 || converted[1] > 90) fail(`Converted coordinates are out of range for panoid ${row[0]}`);
-    return [row[0], converted[0], converted[1], ...row.slice(3)];
-  });
+  }
+  return { rows, inputCount: records.length, duplicateCount, headingNormalized, payload };
 }
+
+function parseImport(text, options) { return importBatch(text, options, false).rows; }
+export function parseLocalImport(text, options) { return importBatch(text, options, true); }
 
 function filterRows(rows, { query = "", road = "", date = "" } = {}) {
   const q = String(query).trim().toLocaleLowerCase();

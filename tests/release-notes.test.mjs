@@ -37,6 +37,13 @@ test('release notes are versioned, ordered, and shipped with the site', async ()
   assert.equal(dec8.importCounts.existingIds,intake8.txt.merged+intake8.zip.merged);
   assert.equal(dec8.importCounts.uniquePanoids,intake8.archive.after-intake8.archive.before);
   assert.equal(dec8.hiddenPolicy.hiddenCount,2300868);
+  const dec9=notes.releases.find(r=>r.version==='1.18.0');
+  const intake9=JSON.parse(await readFile(path.join(root,'data/imports/intake-1209.json'),'utf8'));
+  assert.deepEqual(dec9.cityAdditions,Object.entries(intake9.byCity).map(([id,{name,added,merged}])=>({id,name,added,merged})));
+  assert.equal(dec9.importCounts.packageRecords,intake9.original);assert.equal(dec9.importCounts.rawRecords,intake9.archived);
+  assert.equal(dec9.importCounts.uniquePanoids,intake9.added);assert.equal(dec9.importCounts.pendingCity,intake9.pendingCity);
+  assert.equal(dec9.hiddenPolicy.hiddenCount-dec8.hiddenPolicy.hiddenCount,intake9.evidence.archivedVerdicts.hidden);
+  assert.equal(dec9.importCounts.invalidRecords,0,'Missing a city polygon does not invalidate the original record');
   const auditReceipt = JSON.parse(await readFile(path.join(root,'config/reviews/hidden-four-field-audit.json'),'utf8'));
   const flagReceipt = JSON.parse(await readFile(path.join(root,'config/reviews/source-hidden-flags.json'),'utf8'));
   const currentAudit = JSON.parse(await readFile(path.join(root,'config/streetview-audit.json'),'utf8'));

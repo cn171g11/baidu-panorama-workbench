@@ -2,54 +2,54 @@
   "schemaVersion": 1,
   "policy": "sdata-four-field-2026-12-06",
   "state": "verified",
-  "generatedAt": "2026-12-09T00:03:37.689Z",
+  "generatedAt": "2026-12-09T17:16:15.514Z",
   "rule": "Same-panoid successful sdata response must have Roads=[] and Links=[] and HasTopo===0 and TimeLine.length===1; Provider must exist but its value is unconstrained.",
   "scope": "archived-rows",
-  "auditedTargets": 2962210,
+  "auditedTargets": 3021797,
   "verdicts": {
-    "confirmed": 2300868,
-    "time-machine": 2106,
-    "not-confirmed": 659236,
+    "not-confirmed": 696227,
+    "confirmed": 2321694,
+    "time-machine": 3876,
     "no-audit": 18592025
   },
-  "hiddenCount": 2300868,
-  "idsSha256": "2c9bc9cfe774af1136916657c7899278fee04b9a27aef160cfa923185e3b3bfd",
+  "hiddenCount": 2321694,
+  "idsSha256": "e5399418a704c23556b23377b783c146e1a281794d1b8902152cb1154b116146",
   "cities": {
     "110000": {
-      "count": 4593,
-      "idsSha256": "53d8e8f9f3eec4b3f4fd453fe82574484cd683481044133fd465793a348d3d08"
+      "count": 5257,
+      "idsSha256": "8021815d9ee81171081768a19d6ab01dde91c587b16a686f2374ee0e721b3866"
     },
     "120000": {
-      "count": 14756,
-      "idsSha256": "877b2585795dc9e37483ce0f2e0dd09378feed404accd4deb272080a9f689ef8"
+      "count": 14801,
+      "idsSha256": "8052fb69ae711d9a4212a770e3a7ab558f30e7aeec749e354cc1d1594c3cf0d8"
     },
     "130100": {
-      "count": 16371,
-      "idsSha256": "1c64bce5f42adc8899ffee645b11d57ea005eabae6b679ac7fe0b63797eb63b2"
+      "count": 16455,
+      "idsSha256": "955ab78ff56ac997d700ff8a25d9ad05cb30c3d0a4c3307e377496b02f2756f7"
     },
     "130200": {
-      "count": 17964,
-      "idsSha256": "7969ac379bb1e9d27a7719a0b4819fce918694f7aa06277aa0a7ec1abb9f6bcb"
+      "count": 18177,
+      "idsSha256": "5f344fe49fdb667596695fea02e47fb3e0dd8433dea27258c5dbc794e76347e4"
     },
     "130300": {
-      "count": 12261,
-      "idsSha256": "fe617ddae9b4d4382cea38efe9c6146d32ec095a915d0b73095fbbc1fc1bb4c9"
+      "count": 12280,
+      "idsSha256": "b53402ab567f54d08713b4b3f5b9141cee6c7c26a6d062bd466b240c724db49c"
     },
     "130400": {
       "count": 2096,
       "idsSha256": "e1326e23708d0bb7d0ec029a1a156081d3c0afa93a62696f141df8d0f3e85460"
     },
     "130500": {
-      "count": 4740,
-      "idsSha256": "f08b83046eb83cc530102941762871adf7d58dd6d5e1bfcc7805380e86397816"
+      "count": 4872,
+      "idsSha256": "a5e715e0ac208e9a874e1ce0d1f12d35d3009674f2f20d2fa24004071230f3ce"
     },
     "130600": {
       "count": 9276,
       "idsSha256": "7c2a621394a68f59656e2b75fa1ea84f8d8f12f8aa9e1f914038692da123900b"
     },
     "130700": {
-      "count": 18365,
-      "idsSha256": "2b0a22ccd4adad0f49c1a97a26b768a84a3547735e48c753a34b33b09bf6b196"
+      "count": 18396,
+      "idsSha256": "e730bcf46eb051d339ae256e29a0dd7b8776f5926608863d85f386358113e1d4"
     },
     "130800": {
       "count": 6111,
@@ -60,8 +60,8 @@
       "idsSha256": "bff1ddb724e29f9d76c873ce5ba614c99c7b068de917abd248b404b869a58234"
     },
     "131000": {
-      "count": 5507,
-      "idsSha256": "7500510049fe08fcae841cdc2586e2a3e7254280fca5fe240498ee6308b6645d"
+      "count": 5515,
+      "idsSha256": "e141313403ab882d39e58833f0e6a5bd7235cf093bf31ff4f558200645f3710e"
     },
     "131100": {
       "count": 2692,
@@ -100,8 +100,8 @@
       "idsSha256": "d8998f9e7a19b4465d8a1a437f7aa8b6199d2baf6e35d373bddc6b11165ce429"
     },
     "140900": {
-      "count": 7901,
-      "idsSha256": "20b6dbcfd635102e9c17f37af9a905bec2b4fe94c7a408219ca4a045f223504f"
+      "count": 7941,
+      "idsSha256": "248fb5499fd576b5ae35b8dfb65d6f94bb177d8070b282ce60fcbe3c692feeb8"
     },
     "141000": {
       "count": 4021,
@@ -160,8 +160,8 @@
       "idsSha256": "3cec3c2825900c3d798ab325fadc1ebb5e3fbf3efbcb337e07e7526bb032ea73"
     },
     "210100": {
-      "count": 17647,
-      "idsSha256": "0dd953504e9e0d0d6572f314ce4d91b1c1fdbd7130875afbc806635b39d9e9db"
+      "count": 17678,
+      "idsSha256": "042e1b19044568589475bf4a072180cdaa64509b5c989ac7bdf91e7b67475a9a"
     },
     "210200": {
       "count": 4883,
@@ -172,8 +172,8 @@
       "idsSha256": "f5fafe71047888132869ad29ab5956beb09b5579c9c036b7dab8fd6b2944078a"
     },
     "210400": {
-      "count": 8686,
-      "idsSha256": "3a355aaa60973ac34b1d921d3f8293fb06c3836e7d9480f432f94e42103306fb"
+      "count": 8687,
+      "idsSha256": "2914dac210f8e3b0eab6c0462318089aa6aa78bb99fe53c9b24fe8f0dca0db31"
     },
     "210500": {
       "count": 10445,
@@ -272,8 +272,8 @@
       "idsSha256": "2f718f5dfb9f3bbb7ff83277b70fe19e0b971b0681d3e840daeef15ddf043f55"
     },
     "230600": {
-      "count": 26665,
-      "idsSha256": "683202c589ef6ea2c190ca4dc6a7dca1ccef054ab9d122e90b8694c5f1c32ccf"
+      "count": 26666,
+      "idsSha256": "d814e0b0e5f8041f57bbeee6ac5e7c23bba9be324cd09dace693a2731a2407f0"
     },
     "230700": {
       "count": 2029,
@@ -292,8 +292,8 @@
       "idsSha256": "43297d8f2fcd37eea5636fdfe759fd7b75fc590e5fa70866776b50392a44424c"
     },
     "231100": {
-      "count": 2974,
-      "idsSha256": "e93c22fc25047aa56a31191b1a85ecfccaa74133355eb88fa5ab57ea51f14951"
+      "count": 2976,
+      "idsSha256": "ae943782e1d596046174f2ddbcf6ab7653a9725a4c3dbb79fe097892ca4e82f0"
     },
     "231200": {
       "count": 7887,
@@ -304,52 +304,52 @@
       "idsSha256": "65c2acf3aab1d0e49fda5ac7f3949161cde40627989b0d3ebce12e34547b2ab8"
     },
     "310000": {
-      "count": 38477,
-      "idsSha256": "a300df89ff1bb9cff0892b731003131de5697fd5db917845188952135146a420"
+      "count": 39077,
+      "idsSha256": "bc1c421e5484a3efd584b523dd7fd1497d7aa53423f6e01763b20ef6c585102c"
     },
     "320100": {
-      "count": 3340,
-      "idsSha256": "ff3b187534073699b6fbf13c9a59cdbfccdff3b69e93e0f06184284ad15fc7b5"
+      "count": 4062,
+      "idsSha256": "f7224b485e63ccc5c9bc056a1dc29874903e7a7f0297e986eb23da449a609996"
     },
     "320200": {
-      "count": 10997,
-      "idsSha256": "c39f118be5ba7d95d476ae08bb69a049efd04c958920c0535510d582a504be6e"
+      "count": 11502,
+      "idsSha256": "b575789a23bb74a624ca4d1b6b6180ce15e8e44cd68971669fb64ba69700895e"
     },
     "320300": {
-      "count": 6000,
-      "idsSha256": "781c1e7135a68d43b953c21e73e2ddbe8dcb4d1258da3c529e5a24ca7e430b31"
+      "count": 6238,
+      "idsSha256": "70f6773bf0b9eb417b98e887ae5155a1059af1703d5d91f09a71c7177a18aba1"
     },
     "320400": {
-      "count": 23646,
-      "idsSha256": "1a4ce31a7ad7834248b14656bb06783b22d5bdf2bc7e87fc58249d9882215a87"
+      "count": 23651,
+      "idsSha256": "6f51596ec50ceee10cddb9b8101416528fa8ac607af8be9147f832aa5080eae1"
     },
     "320500": {
-      "count": 11777,
-      "idsSha256": "5eb14ee212479fcb8c97f8f643da2bd5c4f892943d741ef539ab87ea8defc621"
+      "count": 11812,
+      "idsSha256": "96526fb81951746d3ffbd0c628633ef896836e6afda419a247a45d15971f766d"
     },
     "320600": {
-      "count": 24223,
-      "idsSha256": "dbc4ef0e9f3232904a3d6749a1e898ee514dfa8ce8aced08a3c0ea95a9dd20d3"
+      "count": 24243,
+      "idsSha256": "269084c617758cd1fa654510e548cb34b7462aa3969c89ed2295691b781a855e"
     },
     "320700": {
-      "count": 13836,
-      "idsSha256": "77f7a3c14a9e8fc752dfce9df2e6f75075affdc306ee07a1b6e4ca4cdad5f367"
+      "count": 13842,
+      "idsSha256": "a963580eab7dbb0df35931d03784c4031a5ccd908d513b4f5222dea7f24c0605"
     },
     "320800": {
       "count": 15308,
       "idsSha256": "65083ed0aa2980dae1684b7be3855c391afb71d9285bd966e176703750e55594"
     },
     "320900": {
-      "count": 7159,
-      "idsSha256": "855b4eead011ebc5a8a8317329989599b8233d6f101b0417963a4a3897cae124"
+      "count": 7248,
+      "idsSha256": "8473740b85749b2d18b863d4a7234943b583290052b4ac792944856e27d6d946"
     },
     "321000": {
-      "count": 20297,
-      "idsSha256": "a52ce01c1c896ad6c49f587ed57b4292a22bd3d9a7e908b6391022361fffb03f"
+      "count": 20344,
+      "idsSha256": "9433181d89723739e4941ea6622d5675c21a574cc164676ece77fd22f1a4ab60"
     },
     "321100": {
-      "count": 23961,
-      "idsSha256": "3c849b2f0b5ef2c4036fff31928cf79c05fdfa6882bbfbc4281ac3e2097c2b37"
+      "count": 23962,
+      "idsSha256": "cb44972d785b599f18ee4580ad7898b609a6d1b163c0cb8b994ca6267b330cf7"
     },
     "321200": {
       "count": 1178,
@@ -360,32 +360,32 @@
       "idsSha256": "cc18891b45f05b26519218c29873d941d272d41899d79412d2c6f878b483a464"
     },
     "330100": {
-      "count": 18341,
-      "idsSha256": "4e6d7a1d436fc00cefa31568a3cd151a2c5f3c8b889bb38fec47084c2ecbdc05"
+      "count": 18840,
+      "idsSha256": "3f11a227e4b40fecb1962604499b8c3880b6fa006ba81fab96bb37e9b062c05e"
     },
     "330200": {
-      "count": 7527,
-      "idsSha256": "aa850dcc0a385a3ea2055a0893473fd4db8e3e24c6f1ee627e980e1049f345e8"
+      "count": 8654,
+      "idsSha256": "24272f0f32b64ce4ed0e7eecdacd2cc62499a4859d7eb501449e3e1a1c4880c9"
     },
     "330300": {
-      "count": 7647,
-      "idsSha256": "406b1fce6b3389ca82684782270af013fb19fd368fd8531fe2df8bcdc7fbc500"
+      "count": 7751,
+      "idsSha256": "a28cef939c961704e1ac48a05cde3609bf4e2e770b3903e8574cb400872b8f28"
     },
     "330400": {
-      "count": 10747,
-      "idsSha256": "075e7f8989f1f9a7ad62cb56838b22c7566bfeeeccf62a20cb618a8dd183e93f"
+      "count": 10757,
+      "idsSha256": "63d6e3b62f20a6c5a90f225bf19a230754bb0a964850f3010fcbb5155839767a"
     },
     "330500": {
       "count": 17389,
       "idsSha256": "a7d2f26b45dda96a721e0b6746c1dc636b1ed7f2c5f085bd95be7a7263094f07"
     },
     "330600": {
-      "count": 5563,
-      "idsSha256": "167771afb5188b49262eed01e90147c30bae3b8b6b0d2e7e51ef8c13557245f9"
+      "count": 6408,
+      "idsSha256": "ea41df08dcf1d775a0295a7030d2839e4d2d178c9ba8815a578ca0b5149eba02"
     },
     "330700": {
-      "count": 25743,
-      "idsSha256": "05c8b37fb51744fbc31f7db65e8827b39a046148a16fe8a59f81ea58c51711b6"
+      "count": 25744,
+      "idsSha256": "ad4d4a08bcc5cc13da8b34b294631ad782abeb5773af1aac1fbf3d6ce49d6075"
     },
     "330800": {
       "count": 7860,
@@ -396,32 +396,32 @@
       "idsSha256": "6c2658489e324fabd2cadf99e0b2c90787be4d7ed0c16ce4b25db50d60de6a2b"
     },
     "331000": {
-      "count": 19961,
-      "idsSha256": "e6d7a9263bb161bd7d6ca47c0cc8d6385edc9243fec1024df3c42e58007a6c6d"
+      "count": 20005,
+      "idsSha256": "bd2215658fc6053cbeda0e6b430f773a154079cf417ced9d26433fac28d74368"
     },
     "331100": {
       "count": 2938,
       "idsSha256": "721110ea1822ae68642f0517e9239631e7afa334a8db26a99f32162d426784a4"
     },
     "340100": {
-      "count": 18916,
-      "idsSha256": "284ba77adaf932adda0013f1e9929d631e939c8418a6e28d72e35592433fbe74"
+      "count": 18920,
+      "idsSha256": "47361d4f87813a177b89c3abdcd50b8ad9573da0e3f67c74db30ed0dd93dbb77"
     },
     "340200": {
-      "count": 8752,
-      "idsSha256": "3143d56e0fc6d489566488336d4e0f67f26239ba91b340ba147bc7d26b5e8d6a"
+      "count": 8971,
+      "idsSha256": "b075f8433daae8cd536716ca8334cd94a6784e7dc95a4db7b3e2b1034d52a4da"
     },
     "340300": {
-      "count": 2285,
-      "idsSha256": "adbb408155f08a241d89a4bfa3d05d45447dd8b7a34a482347c13a5401229513"
+      "count": 2286,
+      "idsSha256": "8261b187c69d39ca3ace03dc7e4f80877fa36f8e31049d52490f912afadc2870"
     },
     "340400": {
       "count": 3583,
       "idsSha256": "b330cbb9fba7eba673dfd4b4f589a8ae28b6a49bd4277ed5552c6b2fb6c95055"
     },
     "340500": {
-      "count": 3660,
-      "idsSha256": "8b14926808fc826baa625b5740606a10263c5111e4a1087ba2475de684c2ab78"
+      "count": 3840,
+      "idsSha256": "03ab69364e426749f920635f6854076227fb95d265138ea6e9b2e7b2f936233a"
     },
     "340600": {
       "count": 4156,
@@ -432,20 +432,20 @@
       "idsSha256": "4c5522129a27c692bbc0c646b7b5bef8ea944dc4bc6c511c11aa7a1780b6f871"
     },
     "340800": {
-      "count": 517,
-      "idsSha256": "2160769ffd15a16bb7ead235751cca7929a6932a58cdd77261fc3f08ef6519b9"
+      "count": 548,
+      "idsSha256": "d424bb6cc0a52127073de8e24f57c1f56ee32bbcd85f053709fbc62fd88d1e3a"
     },
     "341000": {
-      "count": 14901,
-      "idsSha256": "722ac3a6ef19662f3e60c7f1f05c6c8c14eec5f7acfa46cbace44bbe68ebbd62"
+      "count": 14903,
+      "idsSha256": "78e8e5c0681c9737e094ff36e511b80174ae92e4c22d67d90b8d0deafc9538aa"
     },
     "341100": {
-      "count": 183,
-      "idsSha256": "7a1b1f8f2c31afc80d3815b912a977655a5bc628da69dcce1814b64acd99dd7b"
+      "count": 185,
+      "idsSha256": "d8df288d7c832b1d44d79fc92155d76d526709006ffe024d101d2681b8eaf629"
     },
     "341200": {
-      "count": 658,
-      "idsSha256": "cbe939759852edc346167db9dbf4c1d2e91e9c5b945115705b3bb3c3e786f805"
+      "count": 681,
+      "idsSha256": "7ace0a4f802eb84463f13d754b51dcf64f8ade8aba0dc85dc973c6b0b418d3e3"
     },
     "341300": {
       "count": 1001,
@@ -456,8 +456,8 @@
       "idsSha256": "f5683233ac8a80c9a15f20aec11c703ee481fe7b7a218da6afccd3466e816d32"
     },
     "341600": {
-      "count": 1609,
-      "idsSha256": "872595d34339e8da9614b18b33c5545b69455bb86d5af5a7ddfbc18079d7fff6"
+      "count": 1611,
+      "idsSha256": "43e6ab46d407a09cef20c479eeac9f51d5b0dafb3f33f94cc221c02f3cd37bf4"
     },
     "341700": {
       "count": 939,
@@ -468,12 +468,12 @@
       "idsSha256": "65fdb9093cfd5fa16a2a1e1229097883f1812e4d4ee202eef4ffdd880ba63cc7"
     },
     "350100": {
-      "count": 5763,
-      "idsSha256": "0c8aa55f08313be0c5ce409d413d744196e43c4ebd9bd50617c31819e421c379"
+      "count": 5764,
+      "idsSha256": "ff67a5b9a40035d9fc85f94766fc512e4fcadb889c52d64c528a7a37774b3059"
     },
     "350200": {
-      "count": 1732,
-      "idsSha256": "3da016e97006c008158d42cb918b605904f265c6d7ec30659bcd2a7bb34e17cf"
+      "count": 1737,
+      "idsSha256": "bcc15cedb09e071336cabcf13cf54f4a9bb2db6cb99d9d2503a0e2f08617a33b"
     },
     "350300": {
       "count": 5307,
@@ -488,8 +488,8 @@
       "idsSha256": "ffd8ea0d1774964f0d8ad133c31332d25f6154946eaeb4aafe549ef7c86ff113"
     },
     "350600": {
-      "count": 5688,
-      "idsSha256": "0c04baeeef2fd7c1314b739210058164dd7d5c6b99367c90de6b47e35fae01bd"
+      "count": 5762,
+      "idsSha256": "f69a1169936af09f0fa9afa62377ddf8210882f42b77eb49c0df2be2c3379406"
     },
     "350700": {
       "count": 4878,
@@ -500,16 +500,16 @@
       "idsSha256": "8adb810c1c15a08c1689187627728fdd131407edf253a57c8321a8020938c9e9"
     },
     "350900": {
-      "count": 565,
-      "idsSha256": "6a641b7daf23f8a166832008c8f671dca92f62ac1af14575501104ea3f2d0c84"
+      "count": 567,
+      "idsSha256": "d7c7335eb4e13dea1c0af7feb21f3a3c7d1a466669a475bf2a8d485a7b2a8338"
     },
     "360100": {
-      "count": 5346,
-      "idsSha256": "644bd7f64f30d797e6b13a7b75c058e61df4f219805af33891b37c20509c1fbd"
+      "count": 5400,
+      "idsSha256": "51193ac994cefe28fd5e6897916d9afb60b0058b8aa9d4535f53596765bf018e"
     },
     "360200": {
-      "count": 7600,
-      "idsSha256": "fbfeab58c7a14ee3180eab330dddfcab571d482bc73289259349fe0fdc202b19"
+      "count": 7604,
+      "idsSha256": "f54fe939e7fa7dab21133e06ea19f7771c323b8f48cf87243ae07fd3b50c25a7"
     },
     "360300": {
       "count": 730,
@@ -528,8 +528,8 @@
       "idsSha256": "e4b5688c4dbafeda2f6a165f3be87b38c138f533b666026d393ed7921d6aefe5"
     },
     "360700": {
-      "count": 5127,
-      "idsSha256": "e2776cb232d32476a56797f210784ad43c983d9f39b451c9badf4145ba2f01b0"
+      "count": 5128,
+      "idsSha256": "2e6d9a24bb8621b25ac49b43e9961c864e6a3ab58e3701530bf25aa5b78bae38"
     },
     "360800": {
       "count": 14904,
@@ -548,36 +548,36 @@
       "idsSha256": "1dd37c229b54ae09f10dd019978f4cfbe2f906948fd96515f375ce93fbf7e405"
     },
     "370100": {
-      "count": 10352,
-      "idsSha256": "8882eb7a3b3f84879294b38a6391b8908c70808d933b4f38e169289f48ae1b6d"
+      "count": 10353,
+      "idsSha256": "df97ca8f0401bc7e4bfc7e738a35b4cfae69610ac79a2f810e61055d855c8ae8"
     },
     "370200": {
-      "count": 10122,
-      "idsSha256": "a19a933b7d13e4eed2096834a6f1e1d1309d6abb647db2088bf2447572448c6e"
+      "count": 10887,
+      "idsSha256": "5e114bada42cec1ca311fff3f11906b6da7855f411a6faacfe76a154580b7a52"
     },
     "370300": {
-      "count": 11190,
-      "idsSha256": "59445935bc235b608871a093ccbf4787a804bf7b3adcc0a5f835a4724332d651"
+      "count": 11193,
+      "idsSha256": "2d204d28f4b22923dc6e91e9d08ac8f58cf92933489182fe50110b44924fdedd"
     },
     "370400": {
-      "count": 1732,
-      "idsSha256": "64724dd39b14ccb4b2badf3374b0cf1ce49fa66ef908ece75dff922d015b3959"
+      "count": 1733,
+      "idsSha256": "8e2699f2dbedad19d2cad009af69d1d43bf9c515ac4c5e4f76a89c922bfca9ae"
     },
     "370500": {
       "count": 11097,
       "idsSha256": "ffef4c51f16e9d925c74e80df3ba5adc66c89d994fb7ac2a5c7938e96f9d4969"
     },
     "370600": {
-      "count": 37236,
-      "idsSha256": "ab98e9a14bd58ca7b71b7f4f561b27e591a11889b87431401f2395334fb03ff7"
+      "count": 37322,
+      "idsSha256": "b8876158982e12a87c7fb379c94e25b1e4df4164269caf0af262dbdeadea5374"
     },
     "370700": {
-      "count": 21216,
-      "idsSha256": "35d9b7c11d08d39fc78e93b80fd9f515413613c31b3d81954cc21566dd46e3cf"
+      "count": 21330,
+      "idsSha256": "ef44c6dc12b6c70229fa18962c416316b636144d8e4a774f26a245f25201e23e"
     },
     "370800": {
-      "count": 12022,
-      "idsSha256": "a7bb44eff36c65eb8bdb13ecb3f21c834939c847913f951768ce5a38f4093acd"
+      "count": 12027,
+      "idsSha256": "22989944b0755c14da587b56148ba6abb157f3a685cf43af24ee7174122d9007"
     },
     "370900": {
       "count": 6750,
@@ -592,44 +592,44 @@
       "idsSha256": "74ed2ce525a5bd6a9db772adb8bede26a2eba7ab3997f428bff5e684ed4928b9"
     },
     "371300": {
-      "count": 271,
-      "idsSha256": "83f6d3f2c7aea66b6c8edda01fb7f0510a0f0f90fe716fdba14106c4f26feb62"
+      "count": 327,
+      "idsSha256": "ff306ca6c6861e3a7ac101ce108361285c65b5f5f36520ea68e6dca3c59aa197"
     },
     "371400": {
       "count": 4936,
       "idsSha256": "4595d3506782c78a21c6e15bda9eb759c7e420bde851a68c8d4579b77f692db5"
     },
     "371500": {
-      "count": 3329,
-      "idsSha256": "9e8fa1c129f6330b4c4c50d3ee5a28350488fa683b8336c8550203f9ce8f53df"
+      "count": 3345,
+      "idsSha256": "7ab2fa7f09ec1bb2840b7787d21c3611df957440d8cdf28b61771bfdaa5b87f8"
     },
     "371600": {
-      "count": 13061,
-      "idsSha256": "3aad60ada7e5f843f9c13709a74015cb0879fdb3b6eb74b573c0ac219e84a1d9"
+      "count": 13065,
+      "idsSha256": "520441bb6692641a44c42d07aa0ecd1ac6403f7ebac6cf8403c998849fa22543"
     },
     "371700": {
-      "count": 4152,
-      "idsSha256": "62bf83813b89027147471bad5ea14ca2e8db63ea40029d25e9562997cb5095fb"
+      "count": 4157,
+      "idsSha256": "0b171bd3b9318d22820a2faba5e68660168511d33cedf62bab2401a807c6021a"
     },
     "410100": {
-      "count": 21165,
-      "idsSha256": "19af2c06c5947cd4dcef11bf0dc427fff2b3eff77f124602090616f90d670ea0"
+      "count": 25734,
+      "idsSha256": "f5274d2f4601a036765f7428f03c5a6f6cec5c97a62affe30f9ee7fdab934fd0"
     },
     "410200": {
-      "count": 718,
-      "idsSha256": "616feb0d65525b658707750d0cdd5c36ed7373f2bd02ad6410df0d857a904981"
+      "count": 732,
+      "idsSha256": "fd996710a5f4562f2cf97ee9e62586209c1cba6a7593df88575e3b5122352abb"
     },
     "410300": {
-      "count": 23748,
-      "idsSha256": "1fce7c594aea7e918b2abfa327a1078e863e9f1f718d47ca6076bfbdb80f532c"
+      "count": 24580,
+      "idsSha256": "c51938c0058b4db1a2c82213be3555f543bfd1fefb57f9b21b2825b054a22340"
     },
     "410400": {
-      "count": 11054,
-      "idsSha256": "8738d8a960b73acb42a15572abcb78c73e05615509343146e31d726555d89da6"
+      "count": 12189,
+      "idsSha256": "fd499fb7ba98ef7c9f90624cf81a08e7225b563948d64c7cf73434053be376d2"
     },
     "410500": {
-      "count": 5870,
-      "idsSha256": "047bdb4264ec982b926c123968c93cc67dca5d2bd92e4b56ce3750004005af39"
+      "count": 5874,
+      "idsSha256": "ddd1b9db7cea71f6a66ce0ca33d63936adc2fd9efbf7e519cd26a0ea6803371f"
     },
     "410600": {
       "count": 2829,
@@ -660,32 +660,32 @@
       "idsSha256": "bb75d84a6bcae90e169fc14a35d4af516df196974b1d0f43ff28a293b4b4996e"
     },
     "411300": {
-      "count": 4787,
-      "idsSha256": "862f0f8f94afacbcc54733a227034283ebaeb6bf28051e77c0b1a03a5e458426"
+      "count": 4791,
+      "idsSha256": "9ee30f842dbf3adf5696faa80e06876bb9ad1d2c16ca58eb01c2b52597655ed3"
     },
     "411400": {
-      "count": 5231,
-      "idsSha256": "3f02d3bb93e6fbcc4f0600efba75eb9ef9bbe9b452b05f2c4d630e13bcb25deb"
+      "count": 5236,
+      "idsSha256": "c40a91e6c9d762748a12f9aa04cf5c421eb22d81b63c3c43ee212b103992c46a"
     },
     "411500": {
-      "count": 4160,
-      "idsSha256": "2866ede22db7e89fd47e4a498a41e1cca31ea0b65876b811ed05573dae204028"
+      "count": 4197,
+      "idsSha256": "ac4742bcacccbe2e03d6b41a207171c79f36d86c2c7c49c794735e9ed8c6053d"
     },
     "411600": {
       "count": 5775,
       "idsSha256": "f961f0cf78a5f38f934e439d8e74eb965294231c613ef5cddaf36ad54b2c7b32"
     },
     "411700": {
-      "count": 1936,
-      "idsSha256": "993027e6224bf6c84e54f19abe3500b2e5f0d65b757f9d4cd2b4b02f1930c62c"
+      "count": 1939,
+      "idsSha256": "4b3170714805afd837c45e27068b8b7a5e9e66b859de097c25bb9a9d6e5af6fb"
     },
     "419001": {
       "count": 1702,
       "idsSha256": "f6b908aa8712240f85ff644b7e5e72f5bc437d34cc6e1d0721612bc1ed2a22bc"
     },
     "420100": {
-      "count": 20518,
-      "idsSha256": "dbcaa0330e1916e3cf741a9de91244aabd29baeab38e2d7dcc478d0d49f390fa"
+      "count": 20532,
+      "idsSha256": "bc13da196b86e2c641d0f51718529d501a67857f45dce7199ad8f9f9b121bfcc"
     },
     "420200": {
       "count": 1740,
@@ -700,8 +700,8 @@
       "idsSha256": "50f9b260accbf0e5d9e40446ce7fb45f8d9be6457a54d425267cbfe6e901e72f"
     },
     "420600": {
-      "count": 636,
-      "idsSha256": "f2cc2452aefca4bf2026b5888a0a4b2405061a5c3ff371fde7d96c4e170b8d0a"
+      "count": 637,
+      "idsSha256": "3c028da67c68eb8098d48eca9b4a85a09635ee84926258915394b4cfde9efcc8"
     },
     "420700": {
       "count": 563,
@@ -732,8 +732,8 @@
       "idsSha256": "865f0821e9342a724ccd1763750ee7a1e6f2a0b1bfa9583f05a531c2f913206a"
     },
     "422800": {
-      "count": 1971,
-      "idsSha256": "8fb536619bc3935d9087cf9ad2321a200be63114f93d3e5d1026d192b5f59046"
+      "count": 2056,
+      "idsSha256": "d0e0d9503af390eeeac227a61a174cd47825c3a113df979ad2e2af4ff85a57bb"
     },
     "429004": {
       "count": 1503,
@@ -752,8 +752,8 @@
       "idsSha256": "69fdbc0bf5e4fe90428095990a7902d99c3972675e740622a7d9491dcc6f27d9"
     },
     "430100": {
-      "count": 11911,
-      "idsSha256": "4d7ba4b7da6f5b7e1ad299b32365da769faa93f73b32b31a9f6bb75b2dc3b377"
+      "count": 11929,
+      "idsSha256": "8cd6f0d1b534e02497ca51dc475b7071fa3bbe0ebfde94f82b68601b9c2988c6"
     },
     "430200": {
       "count": 5155,
@@ -772,12 +772,12 @@
       "idsSha256": "58790c9b493358338bd47a7d778f94fdcbe2410e00006582f845544e139c4b51"
     },
     "430600": {
-      "count": 1592,
-      "idsSha256": "829daaa7f7d48cc3864bf7f03c7bbebccdc5622f791dfdd613d3c0b2f38f2b06"
+      "count": 1594,
+      "idsSha256": "d1f083e85bc525131c3202f3a89cc407879aea3e31f3ed036fc8857e09ab4581"
     },
     "430700": {
-      "count": 5426,
-      "idsSha256": "19ec39e2c5f66a57f660f30ba86ba3b5a77d369494e06a88ff332081fc9df649"
+      "count": 5427,
+      "idsSha256": "6c0988f68313f5c6c37cf05b0d1db9cd104a4204f047428d3cd0856c7e0b75e0"
     },
     "430800": {
       "count": 7511,
@@ -808,8 +808,8 @@
       "idsSha256": "3aa7b1b221d4b3592430d4379426383e0f6b9ebab5551ba475a24e21d621a3a8"
     },
     "440100": {
-      "count": 30854,
-      "idsSha256": "53f3b0c4531bc4fb5bc466b21af0e4bc6e32da8f84c0e2c377eb024d739f3d39"
+      "count": 30875,
+      "idsSha256": "7c8dcce242f75600c2c9388c86449de54a613b30a63a720bae25e91eec48a2a4"
     },
     "440200": {
       "count": 4780,
@@ -824,12 +824,12 @@
       "idsSha256": "81407281c844db6adbc74c6ad47de7295ab4a0163e5caf40933fc6116742a2ba"
     },
     "440500": {
-      "count": 5277,
-      "idsSha256": "8d0e7b99a08be23cd0f19908b71dca16ef42b085a7eba97bff9ed5423c6d0cb8"
+      "count": 5278,
+      "idsSha256": "7934b24738234b7957f7bc2c069bfce9ca782c3dcaffc3065964533fd92b6d48"
     },
     "440600": {
-      "count": 24460,
-      "idsSha256": "a71bc749356bdbb509ef1648a7a7791d203f796fa32b6318b873ef7e86cae915"
+      "count": 24701,
+      "idsSha256": "bc629ba0f2828fe6776b5415f1a51978592144ec172f43115fe4bbd725a657ac"
     },
     "440700": {
       "count": 28091,
@@ -848,8 +848,8 @@
       "idsSha256": "f880a0999fa32d520e417ad4c964b9de69a1bcac921af5a8a9cfa44319c6185d"
     },
     "441300": {
-      "count": 31549,
-      "idsSha256": "e8be7e448953ad9b8992c81d1c7117f16364dba5b221e6b89c31279e6aafa315"
+      "count": 31591,
+      "idsSha256": "b80113302607344a7a7665c02b1b7c8fffd89cf9afe41a83349a823771f4fa9c"
     },
     "441400": {
       "count": 4784,
@@ -880,8 +880,8 @@
       "idsSha256": "9d85df6f0a835ac77cc9aa3406673a601d3fdddc88bc36d1839ef74071c10467"
     },
     "445100": {
-      "count": 3500,
-      "idsSha256": "4ae9a4c7f63355d88f413335baf282e0f0d21215ab371fc19fac20c51fca6fa5"
+      "count": 3501,
+      "idsSha256": "9fc8da0901bdcc5a6c603ca3b21011d04bfcd8382172b76c5841b11942521e93"
     },
     "445200": {
       "count": 7975,
@@ -928,8 +928,8 @@
       "idsSha256": "fa98e2c16425f7f6584dff58a745ae66b3f7079c18705b09243df31106b5a975"
     },
     "451000": {
-      "count": 11065,
-      "idsSha256": "4e12b1b8a42ebf23bd49c832fffe766203546437d4c080cc89daca207403a2ea"
+      "count": 11066,
+      "idsSha256": "e2ff8512df43228bc7a01ef77b3a602788286be0e46d8bcb7c00939103bc33b5"
     },
     "451100": {
       "count": 7732,
@@ -1020,12 +1020,12 @@
       "idsSha256": "a07b3cd082fbdcb186dddf1a87e3909350403d9af899b5b634d85ceb6c41ac01"
     },
     "500000": {
-      "count": 9094,
-      "idsSha256": "66653a3c9394eb466dc4eb0d003bffa1cacde0266517bb0ced65a205fa334422"
+      "count": 9121,
+      "idsSha256": "8cfe0bddab31068e1b71f58351f306daf0aed28c9923173a35c7e0a85e47544a"
     },
     "510100": {
-      "count": 12558,
-      "idsSha256": "e0f6794e2dd7b87eea15eb51e21191c17d050c2cc8a1fa83172f14c0c2ee7dd6"
+      "count": 12560,
+      "idsSha256": "44ad64c1da4d55196ac858e692f8926d148d6c7740626a9afa8eded411554def"
     },
     "510300": {
       "count": 936,
@@ -1040,12 +1040,12 @@
       "idsSha256": "c768d96d57acc4bb262fa98c0708bc64334c1c4e1ffe022af2b3f4b7a01edf39"
     },
     "510600": {
-      "count": 2145,
-      "idsSha256": "70a52a09e140cf9d74242e1610c440358e4e236c3fa82d238ab68c4c8a4119fe"
+      "count": 2148,
+      "idsSha256": "8a99acbea2267690f1946a95793548988437b7c0d1a3b091adb614fef9eb2ad0"
     },
     "510700": {
-      "count": 5146,
-      "idsSha256": "85baaac20de6975540c224e21f5042574cc457bb090bcff584b52401095fe79e"
+      "count": 5562,
+      "idsSha256": "ca7c44bba8c8ced13cd4556fcaf4af12d3a7b4acc8d56414fd78a7ea38ef5c97"
     },
     "510800": {
       "count": 641,
@@ -1072,8 +1072,8 @@
       "idsSha256": "4c9a627e17c3aa3aa8a35b7b11635cb02ede506667e37ed04fdbe9c24b38947b"
     },
     "511500": {
-      "count": 642,
-      "idsSha256": "81104a5e6e3000d486b6b5c7c4bda996a8f8333ab4b32d0a191cf7bb3447c5e2"
+      "count": 644,
+      "idsSha256": "dd8047905d4bce99e366b7487721e55246693015cf1ac3a2410c811834f109e5"
     },
     "511600": {
       "count": 1334,
@@ -1088,8 +1088,8 @@
       "idsSha256": "ea8097f271a0a192c1a60a81d24d6613d63bae1e05fd69cfa709da285a0cd7d4"
     },
     "511900": {
-      "count": 1749,
-      "idsSha256": "05036b8bc87bbe5c01dcdcf4da0b3ae156a36d5ad94e31658ada0f195e6c7688"
+      "count": 1750,
+      "idsSha256": "d17f8649d932a812f447287d0b3db75d0a35efa3ee3d072b23d6f1b4bd8a9f0a"
     },
     "512000": {
       "count": 1120,
@@ -1108,8 +1108,8 @@
       "idsSha256": "aa0456577529db8e74e1e116ec811079901525d8c96aa641a7a0516df9c82950"
     },
     "520100": {
-      "count": 3045,
-      "idsSha256": "5b151e01d36a73092b2aaad152b8b07fcb72cca7845c20b070f3b7d04758a7b9"
+      "count": 3048,
+      "idsSha256": "ac6f72f435a25ce5f651e0fd9ee34ddee077d2aec8b3f4a8f26d5f62bd8d4cfe"
     },
     "520200": {
       "count": 626,
@@ -1192,8 +1192,8 @@
       "idsSha256": "8f30c4b742a4dd529a79239a7dbd4d5113396ec58dd5beca56c113c452c117f2"
     },
     "532900": {
-      "count": 9738,
-      "idsSha256": "18ed91ce3fb1d8a955c00fa0a7e24992645be310f7bfdaa3c02f3834a3693904"
+      "count": 9763,
+      "idsSha256": "6964516aab25f4545e678aa3930ead6db69809de4353082cc987b9e44f1e27bc"
     },
     "533100": {
       "count": 5200,
@@ -1212,20 +1212,20 @@
       "idsSha256": "3ffc5cf4f20fdfbb27dc1f5b4ad65665567a9470c7ec38ebc8b59d34d53ddfeb"
     },
     "540200": {
-      "count": 5597,
-      "idsSha256": "25042cf7801d07c64b63701168ae6c8f9745e071648372bfb350192a84d9805b"
+      "count": 5838,
+      "idsSha256": "0549deb66c1e8193ce0498e3a709b56127eac1662daf8c843be6b98e21d86fb6"
     },
     "540300": {
       "count": 411,
       "idsSha256": "eb264a53613783c19de09e4c7b5f26f5e63939873e9ce3ec676613f84254892c"
     },
     "540400": {
-      "count": 4173,
-      "idsSha256": "0d44a96a1fb4eab91973e42ebccef6bcc4f10e2c27e50f5e3959352cdb0d48a9"
+      "count": 4307,
+      "idsSha256": "4fe21056eea6fda1d982acb093146542fff75026b3c326c86a6d9b9d63f393a2"
     },
     "540500": {
-      "count": 4088,
-      "idsSha256": "e36613dd8c09e028b070c6c4488c2430561a0754e4864d3bee38908a7089ead3"
+      "count": 4341,
+      "idsSha256": "0c167c4731e5b63d744b803e5307ecbf4f04e41382423646a8411fbf0aabe315"
     },
     "540600": {
       "count": 1201,
@@ -1236,24 +1236,24 @@
       "idsSha256": "07006541ebda52bddf98a8454ff9e9c8956f13161d48d10ce6ded4696fad04c5"
     },
     "610100": {
-      "count": 29331,
-      "idsSha256": "2d7ccc4861c7d0b793f731ebedb0fc182c951ca85c0d90cfbe4f80bcfb721c5f"
+      "count": 33756,
+      "idsSha256": "4d7c0d519b7b9b9e7135fdd1cf925c021828b426093ed688ec713fb81d1ecda0"
     },
     "610200": {
       "count": 1175,
       "idsSha256": "77259baf2323f4cd77131c326c5e548847bc31abfb8b7216f859f82171cb27cf"
     },
     "610300": {
-      "count": 17205,
-      "idsSha256": "053d4a5e02df5dd1d9b4caf0ffec58c11610fe3dbddbfc76d5c2197b59869cec"
+      "count": 17325,
+      "idsSha256": "843e9b215ecddc5581c686763b6ba8b5ab0c37390baeb99463f3ef42f213745f"
     },
     "610400": {
       "count": 19697,
       "idsSha256": "c76f850a30b7b816788464fa955b501de481a71e9318fc952e134f12d8581bd2"
     },
     "610500": {
-      "count": 1152,
-      "idsSha256": "813b4db8501859dbb92d06bb43b9bb0167614d4f504feb0d303465e7e9aa9886"
+      "count": 1274,
+      "idsSha256": "ddb22cb76d3f35e978c13e2f6e0502fe08d31b991c9fae8964d8c06716abb241"
     },
     "610600": {
       "count": 4385,
@@ -1364,8 +1364,8 @@
       "idsSha256": "204841da3e9a0eb4b9dd810a3d667ae316e5468943d0d6a7ac289e7f3c189d43"
     },
     "640100": {
-      "count": 3183,
-      "idsSha256": "241fc2d20f1506abce4bdb1da4509b533dbed520319fb6b68389abfff05583ea"
+      "count": 3374,
+      "idsSha256": "694ff73602f0487c3862dbc8a5824f46a033647dee106623702b9e96b25158a6"
     },
     "640200": {
       "count": 5261,

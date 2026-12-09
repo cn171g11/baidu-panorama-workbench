@@ -1,4 +1,4 @@
-import { createHash } from 'node:crypto';
+import { isDeepStrictEqual } from 'node:util';
 import { constants } from 'node:fs';
 import { access, lstat, mkdir, readFile, readdir, realpath, rename, rm, stat, writeFile } from 'node:fs/promises';
 import path from 'node:path';
@@ -6,11 +6,11 @@ import { fileURLToPath } from 'node:url';
 import { randomUUID } from 'node:crypto';
 import { validateCatalog } from './validate_data.mjs';
 import { validatePublicAudit } from '../city-viewer/js/streetview-audit.js';
+import { isArchiveOnlyCollection } from '../city-viewer/js/archive-only-collections.js';
 
 export const PROJECT_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-export const PUBLIC_MODULES = ['app.js', 'map.js', 'report.js', 'coordinates.js', 'metadata.js', 'data-store.js', 'classification.js', 'hidden-flag.js', 'panoid-time.js', 'county-data.js', 'transfer.js', 'load-feedback.js', 'blue-city-data.js', 'streetview-audit.js'];
+export const PUBLIC_MODULES = ['app.js', 'map.js', 'report.js', 'coordinates.js', 'metadata.js', 'data-store.js', 'local-row-storage.js', 'local-import-worker.js', 'classification.js', 'hidden-flag.js', 'panoid-time.js', 'county-data.js', 'transfer.js', 'load-feedback.js', 'blue-city-data.js', 'streetview-audit.js', 'archive-only-collections.js'];
 const PRIVATE_NAME = /(?:^|[._-])(?:agent|history|apikey|credentials?|secrets?|tokens?)(?:[._-]|$)|^\.env/i;
-const sha256 = bytes => createHash('sha256').update(bytes).digest('hex');
 async function exists(target) { try { await access(target, constants.F_OK); return true; } catch (error) { if (error.code === 'ENOENT') return false; throw error; } }
 function inside(parent, target) { const rel = path.relative(parent, target); return rel !== '' && rel !== '..' && !rel.startsWith('..' + path.sep) && !path.isAbsolute(rel); }
 async function safeOutput(root, output) {
@@ -33,12 +33,59 @@ async function copyFile(root, stage, relative) {
 }
 async function cleanup(dist, directory) { if (!inside(dist, directory)) throw new Error('Refusing cleanup outside dist.'); if (await exists(directory)) { if ((await lstat(directory)).isSymbolicLink()) throw new Error('Refusing symlink cleanup.'); await rm(directory, { recursive: true, force: false }); } }
 
+const ACCOUNTING = ['rawRecords','uniquePanoids','exactDuplicates','differingDuplicates','invalidRecords'];
+const zeroCounts = () => Object.fromEntries(ACCOUNTING.map(key => [key, 0]));
+function reconcile(counts, label) {
+  if (!ACCOUNTING.every(key => Number.isSafeInteger(counts[key]) && counts[key] >= 0) || counts.rawRecords !== counts.uniquePanoids + counts.exactDuplicates + counts.differingDuplicates + counts.invalidRecords) throw Error(label + ' source counts do not reconcile');
+}
+// Registry entries are import members, not distinct (filename,SHA) pairs. In particular,
+// the same physical input can be registered in multiple city subsets. Many domestic batches
+// have no single city at all. Only withhold known archive-only memberships; prove the
+// projected unique denominator against the validated collections, never prorate a mixed file.
+export function sourceMembership(file) {
+  const ids = new Set();
+  if (file.city !== undefined) {
+    if (typeof file.city !== 'string' || !/^(?:\d{6}|multi:\d{6}(?:,\d{6})+)$/.test(file.city)) throw Error('Invalid source city scope');
+    for (const id of file.city.replace(/^multi:/,'').split(',')) ids.add(id);
+  }
+  if (file.cities !== undefined) {
+    if (!file.cities || typeof file.cities !== 'object' || Array.isArray(file.cities) || Object.keys(file.cities).some(id => !/^\d{6}$/.test(id))) throw Error('Invalid multi-city source scope');
+    for (const id of Object.keys(file.cities)) ids.add(id);
+  }
+  return [...ids];
+}
+export function domesticRegistry(parsed, catalog, domesticTotal) {
+  if (parsed.provider !== 'baidu' || 'cachePath' in parsed || 'sourceDirectory' in parsed || !Array.isArray(parsed.files)) throw Error('Unsafe provenance metadata');
+  const all = zeroCounts(), domestic = zeroCounts(), files = [];
+  const domesticIds = new Set(catalog.collections.filter(c => !isArchiveOnlyCollection(c)).map(c => c.id));
+  const archiveIds = new Set(catalog.collections.filter(isArchiveOnlyCollection).map(c => c.id));
+  for (const file of parsed.files) {
+    const ids = sourceMembership(file), withheld = ids.some(id => archiveIds.has(id));
+    if (ids.some(id => !domesticIds.has(id) && !archiveIds.has(id)) || (withheld && ids.some(id => domesticIds.has(id))) || (!withheld && file.sourceFormat === 'overseas-converted-json')) throw Error('Cannot separate domestic and overseas source membership');
+    const counts = Object.fromEntries(ACCOUNTING.map(key => [key,file[key] ?? (key.endsWith('Duplicates') || key === 'invalidRecords' ? 0 : undefined)]));
+    reconcile(counts,'Registered');
+    for (const key of ACCOUNTING) { all[key] += counts[key]; if (!withheld) domestic[key] += counts[key]; }
+    if (!withheld) {
+      const {name,city,bytes,sha256} = file;
+      files.push({name,city,bytes,sha256,...counts});
+    }
+  }
+  if (ACCOUNTING.some(key => all[key] !== parsed[key]) || parsed.sourceFiles!==parsed.files.length || all.uniquePanoids !== catalog.total || domestic.uniquePanoids !== domesticTotal) throw Error('Domestic source provenance does not reconcile with catalog');
+  return {schemaVersion:1,provider:'baidu',sourceFiles:files.length,...domestic,inputCoordinateSystem:parsed.inputCoordinateSystem,archiveCoordinateSystem:parsed.archiveCoordinateSystem,files};
+}
+
 export async function buildSite({ root = PROJECT_ROOT, output = 'dist/pages', commit = process.env.GITHUB_SHA || null } = {}) {
   const safe = await safeOutput(root, output); root = safe.root;
   const dataRoot = path.join(root, 'data');
   const validated = await validateCatalog(dataRoot, { includeRows: false });
-  const { catalog, files } = validated;
-  if (catalog.provider !== 'baidu') throw new Error('Only Baidu corpus can be published.');
+  const { catalog: fullCatalog } = validated;
+  if (fullCatalog.provider !== 'baidu') throw new Error('Only Baidu corpus can be published.');
+  // Direct GitHub Raw builds follow the same privacy/publish boundary as Pages: overseas archive
+  // records stay in the local corpus but are omitted from every viewer-visible index and source.
+  const catalog={...fullCatalog,collections:fullCatalog.collections.filter(c=>!isArchiveOnlyCollection(c))};
+  catalog.total=catalog.collections.reduce((n,c)=>n+c.count,0);
+  const publishableIds=new Set(catalog.collections.map(c=>c.id));
+  const files=validated.files.filter(f=>publishableIds.has(f.city));
   const publishCommit = commit && /^[a-f0-9]{40}$/i.test(commit) ? commit : null;
   if (catalog.total && !publishCommit) throw new Error('A full Git commit SHA is required to publish remote GitHub raw shards.');
   const rawBase = publishCommit ? `https://raw.githubusercontent.com/cn171g11/baidu-panorama-workbench/${publishCommit}/data/` : null;
@@ -59,7 +106,9 @@ export async function buildSite({ root = PROJECT_ROOT, output = 'dist/pages', co
       if(!info.isFile()||info.isSymbolicLink()||await realpath(auditPath)!==auditPath||info.size>65536)throw Error('Unsafe street-view audit summary');
       const bytes=await readFile(auditPath);
       if(bytes.length!==info.size)throw Error('Audit size changed');
-      validatePublicAudit(JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(bytes)),catalog.total);
+      // This public document describes the canonical archive, not the domestic viewer subset.
+      const audit=validatePublicAudit(JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(bytes)),fullCatalog.total);
+      if(audit.catalog.collections!==fullCatalog.collections.length||audit.catalog.files!==validated.files.length)throw Error('Public audit differs from archived collection or shard count');
       await mkdir(path.join(stage,'config'),{recursive:true});
       await writeFile(path.join(stage,'config/streetview-audit.json'),bytes,{flag:'wx'});
     }
@@ -105,24 +154,28 @@ export async function buildSite({ root = PROJECT_ROOT, output = 'dist/pages', co
       assets[file.path] = { url: rawBase ? rawBase + file.path : null, storage: 'github-raw', bytes: file.bytes, sha256: file.sha256 };
       rawDataBytes += file.bytes;
     }
-    // Provenance files are already served separately. Keep all numerical accounting in the
-    // viewer catalog but avoid sending each original filename and SHA twice on startup.
     const lightCatalog={...catalog};
-    if(catalog.importSummary){const {files:sourceList,...totals}=catalog.importSummary;lightCatalog.importSummary=totals;}
+    let domesticSourceSummary;
+    const sourceSummaryPath=path.join(dataRoot,'imports','source-summary.json');
+    let registry;
+    if (await exists(sourceSummaryPath)) {
+      if (await realpath(sourceSummaryPath)!==sourceSummaryPath||!(await lstat(sourceSummaryPath)).isFile())throw new Error('Invalid source provenance file.');
+      registry=JSON.parse(await readFile(sourceSummaryPath,'utf8'));
+    } else if (Array.isArray(fullCatalog.importSummary?.files)) {
+      registry={provider:'baidu',...fullCatalog.importSummary};
+    }
+    if (registry) {
+      domesticSourceSummary=domesticRegistry(registry,fullCatalog,catalog.total);
+      if(fullCatalog.importSummary && (ACCOUNTING.some(key=>registry[key]!==fullCatalog.importSummary[key]) || Array.isArray(fullCatalog.importSummary.files)&&!isDeepStrictEqual(registry.files,fullCatalog.importSummary.files)))throw Error('Source registry and archive summary differ');
+      const {files:members,...totals}=domesticSourceSummary;
+      lightCatalog.importSummary={...totals,...(Array.isArray(fullCatalog.importSummary?.inputCoordinateSystems)?{inputCoordinateSystems:fullCatalog.importSummary.inputCoordinateSystems}:{})};
+    } else if (catalog.importSummary && catalog.total!==fullCatalog.total) {
+      throw Error('Cannot project mixed archive provenance without source members');
+    }
     await writeFile(path.join(publicData, 'catalog.json'), JSON.stringify(lightCatalog) + '\n');
     await writeFile(path.join(publicData, 'asset-manifest.json'), JSON.stringify({ schemaVersion:1,provider:'baidu',codec:'identity',source:'github-raw',revision:publishCommit,assets }, null, 2) + '\n');
-    if (catalog.importSummary) {
-      const imports = path.join(publicData, 'imports'); await mkdir(imports, { recursive: true });
-      const name = 'source-summary.json', source = path.join(dataRoot, 'imports', name);
-      if (await exists(source)) {
-        if (await realpath(source) !== source || !(await lstat(source)).isFile()) throw new Error('Invalid source provenance file.');
-        const parsed = JSON.parse(await readFile(source, 'utf8'));
-        if (parsed.provider !== 'baidu' || 'cachePath' in parsed || 'sourceDirectory' in parsed || !Array.isArray(parsed.files)) throw new Error('Unsafe provenance metadata.');
-        const safeSummary = { schemaVersion:1,provider:'baidu',sourceFiles:parsed.sourceFiles,rawRecords:parsed.rawRecords,uniquePanoids:parsed.uniquePanoids,exactDuplicates:parsed.exactDuplicates,differingDuplicates:parsed.differingDuplicates,invalidRecords:parsed.invalidRecords,inputCoordinateSystem:parsed.inputCoordinateSystem,archiveCoordinateSystem:parsed.archiveCoordinateSystem,files:parsed.files.map(({name,city,bytes,sha256,rawRecords,uniquePanoids,exactDuplicates,differingDuplicates})=>({name,city,bytes,sha256,rawRecords,uniquePanoids,exactDuplicates,differingDuplicates})) };
-        await writeFile(path.join(imports,name),JSON.stringify(safeSummary,null,2)+'\n');
-      }
-    }
-    const build = { project:'baidu-panorama-workbench',version:packageData.version,provider:'baidu',schemaVersion:1,total:catalog.total,collections:catalog.collections.length,rawDataBytes,publishedDataSource:catalog.total?'github-raw':'empty',commit:publishCommit,builtAt:new Date().toISOString(),inputRecords:catalog.importSummary?.rawRecords??catalog.total,exactDuplicates:catalog.importSummary?.exactDuplicates??0,differingDuplicates:catalog.importSummary?.differingDuplicates??0 };
+    if(domesticSourceSummary){const imports=path.join(publicData,'imports');await mkdir(imports,{recursive:true});await writeFile(path.join(imports,'source-summary.json'),JSON.stringify(domesticSourceSummary,null,2)+'\n');}
+    const build = { project:'baidu-panorama-workbench',version:packageData.version,provider:'baidu',schemaVersion:1,total:catalog.total,collections:catalog.collections.length,rawDataBytes,publishedDataSource:catalog.total?'github-raw':'empty',commit:publishCommit,builtAt:new Date().toISOString(),inputRecords:lightCatalog.importSummary?.rawRecords??catalog.total,exactDuplicates:lightCatalog.importSummary?.exactDuplicates??0,differingDuplicates:lightCatalog.importSummary?.differingDuplicates??0 };
     await writeFile(path.join(stage,'build.json'),JSON.stringify(build,null,2)+'\n');
     let publishedBytes=0;
     async function inspect(directory) { for (const entry of await readdir(directory,{withFileTypes:true})) { if (PRIVATE_NAME.test(entry.name)||entry.isSymbolicLink()) throw new Error('Private or symlinked publication asset detected.'); const target=path.join(directory,entry.name); if(entry.isDirectory()) await inspect(target); else publishedBytes+=(await stat(target)).size; } }
