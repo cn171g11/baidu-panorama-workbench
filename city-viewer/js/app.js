@@ -570,6 +570,7 @@ function countyCoverageNote(){
   if(scope.unavailable)return '此县级分区未收录，不显示全市点位。';
   if(!city?.count)return '当前范围暂无已发布街景。';
   if(!scope.street)return '当前县缺少已发布的街景县级归属；全市街景不会计入本县。';
+  if(!scope.street.count&&city.boundaryInfo?.partialParent?.mode==='partial-native-component')return '此区在已核验的香港原生父界组件内暂无已发布街景；不代表全区没有街景。';
   if(!scope.street.count)return city.boundaryInfo?.parentUsable===false?'县界未覆盖：无可靠父界，已发布街景保留在未归属分区。':'此县暂无已发布街景。';
   return '';
 }

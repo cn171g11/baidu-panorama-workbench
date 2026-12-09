@@ -11,6 +11,7 @@ import { publishProvinceTransfer } from './blue-dots/province-transfer.mjs';
 import { buildSite, PROJECT_ROOT, sourceMembership } from './build_site.mjs';
 import { publishTimeShard } from './publish_time_shard.mjs';
 import { publishCountyCity } from './counties/publish.mjs';
+import { loadVerifiedParentComponent } from './counties/verified-parent-component.mjs';
 import { COUNTY_PARTITION, validateCountyCatalog } from '../city-viewer/js/county-data.js';
 import {newCaptureSummary,PANOID_TIME_ENCODING} from '../city-viewer/js/panoid-time.js';
 import {categoryFor} from '../city-viewer/js/classification.js';
@@ -203,8 +204,10 @@ async function hasCountySnapshot(root,id){
   const folder=path.join(root,'config/osm-counties');
   // Only a wholly absent snapshot may fall back to flat shards. A partial,
   // unreadable or unsafe configured snapshot must still fail integrity checks.
-  for(const suffix of ['.json','.geojson','.parent.geojson']){
-    try{await lstat(path.join(folder,id+suffix));return true;}
+  const candidates=['.json','.geojson','.parent.geojson'].map(suffix=>path.join(folder,id+suffix));
+  if(id==='810000') candidates.push(path.join(root,'config/reviews/hk-parent-component.json'));
+  for(const file of candidates){
+    try{await lstat(file);return true;}
     catch(error){if(error.code!=='ENOENT')throw error;}
   }
   return false;
@@ -360,19 +363,23 @@ export async function publishPages({root=PROJECT_ROOT,output='dist/pages',commit
      if(useCounty){
       const folder=path.join(root,'config/osm-counties'),metaPath=path.join(folder,city.id+'.json'),geometryPath=path.join(folder,city.id+'.geojson');
       for(const file of [metaPath,geometryPath])if(await realpath(file)!==file||!(await lstat(file)).isFile())throw Error('Unsafe county boundary snapshot');
-      const boundaryInfo=JSON.parse(await readFile(metaPath,'utf8')),geometryBytes=await readFile(geometryPath);
+      const metadataBytes=await readFile(metaPath),boundaryInfo=JSON.parse(metadataBytes),geometryBytes=await readFile(geometryPath);
       const fingerprint={bytes:geometryBytes.length,sha256:createHash('sha256').update(geometryBytes).digest('hex')};
       if(geometryBytes.length>16*1024*1024||boundaryInfo.schemaVersion!==1||boundaryInfo.source!=='OpenStreetMap'||boundaryInfo.cityId!==city.id||boundaryInfo.coordinateSystem!=='WGS84'||fingerprint.sha256!==boundaryInfo.sha256||fingerprint.bytes!==boundaryInfo.bytes)throw Error('County boundary snapshot integrity mismatch');
       const geometry=JSON.parse(geometryBytes.toString('utf8'));
+      // A receipt (if present) is checked irrespective of parentUsable: a changed flag cannot bypass its hashes.
+      const parentComponent=await loadVerifiedParentComponent({root,cityId:city.id,boundaryInfo,geometryBytes,metadataBytes});
       let parentGeometry=null;
-      if(boundaryInfo.parentUsable){
+      if(parentComponent){
+        Object.assign(boundaryInfo,parentComponent.publicationFields);
+      }else if(boundaryInfo.parentUsable){
         const parentPath=path.join(folder,city.id+'.parent.geojson');
         if(await realpath(parentPath)!==parentPath)throw Error('Unsafe OSM parent boundary');
         const parentBytes=await readFile(parentPath),check={bytes:parentBytes.length,sha256:createHash('sha256').update(parentBytes).digest('hex')};
         if(parentBytes.length>16*1024*1024||check.sha256!==boundaryInfo.parentSha256||check.bytes!==boundaryInfo.parentBytes)throw Error('Parent boundary integrity mismatch');
         parentGeometry=JSON.parse(parentBytes.toString('utf8'));
       }
-      const published=await publishCountyCity({root,city:{...city,files:sourcePaths.get(city.id)},verifiedFiles:new Map(city.sourceFiles.map(source=>[source.path,source])),geometry,parentGeometry,requireParent:true,publicData,workRoot:path.join(dist,'county-work'),sourceInfo:boundaryInfo,rowFilter:cityRowFilter,nearestAttribution:config.countyUnknownNearest===true});
+      const published=await publishCountyCity({root,city:{...city,files:sourcePaths.get(city.id)},verifiedFiles:new Map(city.sourceFiles.map(source=>[source.path,source])),geometry,parentGeometry,parentComponent,requireParent:true,publicData,workRoot:path.join(dist,'county-work'),sourceInfo:boundaryInfo,rowFilter:cityRowFilter,nearestAttribution:!parentComponent&&config.countyUnknownNearest===true});
       Object.assign(city,{partition:COUNTY_PARTITION,files:published.files,counties:published.counties,partitionSummary:published.partitionSummary,boundaryInfo,displayCounts:published.displayCounts,captureSummary:published.captureSummary});
       validateCountyCatalog(city);
       for(const [logical,asset] of Object.entries(published.assets))assets[logical]=supplementOnly?{...asset,selection:selectionFor(city.id)}:asset;

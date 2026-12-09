@@ -11,6 +11,7 @@ import { convertCoordinate } from '../../city-viewer/js/coordinates.js';
 import { categoryFor } from '../../city-viewer/js/classification.js';
 import { enrichCapturedRow, newCaptureSummary, addCaptureSummary } from '../../city-viewer/js/panoid-time.js';
 import { prepareCountyMatcher } from './geometry.mjs';
+import { assertVerifiedParentComponent } from './verified-parent-component.mjs';
 
 export const COUNTY_SHARD_ROWS = 25000;
 const displayCounts=()=>({regular:0,hidden:0,timeMachine:0,unknown:0,total:0});
@@ -23,14 +24,20 @@ function relativeInside(parent,file){const rel=path.relative(parent,file);return
  * Only one city's polygons/64KiB per-county buffers are resident; source data is read-only.
  * geometry is a validated FeatureCollection. No polygon -> explicit unmatched fragment.
  */
-export async function publishCountyCity({root,city,verifiedFiles,geometry,parentGeometry=null,requireParent=false,publicData,workRoot,sourceInfo={},maxShardRows=COUNTY_SHARD_ROWS,rowFilter=null,rowTransform=null,nearestAttribution=false}={}) {
+export async function publishCountyCity({root,city,verifiedFiles,geometry,parentGeometry=null,parentComponent=null,requireParent=false,publicData,workRoot,sourceInfo={},maxShardRows=COUNTY_SHARD_ROWS,rowFilter=null,rowTransform=null,nearestAttribution=false}={}) {
   if(!/^\d{6}$/.test(city?.id)||!Number.isSafeInteger(maxShardRows)||maxShardRows<1||maxShardRows>COUNTY_SHARD_ROWS)throw Error('Invalid county publication parameters');
   root=await realpath(path.resolve(root));
   const dist=path.join(root,'dist');workRoot=path.resolve(workRoot);publicData=path.resolve(publicData);
   if(!relativeInside(dist,workRoot)||!relativeInside(dist,publicData))throw Error('County output must be inside project/dist');
   await mkdir(workRoot,{recursive:true});if(await realpath(workRoot)!==workRoot)throw Error('Symlinked county staging denied');
   const matcher=prepareCountyMatcher(geometry||[]);
+  if(parentComponent){
+    assertVerifiedParentComponent(parentComponent,city.id,geometry);
+    if(!requireParent || (parentGeometry&&parentGeometry!==parentComponent.geometry))throw Error('Conflicting partial parent fence');
+    parentGeometry=parentComponent.geometry;
+  }
   const parentMatcher=parentGeometry?prepareCountyMatcher([parentGeometry]):null;
+  const partial=parentComponent?.provenance;
   await mkdir(publicData,{recursive:true});if(await realpath(publicData)!==publicData)throw Error('Symlinked public data directory denied');
   const stage=path.join(workRoot,'county-spool-'+randomUUID());await mkdir(stage);
   const partitionSummary={matched:0,unmatched:0,ambiguous:0,nearest:0,total:0};
@@ -56,11 +63,12 @@ export async function publishCountyCity({root,city,verifiedFiles,geometry,parent
         let row=validateRows([input])[0];if(rowTransform)row=rowTransform(row);if(rowFilter&&!rowFilter(row))continue;const wgs=convertCoordinate(row[1],row[2],'BD-09','WGS84');
         const insideParent=parentMatcher?.assign(wgs[0],wgs[1]).status==='matched';
         let assignment=(requireParent&&!insideParent)?{county:null,status:'unmatched'}:matcher.assign(wgs[0],wgs[1]);
+        if(parentComponent&&assignment.status==='matched'&&!parentComponent.allows(...wgs,assignment.county.id))assignment={county:null,status:'unmatched'};
         let nearestBoundary=null;
         // Unknown rows that no unique county polygon covers are attributed to the nearest
         // county ring segment, with the measured distance kept for audit. Other categories
         // and every existing matched/ambiguous assignment keep their previous semantics.
-        if(assignment.status!=='matched'&&categoryFor(row)==='unknown'&&nearestAttribution){
+        if(!parentComponent&&assignment.status!=='matched'&&categoryFor(row)==='unknown'&&nearestAttribution){
           const nearest=matcher.nearest(wgs[0],wgs[1]);
           if(nearest&&nearest.county){
             assignment={county:nearest.county,status:'nearest'};
@@ -72,7 +80,7 @@ export async function publishCountyCity({root,city,verifiedFiles,geometry,parent
         const descriptor=bucket.descriptor;descriptor.count++;descriptor.bounds=addBounds(descriptor.bounds,row);
         addCounts(descriptor.displayCounts,row);addCounts(cityDisplay,row);addCaptureSummary(descriptor.captureSummary,row);addCaptureSummary(cityTime,row);
         const derived=enrichCapturedRow(row).slice(0,10);
-        derived[9]={...(derived[9]||{}),administrativeArea:{source:'OpenStreetMap',level:'county',cityId:city.id,countyId:assignment.county?.id||null,countyName:assignment.county?.name||null,osmRelationId:assignment.county?.osmRelationId||null,match:assignment.status,boundaryDate:sourceInfo.timestamp||null,...(nearestBoundary?{nearestBoundary}:{}),...(row[9]&&Object.prototype.hasOwnProperty.call(row[9],'administrativeArea')?{sourceValue:row[9].administrativeArea}:{})}};
+        derived[9]={...(derived[9]||{}),administrativeArea:{source:'OpenStreetMap',level:'county',cityId:city.id,countyId:assignment.county?.id||null,countyName:assignment.county?.name||null,osmRelationId:assignment.county?.osmRelationId||null,match:assignment.status,boundaryDate:sourceInfo.timestamp||null,...(partial?{partialParent:{mode:partial.mode,receiptId:partial.receiptId,parentRelationId:partial.parentRelationId,componentIndex:partial.componentIndex}}:{}),...(nearestBoundary?{nearestBoundary}:{}),...(row[9]&&Object.prototype.hasOwnProperty.call(row[9],'administrativeArea')?{sourceValue:row[9].administrativeArea}:{})}};
         let part=bucket.part;if(!part)part=await openPart(bucket);
         part.batch+=(part.count++?',\n':'')+JSON.stringify(derived);
         if(part.batch.length>=64*1024)await flush(part);

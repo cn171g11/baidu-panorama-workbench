@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 1,
+  "id": "hk-r913110-component-11-v1",
+  "mode": "partial-native-component",
+  "cityId": "810000",
+  "parentRelationId": "913110",
+  "coordinateSystem": "WGS84",
+  "fullParentUsable": false,
+  "countyRawSha256": "2081ab93c35144e82514b910197198443a40ff44075180987786f0056b73efa6",
+  "parentRawSha256": "ae5133221a662771e50089763211d1b89e55dae9a4345bd398893955fed921f9",
+  "metadataSha256": "9663937482abebbb2dbf67f786d7ca95dcb6bf23c9e75e24c188fbd40acf9990",
+  "countyGeometrySha256": "9dd4afa666581c74626aef091645e798b65c829262485e9c060a7ebad7d9182b",
+  "parentGeometrySha256": "e22b599475b30038549e0ea032c9ab9ac9255f8d930463d1882448250bc63ed8",
+  "componentIndex": 11,
+  "componentGeometrySha256": "c13de21c6c8998d3a01e5c19239fce736e348eb87372df711db4f0d8c33e9c42",
+  "deniedComponentIndexes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12
+  ],
+  "nativeComponentEdges": 1313,
+  "districts": [
+    {
+      "relation": "2558879",
+      "centres": [
+        {
+          "nodeId": "26412835",
+          "wgs84": [
+            114.1582784,
+            22.2818286
+          ]
+        }
+      ]
+    },
+    {
+      "relation": "2558880",
+      "centres": [
+        {
+          "nodeId": "459499268",
+          "wgs84": [
+            114.2215064,
+            22.2824457
+          ]
+        }
+      ]
+    },
+    {
+      "relation": "2558881",
+      "centres": [
+        {
+          "nodeId": "253290581",
+          "wgs84": [
+            114.1564209,
+            22.2489071
+          ]
+        }
+      ]
+    },
+    {
+      "relation": "2558883",
+      "centres": [
+        {
+          "nodeId": "490729978",
+          "wgs84": [
+            114.1724833,
+            22.2790146
+          ]
+        }
+      ]
+    },
+    {
+      "relation": "2670978",
+      "centres": [
+        {
+          "nodeId": "1295654855",
+          "wgs84": [
+            114.1698105,
+            22.3204156
+          ]
+        }
+      ]
+    },
+    {
+      "relation": "2800200",
+      "centres": [
+        {
+          "nodeId": "2621314796",
+          "wgs84": [
+            114.160851,
+            22.329757
+          ]
+        }
+      ]
+    },
+    {
+      "relation": "2800201",
+      "centres": [
+        {
+          "nodeId": "358321428",
+          "wgs84": [
+            114.1863163,
+            22.3068983
+          ]
+        }
+      ]
+    },
+    {
+      "relation": "2800276",
+      "centres": [
+        {
+          "nodeId": "2390266376",
+          "wgs84": [
+            114.22561,
+            22.312937
+          ]
+        }
+      ]
+    },
+    {
+      "relation": "2800277",
+      "centres": [
+        {
+          "nodeId": "2089480454",
+          "wgs84": [
+            114.1943877,
+            22.3420635
+          ]
+        }
+      ]
+    },
+    {
+      "relation": "7351646",
+      "centres": [
+        {
+          "nodeId": "482150692",
+          "wgs84": [
+            114.1290095,
+            22.3609551
+          ]
+        }
+      ]
+    },
+    {
+      "relation": "8189562",
+      "centres": []
+    },
+    {
+      "relation": "8191142",
+      "centres": []
+    },
+    {
+      "relation": "8368100",
+      "centres": [
+        {
+          "nodeId": "327185199",
+          "wgs84": [
+            114.1134699,
+            22.3716605
+          ]
+        }
+      ]
+    },
+    {
+      "relation": "8477820",
+      "centres": [
+        {
+          "nodeId": "316731268",
+          "wgs84": [
+            114.1904697,
+            22.3815527
+          ]
+        }
+      ]
+    },
+    {
+      "relation": "8480494",
+      "centres": [
+        {
+          "nodeId": "241572623",
+          "wgs84": [
+            113.9770274,
+            22.3908021
+          ]
+        }
+      ]
+    },
+    {
+      "relation": "8480823",
+      "centres": [
+        {
+          "nodeId": "313159855",
+          "wgs84": [
+            114.0259924,
+            22.4445211
+          ]
+        }
+      ]
+    },
+    {
+      "relation": "9159733",
+      "centres": [
+        {
+          "nodeId": "2295984249",
+          "wgs84": [
+            114.1382744,
+            22.4946255
+          ]
+        }
+      ]
+    },
+    {
+      "relation": "9159737",
+      "centres": [
+        {
+          "nodeId": "2525372140",
+          "wgs84": [
+            114.1711328,
+            22.4494017
+          ]
+        }
+      ]
+    }
+  ]
+}

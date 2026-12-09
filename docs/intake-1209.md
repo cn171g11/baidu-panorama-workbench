@@ -37,7 +37,7 @@
 [正式收据](../data/imports/intake-1209.json) `members` 区分每个 ZIP 成员的原始隐藏标记数、四字段原件／入库分类、隐藏 ID 指纹；`byCity` 提供 `name/added/merged/before/after` 和分类。`confirmedIndex` 为完整的“成员名、成员内原件序号、panoid、归档城市或未归属”表记录条数和原始 UTF-8/LF 字节的 SHA。需要具体是哪些 ID，可在当前归档运行以下命令，直接打印逐 ID 名单并对账收据哈希；不会重新请求百度或依赖私有 sdata 内容。
 
 ```powershell
-node --max-old-space-size=128 tools/import_1209_intake.mjs list-hidden 'D:/Downloads/12.9.zip'
+node --max-old-space-size=128 tools/import_1209_intake.mjs list-hidden "<原件目录>/12.9.zip"
 ```
 
 可导出的 20,826 行（另含表头）TSV 的 SHA-256 为 `aea89c91763bcbcab1aa130c5a119374a0982f9bc9b1ca9b4a5095a1805ed354`，1,641,863 字节。本批写入 108 个分片：106 个已有尾片、2 个新片，最大写片 75,791,056 字节。
