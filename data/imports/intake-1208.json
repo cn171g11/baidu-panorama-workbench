@@ -1,0 +1,2030 @@
+{
+  "schemaVersion": 1,
+  "policy": "sdata-four-field-2026-12-06",
+  "coordinateSystem": "BD-09",
+  "zip": {
+    "name": "12.8.zip",
+    "sha256": "8b0a2bd2f775ec67fe86a673ad4abba9715ac7705a5cce0a35e8b2715bdcd67f",
+    "bytes": 3752741,
+    "members": 9,
+    "original": 55812,
+    "archived": 55800,
+    "added": 55728,
+    "merged": 72,
+    "pending": 12,
+    "classification": {
+      "original": {
+        "hidden": 21089,
+        "time-machine": 1093,
+        "unknown": 33630
+      },
+      "added": {
+        "hidden": 21018,
+        "time-machine": 1093,
+        "unknown": 33617
+      },
+      "merged": {
+        "hidden": 59,
+        "time-machine": 0,
+        "unknown": 13
+      },
+      "pending": {
+        "hidden": 12,
+        "time-machine": 0,
+        "unknown": 0
+      }
+    }
+  },
+  "txt": {
+    "name": "streetview-panoids (1).txt",
+    "sha256": "009b25bff31558c25d46d552f52edb2126a2f0726cd1a1fd481aa855405c53fa",
+    "bytes": 352323,
+    "original": 12583,
+    "archived": 12583,
+    "added": 11777,
+    "merged": 806,
+    "pending": 0,
+    "classification": {
+      "original": {
+        "hidden": 12583,
+        "time-machine": 0,
+        "unknown": 0
+      },
+      "added": {
+        "hidden": 11777,
+        "time-machine": 0,
+        "unknown": 0
+      },
+      "merged": {
+        "hidden": 806,
+        "time-machine": 0,
+        "unknown": 0
+      },
+      "pending": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown": 0
+      }
+    }
+  },
+  "overlap": 0,
+  "archive": {
+    "before": 21486730,
+    "after": 21554235,
+    "collections": 396,
+    "shards": 663
+  },
+  "ownershipReview": {
+    "zipOldOwnerClaims": 136,
+    "verifiedPrimary": 72,
+    "polygonVerifiedSameCity": 61,
+    "cityChanges": [
+      {
+        "panoid": "09000100121706181655130295E",
+        "previous": "320400",
+        "city": "320200",
+        "boundaryFile": "320000_full.json",
+        "boundarySha256": "6af17f07a3c83bad7d4d552efdd7f59ba8f7574363d1a686f59bc1d0f91733e7"
+      },
+      {
+        "panoid": "09000100121706181655208565E",
+        "previous": "320400",
+        "city": "320200",
+        "boundaryFile": "320000_full.json",
+        "boundarySha256": "6af17f07a3c83bad7d4d552efdd7f59ba8f7574363d1a686f59bc1d0f91733e7"
+      },
+      {
+        "panoid": "09017000122005271640410942R",
+        "previous": "370300",
+        "city": "371600",
+        "boundaryFile": "370000_full.json",
+        "boundarySha256": "04d600e257db17869aa7fabcfcd6a87a7236791a7f02dd891636f5f58da0133f"
+      }
+    ],
+    "correctedIdsSha256": "d72eb91f36f8e7fbbae1137e709d46c2e9d0e284b9cf9314f5207df829f0b73b",
+    "boundaryManifestSha256": "dc7fc43bc831068cd309d1e850a9c0f5e35c94451ca70df718c30e6a2ccf4cac"
+  },
+  "pendingFile": "imports/intake-1208-pending.json",
+  "byCity": {
+    "110000": {
+      "name": "北京市",
+      "zipAdded": 816,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 816,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 78,
+        "time-machine": 53,
+        "unknown": 685
+      },
+      "previousArchive": 15404,
+      "archive": 16220
+    },
+    "130100": {
+      "name": "石家庄市",
+      "zipAdded": 430,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 430,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 340,
+        "time-machine": 2,
+        "unknown": 88
+      },
+      "previousArchive": 119960,
+      "archive": 120390
+    },
+    "130300": {
+      "name": "秦皇岛市",
+      "zipAdded": 670,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 670,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 634,
+        "time-machine": 0,
+        "unknown": 36
+      },
+      "previousArchive": 115361,
+      "archive": 116031
+    },
+    "130600": {
+      "name": "保定市",
+      "zipAdded": 21,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 21,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 17,
+        "time-machine": 0,
+        "unknown": 4
+      },
+      "previousArchive": 112702,
+      "archive": 112723
+    },
+    "130900": {
+      "name": "沧州市",
+      "zipAdded": 74,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 74,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 12,
+        "time-machine": 0,
+        "unknown": 62
+      },
+      "previousArchive": 106574,
+      "archive": 106648
+    },
+    "131100": {
+      "name": "衡水市",
+      "zipAdded": 42,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 42,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 32,
+        "time-machine": 0,
+        "unknown": 10
+      },
+      "previousArchive": 102892,
+      "archive": 102934
+    },
+    "140100": {
+      "name": "太原市",
+      "zipAdded": 15,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 15,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown": 15
+      },
+      "previousArchive": 121186,
+      "archive": 121201
+    },
+    "140700": {
+      "name": "晋中市",
+      "zipAdded": 227,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 227,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 220,
+        "time-machine": 0,
+        "unknown": 7
+      },
+      "previousArchive": 110201,
+      "archive": 110428
+    },
+    "150400": {
+      "name": "赤峰市",
+      "zipAdded": 145,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 145,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 128,
+        "time-machine": 0,
+        "unknown": 17
+      },
+      "previousArchive": 62713,
+      "archive": 62858
+    },
+    "210700": {
+      "name": "锦州市",
+      "zipAdded": 2,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 2,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown": 2
+      },
+      "previousArchive": 1276,
+      "archive": 1278
+    },
+    "220100": {
+      "name": "长春市",
+      "zipAdded": 892,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 892,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 862,
+        "time-machine": 0,
+        "unknown": 30
+      },
+      "previousArchive": 14558,
+      "archive": 15450
+    },
+    "220200": {
+      "name": "吉林市",
+      "zipAdded": 34,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 34,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 34,
+        "time-machine": 0,
+        "unknown": 0
+      },
+      "previousArchive": 11500,
+      "archive": 11534
+    },
+    "222400": {
+      "name": "延边朝鲜族自治州",
+      "zipAdded": 288,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 288,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 198,
+        "time-machine": 0,
+        "unknown": 90
+      },
+      "previousArchive": 840,
+      "archive": 1128
+    },
+    "310000": {
+      "name": "上海市",
+      "zipAdded": 3823,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 3823,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 158,
+        "time-machine": 726,
+        "unknown": 2939
+      },
+      "previousArchive": 114774,
+      "archive": 118597
+    },
+    "320100": {
+      "name": "南京市",
+      "zipAdded": 2031,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 2031,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 259,
+        "time-machine": 2,
+        "unknown": 1770
+      },
+      "previousArchive": 108238,
+      "archive": 110269
+    },
+    "320200": {
+      "name": "无锡市",
+      "zipAdded": 97,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 97,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 47,
+        "time-machine": 0,
+        "unknown": 50
+      },
+      "previousArchive": 16762,
+      "archive": 16859
+    },
+    "320300": {
+      "name": "徐州市",
+      "zipAdded": 147,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 147,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 26,
+        "time-machine": 0,
+        "unknown": 121
+      },
+      "previousArchive": 111186,
+      "archive": 111333
+    },
+    "320400": {
+      "name": "常州市",
+      "zipAdded": 572,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 572,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 16,
+        "time-machine": 0,
+        "unknown": 556
+      },
+      "previousArchive": 134004,
+      "archive": 134576
+    },
+    "320500": {
+      "name": "苏州市",
+      "zipAdded": 398,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 398,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 43,
+        "time-machine": 1,
+        "unknown": 354
+      },
+      "previousArchive": 118026,
+      "archive": 118424
+    },
+    "320600": {
+      "name": "南通市",
+      "zipAdded": 110,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 110,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 57,
+        "time-machine": 0,
+        "unknown": 53
+      },
+      "previousArchive": 125236,
+      "archive": 125346
+    },
+    "320700": {
+      "name": "连云港市",
+      "zipAdded": 798,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 798,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 576,
+        "time-machine": 1,
+        "unknown": 221
+      },
+      "previousArchive": 120516,
+      "archive": 121314
+    },
+    "320800": {
+      "name": "淮安市",
+      "zipAdded": 2,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 2,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 2,
+        "time-machine": 0,
+        "unknown": 0
+      },
+      "previousArchive": 117030,
+      "archive": 117032
+    },
+    "320900": {
+      "name": "盐城市",
+      "zipAdded": 111,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 111,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 30,
+        "time-machine": 0,
+        "unknown": 81
+      },
+      "previousArchive": 108897,
+      "archive": 109008
+    },
+    "321000": {
+      "name": "扬州市",
+      "zipAdded": 177,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 177,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 21,
+        "time-machine": 0,
+        "unknown": 156
+      },
+      "previousArchive": 121075,
+      "archive": 121252
+    },
+    "321100": {
+      "name": "镇江市",
+      "zipAdded": 1,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 1,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 1,
+        "time-machine": 0,
+        "unknown": 0
+      },
+      "previousArchive": 125726,
+      "archive": 125727
+    },
+    "321200": {
+      "name": "泰州市",
+      "zipAdded": 4,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 4,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 2,
+        "time-machine": 0,
+        "unknown": 2
+      },
+      "previousArchive": 101427,
+      "archive": 101431
+    },
+    "321300": {
+      "name": "宿迁市",
+      "zipAdded": 3,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 3,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 1,
+        "time-machine": 0,
+        "unknown": 2
+      },
+      "previousArchive": 113279,
+      "archive": 113282
+    },
+    "330100": {
+      "name": "杭州市",
+      "zipAdded": 92,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 92,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 5,
+        "time-machine": 0,
+        "unknown": 87
+      },
+      "previousArchive": 127789,
+      "archive": 127881
+    },
+    "330200": {
+      "name": "宁波市",
+      "zipAdded": 799,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 799,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 199,
+        "time-machine": 0,
+        "unknown": 600
+      },
+      "previousArchive": 111687,
+      "archive": 112486
+    },
+    "330300": {
+      "name": "温州市",
+      "zipAdded": 123,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 123,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 12,
+        "time-machine": 0,
+        "unknown": 111
+      },
+      "previousArchive": 111671,
+      "archive": 111794
+    },
+    "330400": {
+      "name": "嘉兴市",
+      "zipAdded": 9,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 9,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown": 9
+      },
+      "previousArchive": 114475,
+      "archive": 114484
+    },
+    "330500": {
+      "name": "湖州市",
+      "zipAdded": 303,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 303,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 84,
+        "time-machine": 0,
+        "unknown": 219
+      },
+      "previousArchive": 119361,
+      "archive": 119664
+    },
+    "330600": {
+      "name": "绍兴市",
+      "zipAdded": 936,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 936,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 913,
+        "time-machine": 0,
+        "unknown": 23
+      },
+      "previousArchive": 105741,
+      "archive": 106677
+    },
+    "330700": {
+      "name": "金华市",
+      "zipAdded": 3,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 3,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 1,
+        "time-machine": 0,
+        "unknown": 2
+      },
+      "previousArchive": 136228,
+      "archive": 136231
+    },
+    "330900": {
+      "name": "舟山市",
+      "zipAdded": 2,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 2,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown": 2
+      },
+      "previousArchive": 54874,
+      "archive": 54876
+    },
+    "331000": {
+      "name": "台州市",
+      "zipAdded": 33,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 33,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 11,
+        "time-machine": 0,
+        "unknown": 22
+      },
+      "previousArchive": 120823,
+      "archive": 120856
+    },
+    "340100": {
+      "name": "合肥市",
+      "zipAdded": 437,
+      "zipMerged": 0,
+      "txtAdded": 7118,
+      "txtMerged": 806,
+      "added": 7555,
+      "merged": 806,
+      "addedTypes": {
+        "hidden": 7298,
+        "time-machine": 22,
+        "unknown": 235
+      },
+      "previousArchive": 114668,
+      "archive": 122223
+    },
+    "340200": {
+      "name": "芜湖市",
+      "zipAdded": 4,
+      "zipMerged": 0,
+      "txtAdded": 3209,
+      "txtMerged": 0,
+      "added": 3213,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 3209,
+        "time-machine": 0,
+        "unknown": 4
+      },
+      "previousArchive": 106349,
+      "archive": 109562
+    },
+    "340300": {
+      "name": "蚌埠市",
+      "zipAdded": 2,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 2,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 1,
+        "time-machine": 0,
+        "unknown": 1
+      },
+      "previousArchive": 103487,
+      "archive": 103489
+    },
+    "340500": {
+      "name": "马鞍山市",
+      "zipAdded": 7,
+      "zipMerged": 0,
+      "txtAdded": 1450,
+      "txtMerged": 0,
+      "added": 1457,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 1451,
+        "time-machine": 0,
+        "unknown": 6
+      },
+      "previousArchive": 102233,
+      "archive": 103690
+    },
+    "340800": {
+      "name": "安庆市",
+      "zipAdded": 239,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 239,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 60,
+        "time-machine": 0,
+        "unknown": 179
+      },
+      "previousArchive": 101019,
+      "archive": 101258
+    },
+    "341100": {
+      "name": "滁州市",
+      "zipAdded": 9,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 9,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown": 9
+      },
+      "previousArchive": 100227,
+      "archive": 100236
+    },
+    "341200": {
+      "name": "阜阳市",
+      "zipAdded": 21,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 21,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 18,
+        "time-machine": 0,
+        "unknown": 3
+      },
+      "previousArchive": 102578,
+      "archive": 102599
+    },
+    "341500": {
+      "name": "六安市",
+      "zipAdded": 32,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 32,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 23,
+        "time-machine": 1,
+        "unknown": 8
+      },
+      "previousArchive": 110311,
+      "archive": 110343
+    },
+    "341600": {
+      "name": "亳州市",
+      "zipAdded": 1,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 1,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 1,
+        "time-machine": 0,
+        "unknown": 0
+      },
+      "previousArchive": 52524,
+      "archive": 52525
+    },
+    "350100": {
+      "name": "福州市",
+      "zipAdded": 112,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 112,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 6,
+        "time-machine": 0,
+        "unknown": 106
+      },
+      "previousArchive": 118003,
+      "archive": 118115
+    },
+    "350200": {
+      "name": "厦门市",
+      "zipAdded": 19,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 19,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 0,
+        "time-machine": 1,
+        "unknown": 18
+      },
+      "previousArchive": 104556,
+      "archive": 104575
+    },
+    "350300": {
+      "name": "莆田市",
+      "zipAdded": 1,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 1,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown": 1
+      },
+      "previousArchive": 56574,
+      "archive": 56575
+    },
+    "350500": {
+      "name": "泉州市",
+      "zipAdded": 13,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 13,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 1,
+        "time-machine": 1,
+        "unknown": 11
+      },
+      "previousArchive": 140539,
+      "archive": 140552
+    },
+    "350600": {
+      "name": "漳州市",
+      "zipAdded": 2,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 2,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown": 2
+      },
+      "previousArchive": 106539,
+      "archive": 106541
+    },
+    "360100": {
+      "name": "南昌市",
+      "zipAdded": 389,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 389,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 324,
+        "time-machine": 1,
+        "unknown": 64
+      },
+      "previousArchive": 109717,
+      "archive": 110106
+    },
+    "360200": {
+      "name": "景德镇市",
+      "zipAdded": 16,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 16,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 15,
+        "time-machine": 0,
+        "unknown": 1
+      },
+      "previousArchive": 57730,
+      "archive": 57746
+    },
+    "360400": {
+      "name": "九江市",
+      "zipAdded": 7,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 7,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 5,
+        "time-machine": 0,
+        "unknown": 2
+      },
+      "previousArchive": 113320,
+      "archive": 113327
+    },
+    "360700": {
+      "name": "赣州市",
+      "zipAdded": 117,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 117,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 34,
+        "time-machine": 0,
+        "unknown": 83
+      },
+      "previousArchive": 106946,
+      "archive": 107063
+    },
+    "361000": {
+      "name": "抚州市",
+      "zipAdded": 4,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 4,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown": 4
+      },
+      "previousArchive": 52920,
+      "archive": 52924
+    },
+    "361100": {
+      "name": "上饶市",
+      "zipAdded": 372,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 372,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 62,
+        "time-machine": 0,
+        "unknown": 310
+      },
+      "previousArchive": 118079,
+      "archive": 118451
+    },
+    "370100": {
+      "name": "济南市",
+      "zipAdded": 1183,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 1183,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 239,
+        "time-machine": 2,
+        "unknown": 942
+      },
+      "previousArchive": 113401,
+      "archive": 114584
+    },
+    "370200": {
+      "name": "青岛市",
+      "zipAdded": 1087,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 1087,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 161,
+        "time-machine": 10,
+        "unknown": 916
+      },
+      "previousArchive": 116489,
+      "archive": 117576
+    },
+    "370300": {
+      "name": "淄博市",
+      "zipAdded": 218,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 218,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 4,
+        "time-machine": 2,
+        "unknown": 212
+      },
+      "previousArchive": 111687,
+      "archive": 111905
+    },
+    "370400": {
+      "name": "枣庄市",
+      "zipAdded": 282,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 282,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 178,
+        "time-machine": 0,
+        "unknown": 104
+      },
+      "previousArchive": 101653,
+      "archive": 101935
+    },
+    "370500": {
+      "name": "东营市",
+      "zipAdded": 243,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 243,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 79,
+        "time-machine": 2,
+        "unknown": 162
+      },
+      "previousArchive": 113171,
+      "archive": 113414
+    },
+    "370600": {
+      "name": "烟台市",
+      "zipAdded": 1696,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 1696,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 236,
+        "time-machine": 0,
+        "unknown": 1460
+      },
+      "previousArchive": 143080,
+      "archive": 144776
+    },
+    "370700": {
+      "name": "潍坊市",
+      "zipAdded": 18,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 18,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 2,
+        "time-machine": 0,
+        "unknown": 16
+      },
+      "previousArchive": 126354,
+      "archive": 126372
+    },
+    "370900": {
+      "name": "泰安市",
+      "zipAdded": 1,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 1,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 1,
+        "time-machine": 0,
+        "unknown": 0
+      },
+      "previousArchive": 107782,
+      "archive": 107783
+    },
+    "371000": {
+      "name": "威海市",
+      "zipAdded": 35,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 35,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 16,
+        "time-machine": 0,
+        "unknown": 19
+      },
+      "previousArchive": 126053,
+      "archive": 126088
+    },
+    "371100": {
+      "name": "日照市",
+      "zipAdded": 5,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 5,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 0,
+        "time-machine": 1,
+        "unknown": 4
+      },
+      "previousArchive": 104810,
+      "archive": 104815
+    },
+    "371300": {
+      "name": "临沂市",
+      "zipAdded": 586,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 586,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 137,
+        "time-machine": 2,
+        "unknown": 447
+      },
+      "previousArchive": 100362,
+      "archive": 100948
+    },
+    "371600": {
+      "name": "滨州市",
+      "zipAdded": 196,
+      "zipMerged": 72,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 196,
+      "merged": 72,
+      "addedTypes": {
+        "hidden": 133,
+        "time-machine": 2,
+        "unknown": 61
+      },
+      "previousArchive": 63682,
+      "archive": 63878
+    },
+    "410100": {
+      "name": "郑州市",
+      "zipAdded": 3559,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 3559,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 1708,
+        "time-machine": 1,
+        "unknown": 1850
+      },
+      "previousArchive": 33893,
+      "archive": 37452
+    },
+    "410200": {
+      "name": "开封市",
+      "zipAdded": 1,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 1,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 1,
+        "time-machine": 0,
+        "unknown": 0
+      },
+      "previousArchive": 100856,
+      "archive": 100857
+    },
+    "410300": {
+      "name": "洛阳市",
+      "zipAdded": 1970,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 1970,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 1726,
+        "time-machine": 0,
+        "unknown": 244
+      },
+      "previousArchive": 125650,
+      "archive": 127620
+    },
+    "410400": {
+      "name": "平顶山市",
+      "zipAdded": 1,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 1,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown": 1
+      },
+      "previousArchive": 112396,
+      "archive": 112397
+    },
+    "410700": {
+      "name": "新乡市",
+      "zipAdded": 57,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 57,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 18,
+        "time-machine": 1,
+        "unknown": 38
+      },
+      "previousArchive": 10523,
+      "archive": 10580
+    },
+    "410800": {
+      "name": "焦作市",
+      "zipAdded": 29,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 29,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 28,
+        "time-machine": 0,
+        "unknown": 1
+      },
+      "previousArchive": 117639,
+      "archive": 117668
+    },
+    "411300": {
+      "name": "南阳市",
+      "zipAdded": 4,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 4,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 2,
+        "time-machine": 0,
+        "unknown": 2
+      },
+      "previousArchive": 106059,
+      "archive": 106063
+    },
+    "411500": {
+      "name": "信阳市",
+      "zipAdded": 4,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 4,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 1,
+        "time-machine": 0,
+        "unknown": 3
+      },
+      "previousArchive": 105405,
+      "archive": 105409
+    },
+    "411700": {
+      "name": "驻马店市",
+      "zipAdded": 354,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 354,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 71,
+        "time-machine": 0,
+        "unknown": 283
+      },
+      "previousArchive": 103142,
+      "archive": 103496
+    },
+    "420100": {
+      "name": "武汉市",
+      "zipAdded": 1836,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 1836,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 550,
+        "time-machine": 3,
+        "unknown": 1283
+      },
+      "previousArchive": 125213,
+      "archive": 127049
+    },
+    "420300": {
+      "name": "十堰市",
+      "zipAdded": 1,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 1,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 1,
+        "time-machine": 0,
+        "unknown": 0
+      },
+      "previousArchive": 56221,
+      "archive": 56222
+    },
+    "420900": {
+      "name": "孝感市",
+      "zipAdded": 510,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 510,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 487,
+        "time-machine": 0,
+        "unknown": 23
+      },
+      "previousArchive": 51373,
+      "archive": 51883
+    },
+    "421000": {
+      "name": "荆州市",
+      "zipAdded": 5,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 5,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 5,
+        "time-machine": 0,
+        "unknown": 0
+      },
+      "previousArchive": 105292,
+      "archive": 105297
+    },
+    "421100": {
+      "name": "黄冈市",
+      "zipAdded": 456,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 456,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 78,
+        "time-machine": 0,
+        "unknown": 378
+      },
+      "previousArchive": 102042,
+      "archive": 102498
+    },
+    "430100": {
+      "name": "长沙市",
+      "zipAdded": 1366,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 1366,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 484,
+        "time-machine": 2,
+        "unknown": 880
+      },
+      "previousArchive": 117501,
+      "archive": 118867
+    },
+    "430200": {
+      "name": "株洲市",
+      "zipAdded": 1175,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 1175,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 968,
+        "time-machine": 5,
+        "unknown": 202
+      },
+      "previousArchive": 104726,
+      "archive": 105901
+    },
+    "430300": {
+      "name": "湘潭市",
+      "zipAdded": 440,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 440,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 384,
+        "time-machine": 0,
+        "unknown": 56
+      },
+      "previousArchive": 106701,
+      "archive": 107141
+    },
+    "430400": {
+      "name": "衡阳市",
+      "zipAdded": 300,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 300,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 287,
+        "time-machine": 0,
+        "unknown": 13
+      },
+      "previousArchive": 110850,
+      "archive": 111150
+    },
+    "430500": {
+      "name": "邵阳市",
+      "zipAdded": 6,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 6,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 3,
+        "time-machine": 0,
+        "unknown": 3
+      },
+      "previousArchive": 100868,
+      "archive": 100874
+    },
+    "430600": {
+      "name": "岳阳市",
+      "zipAdded": 11,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 11,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 1,
+        "time-machine": 0,
+        "unknown": 10
+      },
+      "previousArchive": 102178,
+      "archive": 102189
+    },
+    "430900": {
+      "name": "益阳市",
+      "zipAdded": 55,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 55,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 54,
+        "time-machine": 0,
+        "unknown": 1
+      },
+      "previousArchive": 51966,
+      "archive": 52021
+    },
+    "431000": {
+      "name": "郴州市",
+      "zipAdded": 1,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 1,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 1,
+        "time-machine": 0,
+        "unknown": 0
+      },
+      "previousArchive": 54155,
+      "archive": 54156
+    },
+    "440100": {
+      "name": "广州市",
+      "zipAdded": 294,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 294,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 24,
+        "time-machine": 2,
+        "unknown": 268
+      },
+      "previousArchive": 180883,
+      "archive": 181177
+    },
+    "440200": {
+      "name": "韶关市",
+      "zipAdded": 1027,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 1027,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 43,
+        "time-machine": 0,
+        "unknown": 984
+      },
+      "previousArchive": 55193,
+      "archive": 56220
+    },
+    "440300": {
+      "name": "深圳市",
+      "zipAdded": 4998,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 4998,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 276,
+        "time-machine": 1,
+        "unknown": 4721
+      },
+      "previousArchive": 109497,
+      "archive": 114495
+    },
+    "440400": {
+      "name": "珠海市",
+      "zipAdded": 2386,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 2386,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 22,
+        "time-machine": 77,
+        "unknown": 2287
+      },
+      "previousArchive": 111860,
+      "archive": 114246
+    },
+    "440600": {
+      "name": "佛山市",
+      "zipAdded": 320,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 320,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 85,
+        "time-machine": 5,
+        "unknown": 230
+      },
+      "previousArchive": 128191,
+      "archive": 128511
+    },
+    "440900": {
+      "name": "茂名市",
+      "zipAdded": 973,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 973,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 458,
+        "time-machine": 0,
+        "unknown": 515
+      },
+      "previousArchive": 112875,
+      "archive": 113848
+    },
+    "441300": {
+      "name": "惠州市",
+      "zipAdded": 811,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 811,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 266,
+        "time-machine": 4,
+        "unknown": 541
+      },
+      "previousArchive": 135753,
+      "archive": 136564
+    },
+    "441500": {
+      "name": "汕尾市",
+      "zipAdded": 133,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 133,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 77,
+        "time-machine": 0,
+        "unknown": 56
+      },
+      "previousArchive": 55494,
+      "archive": 55627
+    },
+    "441600": {
+      "name": "河源市",
+      "zipAdded": 547,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 547,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 234,
+        "time-machine": 3,
+        "unknown": 310
+      },
+      "previousArchive": 58537,
+      "archive": 59084
+    },
+    "441800": {
+      "name": "清远市",
+      "zipAdded": 27,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 27,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 5,
+        "time-machine": 0,
+        "unknown": 22
+      },
+      "previousArchive": 110137,
+      "archive": 110164
+    },
+    "441900": {
+      "name": "东莞市",
+      "zipAdded": 29,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 29,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown": 29
+      },
+      "previousArchive": 116537,
+      "archive": 116566
+    },
+    "442000": {
+      "name": "中山市",
+      "zipAdded": 1366,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 1366,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 170,
+        "time-machine": 140,
+        "unknown": 1056
+      },
+      "previousArchive": 107709,
+      "archive": 109075
+    },
+    "450100": {
+      "name": "南宁市",
+      "zipAdded": 124,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 124,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 71,
+        "time-machine": 0,
+        "unknown": 53
+      },
+      "previousArchive": 123314,
+      "archive": 123438
+    },
+    "450200": {
+      "name": "柳州市",
+      "zipAdded": 140,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 140,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 5,
+        "time-machine": 1,
+        "unknown": 134
+      },
+      "previousArchive": 111397,
+      "archive": 111537
+    },
+    "460100": {
+      "name": "海口市",
+      "zipAdded": 3,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 3,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown": 3
+      },
+      "previousArchive": 105254,
+      "archive": 105257
+    },
+    "500000": {
+      "name": "重庆市",
+      "zipAdded": 29,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 29,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown": 29
+      },
+      "previousArchive": 111694,
+      "archive": 111723
+    },
+    "510100": {
+      "name": "成都市",
+      "zipAdded": 196,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 196,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 5,
+        "time-machine": 14,
+        "unknown": 177
+      },
+      "previousArchive": 122419,
+      "archive": 122615
+    },
+    "511900": {
+      "name": "巴中市",
+      "zipAdded": 2,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 2,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 2,
+        "time-machine": 0,
+        "unknown": 0
+      },
+      "previousArchive": 11898,
+      "archive": 11900
+    },
+    "513300": {
+      "name": "甘孜藏族自治州",
+      "zipAdded": 450,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 450,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 450,
+        "time-machine": 0,
+        "unknown": 0
+      },
+      "previousArchive": 20410,
+      "archive": 20860
+    },
+    "520200": {
+      "name": "六盘水市",
+      "zipAdded": 8,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 8,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 2,
+        "time-machine": 0,
+        "unknown": 6
+      },
+      "previousArchive": 50628,
+      "archive": 50636
+    },
+    "530100": {
+      "name": "昆明市",
+      "zipAdded": 74,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 74,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 1,
+        "time-machine": 0,
+        "unknown": 73
+      },
+      "previousArchive": 116809,
+      "archive": 116883
+    },
+    "532900": {
+      "name": "大理白族自治州",
+      "zipAdded": 2,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 2,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 2,
+        "time-machine": 0,
+        "unknown": 0
+      },
+      "previousArchive": 110693,
+      "archive": 110695
+    },
+    "610100": {
+      "name": "西安市",
+      "zipAdded": 4560,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 4560,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 3988,
+        "time-machine": 0,
+        "unknown": 572
+      },
+      "previousArchive": 131517,
+      "archive": 136077
+    },
+    "610300": {
+      "name": "宝鸡市",
+      "zipAdded": 51,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 51,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 41,
+        "time-machine": 0,
+        "unknown": 10
+      },
+      "previousArchive": 118912,
+      "archive": 118963
+    },
+    "610400": {
+      "name": "咸阳市",
+      "zipAdded": 249,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 249,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 64,
+        "time-machine": 0,
+        "unknown": 185
+      },
+      "previousArchive": 121265,
+      "archive": 121514
+    },
+    "610500": {
+      "name": "渭南市",
+      "zipAdded": 333,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 333,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 323,
+        "time-machine": 1,
+        "unknown": 9
+      },
+      "previousArchive": 100964,
+      "archive": 101297
+    },
+    "610600": {
+      "name": "延安市",
+      "zipAdded": 1,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 1,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 1,
+        "time-machine": 0,
+        "unknown": 0
+      },
+      "previousArchive": 4864,
+      "archive": 4865
+    },
+    "610800": {
+      "name": "榆林市",
+      "zipAdded": 404,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 404,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 400,
+        "time-machine": 0,
+        "unknown": 4
+      },
+      "previousArchive": 9637,
+      "archive": 10041
+    },
+    "640200": {
+      "name": "石嘴山市",
+      "zipAdded": 1,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 1,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 1,
+        "time-machine": 0,
+        "unknown": 0
+      },
+      "previousArchive": 45298,
+      "archive": 45299
+    },
+    "650100": {
+      "name": "乌鲁木齐市",
+      "zipAdded": 2465,
+      "zipMerged": 0,
+      "txtAdded": 0,
+      "txtMerged": 0,
+      "added": 2465,
+      "merged": 0,
+      "addedTypes": {
+        "hidden": 208,
+        "time-machine": 1,
+        "unknown": 2256
+      },
+      "previousArchive": 20453,
+      "archive": 22918
+    }
+  }
+}

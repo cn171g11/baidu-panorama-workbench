@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "scope": "2026-12-08 source memberships on existing primary keys only",
+  "entries": [
+    {
+      "name": "baidu-090-0012-5E-crawler-results.json",
+      "sourceSha256": "1386123342ad37fa19ee56751be14cc47944f924976b69a4a6a41c531e5d7fd5",
+      "existingIds": 72,
+      "byCity": {
+        "371600": 72
+      },
+      "sortedPanoidLfSha256": "3ca58a9c679e83dbb0cde91facc2817361f1b53afe7b72c4179bf82d64398639"
+    },
+    {
+      "name": "streetview-panoids (1).txt",
+      "sourceSha256": "009b25bff31558c25d46d552f52edb2126a2f0726cd1a1fd481aa855405c53fa",
+      "existingIds": 806,
+      "byCity": {
+        "340100": 806
+      },
+      "sortedPanoidLfSha256": "62b51c9f65c67bdd14d78355d47d615ca1e27a680d2f748d592d447ec1ad5382"
+    }
+  ]
+}
