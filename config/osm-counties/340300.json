@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "340300",
+  "cityName": "蚌埠市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:41:03Z",
+  "parentTimestamp": "2026-11-21T03:24:09Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "94efa3fea57b69519477f884ae3d5595db1fc29e09d13595710fe2a05a66f6cc",
+  "parentRawSha256": "fce5a1dbb8f15740d9dfd1901c93d188095f29329c100b5c76ad9806428ca90d",
+  "sha256": "3150ff2f7d94f06395764605e45ea75dec9dbb20b0fa56a35f4197c1b4813ea5",
+  "bytes": 195129,
+  "parentBytes": 94792,
+  "parentSha256": "7608f22f6a314b168e21d43f57bc7a626d0e34755f81cce203409b3b73f96858",
+  "countyRelations": [
+    {
+      "id": "osm-r3262327",
+      "name": "蚌山区",
+      "osmRelationId": "3262327",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3262328",
+      "name": "固镇县",
+      "osmRelationId": "3262328",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3262329",
+      "name": "淮上区",
+      "osmRelationId": "3262329",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3262330",
+      "name": "怀远县",
+      "osmRelationId": "3262330",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3262331",
+      "name": "龙子湖区",
+      "osmRelationId": "3262331",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3262332",
+      "name": "五河县",
+      "osmRelationId": "3262332",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3262333",
+      "name": "禹会区",
+      "osmRelationId": "3262333",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3262334",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3262327",
+      "osmRelationId": "3262327",
+      "name": "蚌山区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083225"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3262328",
+      "osmRelationId": "3262328",
+      "name": "固镇县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080421"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3262329",
+      "osmRelationId": "3262329",
+      "name": "淮上区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3262330",
+      "osmRelationId": "3262330",
+      "name": "怀远县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2518589521"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3262331",
+      "osmRelationId": "3262331",
+      "name": "龙子湖区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083594"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3262332",
+      "osmRelationId": "3262332",
+      "name": "五河县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3727888638"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3262333",
+      "osmRelationId": "3262333",
+      "name": "禹会区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083236"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "94efa3fea57b69519477f884ae3d5595db1fc29e09d13595710fe2a05a66f6cc",
+    "parentRawSha256": "fce5a1dbb8f15740d9dfd1901c93d188095f29329c100b5c76ad9806428ca90d",
+    "timestamp": "2026-11-20T23:41:03Z",
+    "parentTimestamp": "2026-11-21T03:24:09Z",
+    "relations": 8,
+    "offlineCache": true
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "341600",
+  "cityName": "亳州市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:47:19Z",
+  "parentTimestamp": "2026-11-21T03:29:21Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "83c609c2f26248eb12a6a3945552d713f45c6ec07becfa1504fce4e87e2b1123",
+  "parentRawSha256": "f9376dad0a92c26f0fe99c68c0549beccad50baab0a2b4a3b49a517a1abd7651",
+  "sha256": "849ef1f952e9968f21b4909272e5ff5b93c80cf3f8b550ec3a0e641b8c96e7be",
+  "bytes": 346587,
+  "parentBytes": 197616,
+  "parentSha256": "8487a7fef9ec256c835a77227cd40943e8c29afc34ef3362f0471c4d80bae8e1",
+  "countyRelations": [
+    {
+      "id": "osm-r3245946",
+      "name": "涡阳县",
+      "osmRelationId": "3245946",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3245947",
+      "name": "利辛县",
+      "osmRelationId": "3245947",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3245948",
+      "name": "蒙城县",
+      "osmRelationId": "3245948",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3245949",
+      "name": "谯城区",
+      "osmRelationId": "3245949",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3245950",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3245946",
+      "osmRelationId": "3245946",
+      "name": "涡阳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080414"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3245947",
+      "osmRelationId": "3245947",
+      "name": "利辛县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081086"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3245948",
+      "osmRelationId": "3245948",
+      "name": "蒙城县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3727857859"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3245949",
+      "osmRelationId": "3245949",
+      "name": "谯城区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "83c609c2f26248eb12a6a3945552d713f45c6ec07becfa1504fce4e87e2b1123",
+    "parentRawSha256": "f9376dad0a92c26f0fe99c68c0549beccad50baab0a2b4a3b49a517a1abd7651",
+    "timestamp": "2026-11-20T23:47:19Z",
+    "parentTimestamp": "2026-11-21T03:29:21Z",
+    "relations": 5,
+    "offlineCache": true
+  }
+}

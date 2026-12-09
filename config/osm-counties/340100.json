@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "340100",
+  "cityName": "合肥市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:40:04Z",
+  "parentTimestamp": "2026-11-21T03:22:07Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "d04065733ae023d865ed597940ee5aa8d4ed180e9de5ae5a70c485d1d2524ff2",
+  "parentRawSha256": "e5d955066142800cbf69e58c7d3085987537d0c368985044552587fa4b4d23b1",
+  "sha256": "341026006ff11f1894e066aeb5dc0e2747e2dd3b51f96b8eb3c9950d44a73c66",
+  "bytes": 1885415,
+  "parentBytes": 490769,
+  "parentSha256": "423aafbd480bded140700d13198b836a4e444054461f72a12eb1aa22e34a8a4d",
+  "countyRelations": [
+    {
+      "id": "osm-r3288956",
+      "name": "包河区",
+      "osmRelationId": "3288956",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3288957",
+      "name": "长丰县",
+      "osmRelationId": "3288957",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3288958",
+      "name": "巢湖市",
+      "osmRelationId": "3288958",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3288959",
+      "name": "肥东县",
+      "osmRelationId": "3288959",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3288960",
+      "name": "肥西县",
+      "osmRelationId": "3288960",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3288961",
+      "name": "庐江县",
+      "osmRelationId": "3288961",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3288962",
+      "name": "庐阳区",
+      "osmRelationId": "3288962",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3288963",
+      "name": "蜀山区",
+      "osmRelationId": "3288963",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3288964",
+      "name": "瑶海区",
+      "osmRelationId": "3288964",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3288965",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3288956",
+      "osmRelationId": "3288956",
+      "name": "包河区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3013754120"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3288957",
+      "osmRelationId": "3288957",
+      "name": "长丰县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3896048030"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3288958",
+      "osmRelationId": "3288958",
+      "name": "巢湖市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244077464"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3288959",
+      "osmRelationId": "3288959",
+      "name": "肥东县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3728619137"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3288960",
+      "osmRelationId": "3288960",
+      "name": "肥西县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3882986980"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3288961",
+      "osmRelationId": "3288961",
+      "name": "庐江县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3882987751"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3288962",
+      "osmRelationId": "3288962",
+      "name": "庐阳区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3578183534"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3288963",
+      "osmRelationId": "3288963",
+      "name": "蜀山区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3013751478"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3288964",
+      "osmRelationId": "3288964",
+      "name": "瑶海区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3013754950"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "d04065733ae023d865ed597940ee5aa8d4ed180e9de5ae5a70c485d1d2524ff2",
+    "parentRawSha256": "e5d955066142800cbf69e58c7d3085987537d0c368985044552587fa4b4d23b1",
+    "timestamp": "2026-11-20T23:40:04Z",
+    "parentTimestamp": "2026-11-21T03:22:07Z",
+    "relations": 10,
+    "offlineCache": true
+  }
+}

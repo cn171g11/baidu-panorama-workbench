@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "350100",
+  "cityName": "福州市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:50:19Z",
+  "parentTimestamp": "2026-11-21T03:31:20Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "a60dbfc65e8479c516d88025c5a7609473cac072ed10d8fa774a3174825cd7d6",
+  "parentRawSha256": "3acda752c427a7ec30f11c4eb43a4733186cfe472aa2ae6cc0d499a4e2d1a131",
+  "sha256": "26fed5bac63571d2e2e0e41b23339400ce2baa53066feb901b4756ebb64a41d7",
+  "bytes": 377849,
+  "parentBytes": 151088,
+  "parentSha256": "08a6e39df12a8700de667fd5c90c0c2406b22c56121d3155effc4a59fb8c2abb",
+  "countyRelations": [
+    {
+      "id": "osm-r3263964",
+      "name": "仓山区",
+      "osmRelationId": "3263964",
+      "adcode": null
+    },
+    {
+      "id": "350112",
+      "name": "长乐区",
+      "osmRelationId": "3263965",
+      "adcode": "350112"
+    },
+    {
+      "id": "osm-r3263966",
+      "name": "福清市",
+      "osmRelationId": "3263966",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3263967",
+      "name": "鼓楼区",
+      "osmRelationId": "3263967",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3263968",
+      "name": "晋安区",
+      "osmRelationId": "3263968",
+      "adcode": null
+    },
+    {
+      "id": "350122",
+      "name": "连江县",
+      "osmRelationId": "3263969",
+      "adcode": "350122"
+    },
+    {
+      "id": "350123",
+      "name": "罗源县",
+      "osmRelationId": "3263970",
+      "adcode": "350123"
+    },
+    {
+      "id": "osm-r3263971",
+      "name": "马尾区",
+      "osmRelationId": "3263971",
+      "adcode": null
+    },
+    {
+      "id": "350121",
+      "name": "闽侯县",
+      "osmRelationId": "3263972",
+      "adcode": "350121"
+    },
+    {
+      "id": "350124",
+      "name": "闽清县",
+      "osmRelationId": "3263973",
+      "adcode": "350124"
+    },
+    {
+      "id": "osm-r3263974",
+      "name": "平潭县",
+      "osmRelationId": "3263974",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3263975",
+      "name": "台江区",
+      "osmRelationId": "3263975",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3263976",
+      "name": "永泰县",
+      "osmRelationId": "3263976",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3263977",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3263964",
+      "osmRelationId": "3263964",
+      "name": "仓山区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244085115"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "350112",
+      "osmRelationId": "3263965",
+      "name": "长乐区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3263966",
+      "osmRelationId": "3263966",
+      "name": "福清市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080010"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3263967",
+      "osmRelationId": "3263967",
+      "name": "鼓楼区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244085113"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3263968",
+      "osmRelationId": "3263968",
+      "name": "晋安区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244085109"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "350122",
+      "osmRelationId": "3263969",
+      "name": "连江县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5097319228"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "350123",
+      "osmRelationId": "3263970",
+      "name": "罗源县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3939047908"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3263971",
+      "osmRelationId": "3263971",
+      "name": "马尾区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244085116"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "350121",
+      "osmRelationId": "3263972",
+      "name": "闽侯县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "350124",
+      "osmRelationId": "3263973",
+      "name": "闽清县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "638909605"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3263974",
+      "osmRelationId": "3263974",
+      "name": "平潭县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3263975",
+      "osmRelationId": "3263975",
+      "name": "台江区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244085114"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3263976",
+      "osmRelationId": "3263976",
+      "name": "永泰县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "868609919"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "a60dbfc65e8479c516d88025c5a7609473cac072ed10d8fa774a3174825cd7d6",
+    "parentRawSha256": "3acda752c427a7ec30f11c4eb43a4733186cfe472aa2ae6cc0d499a4e2d1a131",
+    "timestamp": "2026-11-20T23:50:19Z",
+    "parentTimestamp": "2026-11-21T03:31:20Z",
+    "relations": 14,
+    "offlineCache": true
+  }
+}

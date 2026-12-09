@@ -1,0 +1,249 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "370100",
+  "cityName": "济南市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-21T00:05:34Z",
+  "parentTimestamp": "2026-11-21T03:43:31Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "763fb81b423f8cb1b870dc3e8a4485f2f4d588ca40332ab0a070880e4ad9601d",
+  "parentRawSha256": "74991687d24e5b4876ca515746fc76dc4ee56b7c1fe2915c3acb034160d3fca4",
+  "sha256": "63c39df68b8005f28ff9131cf091e3195ba463c0e805b6103ae52559fb1af6ec",
+  "bytes": 301172,
+  "parentBytes": 110734,
+  "parentSha256": "0672f75df1ba2d2732b658fd6b62758869c7457f095665a6928c9cb091978b91",
+  "countyRelations": [
+    {
+      "id": "osm-r3486452",
+      "name": "平阴县",
+      "osmRelationId": "3486452",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3486470",
+      "name": "商河县",
+      "osmRelationId": "3486470",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3486471",
+      "name": "济阳区",
+      "osmRelationId": "3486471",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3486472",
+      "name": "章丘区",
+      "osmRelationId": "3486472",
+      "adcode": null
+    },
+    {
+      "id": "370117",
+      "name": "钢城区",
+      "osmRelationId": "5676438",
+      "adcode": "370117"
+    },
+    {
+      "id": "370116",
+      "name": "莱芜区",
+      "osmRelationId": "5676439",
+      "adcode": "370116"
+    },
+    {
+      "id": "370113",
+      "name": "长清区",
+      "osmRelationId": "5676874",
+      "adcode": "370113"
+    },
+    {
+      "id": "370104",
+      "name": "槐荫区",
+      "osmRelationId": "5676875",
+      "adcode": "370104"
+    },
+    {
+      "id": "370112",
+      "name": "历城区",
+      "osmRelationId": "5676876",
+      "adcode": "370112"
+    },
+    {
+      "id": "370102",
+      "name": "历下区",
+      "osmRelationId": "5676877",
+      "adcode": "370102"
+    },
+    {
+      "id": "370103",
+      "name": "市中区",
+      "osmRelationId": "5676878",
+      "adcode": "370103"
+    },
+    {
+      "id": "370105",
+      "name": "天桥区",
+      "osmRelationId": "5676879",
+      "adcode": "370105"
+    }
+  ],
+  "parentRelationId": "3486449",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "370100",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3486452",
+      "osmRelationId": "3486452",
+      "name": "平阴县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "8439751410"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3486470",
+      "osmRelationId": "3486470",
+      "name": "商河县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081665"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3486471",
+      "osmRelationId": "3486471",
+      "name": "济阳区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5735447764"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3486472",
+      "osmRelationId": "3486472",
+      "name": "章丘区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6283008458"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "370117",
+      "osmRelationId": "5676438",
+      "name": "钢城区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244085019"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "370116",
+      "osmRelationId": "5676439",
+      "name": "莱芜区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244085010"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "370113",
+      "osmRelationId": "5676874",
+      "name": "长清区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5221481530"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "370104",
+      "osmRelationId": "5676875",
+      "name": "槐荫区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5208069529"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "370112",
+      "osmRelationId": "5676876",
+      "name": "历城区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5221351189"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "370102",
+      "osmRelationId": "5676877",
+      "name": "历下区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244085003"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "370103",
+      "osmRelationId": "5676878",
+      "name": "市中区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5197543951"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "370105",
+      "osmRelationId": "5676879",
+      "name": "天桥区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5199326046"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "763fb81b423f8cb1b870dc3e8a4485f2f4d588ca40332ab0a070880e4ad9601d",
+    "parentRawSha256": "74991687d24e5b4876ca515746fc76dc4ee56b7c1fe2915c3acb034160d3fca4",
+    "timestamp": "2026-11-21T00:05:34Z",
+    "parentTimestamp": "2026-11-21T03:43:31Z",
+    "relations": 13,
+    "offlineCache": true
+  }
+}

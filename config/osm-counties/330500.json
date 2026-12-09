@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "330500",
+  "cityName": "湖州市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:34:51Z",
+  "parentTimestamp": "2026-11-21T03:17:06Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "8d49ee99ca83c5bd7a3e7fa7812e066d9a386c76b2d591bcb4509da23ca8f49d",
+  "parentRawSha256": "bd0a299d923c1f95c54376f814684df7c261702ab1b22540f535e8b69c15d618",
+  "sha256": "2e067268242c2d19f0a48222064128418b448556d6c583aa0f8f5a6c13a4fc28",
+  "bytes": 314178,
+  "parentBytes": 162253,
+  "parentSha256": "4e057df18ef3a5aea2de3a44777b0416a86a175186ccab6f68beae05fb0e9a1b",
+  "countyRelations": [
+    {
+      "id": "osm-r3149729",
+      "name": "安吉县",
+      "osmRelationId": "3149729",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3149734",
+      "name": "长兴县",
+      "osmRelationId": "3149734",
+      "adcode": null
+    },
+    {
+      "id": "330521",
+      "name": "德清县",
+      "osmRelationId": "3149735",
+      "adcode": "330521"
+    },
+    {
+      "id": "osm-r3149736",
+      "name": "南浔区",
+      "osmRelationId": "3149736",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3149737",
+      "name": "吴兴区",
+      "osmRelationId": "3149737",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3149738",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "330500",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3149729",
+      "osmRelationId": "3149729",
+      "name": "安吉县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244075832"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3149734",
+      "osmRelationId": "3149734",
+      "name": "长兴县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244077400"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "330521",
+      "osmRelationId": "3149735",
+      "name": "德清县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "622384940"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3149736",
+      "osmRelationId": "3149736",
+      "name": "南浔区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244085093"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3149737",
+      "osmRelationId": "3149737",
+      "name": "吴兴区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244085094"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "8d49ee99ca83c5bd7a3e7fa7812e066d9a386c76b2d591bcb4509da23ca8f49d",
+    "parentRawSha256": "bd0a299d923c1f95c54376f814684df7c261702ab1b22540f535e8b69c15d618",
+    "timestamp": "2026-11-20T23:34:51Z",
+    "parentTimestamp": "2026-11-21T03:17:06Z",
+    "relations": 6,
+    "offlineCache": true
+  }
+}

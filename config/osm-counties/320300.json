@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "320300",
+  "cityName": "徐州市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:23:48Z",
+  "parentTimestamp": "2026-11-21T03:09:02Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "f262d11465bda0207816a6c9722840df8490dec3460aa1e66dd00862897e298b",
+  "parentRawSha256": "870ca2afcb42e99e773fd87f4ce665ee381f1744c5c99aef950967604a0c388c",
+  "sha256": "b00d464179c44f96a36cde59ed3a5e29eb0da6f55dfcd2db1bc8a975090ff982",
+  "bytes": 402111,
+  "parentBytes": 169248,
+  "parentSha256": "01def67c13a7a1874709f5d95b46d47859a8d99c08185399db48f7ce9533dc7c",
+  "countyRelations": [
+    {
+      "id": "osm-r3218562",
+      "name": "丰县",
+      "osmRelationId": "3218562",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3218563",
+      "name": "鼓楼区",
+      "osmRelationId": "3218563",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3218564",
+      "name": "贾汪区",
+      "osmRelationId": "3218564",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3218565",
+      "name": "沛县",
+      "osmRelationId": "3218565",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3218566",
+      "name": "邳州市",
+      "osmRelationId": "3218566",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3218567",
+      "name": "泉山区",
+      "osmRelationId": "3218567",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3218568",
+      "name": "睢宁县",
+      "osmRelationId": "3218568",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3218569",
+      "name": "铜山区",
+      "osmRelationId": "3218569",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3218570",
+      "name": "新沂市",
+      "osmRelationId": "3218570",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3218571",
+      "name": "云龙区",
+      "osmRelationId": "3218571",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3218572",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "320300",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3218562",
+      "osmRelationId": "3218562",
+      "name": "丰县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3218563",
+      "osmRelationId": "3218563",
+      "name": "鼓楼区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3218564",
+      "osmRelationId": "3218564",
+      "name": "贾汪区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3218565",
+      "osmRelationId": "3218565",
+      "name": "沛县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3218566",
+      "osmRelationId": "3218566",
+      "name": "邳州市",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3218567",
+      "osmRelationId": "3218567",
+      "name": "泉山区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3218568",
+      "osmRelationId": "3218568",
+      "name": "睢宁县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3218569",
+      "osmRelationId": "3218569",
+      "name": "铜山区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3218570",
+      "osmRelationId": "3218570",
+      "name": "新沂市",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3218571",
+      "osmRelationId": "3218571",
+      "name": "云龙区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "f262d11465bda0207816a6c9722840df8490dec3460aa1e66dd00862897e298b",
+    "parentRawSha256": "870ca2afcb42e99e773fd87f4ce665ee381f1744c5c99aef950967604a0c388c",
+    "timestamp": "2026-11-20T23:23:48Z",
+    "parentTimestamp": "2026-11-21T03:09:02Z",
+    "relations": 11,
+    "offlineCache": true
+  }
+}

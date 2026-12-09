@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "320600",
+  "cityName": "南通市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:25:46Z",
+  "parentTimestamp": "2026-11-21T03:10:02Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "923bdef1fd8054ad9faa8f9e9276f92d4cbe63c1f20971e2266daedaa417bfa8",
+  "parentRawSha256": "9df3658300ce0c7189ad8a35eaf38ad133fd1e756930162b721d71e017eaa155",
+  "sha256": "5ac02a3235f2b576623816de9a80be6d41bc0bd262eed43797b144c202dfacd8",
+  "bytes": 259304,
+  "parentBytes": 57363,
+  "parentSha256": "ce9f6a73eb852975ecafbf6a3fec5e14b07eecbbd02c0cbd367101a100b37665",
+  "countyRelations": [
+    {
+      "id": "osm-r3320332",
+      "name": "启东市",
+      "osmRelationId": "3320332",
+      "adcode": null
+    },
+    {
+      "id": "320602",
+      "name": "崇川区",
+      "osmRelationId": "5670633",
+      "adcode": "320602"
+    },
+    {
+      "id": "osm-r5670635",
+      "name": "海安市",
+      "osmRelationId": "5670635",
+      "adcode": null
+    },
+    {
+      "id": "osm-r5670636",
+      "name": "海门区",
+      "osmRelationId": "5670636",
+      "adcode": null
+    },
+    {
+      "id": "osm-r5670637",
+      "name": "如东县",
+      "osmRelationId": "5670637",
+      "adcode": null
+    },
+    {
+      "id": "osm-r5670638",
+      "name": "如皋市",
+      "osmRelationId": "5670638",
+      "adcode": null
+    },
+    {
+      "id": "osm-r5670639",
+      "name": "通州区",
+      "osmRelationId": "5670639",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "4430899",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3320332",
+      "osmRelationId": "3320332",
+      "name": "启东市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081499"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "320602",
+      "osmRelationId": "5670633",
+      "name": "崇川区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740020"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r5670635",
+      "osmRelationId": "5670635",
+      "name": "海安市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3053058243"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r5670636",
+      "osmRelationId": "5670636",
+      "name": "海门区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080523"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r5670637",
+      "osmRelationId": "5670637",
+      "name": "如东县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3053070536"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r5670638",
+      "osmRelationId": "5670638",
+      "name": "如皋市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081680"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r5670639",
+      "osmRelationId": "5670639",
+      "name": "通州区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2703827793"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "923bdef1fd8054ad9faa8f9e9276f92d4cbe63c1f20971e2266daedaa417bfa8",
+    "parentRawSha256": "9df3658300ce0c7189ad8a35eaf38ad133fd1e756930162b721d71e017eaa155",
+    "timestamp": "2026-11-20T23:25:46Z",
+    "parentTimestamp": "2026-11-21T03:10:02Z",
+    "relations": 8,
+    "offlineCache": true
+  }
+}

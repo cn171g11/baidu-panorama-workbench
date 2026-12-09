@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "341700",
+  "cityName": "池州市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:49:20Z",
+  "parentTimestamp": "2026-11-21T03:30:21Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "875aa3c724706f788d2fffe27d8c15ceebf752ecea547faafb3c538034482dd1",
+  "parentRawSha256": "2b5659bfe285e482e29396cb38abcfb6cbacf157899520ca2ead8f973ceb4b9b",
+  "sha256": "446a15e98e9bf6f5b5b2fc6da49a38846f2cccd027fb6b2fa2478daa749f775a",
+  "bytes": 158366,
+  "parentBytes": 91303,
+  "parentSha256": "93005b3ebe9979871b74c2ed4c1ab7fe1705ed3558752faf9c113f3aa4c4c8da",
+  "countyRelations": [
+    {
+      "id": "osm-r3164650",
+      "name": "青阳县",
+      "osmRelationId": "3164650",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3164666",
+      "name": "东至县",
+      "osmRelationId": "3164666",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3164667",
+      "name": "贵池区",
+      "osmRelationId": "3164667",
+      "adcode": null
+    },
+    {
+      "id": "341722",
+      "name": "石台县",
+      "osmRelationId": "3164668",
+      "adcode": "341722"
+    }
+  ],
+  "parentRelationId": "3164669",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3164650",
+      "osmRelationId": "3164650",
+      "name": "青阳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3849145035"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3164666",
+      "osmRelationId": "3164666",
+      "name": "东至县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244078635"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3164667",
+      "osmRelationId": "3164667",
+      "name": "贵池区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3824030295"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "341722",
+      "osmRelationId": "3164668",
+      "name": "石台县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3849145034"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "875aa3c724706f788d2fffe27d8c15ceebf752ecea547faafb3c538034482dd1",
+    "parentRawSha256": "2b5659bfe285e482e29396cb38abcfb6cbacf157899520ca2ead8f973ceb4b9b",
+    "timestamp": "2026-11-20T23:49:20Z",
+    "parentTimestamp": "2026-11-21T03:30:21Z",
+    "relations": 5,
+    "offlineCache": true
+  }
+}

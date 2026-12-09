@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "321000",
+  "cityName": "扬州市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:28:51Z",
+  "parentTimestamp": "2026-11-21T03:13:03Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "f80eff4e1ac95a9384ff17e098d717a4b6ad689150b0d82bd41323f86941dd98",
+  "parentRawSha256": "4cca9f6c1edf6164ac65b963e15c31728284cdb1235e242987a4b7e312dcf66e",
+  "sha256": "981085ee052e55d1ee7d57198cb16827f0a5e09aeda44e9b8b8f6a640a820c44",
+  "bytes": 122865,
+  "parentBytes": 47443,
+  "parentSha256": "166504d058451dae3eab9346d878a1ce5d4d63161aa79266b39f4e417c8ffb4e",
+  "countyRelations": [
+    {
+      "id": "321023",
+      "name": "宝应县",
+      "osmRelationId": "5669507",
+      "adcode": "321023"
+    },
+    {
+      "id": "321084",
+      "name": "高邮市",
+      "osmRelationId": "5669508",
+      "adcode": "321084"
+    },
+    {
+      "id": "321002",
+      "name": "广陵区",
+      "osmRelationId": "5669509",
+      "adcode": "321002"
+    },
+    {
+      "id": "321003",
+      "name": "邗江区",
+      "osmRelationId": "5669510",
+      "adcode": "321003"
+    },
+    {
+      "id": "osm-r5669511",
+      "name": "江都区",
+      "osmRelationId": "5669511",
+      "adcode": null
+    },
+    {
+      "id": "321081",
+      "name": "仪征市",
+      "osmRelationId": "5669512",
+      "adcode": "321081"
+    }
+  ],
+  "parentRelationId": "4430826",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "321000",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "321023",
+      "osmRelationId": "5669507",
+      "name": "宝应县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3387552928"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "321084",
+      "osmRelationId": "5669508",
+      "name": "高邮市",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "321002",
+      "osmRelationId": "5669509",
+      "name": "广陵区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "321003",
+      "osmRelationId": "5669510",
+      "name": "邗江区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r5669511",
+      "osmRelationId": "5669511",
+      "name": "江都区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "321081",
+      "osmRelationId": "5669512",
+      "name": "仪征市",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "f80eff4e1ac95a9384ff17e098d717a4b6ad689150b0d82bd41323f86941dd98",
+    "parentRawSha256": "4cca9f6c1edf6164ac65b963e15c31728284cdb1235e242987a4b7e312dcf66e",
+    "timestamp": "2026-11-20T23:28:51Z",
+    "parentTimestamp": "2026-11-21T03:13:03Z",
+    "relations": 7,
+    "offlineCache": true
+  }
+}

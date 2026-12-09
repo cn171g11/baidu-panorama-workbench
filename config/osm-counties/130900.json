@@ -1,0 +1,314 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "130900",
+  "cityName": "沧州市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:06:18Z",
+  "parentTimestamp": "2026-11-21T02:47:33Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "36918f4ca2239a41e882aacf0c4d32397d35f6ac731cb74840e4fad828bd4e71",
+  "parentRawSha256": "a81aca453a77056e8905bd059ea509ee3eb88801abb5fc4080104136d3f5e2e0",
+  "sha256": "a4867164954b2b4fc7819181a6445d604e5c00c9b26cff4168dcd4067cbd3eb4",
+  "bytes": 343622,
+  "parentBytes": 79752,
+  "parentSha256": "55d92c29a230e5e87b18d3effb4ab01f95e4a74e4fff3748dafaa4143f178099",
+  "countyRelations": [
+    {
+      "id": "130923",
+      "name": "东光县",
+      "osmRelationId": "4595605",
+      "adcode": "130923"
+    },
+    {
+      "id": "130902",
+      "name": "新华区",
+      "osmRelationId": "4595606",
+      "adcode": "130902"
+    },
+    {
+      "id": "130981",
+      "name": "泊头市",
+      "osmRelationId": "4595845",
+      "adcode": "130981"
+    },
+    {
+      "id": "130921",
+      "name": "沧县",
+      "osmRelationId": "5679057",
+      "adcode": "130921"
+    },
+    {
+      "id": "130924",
+      "name": "海兴县",
+      "osmRelationId": "5679058",
+      "adcode": "130924"
+    },
+    {
+      "id": "130984",
+      "name": "河间市",
+      "osmRelationId": "5679059",
+      "adcode": "130984"
+    },
+    {
+      "id": "130983",
+      "name": "黄骅市",
+      "osmRelationId": "5679060",
+      "adcode": "130983"
+    },
+    {
+      "id": "130930",
+      "name": "孟村回族自治县",
+      "osmRelationId": "5679061",
+      "adcode": "130930"
+    },
+    {
+      "id": "130927",
+      "name": "南皮县",
+      "osmRelationId": "5679062",
+      "adcode": "130927"
+    },
+    {
+      "id": "130922",
+      "name": "青县",
+      "osmRelationId": "5679063",
+      "adcode": "130922"
+    },
+    {
+      "id": "130982",
+      "name": "任丘市",
+      "osmRelationId": "5679064",
+      "adcode": "130982"
+    },
+    {
+      "id": "130926",
+      "name": "肃宁县",
+      "osmRelationId": "5679065",
+      "adcode": "130926"
+    },
+    {
+      "id": "130928",
+      "name": "吴桥县",
+      "osmRelationId": "5679066",
+      "adcode": "130928"
+    },
+    {
+      "id": "130929",
+      "name": "献县",
+      "osmRelationId": "5679067",
+      "adcode": "130929"
+    },
+    {
+      "id": "130925",
+      "name": "盐山县",
+      "osmRelationId": "5679068",
+      "adcode": "130925"
+    },
+    {
+      "id": "130903",
+      "name": "运河区",
+      "osmRelationId": "5679069",
+      "adcode": "130903"
+    }
+  ],
+  "parentRelationId": "3443418",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "130900",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "130923",
+      "osmRelationId": "4595605",
+      "name": "东光县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244078556"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130902",
+      "osmRelationId": "4595606",
+      "name": "新华区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084952"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130981",
+      "osmRelationId": "4595845",
+      "name": "泊头市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244076953"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130921",
+      "osmRelationId": "5679057",
+      "name": "沧县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "130924",
+      "osmRelationId": "5679058",
+      "name": "海兴县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080528"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130984",
+      "osmRelationId": "5679059",
+      "name": "河间市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080477"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130983",
+      "osmRelationId": "5679060",
+      "name": "黄骅市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080698"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130930",
+      "osmRelationId": "5679061",
+      "name": "孟村回族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081192"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130927",
+      "osmRelationId": "5679062",
+      "name": "南皮县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "130922",
+      "osmRelationId": "5679063",
+      "name": "青县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081490"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130982",
+      "osmRelationId": "5679064",
+      "name": "任丘市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081732"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130926",
+      "osmRelationId": "5679065",
+      "name": "肃宁县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "130928",
+      "osmRelationId": "5679066",
+      "name": "吴桥县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3968220227"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130929",
+      "osmRelationId": "5679067",
+      "name": "献县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082130"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130925",
+      "osmRelationId": "5679068",
+      "name": "盐山县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082262"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130903",
+      "osmRelationId": "5679069",
+      "name": "运河区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084951"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "36918f4ca2239a41e882aacf0c4d32397d35f6ac731cb74840e4fad828bd4e71",
+    "parentRawSha256": "a81aca453a77056e8905bd059ea509ee3eb88801abb5fc4080104136d3f5e2e0",
+    "timestamp": "2026-11-20T23:06:18Z",
+    "parentTimestamp": "2026-11-21T02:47:33Z",
+    "relations": 17,
+    "offlineCache": true
+  }
+}

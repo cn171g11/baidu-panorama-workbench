@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "340700",
+  "cityName": "铜陵市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:43:01Z",
+  "parentTimestamp": "2026-11-21T03:26:16Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "e4e94692505506c972871e24e8a7fee738c3f2dc3c58e67840ace16cc9e91234",
+  "parentRawSha256": "17ec4e37ab4789738355a38c7ccc39d3b7f75028eaf300a72b501fe25487f2c8",
+  "sha256": "2b30a8771bdc3fc6e16a3c20bd44f17a83aa11b6e0d5433000b3e1a3421a58dd",
+  "bytes": 86733,
+  "parentBytes": 51762,
+  "parentSha256": "edeeda8412a8ec9881d0ff4a6c2d981a1aca692acddffa28b881de34b5fea86f",
+  "countyRelations": [
+    {
+      "id": "osm-r3220386",
+      "name": "枞阳县",
+      "osmRelationId": "3220386",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3262053",
+      "name": "郊区",
+      "osmRelationId": "3262053",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3262055",
+      "name": "铜官区",
+      "osmRelationId": "3262055",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3262056",
+      "name": "义安区",
+      "osmRelationId": "3262056",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3077734",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3220386",
+      "osmRelationId": "3220386",
+      "name": "枞阳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4724823855"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3262053",
+      "osmRelationId": "3262053",
+      "name": "郊区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083587"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3262055",
+      "osmRelationId": "3262055",
+      "name": "铜官区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083588"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3262056",
+      "osmRelationId": "3262056",
+      "name": "义安区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082042"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "e4e94692505506c972871e24e8a7fee738c3f2dc3c58e67840ace16cc9e91234",
+    "parentRawSha256": "17ec4e37ab4789738355a38c7ccc39d3b7f75028eaf300a72b501fe25487f2c8",
+    "timestamp": "2026-11-20T23:43:01Z",
+    "parentTimestamp": "2026-11-21T03:26:16Z",
+    "relations": 5,
+    "offlineCache": true
+  }
+}

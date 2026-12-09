@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "131100",
+  "cityName": "衡水市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:07:21Z",
+  "parentTimestamp": "2026-11-21T02:48:37Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "a4634e410ba71b7446c0a7fa9d1188a76aee4fd3df6b1dfc07add0d01159cc0d",
+  "parentRawSha256": "26b10322b7939635da5c86f528f6c51ee7605b0c6ba89f3d93eefddc4ae99790",
+  "sha256": "161f16e94b74cff379f356f3bbcefef0f9e50b04e3ef0050ad5def8cedfdd04a",
+  "bytes": 121972,
+  "parentBytes": 59569,
+  "parentSha256": "d7fdc8e1339ced5efecb927a459d62dfcc2e16fe663cef10941f3a2e3063d36b",
+  "countyRelations": [
+    {
+      "id": "131128",
+      "name": "阜城县",
+      "osmRelationId": "4595920",
+      "adcode": "131128"
+    },
+    {
+      "id": "131125",
+      "name": "安平县",
+      "osmRelationId": "5681098",
+      "adcode": "131125"
+    },
+    {
+      "id": "131126",
+      "name": "故城县",
+      "osmRelationId": "5681099",
+      "adcode": "131126"
+    },
+    {
+      "id": "131127",
+      "name": "景县",
+      "osmRelationId": "5681100",
+      "adcode": "131127"
+    },
+    {
+      "id": "131181",
+      "name": "冀州区",
+      "osmRelationId": "5681101",
+      "adcode": "131181"
+    },
+    {
+      "id": "131124",
+      "name": "饶阳县",
+      "osmRelationId": "5681102",
+      "adcode": "131124"
+    },
+    {
+      "id": "131182",
+      "name": "深州市",
+      "osmRelationId": "5681103",
+      "adcode": "131182"
+    },
+    {
+      "id": "131102",
+      "name": "桃城区",
+      "osmRelationId": "5681104",
+      "adcode": "131102"
+    },
+    {
+      "id": "131123",
+      "name": "武强县",
+      "osmRelationId": "5681105",
+      "adcode": "131123"
+    },
+    {
+      "id": "131122",
+      "name": "武邑县",
+      "osmRelationId": "5681106",
+      "adcode": "131122"
+    },
+    {
+      "id": "131121",
+      "name": "枣强县",
+      "osmRelationId": "5681107",
+      "adcode": "131121"
+    }
+  ],
+  "parentRelationId": "3443419",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "131100",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "131128",
+      "osmRelationId": "4595920",
+      "name": "阜城县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244079430"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "131125",
+      "osmRelationId": "5681098",
+      "name": "安平县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244075874"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "131126",
+      "osmRelationId": "5681099",
+      "name": "故城县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080392"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "131127",
+      "osmRelationId": "5681100",
+      "name": "景县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080829"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "131181",
+      "osmRelationId": "5681101",
+      "name": "冀州区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080930"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "131124",
+      "osmRelationId": "5681102",
+      "name": "饶阳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081739"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "131182",
+      "osmRelationId": "5681103",
+      "name": "深州市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081628"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "131102",
+      "osmRelationId": "5681104",
+      "name": "桃城区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084960"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "131123",
+      "osmRelationId": "5681105",
+      "name": "武强县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082220"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "131122",
+      "osmRelationId": "5681106",
+      "name": "武邑县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082159"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "131121",
+      "osmRelationId": "5681107",
+      "name": "枣强县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082833"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "a4634e410ba71b7446c0a7fa9d1188a76aee4fd3df6b1dfc07add0d01159cc0d",
+    "parentRawSha256": "26b10322b7939635da5c86f528f6c51ee7605b0c6ba89f3d93eefddc4ae99790",
+    "timestamp": "2026-11-20T23:07:21Z",
+    "parentTimestamp": "2026-11-21T02:48:37Z",
+    "relations": 12,
+    "offlineCache": true
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "331000",
+  "cityName": "台州市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:39:03Z",
+  "parentTimestamp": "2026-11-21T03:20:06Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "da7272e6141280c1bc905317cb6609e18d9977b8ecd2f052c464fb2b79f75c8b",
+  "parentRawSha256": "ec3f7c8dafe090eceeab5c33384af8edb04e423b88d9fe0a6c5740f04689681b",
+  "sha256": "1d6a33a9ae010caceb2b7f0299cdd6a2818a2cbb266bb30546515848bcd8f2ee",
+  "bytes": 1904236,
+  "parentBytes": 602001,
+  "parentSha256": "6871ef5388ea687d95b1a8b29bfeb78337ff5bd17a842c8e580d8b069b612275",
+  "countyRelations": [
+    {
+      "id": "osm-r3478385",
+      "name": "温岭市",
+      "osmRelationId": "3478385",
+      "adcode": null
+    },
+    {
+      "id": "331024",
+      "name": "仙居县",
+      "osmRelationId": "3478386",
+      "adcode": "331024"
+    },
+    {
+      "id": "osm-r3478390",
+      "name": "路桥区",
+      "osmRelationId": "3478390",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3478391",
+      "name": "椒江区",
+      "osmRelationId": "3478391",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3478413",
+      "name": "黄岩区",
+      "osmRelationId": "3478413",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3478414",
+      "name": "临海市",
+      "osmRelationId": "3478414",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3478415",
+      "name": "三门县",
+      "osmRelationId": "3478415",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3478416",
+      "name": "天台县",
+      "osmRelationId": "3478416",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3478417",
+      "name": "玉环市",
+      "osmRelationId": "3478417",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3477550",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "331000",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3478385",
+      "osmRelationId": "3478385",
+      "name": "温岭市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081920"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "331024",
+      "osmRelationId": "3478386",
+      "name": "仙居县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082126"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3478390",
+      "osmRelationId": "3478390",
+      "name": "路桥区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084447"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3478391",
+      "osmRelationId": "3478391",
+      "name": "椒江区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080732"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3478413",
+      "osmRelationId": "3478413",
+      "name": "黄岩区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080689"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3478414",
+      "osmRelationId": "3478414",
+      "name": "临海市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4365808120"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3478415",
+      "osmRelationId": "3478415",
+      "name": "三门县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081699"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3478416",
+      "osmRelationId": "3478416",
+      "name": "天台县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2703828268"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3478417",
+      "osmRelationId": "3478417",
+      "name": "玉环市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3758521257"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "da7272e6141280c1bc905317cb6609e18d9977b8ecd2f052c464fb2b79f75c8b",
+    "parentRawSha256": "ec3f7c8dafe090eceeab5c33384af8edb04e423b88d9fe0a6c5740f04689681b",
+    "timestamp": "2026-11-20T23:39:03Z",
+    "parentTimestamp": "2026-11-21T03:20:06Z",
+    "relations": 10,
+    "offlineCache": true
+  }
+}

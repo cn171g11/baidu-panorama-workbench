@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "341100",
+  "cityName": "滁州市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:45:15Z",
+  "parentTimestamp": "2026-11-21T03:27:21Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "b965a058dbbbba95c551409df77780e84251e47ae22fddfb449fcbea8cd972be",
+  "parentRawSha256": "4925f019ec13fd77fd5a5a473155c6022f80bea8fefb8b2413d1275c2be11c24",
+  "sha256": "0c04becab3e09b2a559519f3d79e6b8bf8d687ca2c0fb0d319563bed23569086",
+  "bytes": 472554,
+  "parentBytes": 262897,
+  "parentSha256": "84a983bce178ca728a6fe9e67407f3d9122227a239dd61c6f7cc687800f54faf",
+  "countyRelations": [
+    {
+      "id": "osm-r3231580",
+      "name": "定远县",
+      "osmRelationId": "3231580",
+      "adcode": null
+    },
+    {
+      "id": "341126",
+      "name": "凤阳县",
+      "osmRelationId": "3231581",
+      "adcode": "341126"
+    },
+    {
+      "id": "341122",
+      "name": "来安县",
+      "osmRelationId": "3231582",
+      "adcode": "341122"
+    },
+    {
+      "id": "osm-r3231583",
+      "name": "琅琊区",
+      "osmRelationId": "3231583",
+      "adcode": null
+    },
+    {
+      "id": "341182",
+      "name": "明光市",
+      "osmRelationId": "3231584",
+      "adcode": "341182"
+    },
+    {
+      "id": "osm-r3231585",
+      "name": "南谯区",
+      "osmRelationId": "3231585",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3231586",
+      "name": "全椒县",
+      "osmRelationId": "3231586",
+      "adcode": null
+    },
+    {
+      "id": "341181",
+      "name": "天长市",
+      "osmRelationId": "3231587",
+      "adcode": "341181"
+    }
+  ],
+  "parentRelationId": "3231588",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3231580",
+      "osmRelationId": "3231580",
+      "name": "定远县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2634868542"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "341126",
+      "osmRelationId": "3231581",
+      "name": "凤阳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2518590356"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "341122",
+      "osmRelationId": "3231582",
+      "name": "来安县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3727886204"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3231583",
+      "osmRelationId": "3231583",
+      "name": "琅琊区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083246"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "341182",
+      "osmRelationId": "3231584",
+      "name": "明光市",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3231585",
+      "osmRelationId": "3231585",
+      "name": "南谯区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083234"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3231586",
+      "osmRelationId": "3231586",
+      "name": "全椒县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081727"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "341181",
+      "osmRelationId": "3231587",
+      "name": "天长市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082084"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "b965a058dbbbba95c551409df77780e84251e47ae22fddfb449fcbea8cd972be",
+    "parentRawSha256": "4925f019ec13fd77fd5a5a473155c6022f80bea8fefb8b2413d1275c2be11c24",
+    "timestamp": "2026-11-20T23:45:15Z",
+    "parentTimestamp": "2026-11-21T03:27:21Z",
+    "relations": 9,
+    "offlineCache": true
+  }
+}

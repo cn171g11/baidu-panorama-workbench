@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "130200",
+  "cityName": "唐山市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:01:21Z",
+  "parentTimestamp": "2026-11-21T02:41:32Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "4af943f08afdadd597d85f9611629e5b8e682d7b0bcba20bf52bc5b8731975ed",
+  "parentRawSha256": "676d05c743b19f3f6509cff9ef26f751574d9cf6a4361bdfbbfcc29d221ccdf6",
+  "sha256": "4f2e9fdf8fe38bbc6f873ad88bbf22a539ed25a1865a91be324149f1e320f86d",
+  "bytes": 396547,
+  "parentBytes": 104399,
+  "parentSha256": "d3f363e7a3ac378ec8c738a8082caf12cc9c8f827428b1b1d59bd32d9c4e58d2",
+  "countyRelations": [
+    {
+      "id": "130281",
+      "name": "遵化市",
+      "osmRelationId": "3291031",
+      "adcode": "130281"
+    },
+    {
+      "id": "130208",
+      "name": "丰润区",
+      "osmRelationId": "3625012",
+      "adcode": "130208"
+    },
+    {
+      "id": "130229",
+      "name": "玉田县",
+      "osmRelationId": "3625013",
+      "adcode": "130229"
+    },
+    {
+      "id": "osm-r3625144",
+      "name": "迁西县",
+      "osmRelationId": "3625144",
+      "adcode": null
+    },
+    {
+      "id": "130223",
+      "name": "滦州市",
+      "osmRelationId": "5641374",
+      "adcode": "130223"
+    },
+    {
+      "id": "130283",
+      "name": "迁安市",
+      "osmRelationId": "5641375",
+      "adcode": "130283"
+    },
+    {
+      "id": "130209",
+      "name": "曹妃甸区",
+      "osmRelationId": "5642212",
+      "adcode": "130209"
+    },
+    {
+      "id": "130204",
+      "name": "古冶区",
+      "osmRelationId": "5642214",
+      "adcode": "130204"
+    },
+    {
+      "id": "130205",
+      "name": "开平区",
+      "osmRelationId": "5642215",
+      "adcode": "130205"
+    },
+    {
+      "id": "130225",
+      "name": "乐亭县",
+      "osmRelationId": "5642216",
+      "adcode": "130225"
+    },
+    {
+      "id": "130224",
+      "name": "滦南县",
+      "osmRelationId": "5642217",
+      "adcode": "130224"
+    },
+    {
+      "id": "130203",
+      "name": "路北区",
+      "osmRelationId": "5642218",
+      "adcode": "130203"
+    },
+    {
+      "id": "130202",
+      "name": "路南区",
+      "osmRelationId": "5642220",
+      "adcode": "130202"
+    }
+  ],
+  "parentRelationId": "2989001",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "130200",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [
+    {
+      "scope": "county",
+      "osmRelationId": "5642213",
+      "name": "丰南区",
+      "reason": "Invalid OSM county relation: member 99 (outer) is relation, not a way; fetch and resolve nested relation geometry explicitly"
+    }
+  ],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "130281",
+      "osmRelationId": "3291031",
+      "name": "遵化市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1598019139"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130208",
+      "osmRelationId": "3625012",
+      "name": "丰润区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2703827579"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130229",
+      "osmRelationId": "3625013",
+      "name": "玉田县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5067744721"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3625144",
+      "osmRelationId": "3625144",
+      "name": "迁西县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081504"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130223",
+      "osmRelationId": "5641374",
+      "name": "滦州市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1582507204"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130283",
+      "osmRelationId": "5641375",
+      "name": "迁安市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081581"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130209",
+      "osmRelationId": "5642212",
+      "name": "曹妃甸区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081799"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130204",
+      "osmRelationId": "5642214",
+      "name": "古冶区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3954588334"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130205",
+      "osmRelationId": "5642215",
+      "name": "开平区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084938"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130225",
+      "osmRelationId": "5642216",
+      "name": "乐亭县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3954588330"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130224",
+      "osmRelationId": "5642217",
+      "name": "滦南县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081238"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130203",
+      "osmRelationId": "5642218",
+      "name": "路北区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084935"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130202",
+      "osmRelationId": "5642220",
+      "name": "路南区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "4af943f08afdadd597d85f9611629e5b8e682d7b0bcba20bf52bc5b8731975ed",
+    "parentRawSha256": "676d05c743b19f3f6509cff9ef26f751574d9cf6a4361bdfbbfcc29d221ccdf6",
+    "timestamp": "2026-11-20T23:01:21Z",
+    "parentTimestamp": "2026-11-21T02:41:32Z",
+    "relations": 15,
+    "offlineCache": true
+  }
+}

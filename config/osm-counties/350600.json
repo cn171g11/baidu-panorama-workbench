@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "350600",
+  "cityName": "漳州市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:55:19Z",
+  "parentTimestamp": "2026-11-21T03:35:21Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "6f2336f885eb25f26ecb10a65098ebf5a01b591cedd242c9d158efd21dfe5108",
+  "parentRawSha256": "def2ef0c5bc992797a118fdc460e12b82b65ccbf3f5a660572a026d10574d372",
+  "sha256": "2fe7a8ae328d266fa1be7261c591723d723a765d6612ea9ca37d6691327b0546",
+  "bytes": 531560,
+  "parentBytes": 129101,
+  "parentSha256": "f085507b7c056b30fe4f0df511ae817a1c0baee18dac2d0e20bbeecf162e64c3",
+  "countyRelations": [
+    {
+      "id": "osm-r3242111",
+      "name": "长泰区",
+      "osmRelationId": "3242111",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3242112",
+      "name": "东山县",
+      "osmRelationId": "3242112",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3242113",
+      "name": "华安县",
+      "osmRelationId": "3242113",
+      "adcode": null
+    },
+    {
+      "id": "350681",
+      "name": "龙海区",
+      "osmRelationId": "3242114",
+      "adcode": "350681"
+    },
+    {
+      "id": "osm-r3242115",
+      "name": "龙文区",
+      "osmRelationId": "3242115",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3242116",
+      "name": "南靖县",
+      "osmRelationId": "3242116",
+      "adcode": null
+    },
+    {
+      "id": "350628",
+      "name": "平和县",
+      "osmRelationId": "3242117",
+      "adcode": "350628"
+    },
+    {
+      "id": "osm-r3242118",
+      "name": "芗城区",
+      "osmRelationId": "3242118",
+      "adcode": null
+    },
+    {
+      "id": "350622",
+      "name": "云霄县",
+      "osmRelationId": "3242119",
+      "adcode": "350622"
+    },
+    {
+      "id": "osm-r3242120",
+      "name": "漳浦县",
+      "osmRelationId": "3242120",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3242121",
+      "name": "诏安县",
+      "osmRelationId": "3242121",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3242122",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3242111",
+      "osmRelationId": "3242111",
+      "name": "长泰区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244077114"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3242112",
+      "osmRelationId": "3242112",
+      "name": "东山县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5099873697"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3242113",
+      "osmRelationId": "3242113",
+      "name": "华安县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3255290568"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "350681",
+      "osmRelationId": "3242114",
+      "name": "龙海区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081077"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3242115",
+      "osmRelationId": "3242115",
+      "name": "龙文区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084735"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3242116",
+      "osmRelationId": "3242116",
+      "name": "南靖县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5099873696"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "350628",
+      "osmRelationId": "3242117",
+      "name": "平和县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081347"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3242118",
+      "osmRelationId": "3242118",
+      "name": "芗城区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244085121"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "350622",
+      "osmRelationId": "3242119",
+      "name": "云霄县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082780"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3242120",
+      "osmRelationId": "3242120",
+      "name": "漳浦县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5099862387"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3242121",
+      "osmRelationId": "3242121",
+      "name": "诏安县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "369487909"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "6f2336f885eb25f26ecb10a65098ebf5a01b591cedd242c9d158efd21dfe5108",
+    "parentRawSha256": "def2ef0c5bc992797a118fdc460e12b82b65ccbf3f5a660572a026d10574d372",
+    "timestamp": "2026-11-20T23:55:19Z",
+    "parentTimestamp": "2026-11-21T03:35:21Z",
+    "relations": 12,
+    "offlineCache": true
+  }
+}

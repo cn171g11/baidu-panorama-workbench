@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "130300",
+  "cityName": "秦皇岛市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:01:21Z",
+  "parentTimestamp": "2026-11-21T02:42:31Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "231f1d0c3ecd7e80ebb5caad25736f4eeb2a4cb5680822c9f426caccb70139f7",
+  "parentRawSha256": "1a5b059565714a844a02ad7999387cc8e57728603cc37759cf3955af5fa11b7d",
+  "sha256": "9cc803ba8875daa5e1466377e850e4316f175d00d669f2bcc82c8a1174493b12",
+  "bytes": 181406,
+  "parentBytes": 40760,
+  "parentSha256": "31da9b89713a4f49432261e491ee1188cf1e81dde38d8f805f05c201247524ca",
+  "countyRelations": [
+    {
+      "id": "130322",
+      "name": "昌黎县",
+      "osmRelationId": "2989649",
+      "adcode": "130322"
+    },
+    {
+      "id": "130304",
+      "name": "北戴河区",
+      "osmRelationId": "2989650",
+      "adcode": "130304"
+    },
+    {
+      "id": "130302",
+      "name": "海港区",
+      "osmRelationId": "2989651",
+      "adcode": "130302"
+    },
+    {
+      "id": "130324",
+      "name": "卢龙县",
+      "osmRelationId": "2989652",
+      "adcode": "130324"
+    },
+    {
+      "id": "130321",
+      "name": "青龙满族自治县",
+      "osmRelationId": "2989653",
+      "adcode": "130321"
+    },
+    {
+      "id": "130303",
+      "name": "山海关区",
+      "osmRelationId": "2989654",
+      "adcode": "130303"
+    },
+    {
+      "id": "130306",
+      "name": "抚宁区",
+      "osmRelationId": "8344839",
+      "adcode": "130306"
+    }
+  ],
+  "parentRelationId": "2989562",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "130300",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "130322",
+      "osmRelationId": "2989649",
+      "name": "昌黎县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244077208"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130304",
+      "osmRelationId": "2989650",
+      "name": "北戴河区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740305"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130302",
+      "osmRelationId": "2989651",
+      "name": "海港区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740303"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130324",
+      "osmRelationId": "2989652",
+      "name": "卢龙县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739047"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130321",
+      "osmRelationId": "2989653",
+      "name": "青龙满族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739048"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130303",
+      "osmRelationId": "2989654",
+      "name": "山海关区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740304"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130306",
+      "osmRelationId": "8344839",
+      "name": "抚宁区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244079199"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "231f1d0c3ecd7e80ebb5caad25736f4eeb2a4cb5680822c9f426caccb70139f7",
+    "parentRawSha256": "1a5b059565714a844a02ad7999387cc8e57728603cc37759cf3955af5fa11b7d",
+    "timestamp": "2026-11-20T23:01:21Z",
+    "parentTimestamp": "2026-11-21T02:42:31Z",
+    "relations": 8,
+    "offlineCache": true
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "140100",
+  "cityName": "太原市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:08:21Z",
+  "parentTimestamp": "2026-11-21T02:49:43Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "f9a1f27f556ee5b04299697732dc15c0d98c0cd3946a009a5886da8189456e63",
+  "parentRawSha256": "c4e390a0ef9a96dfb68d11929d2c76a67a22ed169152484c4f9958718898a46e",
+  "sha256": "12f255b3594fd61f29d1bc9a3a97037d97f2a0c28b00110556044547277fe5ac",
+  "bytes": 198417,
+  "parentBytes": 82786,
+  "parentSha256": "4d9782add79238ed01c562ef240e9d147ca6000da37c6527d08c3a75daca8239",
+  "countyRelations": [
+    {
+      "id": "osm-r3022867",
+      "name": "娄烦县",
+      "osmRelationId": "3022867",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3441528",
+      "name": "古交市",
+      "osmRelationId": "3441528",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3441529",
+      "name": "尖草坪区",
+      "osmRelationId": "3441529",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3441530",
+      "name": "晋源区",
+      "osmRelationId": "3441530",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3441531",
+      "name": "清徐县",
+      "osmRelationId": "3441531",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3441532",
+      "name": "万柏林区",
+      "osmRelationId": "3441532",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3441533",
+      "name": "小店区",
+      "osmRelationId": "3441533",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3441534",
+      "name": "杏花岭区",
+      "osmRelationId": "3441534",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3441535",
+      "name": "阳曲县",
+      "osmRelationId": "3441535",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3441536",
+      "name": "迎泽区",
+      "osmRelationId": "3441536",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3296588",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3022867",
+      "osmRelationId": "3022867",
+      "name": "娄烦县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1697955718"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3441528",
+      "osmRelationId": "3441528",
+      "name": "古交市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2703827858"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3441529",
+      "osmRelationId": "3441529",
+      "name": "尖草坪区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739986"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3441530",
+      "osmRelationId": "3441530",
+      "name": "晋源区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082729"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3441531",
+      "osmRelationId": "3441531",
+      "name": "清徐县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5237832716"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3441532",
+      "osmRelationId": "3441532",
+      "name": "万柏林区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082735"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3441533",
+      "osmRelationId": "3441533",
+      "name": "小店区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739985"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3441534",
+      "osmRelationId": "3441534",
+      "name": "杏花岭区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739988"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3441535",
+      "osmRelationId": "3441535",
+      "name": "阳曲县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3242442597"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3441536",
+      "osmRelationId": "3441536",
+      "name": "迎泽区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739987"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "f9a1f27f556ee5b04299697732dc15c0d98c0cd3946a009a5886da8189456e63",
+    "parentRawSha256": "c4e390a0ef9a96dfb68d11929d2c76a67a22ed169152484c4f9958718898a46e",
+    "timestamp": "2026-11-20T23:08:21Z",
+    "parentTimestamp": "2026-11-21T02:49:43Z",
+    "relations": 11,
+    "offlineCache": true
+  }
+}

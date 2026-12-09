@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "341000",
+  "cityName": "黄山市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:44:11Z",
+  "parentTimestamp": "2026-11-21T03:27:21Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "643dafe93e0a41472e78dab63e3424fb4a1ee48c199af7ec96742038a8fc4be3",
+  "parentRawSha256": "66e68b2888085191aa5ae1ac9c49ccae91432edac2eb70c17109424b7c6be424",
+  "sha256": "668389b4ca8d54307a2b060f067fbbf061170c560be2df30025e4a39192e97ba",
+  "bytes": 306746,
+  "parentBytes": 124714,
+  "parentSha256": "cbbe09b6171b21aa1bc7811d2abc6e5495a40df1af980a9f223c0bfbd1f97bfe",
+  "countyRelations": [
+    {
+      "id": "osm-r2992491",
+      "name": "黄山区",
+      "osmRelationId": "2992491",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2992492",
+      "name": "徽州区",
+      "osmRelationId": "2992492",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2992493",
+      "name": "祁门县",
+      "osmRelationId": "2992493",
+      "adcode": null
+    },
+    {
+      "id": "341021",
+      "name": "歙县",
+      "osmRelationId": "2992494",
+      "adcode": "341021"
+    },
+    {
+      "id": "osm-r2992495",
+      "name": "屯溪区",
+      "osmRelationId": "2992495",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2992496",
+      "name": "休宁县",
+      "osmRelationId": "2992496",
+      "adcode": null
+    },
+    {
+      "id": "341023",
+      "name": "黟县",
+      "osmRelationId": "2992497",
+      "adcode": "341023"
+    }
+  ],
+  "parentRelationId": "2992498",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r2992491",
+      "osmRelationId": "2992491",
+      "name": "黄山区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083275"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2992492",
+      "osmRelationId": "2992492",
+      "name": "徽州区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083287"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2992493",
+      "osmRelationId": "2992493",
+      "name": "祁门县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "946016172"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "341021",
+      "osmRelationId": "2992494",
+      "name": "歙县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3728600618"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2992495",
+      "osmRelationId": "2992495",
+      "name": "屯溪区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082009"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2992496",
+      "osmRelationId": "2992496",
+      "name": "休宁县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3728605169"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "341023",
+      "osmRelationId": "2992497",
+      "name": "黟县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "800570276"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "643dafe93e0a41472e78dab63e3424fb4a1ee48c199af7ec96742038a8fc4be3",
+    "parentRawSha256": "66e68b2888085191aa5ae1ac9c49ccae91432edac2eb70c17109424b7c6be424",
+    "timestamp": "2026-11-20T23:44:11Z",
+    "parentTimestamp": "2026-11-21T03:27:21Z",
+    "relations": 8,
+    "offlineCache": true
+  }
+}

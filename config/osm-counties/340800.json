@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "340800",
+  "cityName": "安庆市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:44:11Z",
+  "parentTimestamp": "2026-11-21T03:26:16Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "ad4908a7819c9f2f1976893962f7fc8bbbca5eadded73db68fdd39906176119c",
+  "parentRawSha256": "218fa02d57187f269719de17cf6d380e4b66ca71ab3593327457b82754276807",
+  "sha256": "cdd39cbe6b829dd408ffd6b6a1f30f45536ce0387b12e06367883cbc8f4ce9a9",
+  "bytes": 366902,
+  "parentBytes": 107675,
+  "parentSha256": "605ed56a4b53594c9c3ba4aeaef7fc3a6d49d8a94d023a12045d3b8979709d8b",
+  "countyRelations": [
+    {
+      "id": "osm-r3220376",
+      "name": "大观区",
+      "osmRelationId": "3220376",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3220377",
+      "name": "怀宁县",
+      "osmRelationId": "3220377",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3220378",
+      "name": "潜山市",
+      "osmRelationId": "3220378",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3220379",
+      "name": "宿松县",
+      "osmRelationId": "3220379",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3220380",
+      "name": "太湖县",
+      "osmRelationId": "3220380",
+      "adcode": null
+    },
+    {
+      "id": "340881",
+      "name": "桐城市",
+      "osmRelationId": "3220381",
+      "adcode": "340881"
+    },
+    {
+      "id": "osm-r3220382",
+      "name": "望江县",
+      "osmRelationId": "3220382",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3220383",
+      "name": "迎江区",
+      "osmRelationId": "3220383",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3220384",
+      "name": "宜秀区",
+      "osmRelationId": "3220384",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3220385",
+      "name": "岳西县",
+      "osmRelationId": "3220385",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3220387",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3220376",
+      "osmRelationId": "3220376",
+      "name": "大观区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083369"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3220377",
+      "osmRelationId": "3220377",
+      "name": "怀宁县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "768032732"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3220378",
+      "osmRelationId": "3220378",
+      "name": "潜山市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3849103304"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3220379",
+      "osmRelationId": "3220379",
+      "name": "宿松县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081834"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3220380",
+      "osmRelationId": "3220380",
+      "name": "太湖县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4859928412"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "340881",
+      "osmRelationId": "3220381",
+      "name": "桐城市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082055"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3220382",
+      "osmRelationId": "3220382",
+      "name": "望江县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3849145033"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3220383",
+      "osmRelationId": "3220383",
+      "name": "迎江区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083374"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3220384",
+      "osmRelationId": "3220384",
+      "name": "宜秀区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3824028377"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3220385",
+      "osmRelationId": "3220385",
+      "name": "岳西县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3849137141"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "ad4908a7819c9f2f1976893962f7fc8bbbca5eadded73db68fdd39906176119c",
+    "parentRawSha256": "218fa02d57187f269719de17cf6d380e4b66ca71ab3593327457b82754276807",
+    "timestamp": "2026-11-20T23:44:11Z",
+    "parentTimestamp": "2026-11-21T03:26:16Z",
+    "relations": 11,
+    "offlineCache": true
+  }
+}

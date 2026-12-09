@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "370400",
+  "cityName": "枣庄市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-21T00:07:34Z",
+  "parentTimestamp": "2026-11-21T03:46:35Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "ae8c5843380126fc6bf74835bd719cee5d969d7668884c7e7496616cecf9e4c3",
+  "parentRawSha256": "da9c0a7576cfd64d96211900a85c67aa7115b962068a5756b77bdca2006651b7",
+  "sha256": "cde703aad7969bceaa12563b55fcf5eda11aa1aede5a72cd732b36fa36140b32",
+  "bytes": 243796,
+  "parentBytes": 131660,
+  "parentSha256": "82c33c8bcbe06420ee101a2c0765ba05c2e31c3b846ffa9dd2497f4dc8b333cf",
+  "countyRelations": [
+    {
+      "id": "osm-r3246756",
+      "name": "山亭区",
+      "osmRelationId": "3246756",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3246757",
+      "name": "市中区",
+      "osmRelationId": "3246757",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3246758",
+      "name": "台儿庄区",
+      "osmRelationId": "3246758",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3246759",
+      "name": "滕州市",
+      "osmRelationId": "3246759",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3246760",
+      "name": "薛城区",
+      "osmRelationId": "3246760",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3246761",
+      "name": "峄城区",
+      "osmRelationId": "3246761",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3246762",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3246756",
+      "osmRelationId": "3246756",
+      "name": "山亭区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739062"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3246757",
+      "osmRelationId": "3246757",
+      "name": "市中区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3246758",
+      "osmRelationId": "3246758",
+      "name": "台儿庄区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244085044"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3246759",
+      "osmRelationId": "3246759",
+      "name": "滕州市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244085042"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3246760",
+      "osmRelationId": "3246760",
+      "name": "薛城区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3246761",
+      "osmRelationId": "3246761",
+      "name": "峄城区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244085053"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "ae8c5843380126fc6bf74835bd719cee5d969d7668884c7e7496616cecf9e4c3",
+    "parentRawSha256": "da9c0a7576cfd64d96211900a85c67aa7115b962068a5756b77bdca2006651b7",
+    "timestamp": "2026-11-21T00:07:34Z",
+    "parentTimestamp": "2026-11-21T03:46:35Z",
+    "relations": 7,
+    "offlineCache": true
+  }
+}

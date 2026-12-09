@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "340200",
+  "cityName": "芜湖市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:41:03Z",
+  "parentTimestamp": "2026-11-21T03:23:08Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "68029520e5d94d2b529f83e429bc5d0428b27cb7d3cb2a186ab47dfc57d3d4a4",
+  "parentRawSha256": "8110d56b124fabb287fbd82978a969d20b66ae53d0cf3811e3b0c0d8f7ff579f",
+  "sha256": "fe7a602b6f6517d3e5f61c7a4cb184da81f1fecf7dc096304be09c0e78571aff",
+  "bytes": 179977,
+  "parentBytes": 91475,
+  "parentSha256": "018c85708d8611db84ca5e70ff5dc4b7d6e9966952d6027948292264ef899318",
+  "countyRelations": [
+    {
+      "id": "340222",
+      "name": "繁昌区",
+      "osmRelationId": "3262028",
+      "adcode": "340222"
+    },
+    {
+      "id": "340202",
+      "name": "镜湖区",
+      "osmRelationId": "3262029",
+      "adcode": "340202"
+    },
+    {
+      "id": "340207",
+      "name": "鸠江区",
+      "osmRelationId": "3262030",
+      "adcode": "340207"
+    },
+    {
+      "id": "osm-r3262031",
+      "name": "南陵县",
+      "osmRelationId": "3262031",
+      "adcode": null
+    },
+    {
+      "id": "340221",
+      "name": "湾沚区",
+      "osmRelationId": "3262033",
+      "adcode": "340221"
+    },
+    {
+      "id": "osm-r3262034",
+      "name": "无为市",
+      "osmRelationId": "3262034",
+      "adcode": null
+    },
+    {
+      "id": "340203",
+      "name": "弋江区",
+      "osmRelationId": "3262035",
+      "adcode": "340203"
+    }
+  ],
+  "parentRelationId": "3262036",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "340222",
+      "osmRelationId": "3262028",
+      "name": "繁昌区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244078987"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "340202",
+      "osmRelationId": "3262029",
+      "name": "镜湖区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083257"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "340207",
+      "osmRelationId": "3262030",
+      "name": "鸠江区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4866202678"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3262031",
+      "osmRelationId": "3262031",
+      "name": "南陵县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081476"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "340221",
+      "osmRelationId": "3262033",
+      "name": "湾沚区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3728599727"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3262034",
+      "osmRelationId": "3262034",
+      "name": "无为市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3771328057"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "340203",
+      "osmRelationId": "3262035",
+      "name": "弋江区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3824013480"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "68029520e5d94d2b529f83e429bc5d0428b27cb7d3cb2a186ab47dfc57d3d4a4",
+    "parentRawSha256": "8110d56b124fabb287fbd82978a969d20b66ae53d0cf3811e3b0c0d8f7ff579f",
+    "timestamp": "2026-11-20T23:41:03Z",
+    "parentTimestamp": "2026-11-21T03:23:08Z",
+    "relations": 8,
+    "offlineCache": true
+  }
+}

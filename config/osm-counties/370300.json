@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "370300",
+  "cityName": "淄博市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-21T00:07:34Z",
+  "parentTimestamp": "2026-11-21T03:45:36Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "715bcfd1f6b060dcdce9c827b29e02567a658c5797a57d5329bc084a52449157",
+  "parentRawSha256": "82d1e3c1f1e38a442a764a74cd5176ac2fc3ef91111b1235349cc0e75c604a69",
+  "sha256": "747df11836067cc5a393212222930ffa4c7e31e7b226fa69cf4d44c0e05f5e94",
+  "bytes": 94804,
+  "parentBytes": 65936,
+  "parentSha256": "1600f7c8856b0c3883bfc09b25896759e7158503717a05ed181c4e30a9b3477e",
+  "countyRelations": [
+    {
+      "id": "osm-r3468495",
+      "name": "博山区",
+      "osmRelationId": "3468495",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3468496",
+      "name": "高青县",
+      "osmRelationId": "3468496",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3468497",
+      "name": "桓台县",
+      "osmRelationId": "3468497",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3468498",
+      "name": "临淄区",
+      "osmRelationId": "3468498",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3468499",
+      "name": "沂源县",
+      "osmRelationId": "3468499",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3468500",
+      "name": "张店区",
+      "osmRelationId": "3468500",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3468501",
+      "name": "周村区",
+      "osmRelationId": "3468501",
+      "adcode": null
+    },
+    {
+      "id": "370302",
+      "name": "淄川区",
+      "osmRelationId": "3468502",
+      "adcode": "370302"
+    }
+  ],
+  "parentRelationId": "3468503",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3468495",
+      "osmRelationId": "3468495",
+      "name": "博山区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3468496",
+      "osmRelationId": "3468496",
+      "name": "高青县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4292655808"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3468497",
+      "osmRelationId": "3468497",
+      "name": "桓台县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3468498",
+      "osmRelationId": "3468498",
+      "name": "临淄区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3468499",
+      "osmRelationId": "3468499",
+      "name": "沂源县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082331"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3468500",
+      "osmRelationId": "3468500",
+      "name": "张店区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3468501",
+      "osmRelationId": "3468501",
+      "name": "周村区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "370302",
+      "osmRelationId": "3468502",
+      "name": "淄川区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "715bcfd1f6b060dcdce9c827b29e02567a658c5797a57d5329bc084a52449157",
+    "parentRawSha256": "82d1e3c1f1e38a442a764a74cd5176ac2fc3ef91111b1235349cc0e75c604a69",
+    "timestamp": "2026-11-21T00:07:34Z",
+    "parentTimestamp": "2026-11-21T03:45:36Z",
+    "relations": 9,
+    "offlineCache": true
+  }
+}

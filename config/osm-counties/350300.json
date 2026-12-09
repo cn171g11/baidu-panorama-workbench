@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "350300",
+  "cityName": "莆田市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:52:18Z",
+  "parentTimestamp": "2026-11-21T03:33:21Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "0b5ef8df9251b9a983ea2b52ecd01ef5e991468e2cdfc47e21a961e15eefa452",
+  "parentRawSha256": "8b93a4ba0425b0d6e0913d72fbdb368ea5c48168986fe875d55ea1be1c7c4289",
+  "sha256": "690d68026fa6337081602040505fcd9e6b9a11656e19582eb915db2d8cc31653",
+  "bytes": 228995,
+  "parentBytes": 105763,
+  "parentSha256": "a8a14abc6ac657fc7bbfdf1ecea9cdb001cb88bf0534a14d7d4b4dba5551fc48",
+  "countyRelations": [
+    {
+      "id": "350302",
+      "name": "城厢区",
+      "osmRelationId": "3276843",
+      "adcode": "350302"
+    },
+    {
+      "id": "350303",
+      "name": "涵江区",
+      "osmRelationId": "3276844",
+      "adcode": "350303"
+    },
+    {
+      "id": "350304",
+      "name": "荔城区",
+      "osmRelationId": "3276845",
+      "adcode": "350304"
+    },
+    {
+      "id": "350322",
+      "name": "仙游县",
+      "osmRelationId": "3276846",
+      "adcode": "350322"
+    },
+    {
+      "id": "350305",
+      "name": "秀屿区",
+      "osmRelationId": "3276847",
+      "adcode": "350305"
+    }
+  ],
+  "parentRelationId": "3276849",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "350300",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "350302",
+      "osmRelationId": "3276843",
+      "name": "城厢区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244085151"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "350303",
+      "osmRelationId": "3276844",
+      "name": "涵江区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244085148"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "350304",
+      "osmRelationId": "3276845",
+      "name": "荔城区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5099758290"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "350322",
+      "osmRelationId": "3276846",
+      "name": "仙游县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2669562113"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "350305",
+      "osmRelationId": "3276847",
+      "name": "秀屿区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5099758291"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "0b5ef8df9251b9a983ea2b52ecd01ef5e991468e2cdfc47e21a961e15eefa452",
+    "parentRawSha256": "8b93a4ba0425b0d6e0913d72fbdb368ea5c48168986fe875d55ea1be1c7c4289",
+    "timestamp": "2026-11-20T23:52:18Z",
+    "parentTimestamp": "2026-11-21T03:33:21Z",
+    "relations": 6,
+    "offlineCache": true
+  }
+}

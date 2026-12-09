@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "632700",
+  "cityName": "玉树藏族自治州",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-25T23:37:43Z",
+  "parentTimestamp": "2026-11-25T23:41:50Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "d14da320ff0a690112e5f554e19e871b303f34e6571404351e2d001d80b4c828",
+  "parentRawSha256": "e9765f914cd6357ec184dfdd9325ede208c5674b2278da94d677135a8309e137",
+  "sha256": "2a9d66bf1952f72979585838ed68252444efc856b740b2daedd91f1595c0ba11",
+  "bytes": 626753,
+  "parentBytes": 327867,
+  "parentSha256": "8b5b04c6f8d103f9ccc91624a95b2481c85874eb37ecca212f35669058959c07",
+  "countyRelations": [
+    {
+      "id": "632722",
+      "name": "杂多县",
+      "osmRelationId": "4492690",
+      "adcode": "632722"
+    },
+    {
+      "id": "632723",
+      "name": "称多县",
+      "osmRelationId": "4505711",
+      "adcode": "632723"
+    },
+    {
+      "id": "632725",
+      "name": "囊谦县",
+      "osmRelationId": "4523341",
+      "adcode": "632725"
+    },
+    {
+      "id": "632726",
+      "name": "曲麻莱县",
+      "osmRelationId": "4525617",
+      "adcode": "632726"
+    },
+    {
+      "id": "632701",
+      "name": "玉树市",
+      "osmRelationId": "4525659",
+      "adcode": "632701"
+    },
+    {
+      "id": "632724",
+      "name": "治多县",
+      "osmRelationId": "4538486",
+      "adcode": "632724"
+    }
+  ],
+  "parentRelationId": "2707991",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "632700",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "632722",
+      "osmRelationId": "4492690",
+      "name": "杂多县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3318129396"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "632723",
+      "osmRelationId": "4505711",
+      "name": "称多县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "744515967"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "632725",
+      "osmRelationId": "4523341",
+      "name": "囊谦县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2703828201"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "632726",
+      "osmRelationId": "4525617",
+      "name": "曲麻莱县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3316196457"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "632701",
+      "osmRelationId": "4525659",
+      "name": "玉树市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082786"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "632724",
+      "osmRelationId": "4538486",
+      "name": "治多县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "813355839"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "d14da320ff0a690112e5f554e19e871b303f34e6571404351e2d001d80b4c828",
+    "parentRawSha256": "e9765f914cd6357ec184dfdd9325ede208c5674b2278da94d677135a8309e137",
+    "timestamp": "2026-11-25T23:37:43Z",
+    "parentTimestamp": "2026-11-25T23:41:50Z",
+    "relations": 7,
+    "offlineCache": true
+  }
+}

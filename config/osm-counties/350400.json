@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "350400",
+  "cityName": "三明市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:53:17Z",
+  "parentTimestamp": "2026-11-21T03:33:21Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "a5fbda1b8a94075955617eb82c2c9febcc8b6f712d6bb50ca7e25a1f0a3c1e63",
+  "parentRawSha256": "5284336c03197eb4b19923976eb70f9cc81cfa03b8c9b898235c189236ec2c24",
+  "sha256": "e87229d9268e24425ffef9e2f79308638feea174a28d1f1cc30f364b8cc6bbf8",
+  "bytes": 1044129,
+  "parentBytes": 295363,
+  "parentSha256": "48e9308a866364feb79766c9bdba7affa84843eb657f4bfdd9e249eabede7a04",
+  "countyRelations": [
+    {
+      "id": "350424",
+      "name": "宁化县",
+      "osmRelationId": "3181096",
+      "adcode": "350424"
+    },
+    {
+      "id": "350425",
+      "name": "大田县",
+      "osmRelationId": "3181468",
+      "adcode": "350425"
+    },
+    {
+      "id": "350428",
+      "name": "将乐县",
+      "osmRelationId": "3181469",
+      "adcode": "350428"
+    },
+    {
+      "id": "350430",
+      "name": "建宁县",
+      "osmRelationId": "3181470",
+      "adcode": "350430"
+    },
+    {
+      "id": "350421",
+      "name": "明溪县",
+      "osmRelationId": "3181472",
+      "adcode": "350421"
+    },
+    {
+      "id": "350423",
+      "name": "清流县",
+      "osmRelationId": "3181473",
+      "adcode": "350423"
+    },
+    {
+      "id": "350403",
+      "name": "三元区",
+      "osmRelationId": "3181474",
+      "adcode": "350403"
+    },
+    {
+      "id": "350427",
+      "name": "沙县区",
+      "osmRelationId": "3181475",
+      "adcode": "350427"
+    },
+    {
+      "id": "350429",
+      "name": "泰宁县",
+      "osmRelationId": "3181476",
+      "adcode": "350429"
+    },
+    {
+      "id": "350481",
+      "name": "永安市",
+      "osmRelationId": "3181477",
+      "adcode": "350481"
+    },
+    {
+      "id": "350426",
+      "name": "尤溪县",
+      "osmRelationId": "3181478",
+      "adcode": "350426"
+    }
+  ],
+  "parentRelationId": "3181479",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "350400",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "350424",
+      "osmRelationId": "3181096",
+      "name": "宁化县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081320"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "350425",
+      "osmRelationId": "3181468",
+      "name": "大田县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3450479965"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "350428",
+      "osmRelationId": "3181469",
+      "name": "将乐县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080761"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "350430",
+      "osmRelationId": "3181470",
+      "name": "建宁县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2703828555"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "350421",
+      "osmRelationId": "3181472",
+      "name": "明溪县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081215"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "350423",
+      "osmRelationId": "3181473",
+      "name": "清流县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081481"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "350403",
+      "osmRelationId": "3181474",
+      "name": "三元区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244085152"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "350427",
+      "osmRelationId": "3181475",
+      "name": "沙县区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081614"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "350429",
+      "osmRelationId": "3181476",
+      "name": "泰宁县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081762"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "350481",
+      "osmRelationId": "3181477",
+      "name": "永安市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082332"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "350426",
+      "osmRelationId": "3181478",
+      "name": "尤溪县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2115024094"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "a5fbda1b8a94075955617eb82c2c9febcc8b6f712d6bb50ca7e25a1f0a3c1e63",
+    "parentRawSha256": "5284336c03197eb4b19923976eb70f9cc81cfa03b8c9b898235c189236ec2c24",
+    "timestamp": "2026-11-20T23:53:17Z",
+    "parentTimestamp": "2026-11-21T03:33:21Z",
+    "relations": 12,
+    "offlineCache": true
+  }
+}

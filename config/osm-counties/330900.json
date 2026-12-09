@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "330900",
+  "cityName": "舟山市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:37:53Z",
+  "parentTimestamp": "2026-11-21T03:20:06Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "0df7cfc7e38ffa04843cfa3e5b5a20c61aa3c97d444645a5ff1e76211f20bf7d",
+  "parentRawSha256": "41fd03a3e26f6dece8c546ab60425aa7fdc0ef6b3ebc7e8ac8ddc592e12cd982",
+  "sha256": "27b1a1f376fa678cfdf625ff8ec13eddc81dd48c6b07f09fef3779c2506d7765",
+  "bytes": 13643,
+  "parentBytes": 1841,
+  "parentSha256": "20289f958aed7787038a1f36eada9a431684f5eeb5e341e32bebe4fa0b48b619",
+  "countyRelations": [
+    {
+      "id": "osm-r3308117",
+      "name": "岱山县",
+      "osmRelationId": "3308117",
+      "adcode": null
+    },
+    {
+      "id": "330902",
+      "name": "定海区",
+      "osmRelationId": "3308118",
+      "adcode": "330902"
+    },
+    {
+      "id": "osm-r3308119",
+      "name": "普陀区",
+      "osmRelationId": "3308119",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3308120",
+      "name": "嵊泗县",
+      "osmRelationId": "3308120",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3308121",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3308117",
+      "osmRelationId": "3308117",
+      "name": "岱山县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244077950"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "330902",
+      "osmRelationId": "3308118",
+      "name": "定海区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244078574"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3308119",
+      "osmRelationId": "3308119",
+      "name": "普陀区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081603"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3308120",
+      "osmRelationId": "3308120",
+      "name": "嵊泗县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "0df7cfc7e38ffa04843cfa3e5b5a20c61aa3c97d444645a5ff1e76211f20bf7d",
+    "parentRawSha256": "41fd03a3e26f6dece8c546ab60425aa7fdc0ef6b3ebc7e8ac8ddc592e12cd982",
+    "timestamp": "2026-11-20T23:37:53Z",
+    "parentTimestamp": "2026-11-21T03:20:06Z",
+    "relations": 5,
+    "offlineCache": true
+  }
+}

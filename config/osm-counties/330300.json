@@ -1,0 +1,290 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "330300",
+  "cityName": "温州市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:33:49Z",
+  "parentTimestamp": "2026-11-21T03:16:06Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "22355ad5ea750d56518fd22c44073551d01526d7c62b7a6ba65b99cc227ed2b1",
+  "parentRawSha256": "14b7800cfc507727fd38498e8f3a7b350bb9d117cd917dfabc89dbe5d68cd7fd",
+  "sha256": "3ea827b207fd80e15236f296cd8f35eafdeb2fd1a4388407197d648d623c82cc",
+  "bytes": 670298,
+  "parentBytes": 282284,
+  "parentSha256": "6a0dccbf443c22e558747b3c78036d04dd4056cd67a903b9cdb3be0e611ec26c",
+  "countyRelations": [
+    {
+      "id": "osm-r3218863",
+      "name": "永嘉县",
+      "osmRelationId": "3218863",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3239536",
+      "name": "苍南县",
+      "osmRelationId": "3239536",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3289342",
+      "name": "洞头区",
+      "osmRelationId": "3289342",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3289415",
+      "name": "龙湾区",
+      "osmRelationId": "3289415",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3289416",
+      "name": "鹿城区",
+      "osmRelationId": "3289416",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3289417",
+      "name": "瓯海区",
+      "osmRelationId": "3289417",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3289418",
+      "name": "平阳县",
+      "osmRelationId": "3289418",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3289419",
+      "name": "瑞安市",
+      "osmRelationId": "3289419",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3289420",
+      "name": "泰顺县",
+      "osmRelationId": "3289420",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3289421",
+      "name": "文成县",
+      "osmRelationId": "3289421",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3289422",
+      "name": "乐清市",
+      "osmRelationId": "3289422",
+      "adcode": null
+    },
+    {
+      "id": "330383",
+      "name": "龙港市",
+      "osmRelationId": "10320333",
+      "adcode": "330383"
+    }
+  ],
+  "parentRelationId": "3289341",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [
+    {
+      "id": "osm-r3239346",
+      "osmRelationId": "3239346",
+      "name": "福鼎市",
+      "status": "excluded",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244079224"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "OSM admin_centre outside native parent geometry",
+      "outsideAdminCentres": [
+        {
+          "ref": "244079224",
+          "coordinates": [
+            120.2125652,
+            27.3279195
+          ]
+        }
+      ]
+    }
+  ],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3218863",
+      "osmRelationId": "3218863",
+      "name": "永嘉县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082320"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3239346",
+      "osmRelationId": "3239346",
+      "name": "福鼎市",
+      "status": "excluded",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244079224"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "OSM admin_centre outside native parent geometry",
+      "outsideAdminCentres": [
+        {
+          "ref": "244079224",
+          "coordinates": [
+            120.2125652,
+            27.3279195
+          ]
+        }
+      ]
+    },
+    {
+      "id": "osm-r3239536",
+      "osmRelationId": "3239536",
+      "name": "苍南县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3289342",
+      "osmRelationId": "3289342",
+      "name": "洞头区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5099912770"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3289415",
+      "osmRelationId": "3289415",
+      "name": "龙湾区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084448"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3289416",
+      "osmRelationId": "3289416",
+      "name": "鹿城区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244085073"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3289417",
+      "osmRelationId": "3289417",
+      "name": "瓯海区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5144874445"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3289418",
+      "osmRelationId": "3289418",
+      "name": "平阳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5099912769"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3289419",
+      "osmRelationId": "3289419",
+      "name": "瑞安市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081677"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3289420",
+      "osmRelationId": "3289420",
+      "name": "泰顺县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3887172536"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3289421",
+      "osmRelationId": "3289421",
+      "name": "文成县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081914"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3289422",
+      "osmRelationId": "3289422",
+      "name": "乐清市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082343"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "330383",
+      "osmRelationId": "10320333",
+      "name": "龙港市",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "22355ad5ea750d56518fd22c44073551d01526d7c62b7a6ba65b99cc227ed2b1",
+    "parentRawSha256": "14b7800cfc507727fd38498e8f3a7b350bb9d117cd917dfabc89dbe5d68cd7fd",
+    "timestamp": "2026-11-20T23:33:49Z",
+    "parentTimestamp": "2026-11-21T03:16:06Z",
+    "relations": 14,
+    "offlineCache": true
+  }
+}

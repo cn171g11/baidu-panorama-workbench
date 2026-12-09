@@ -1,0 +1,266 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "360800",
+  "cityName": "吉安市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-21T00:02:28Z",
+  "parentTimestamp": "2026-11-21T03:41:23Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "be2e62fcc3e96482274b4afcfabb06c1388204c95c691a942f0b81f90df28899",
+  "parentRawSha256": "aa0c52a87e72039299a19980fa56502569b9288ded16362a3c9ea0790570dcc8",
+  "sha256": "04e76dfb94cf10d71e76cf0249d4c894d8af4686e515dd8fa851f50f76281352",
+  "bytes": 1162600,
+  "parentBytes": 279940,
+  "parentSha256": "8dc3f67a2cdbb69e09de14a5b82dcc2aea20e994a88921ee87a160e99d7ea513",
+  "countyRelations": [
+    {
+      "id": "360826",
+      "name": "泰和县",
+      "osmRelationId": "1226696",
+      "adcode": "360826"
+    },
+    {
+      "id": "360822",
+      "name": "吉水县",
+      "osmRelationId": "2949890",
+      "adcode": "360822"
+    },
+    {
+      "id": "360803",
+      "name": "青原区",
+      "osmRelationId": "2949891",
+      "adcode": "360803"
+    },
+    {
+      "id": "360823",
+      "name": "峡江县",
+      "osmRelationId": "2949892",
+      "adcode": "360823"
+    },
+    {
+      "id": "360824",
+      "name": "新干县",
+      "osmRelationId": "2949893",
+      "adcode": "360824"
+    },
+    {
+      "id": "360829",
+      "name": "安福县",
+      "osmRelationId": "2950508",
+      "adcode": "360829"
+    },
+    {
+      "id": "360821",
+      "name": "吉安县",
+      "osmRelationId": "2950509",
+      "adcode": "360821"
+    },
+    {
+      "id": "360881",
+      "name": "井冈山市",
+      "osmRelationId": "2950510",
+      "adcode": "360881"
+    },
+    {
+      "id": "360802",
+      "name": "吉州区",
+      "osmRelationId": "2950511",
+      "adcode": "360802"
+    },
+    {
+      "id": "360827",
+      "name": "遂川县",
+      "osmRelationId": "2950512",
+      "adcode": "360827"
+    },
+    {
+      "id": "360828",
+      "name": "万安县",
+      "osmRelationId": "2950513",
+      "adcode": "360828"
+    },
+    {
+      "id": "360825",
+      "name": "永丰县",
+      "osmRelationId": "2950514",
+      "adcode": "360825"
+    },
+    {
+      "id": "360830",
+      "name": "永新县",
+      "osmRelationId": "2950515",
+      "adcode": "360830"
+    }
+  ],
+  "parentRelationId": "2950516",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "360826",
+      "osmRelationId": "1226696",
+      "name": "泰和县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3826676480"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "360822",
+      "osmRelationId": "2949890",
+      "name": "吉水县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3828414073"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "360803",
+      "osmRelationId": "2949891",
+      "name": "青原区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084399"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "360823",
+      "osmRelationId": "2949892",
+      "name": "峡江县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2703828456"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "360824",
+      "osmRelationId": "2949893",
+      "name": "新干县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3745884671"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "360829",
+      "osmRelationId": "2950508",
+      "name": "安福县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5048392998"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "360821",
+      "osmRelationId": "2950509",
+      "name": "吉安县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4460114689"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "360881",
+      "osmRelationId": "2950510",
+      "name": "井冈山市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3004996618"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "360802",
+      "osmRelationId": "2950511",
+      "name": "吉州区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084402"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "360827",
+      "osmRelationId": "2950512",
+      "name": "遂川县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4460116189"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "360828",
+      "osmRelationId": "2950513",
+      "name": "万安县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3827973957"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "360825",
+      "osmRelationId": "2950514",
+      "name": "永丰县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3164079750"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "360830",
+      "osmRelationId": "2950515",
+      "name": "永新县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4460116329"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "be2e62fcc3e96482274b4afcfabb06c1388204c95c691a942f0b81f90df28899",
+    "parentRawSha256": "aa0c52a87e72039299a19980fa56502569b9288ded16362a3c9ea0790570dcc8",
+    "timestamp": "2026-11-21T00:02:28Z",
+    "parentTimestamp": "2026-11-21T03:41:23Z",
+    "relations": 14,
+    "offlineCache": true
+  }
+}

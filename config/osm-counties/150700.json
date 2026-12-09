@@ -1,0 +1,282 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "150700",
+  "cityName": "呼伦贝尔市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:19:33Z",
+  "parentTimestamp": "2026-11-21T03:06:02Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "dbb1cfbb88687cf4a7c454a171d2396a05b3cfa101c15dfbd508408d5b0f526b",
+  "parentRawSha256": "1c2aec5c64ec39d14cb1782d0a4f61a55b8426beac263a791e2baf1f01fa24f6",
+  "sha256": "98bb6c0c138023641ebe2ad8dc69218fb639381b158710d887ed1132446dcf98",
+  "bytes": 664410,
+  "parentBytes": 272412,
+  "parentSha256": "b85a070b92be4796025c02d71743830ef44ee1703afb68f2b5a3b1257f949982",
+  "countyRelations": [
+    {
+      "id": "150726",
+      "name": "新巴尔虎左旗",
+      "osmRelationId": "161671",
+      "adcode": "150726"
+    },
+    {
+      "id": "150702",
+      "name": "海拉尔区",
+      "osmRelationId": "161676",
+      "adcode": "150702"
+    },
+    {
+      "id": "150727",
+      "name": "新巴尔虎右旗",
+      "osmRelationId": "161722",
+      "adcode": "150727"
+    },
+    {
+      "id": "150781",
+      "name": "满洲里市",
+      "osmRelationId": "161724",
+      "adcode": "150781"
+    },
+    {
+      "id": "150725",
+      "name": "陈巴尔虎旗",
+      "osmRelationId": "161728",
+      "adcode": "150725"
+    },
+    {
+      "id": "150724",
+      "name": "鄂温克族自治旗",
+      "osmRelationId": "161771",
+      "adcode": "150724"
+    },
+    {
+      "id": "150723",
+      "name": "鄂伦春自治旗",
+      "osmRelationId": "161773",
+      "adcode": "150723"
+    },
+    {
+      "id": "150785",
+      "name": "根河市",
+      "osmRelationId": "161781",
+      "adcode": "150785"
+    },
+    {
+      "id": "150784",
+      "name": "额尔古纳市",
+      "osmRelationId": "161784",
+      "adcode": "150784"
+    },
+    {
+      "id": "150783",
+      "name": "扎兰屯市",
+      "osmRelationId": "161800",
+      "adcode": "150783"
+    },
+    {
+      "id": "150782",
+      "name": "牙克石市",
+      "osmRelationId": "1246934",
+      "adcode": "150782"
+    },
+    {
+      "id": "150721",
+      "name": "阿荣旗",
+      "osmRelationId": "1247004",
+      "adcode": "150721"
+    },
+    {
+      "id": "150722",
+      "name": "莫力达瓦达斡尔族自治旗",
+      "osmRelationId": "1247005",
+      "adcode": "150722"
+    },
+    {
+      "id": "150703",
+      "name": "扎赉诺尔区",
+      "osmRelationId": "10587395",
+      "adcode": "150703"
+    }
+  ],
+  "parentRelationId": "161769",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "150726",
+      "osmRelationId": "161671",
+      "name": "新巴尔虎左旗",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6300499719"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150702",
+      "osmRelationId": "161676",
+      "name": "海拉尔区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5115988771"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150727",
+      "osmRelationId": "161722",
+      "name": "新巴尔虎右旗",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4038130061"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150781",
+      "osmRelationId": "161724",
+      "name": "满洲里市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "276113734"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150725",
+      "osmRelationId": "161728",
+      "name": "陈巴尔虎旗",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5115988776"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150724",
+      "osmRelationId": "161771",
+      "name": "鄂温克族自治旗",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6299597185"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150723",
+      "osmRelationId": "161773",
+      "name": "鄂伦春自治旗",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081372"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150785",
+      "osmRelationId": "161781",
+      "name": "根河市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "427555184"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150784",
+      "osmRelationId": "161784",
+      "name": "额尔古纳市",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "150783",
+      "osmRelationId": "161800",
+      "name": "扎兰屯市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "427543945"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150782",
+      "osmRelationId": "1246934",
+      "name": "牙克石市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "427540643"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150721",
+      "osmRelationId": "1247004",
+      "name": "阿荣旗",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "427520494"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150722",
+      "osmRelationId": "1247005",
+      "name": "莫力达瓦达斡尔族自治旗",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081230"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150703",
+      "osmRelationId": "10587395",
+      "name": "扎赉诺尔区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "386002472"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "dbb1cfbb88687cf4a7c454a171d2396a05b3cfa101c15dfbd508408d5b0f526b",
+    "parentRawSha256": "1c2aec5c64ec39d14cb1782d0a4f61a55b8426beac263a791e2baf1f01fa24f6",
+    "timestamp": "2026-11-20T23:19:33Z",
+    "parentTimestamp": "2026-11-21T03:06:02Z",
+    "relations": 15,
+    "offlineCache": true
+  }
+}

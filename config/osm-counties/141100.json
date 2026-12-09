@@ -1,0 +1,266 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "141100",
+  "cityName": "吕梁市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:14:28Z",
+  "parentTimestamp": "2026-11-21T02:57:55Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "1b39fd1bc88982c3f7cd6ce4a8d0f995941b09e44c6174a2abebfed23b0bd98c",
+  "parentRawSha256": "750628592e7bf117c7ef2cb68570556e618569b978b75cbfec87627bb1e83cc1",
+  "sha256": "a907519bf3539c91e4b1c0ec1c7f0553d0e09c165f6ff0f3bc860eac2f84ff4f",
+  "bytes": 284397,
+  "parentBytes": 200441,
+  "parentSha256": "5e3f94ba7a412526c86586f08155d7cb0b67da7039600e8ee4c5fbd496c4639b",
+  "countyRelations": [
+    {
+      "id": "141127",
+      "name": "岚县",
+      "osmRelationId": "3022871",
+      "adcode": "141127"
+    },
+    {
+      "id": "141128",
+      "name": "方山县",
+      "osmRelationId": "3263814",
+      "adcode": "141128"
+    },
+    {
+      "id": "141182",
+      "name": "汾阳市",
+      "osmRelationId": "3263815",
+      "adcode": "141182"
+    },
+    {
+      "id": "141122",
+      "name": "交城县",
+      "osmRelationId": "3263816",
+      "adcode": "141122"
+    },
+    {
+      "id": "141130",
+      "name": "交口县",
+      "osmRelationId": "3263817",
+      "adcode": "141130"
+    },
+    {
+      "id": "141124",
+      "name": "临县",
+      "osmRelationId": "3263818",
+      "adcode": "141124"
+    },
+    {
+      "id": "141102",
+      "name": "离石区",
+      "osmRelationId": "3263819",
+      "adcode": "141102"
+    },
+    {
+      "id": "141125",
+      "name": "柳林县",
+      "osmRelationId": "3263820",
+      "adcode": "141125"
+    },
+    {
+      "id": "141126",
+      "name": "石楼县",
+      "osmRelationId": "3263821",
+      "adcode": "141126"
+    },
+    {
+      "id": "141121",
+      "name": "文水县",
+      "osmRelationId": "3263822",
+      "adcode": "141121"
+    },
+    {
+      "id": "141181",
+      "name": "孝义市",
+      "osmRelationId": "3263823",
+      "adcode": "141181"
+    },
+    {
+      "id": "141123",
+      "name": "兴县",
+      "osmRelationId": "3263824",
+      "adcode": "141123"
+    },
+    {
+      "id": "osm-r3263825",
+      "name": "中阳县",
+      "osmRelationId": "3263825",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3263826",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "141127",
+      "osmRelationId": "3022871",
+      "name": "岚县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3242449697"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "141128",
+      "osmRelationId": "3263814",
+      "name": "方山县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3242455578"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "141182",
+      "osmRelationId": "3263815",
+      "name": "汾阳市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244079352"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "141122",
+      "osmRelationId": "3263816",
+      "name": "交城县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3230938301"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "141130",
+      "osmRelationId": "3263817",
+      "name": "交口县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5175813161"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "141124",
+      "osmRelationId": "3263818",
+      "name": "临县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5232518498"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "141102",
+      "osmRelationId": "3263819",
+      "name": "离石区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6684020140"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "141125",
+      "osmRelationId": "3263820",
+      "name": "柳林县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1794669966"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "141126",
+      "osmRelationId": "3263821",
+      "name": "石楼县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3147284088"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "141121",
+      "osmRelationId": "3263822",
+      "name": "文水县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081907"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "141181",
+      "osmRelationId": "3263823",
+      "name": "孝义市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082133"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "141123",
+      "osmRelationId": "3263824",
+      "name": "兴县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1788844277"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3263825",
+      "osmRelationId": "3263825",
+      "name": "中阳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1794817172"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "1b39fd1bc88982c3f7cd6ce4a8d0f995941b09e44c6174a2abebfed23b0bd98c",
+    "parentRawSha256": "750628592e7bf117c7ef2cb68570556e618569b978b75cbfec87627bb1e83cc1",
+    "timestamp": "2026-11-20T23:14:28Z",
+    "parentTimestamp": "2026-11-21T02:57:55Z",
+    "relations": 14,
+    "offlineCache": true
+  }
+}

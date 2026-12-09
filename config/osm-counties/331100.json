@@ -1,0 +1,197 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "331100",
+  "cityName": "丽水市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:40:04Z",
+  "parentTimestamp": "2026-11-21T03:22:07Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "3a4bb60513316ab0ef50f4989bf2cf98ab2a2490b3897b6992be6c3ff75c7b4c",
+  "parentRawSha256": "e1af35e0659f83ad19174c7e3b89b0d4a82e41c825c6f700f86d52ab780308e3",
+  "sha256": "78f2ca612be96a534715c9929b2932d738040341fcb2636d22e63eff3e305ca0",
+  "bytes": 678692,
+  "parentBytes": 616417,
+  "parentSha256": "f54a0dc2b3f9310757d655d2d31de9066b45a0a2eb50619d7481afa7d51962e5",
+  "countyRelations": [
+    {
+      "id": "osm-r3218862",
+      "name": "青田县",
+      "osmRelationId": "3218862",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3289201",
+      "name": "景宁畲族自治县",
+      "osmRelationId": "3289201",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3289202",
+      "name": "缙云县",
+      "osmRelationId": "3289202",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3289203",
+      "name": "莲都区",
+      "osmRelationId": "3289203",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3289204",
+      "name": "龙泉市",
+      "osmRelationId": "3289204",
+      "adcode": null
+    },
+    {
+      "id": "331124",
+      "name": "松阳县",
+      "osmRelationId": "3289205",
+      "adcode": "331124"
+    },
+    {
+      "id": "osm-r3289206",
+      "name": "庆元县",
+      "osmRelationId": "3289206",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3289207",
+      "name": "遂昌县",
+      "osmRelationId": "3289207",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3289208",
+      "name": "云和县",
+      "osmRelationId": "3289208",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3289209",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "331100",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3218862",
+      "osmRelationId": "3218862",
+      "name": "青田县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "694036638"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3289201",
+      "osmRelationId": "3289201",
+      "name": "景宁畲族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5099912765"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3289202",
+      "osmRelationId": "3289202",
+      "name": "缙云县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080947"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3289203",
+      "osmRelationId": "3289203",
+      "name": "莲都区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244085089"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3289204",
+      "osmRelationId": "3289204",
+      "name": "龙泉市",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "331124",
+      "osmRelationId": "3289205",
+      "name": "松阳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5099912768"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3289206",
+      "osmRelationId": "3289206",
+      "name": "庆元县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5099912766"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3289207",
+      "osmRelationId": "3289207",
+      "name": "遂昌县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081811"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3289208",
+      "osmRelationId": "3289208",
+      "name": "云和县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5099912767"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "3a4bb60513316ab0ef50f4989bf2cf98ab2a2490b3897b6992be6c3ff75c7b4c",
+    "parentRawSha256": "e1af35e0659f83ad19174c7e3b89b0d4a82e41c825c6f700f86d52ab780308e3",
+    "timestamp": "2026-11-20T23:40:04Z",
+    "parentTimestamp": "2026-11-21T03:22:07Z",
+    "relations": 10,
+    "offlineCache": true
+  }
+}

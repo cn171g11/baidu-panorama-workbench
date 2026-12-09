@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "341300",
+  "cityName": "宿州市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:47:19Z",
+  "parentTimestamp": "2026-11-21T03:29:21Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "a154722d6bcfcc591893a40d8db8241c289bf916ebc340af4174d1139a7e086a",
+  "parentRawSha256": "dbf86273194ec536b4a777232b3971bb6751b004a29bf45f981e7d0b844b4008",
+  "sha256": "fc6d160264513467dc5e5fccd017c9d89c94663c83a69d0f12ec79d4f822d5a9",
+  "bytes": 289404,
+  "parentBytes": 193729,
+  "parentSha256": "2092180f683aa29aab507fc1d2d922851a8f53f9124b3538022d96cdeda30247",
+  "countyRelations": [
+    {
+      "id": "341321",
+      "name": "砀山县",
+      "osmRelationId": "3231853",
+      "adcode": "341321"
+    },
+    {
+      "id": "osm-r3231854",
+      "name": "灵璧县",
+      "osmRelationId": "3231854",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3231855",
+      "name": "泗县",
+      "osmRelationId": "3231855",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3231856",
+      "name": "萧县",
+      "osmRelationId": "3231856",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3231857",
+      "name": "埇桥区",
+      "osmRelationId": "3231857",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3231858",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "341321",
+      "osmRelationId": "3231853",
+      "name": "砀山县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3727850888"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3231854",
+      "osmRelationId": "3231854",
+      "name": "灵璧县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3727888640"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3231855",
+      "osmRelationId": "3231855",
+      "name": "泗县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3727888639"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3231856",
+      "osmRelationId": "3231856",
+      "name": "萧县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3727850889"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3231857",
+      "osmRelationId": "3231857",
+      "name": "埇桥区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "a154722d6bcfcc591893a40d8db8241c289bf916ebc340af4174d1139a7e086a",
+    "parentRawSha256": "dbf86273194ec536b4a777232b3971bb6751b004a29bf45f981e7d0b844b4008",
+    "timestamp": "2026-11-20T23:47:19Z",
+    "parentTimestamp": "2026-11-21T03:29:21Z",
+    "relations": 6,
+    "offlineCache": true
+  }
+}

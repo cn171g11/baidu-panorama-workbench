@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "320900",
+  "cityName": "盐城市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:28:51Z",
+  "parentTimestamp": "2026-11-21T03:12:01Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "393e784e20ab8a319796925645c15790d4b1dad89a3fb676daa264d497a3126f",
+  "parentRawSha256": "e4d4ba4911cac774c5a3d672ce4866b0d428a72ac4f4810e92583e69c0662a2a",
+  "sha256": "3806a6428be6c027b1685fc26deb57cb54a8710ce1cfa683dea799f9017d697a",
+  "bytes": 183429,
+  "parentBytes": 76721,
+  "parentSha256": "660899cc5d7c8fd4b031fd3a6f318f069194b111191c36326608307c174da42d",
+  "countyRelations": [
+    {
+      "id": "320981",
+      "name": "东台市",
+      "osmRelationId": "3473531",
+      "adcode": "320981"
+    },
+    {
+      "id": "320922",
+      "name": "滨海县",
+      "osmRelationId": "3473562",
+      "adcode": "320922"
+    },
+    {
+      "id": "320921",
+      "name": "响水县",
+      "osmRelationId": "3473563",
+      "adcode": "320921"
+    },
+    {
+      "id": "320982",
+      "name": "大丰区",
+      "osmRelationId": "4738920",
+      "adcode": "320982"
+    },
+    {
+      "id": "320923",
+      "name": "阜宁县",
+      "osmRelationId": "4739955",
+      "adcode": "320923"
+    },
+    {
+      "id": "320925",
+      "name": "建湖县",
+      "osmRelationId": "4740012",
+      "adcode": "320925"
+    },
+    {
+      "id": "320903",
+      "name": "盐都区",
+      "osmRelationId": "4740045",
+      "adcode": "320903"
+    },
+    {
+      "id": "320902",
+      "name": "亭湖区",
+      "osmRelationId": "4740168",
+      "adcode": "320902"
+    },
+    {
+      "id": "320924",
+      "name": "射阳县",
+      "osmRelationId": "4740175",
+      "adcode": "320924"
+    }
+  ],
+  "parentRelationId": "3473496",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "320900",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "320981",
+      "osmRelationId": "3473531",
+      "name": "东台市",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "320922",
+      "osmRelationId": "3473562",
+      "name": "滨海县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "320921",
+      "osmRelationId": "3473563",
+      "name": "响水县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "320982",
+      "osmRelationId": "4738920",
+      "name": "大丰区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "320923",
+      "osmRelationId": "4739955",
+      "name": "阜宁县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "320925",
+      "osmRelationId": "4740012",
+      "name": "建湖县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "320903",
+      "osmRelationId": "4740045",
+      "name": "盐都区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "320902",
+      "osmRelationId": "4740168",
+      "name": "亭湖区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "320924",
+      "osmRelationId": "4740175",
+      "name": "射阳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081629"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "393e784e20ab8a319796925645c15790d4b1dad89a3fb676daa264d497a3126f",
+    "parentRawSha256": "e4d4ba4911cac774c5a3d672ce4866b0d428a72ac4f4810e92583e69c0662a2a",
+    "timestamp": "2026-11-20T23:28:51Z",
+    "parentTimestamp": "2026-11-21T03:12:01Z",
+    "relations": 10,
+    "offlineCache": true
+  }
+}

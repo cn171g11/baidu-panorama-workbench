@@ -1,0 +1,206 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "370200",
+  "cityName": "青岛市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-21T00:06:34Z",
+  "parentTimestamp": "2026-11-21T03:44:35Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "c13870ec27ac2ca911b49e4b529ccb10d9e4a6c97cfe85b0ad94e2e09119d0aa",
+  "parentRawSha256": "391c292d57baf63692c236f7ae243e2a85e3fad8a52480465a8c29e3a687e3d4",
+  "sha256": "e37d75df3e8053df0dc7754794ef84a363ba9c95e775cd672af39f4cc1cdba4d",
+  "bytes": 437044,
+  "parentBytes": 160428,
+  "parentSha256": "d3cfcca46eeec0c07e664e5fce965d9200e7e83a90f367cb1809ba838a7db277",
+  "countyRelations": [
+    {
+      "id": "370283",
+      "name": "平度市",
+      "osmRelationId": "5655170",
+      "adcode": "370283"
+    },
+    {
+      "id": "370285",
+      "name": "莱西市",
+      "osmRelationId": "5655202",
+      "adcode": "370285"
+    },
+    {
+      "id": "370282",
+      "name": "即墨区",
+      "osmRelationId": "5655231",
+      "adcode": "370282"
+    },
+    {
+      "id": "370281",
+      "name": "胶州市",
+      "osmRelationId": "5655340",
+      "adcode": "370281"
+    },
+    {
+      "id": "osm-r5655345",
+      "name": "黄岛区",
+      "osmRelationId": "5655345",
+      "adcode": null
+    },
+    {
+      "id": "370203",
+      "name": "市北区",
+      "osmRelationId": "5655439",
+      "adcode": "370203"
+    },
+    {
+      "id": "370202",
+      "name": "市南区",
+      "osmRelationId": "5655440",
+      "adcode": "370202"
+    },
+    {
+      "id": "370212",
+      "name": "崂山区",
+      "osmRelationId": "5655516",
+      "adcode": "370212"
+    },
+    {
+      "id": "370214",
+      "name": "城阳区",
+      "osmRelationId": "5655557",
+      "adcode": "370214"
+    },
+    {
+      "id": "370213",
+      "name": "李沧区",
+      "osmRelationId": "5655558",
+      "adcode": "370213"
+    }
+  ],
+  "parentRelationId": "3469133",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "370283",
+      "osmRelationId": "5655170",
+      "name": "平度市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081350"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "370285",
+      "osmRelationId": "5655202",
+      "name": "莱西市",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "370282",
+      "osmRelationId": "5655231",
+      "name": "即墨区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "370281",
+      "osmRelationId": "5655340",
+      "name": "胶州市",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r5655345",
+      "osmRelationId": "5655345",
+      "name": "黄岛区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "370203",
+      "osmRelationId": "5655439",
+      "name": "市北区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "370202",
+      "osmRelationId": "5655440",
+      "name": "市南区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "370212",
+      "osmRelationId": "5655516",
+      "name": "崂山区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "370214",
+      "osmRelationId": "5655557",
+      "name": "城阳区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "370213",
+      "osmRelationId": "5655558",
+      "name": "李沧区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "c13870ec27ac2ca911b49e4b529ccb10d9e4a6c97cfe85b0ad94e2e09119d0aa",
+    "parentRawSha256": "391c292d57baf63692c236f7ae243e2a85e3fad8a52480465a8c29e3a687e3d4",
+    "timestamp": "2026-11-21T00:06:34Z",
+    "parentTimestamp": "2026-11-21T03:44:35Z",
+    "relations": 11,
+    "offlineCache": true
+  }
+}

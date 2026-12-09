@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "152200",
+  "cityName": "兴安盟",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:21:37Z",
+  "parentTimestamp": "2026-11-21T03:08:01Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "8a99fae3cf5d00e83c6999c8d846646937177615cb3c2f03b9ca2f8d1db9cf1b",
+  "parentRawSha256": "e92c0614d4578c9dbd60284e9dc96b39c7857dbaabcf81d55481c72ff4385f7e",
+  "sha256": "50b17aa158e2004cb7441bac09ee21547ef9409318b3f70e71aabedf9a9a4b69",
+  "bytes": 196935,
+  "parentBytes": 69401,
+  "parentSha256": "6355f1260735ba0211e52a2bf185c454046423c485cf0ea9308cc1ed71313d29",
+  "countyRelations": [
+    {
+      "id": "152202",
+      "name": "阿尔山市",
+      "osmRelationId": "2753436",
+      "adcode": "152202"
+    },
+    {
+      "id": "152221",
+      "name": "科尔沁右翼前旗",
+      "osmRelationId": "2753437",
+      "adcode": "152221"
+    },
+    {
+      "id": "152222",
+      "name": "科尔沁右翼中旗",
+      "osmRelationId": "2753438",
+      "adcode": "152222"
+    },
+    {
+      "id": "152223",
+      "name": "扎赉特旗",
+      "osmRelationId": "2753439",
+      "adcode": "152223"
+    },
+    {
+      "id": "152224",
+      "name": "突泉县",
+      "osmRelationId": "2753440",
+      "adcode": "152224"
+    },
+    {
+      "id": "osm-r2753441",
+      "name": "乌兰浩特市",
+      "osmRelationId": "2753441",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "2753442",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "152202",
+      "osmRelationId": "2753436",
+      "name": "阿尔山市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "508636398"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "152221",
+      "osmRelationId": "2753437",
+      "name": "科尔沁右翼前旗",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5116054529"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "152222",
+      "osmRelationId": "2753438",
+      "name": "科尔沁右翼中旗",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5010945998"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "152223",
+      "osmRelationId": "2753439",
+      "name": "扎赉特旗",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4993662822"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "152224",
+      "osmRelationId": "2753440",
+      "name": "突泉县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "678541886"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2753441",
+      "osmRelationId": "2753441",
+      "name": "乌兰浩特市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "678544625"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "8a99fae3cf5d00e83c6999c8d846646937177615cb3c2f03b9ca2f8d1db9cf1b",
+    "parentRawSha256": "e92c0614d4578c9dbd60284e9dc96b39c7857dbaabcf81d55481c72ff4385f7e",
+    "timestamp": "2026-11-20T23:21:37Z",
+    "parentTimestamp": "2026-11-21T03:08:01Z",
+    "relations": 7,
+    "offlineCache": true
+  }
+}

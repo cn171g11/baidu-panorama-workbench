@@ -1,0 +1,196 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "150600",
+  "cityName": "鄂尔多斯市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:19:33Z",
+  "parentTimestamp": "2026-11-21T03:05:01Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "16dc11a9a80e81f957e93d4bdbbadd5b929cf2f18b4dd684c23d7c083960f93f",
+  "parentRawSha256": "ac3e9e31c13594173cc494fdb321c8560987bec99129da02ba5d0351300bd0cf",
+  "sha256": "20e0c0cabb7c7287f60fb27f259c40d7fe94a15b6c7ca542ab75d542a1eefd0a",
+  "bytes": 318348,
+  "parentBytes": 217509,
+  "parentSha256": "f550a1e590032a9248b202582fb55ef497e8f5973b00b6d56185f5695baa9865",
+  "countyRelations": [
+    {
+      "id": "150622",
+      "name": "准格尔旗",
+      "osmRelationId": "2105193",
+      "adcode": "150622"
+    },
+    {
+      "id": "150621",
+      "name": "达拉特旗",
+      "osmRelationId": "2752774",
+      "adcode": "150621"
+    },
+    {
+      "id": "150602",
+      "name": "东胜区",
+      "osmRelationId": "2752775",
+      "adcode": "150602"
+    },
+    {
+      "id": "150627",
+      "name": "伊金霍洛旗",
+      "osmRelationId": "2752776",
+      "adcode": "150627"
+    },
+    {
+      "id": "150625",
+      "name": "杭锦旗",
+      "osmRelationId": "2752777",
+      "adcode": "150625"
+    },
+    {
+      "id": "150624",
+      "name": "鄂托克旗",
+      "osmRelationId": "2752778",
+      "adcode": "150624"
+    },
+    {
+      "id": "150623",
+      "name": "鄂托克前旗",
+      "osmRelationId": "2752779",
+      "adcode": "150623"
+    },
+    {
+      "id": "150626",
+      "name": "乌审旗",
+      "osmRelationId": "2752780",
+      "adcode": "150626"
+    },
+    {
+      "id": "150603",
+      "name": "康巴什区",
+      "osmRelationId": "7507797",
+      "adcode": "150603"
+    }
+  ],
+  "parentRelationId": "2752781",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "150622",
+      "osmRelationId": "2105193",
+      "name": "准格尔旗",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3699463611"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150621",
+      "osmRelationId": "2752774",
+      "name": "达拉特旗",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "150602",
+      "osmRelationId": "2752775",
+      "name": "东胜区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244078561"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150627",
+      "osmRelationId": "2752776",
+      "name": "伊金霍洛旗",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5057814506"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150625",
+      "osmRelationId": "2752777",
+      "name": "杭锦旗",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3699454918"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150624",
+      "osmRelationId": "2752778",
+      "name": "鄂托克旗",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2562719098"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150623",
+      "osmRelationId": "2752779",
+      "name": "鄂托克前旗",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3628171718"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150626",
+      "osmRelationId": "2752780",
+      "name": "乌审旗",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2562833624"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150603",
+      "osmRelationId": "7507797",
+      "name": "康巴什区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "16dc11a9a80e81f957e93d4bdbbadd5b929cf2f18b4dd684c23d7c083960f93f",
+    "parentRawSha256": "ac3e9e31c13594173cc494fdb321c8560987bec99129da02ba5d0351300bd0cf",
+    "timestamp": "2026-11-20T23:19:33Z",
+    "parentTimestamp": "2026-11-21T03:05:01Z",
+    "relations": 10,
+    "offlineCache": true
+  }
+}

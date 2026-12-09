@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "360200",
+  "cityName": "景德镇市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:57:19Z",
+  "parentTimestamp": "2026-11-21T03:38:21Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "c8cdb81bf4825fa0017a7d46dd9c5c1e980441b6145971c2f89ae4bd7eb518b8",
+  "parentRawSha256": "d72b91d0f43b0a12b44740c1dfca26d48735061d37a6e5a8e49ed1f856621b4c",
+  "sha256": "32df39458fb862e04b3c1b9044e27973344b26e435aa1b6d50c53edebda88506",
+  "bytes": 336824,
+  "parentBytes": 236742,
+  "parentSha256": "500bbe19d93db80ea9912952895e28659b5b7743898ef5202e41c09a5fe642a4",
+  "countyRelations": [
+    {
+      "id": "360281",
+      "name": "乐平市",
+      "osmRelationId": "3224296",
+      "adcode": "360281"
+    },
+    {
+      "id": "360202",
+      "name": "昌江区",
+      "osmRelationId": "3299074",
+      "adcode": "360202"
+    },
+    {
+      "id": "osm-r3299125",
+      "name": "珠山区",
+      "osmRelationId": "3299125",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3299133",
+      "name": "浮梁县",
+      "osmRelationId": "3299133",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3224017",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "360200",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "360281",
+      "osmRelationId": "3224296",
+      "name": "乐平市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080999"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "360202",
+      "osmRelationId": "3299074",
+      "name": "昌江区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084446"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3299125",
+      "osmRelationId": "3299125",
+      "name": "珠山区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084393"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3299133",
+      "osmRelationId": "3299133",
+      "name": "浮梁县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1675718429"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "c8cdb81bf4825fa0017a7d46dd9c5c1e980441b6145971c2f89ae4bd7eb518b8",
+    "parentRawSha256": "d72b91d0f43b0a12b44740c1dfca26d48735061d37a6e5a8e49ed1f856621b4c",
+    "timestamp": "2026-11-20T23:57:19Z",
+    "parentTimestamp": "2026-11-21T03:38:21Z",
+    "relations": 5,
+    "offlineCache": true
+  }
+}

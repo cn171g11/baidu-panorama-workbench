@@ -1,0 +1,249 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "140400",
+  "cityName": "长治市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:09:16Z",
+  "parentTimestamp": "2026-11-21T02:50:47Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "5a1d746871005373b9e31de7a7264b05a1b6e18353653ac822176b91544c4954",
+  "parentRawSha256": "045bc17bce34ced52be3508271acd629ad92bce1b0a74199dd901cba2b5e7f42",
+  "sha256": "6fd18b8b7af3c044955c064840c8eed8a2a04ac174e0cf0886b5c01e68fc386e",
+  "bytes": 338717,
+  "parentBytes": 115226,
+  "parentSha256": "4113b457eb5d00e551e0dd4265c2286c11f0c569d8a83d6a427e5824d453e556",
+  "countyRelations": [
+    {
+      "id": "140421",
+      "name": "上党区",
+      "osmRelationId": "2963903",
+      "adcode": "140421"
+    },
+    {
+      "id": "140427",
+      "name": "壶关县",
+      "osmRelationId": "2963905",
+      "adcode": "140427"
+    },
+    {
+      "id": "140411",
+      "name": "潞州区",
+      "osmRelationId": "2963906",
+      "adcode": "140411"
+    },
+    {
+      "id": "140426",
+      "name": "黎城县",
+      "osmRelationId": "2963907",
+      "adcode": "140426"
+    },
+    {
+      "id": "140481",
+      "name": "潞城区",
+      "osmRelationId": "2963908",
+      "adcode": "140481"
+    },
+    {
+      "id": "140425",
+      "name": "平顺县",
+      "osmRelationId": "2963909",
+      "adcode": "140425"
+    },
+    {
+      "id": "140430",
+      "name": "沁县",
+      "osmRelationId": "2963910",
+      "adcode": "140430"
+    },
+    {
+      "id": "140431",
+      "name": "沁源县",
+      "osmRelationId": "2963911",
+      "adcode": "140431"
+    },
+    {
+      "id": "osm-r2963912",
+      "name": "屯留区",
+      "osmRelationId": "2963912",
+      "adcode": null
+    },
+    {
+      "id": "140429",
+      "name": "武乡县",
+      "osmRelationId": "2963913",
+      "adcode": "140429"
+    },
+    {
+      "id": "140423",
+      "name": "襄垣县",
+      "osmRelationId": "2963914",
+      "adcode": "140423"
+    },
+    {
+      "id": "140428",
+      "name": "长子县",
+      "osmRelationId": "2963915",
+      "adcode": "140428"
+    }
+  ],
+  "parentRelationId": "2963917",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "140421",
+      "osmRelationId": "2963903",
+      "name": "上党区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244077488"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "140427",
+      "osmRelationId": "2963905",
+      "name": "壶关县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3242467168"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "140411",
+      "osmRelationId": "2963906",
+      "name": "潞州区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "13695231928"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "140426",
+      "osmRelationId": "2963907",
+      "name": "黎城县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3242468052"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "140481",
+      "osmRelationId": "2963908",
+      "name": "潞城区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081243"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "140425",
+      "osmRelationId": "2963909",
+      "name": "平顺县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081575"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "140430",
+      "osmRelationId": "2963910",
+      "name": "沁县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2323050336"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "140431",
+      "osmRelationId": "2963911",
+      "name": "沁源县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3242472659"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2963912",
+      "osmRelationId": "2963912",
+      "name": "屯留区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3242474458"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "140429",
+      "osmRelationId": "2963913",
+      "name": "武乡县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3242482189"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "140423",
+      "osmRelationId": "2963914",
+      "name": "襄垣县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2379766373"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "140428",
+      "osmRelationId": "2963915",
+      "name": "长子县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3242472100"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "5a1d746871005373b9e31de7a7264b05a1b6e18353653ac822176b91544c4954",
+    "parentRawSha256": "045bc17bce34ced52be3508271acd629ad92bce1b0a74199dd901cba2b5e7f42",
+    "timestamp": "2026-11-20T23:09:16Z",
+    "parentTimestamp": "2026-11-21T02:50:47Z",
+    "relations": 13,
+    "offlineCache": true
+  }
+}

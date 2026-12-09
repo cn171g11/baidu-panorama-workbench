@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "150500",
+  "cityName": "通辽市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:18:34Z",
+  "parentTimestamp": "2026-11-21T03:04:00Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "5dcd475b9f3fff9b2f8f4070c1e5be852a05c4d5f39b2a74fd361f02e47d3e68",
+  "parentRawSha256": "eff20e16ab037c02954562cff7890092d5cdfac50550eb3920bc504ca9f8debc",
+  "sha256": "944d2b3c7eb6f5a67d725035155df49a4f2a21f5e620d35a378e70865aed2d22",
+  "bytes": 247606,
+  "parentBytes": 117217,
+  "parentSha256": "3d41ae639b8ef73ce412e9ca9d567d7e6ef9a43e54c29b6f6ff9a8ef47546099",
+  "countyRelations": [
+    {
+      "id": "150581",
+      "name": "霍林郭勒市",
+      "osmRelationId": "2753400",
+      "adcode": "150581"
+    },
+    {
+      "id": "150502",
+      "name": "科尔沁区",
+      "osmRelationId": "2753401",
+      "adcode": "150502"
+    },
+    {
+      "id": "150522",
+      "name": "科尔沁左翼后旗",
+      "osmRelationId": "2753402",
+      "adcode": "150522"
+    },
+    {
+      "id": "150521",
+      "name": "科尔沁左翼中旗",
+      "osmRelationId": "2753403",
+      "adcode": "150521"
+    },
+    {
+      "id": "150524",
+      "name": "库伦旗",
+      "osmRelationId": "2753404",
+      "adcode": "150524"
+    },
+    {
+      "id": "osm-r2753405",
+      "name": "扎鲁特旗",
+      "osmRelationId": "2753405",
+      "adcode": null
+    },
+    {
+      "id": "150523",
+      "name": "开鲁县",
+      "osmRelationId": "2753406",
+      "adcode": "150523"
+    },
+    {
+      "id": "150525",
+      "name": "奈曼旗",
+      "osmRelationId": "2753407",
+      "adcode": "150525"
+    }
+  ],
+  "parentRelationId": "2753408",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "150500",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "150581",
+      "osmRelationId": "2753400",
+      "name": "霍林郭勒市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084488"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150502",
+      "osmRelationId": "2753401",
+      "name": "科尔沁区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082040"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150522",
+      "osmRelationId": "2753402",
+      "name": "科尔沁左翼后旗",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3219696088"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150521",
+      "osmRelationId": "2753403",
+      "name": "科尔沁左翼中旗",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5062672042"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150524",
+      "osmRelationId": "2753404",
+      "name": "库伦旗",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3393878522"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2753405",
+      "osmRelationId": "2753405",
+      "name": "扎鲁特旗",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2199770184"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150523",
+      "osmRelationId": "2753406",
+      "name": "开鲁县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2288694999"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150525",
+      "osmRelationId": "2753407",
+      "name": "奈曼旗",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3303910347"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "5dcd475b9f3fff9b2f8f4070c1e5be852a05c4d5f39b2a74fd361f02e47d3e68",
+    "parentRawSha256": "eff20e16ab037c02954562cff7890092d5cdfac50550eb3920bc504ca9f8debc",
+    "timestamp": "2026-11-20T23:18:34Z",
+    "parentTimestamp": "2026-11-21T03:04:00Z",
+    "relations": 9,
+    "offlineCache": true
+  }
+}

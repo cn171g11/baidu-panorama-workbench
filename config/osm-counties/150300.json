@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "150300",
+  "cityName": "乌海市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:17:33Z",
+  "parentTimestamp": "2026-11-21T03:01:59Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "316551d6e59729285e450842c2dbcd5d4679c3a18f3ae45e4f30a484b4aebf69",
+  "parentRawSha256": "dca6135e20c34d4bb321a336ade5989589fe63e695cec496ee8de3f5eae371f1",
+  "sha256": "4cb23fad8521cae3a47f0a5d91404f7e1f3583ee12d878c8379d2e549f055f62",
+  "bytes": 12153,
+  "parentBytes": 9010,
+  "parentSha256": "0907f157b21d736a1b6afcbb77392feaf998ace6cf7496b0fded5c71e2891830",
+  "countyRelations": [
+    {
+      "id": "150302",
+      "name": "海勃湾区",
+      "osmRelationId": "5661673",
+      "adcode": "150302"
+    },
+    {
+      "id": "150303",
+      "name": "海南区",
+      "osmRelationId": "5661715",
+      "adcode": "150303"
+    },
+    {
+      "id": "150304",
+      "name": "乌达区",
+      "osmRelationId": "5661723",
+      "adcode": "150304"
+    }
+  ],
+  "parentRelationId": "2752805",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "150302",
+      "osmRelationId": "5661673",
+      "name": "海勃湾区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "150303",
+      "osmRelationId": "5661715",
+      "name": "海南区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "150304",
+      "osmRelationId": "5661723",
+      "name": "乌达区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "316551d6e59729285e450842c2dbcd5d4679c3a18f3ae45e4f30a484b4aebf69",
+    "parentRawSha256": "dca6135e20c34d4bb321a336ade5989589fe63e695cec496ee8de3f5eae371f1",
+    "timestamp": "2026-11-20T23:17:33Z",
+    "parentTimestamp": "2026-11-21T03:01:59Z",
+    "relations": 4,
+    "offlineCache": true
+  }
+}

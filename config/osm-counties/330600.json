@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "330600",
+  "cityName": "绍兴市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:35:47Z",
+  "parentTimestamp": "2026-11-21T03:18:05Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "80ff53f17c166f5fcaa38f00212d597cd4557a92ef7875d2244e0671242ea209",
+  "parentRawSha256": "58ce41b23c83e5d4703a0c01152c3fa615f7f72eb15296a7c371207fd21c6f0e",
+  "sha256": "79dd57c366a6abbd391dac984c12e3cb55459b71e2551ac8984e7f822b5a4a6c",
+  "bytes": 1937623,
+  "parentBytes": 857333,
+  "parentSha256": "42eb44d0712058bd95e2b8acf83378cd5c73dc400dfd3cc5115683c271cadb7f",
+  "countyRelations": [
+    {
+      "id": "330683",
+      "name": "嵊州市",
+      "osmRelationId": "3058331",
+      "adcode": "330683"
+    },
+    {
+      "id": "osm-r3058332",
+      "name": "诸暨市",
+      "osmRelationId": "3058332",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3316521",
+      "name": "新昌县",
+      "osmRelationId": "3316521",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3316524",
+      "name": "上虞区",
+      "osmRelationId": "3316524",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3316525",
+      "name": "柯桥区",
+      "osmRelationId": "3316525",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3316526",
+      "name": "越城区",
+      "osmRelationId": "3316526",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3316522",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "330600",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "330683",
+      "osmRelationId": "3058331",
+      "name": "嵊州市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081633"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3058332",
+      "osmRelationId": "3058332",
+      "name": "诸暨市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082511"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3316521",
+      "osmRelationId": "3316521",
+      "name": "新昌县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082099"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3316524",
+      "osmRelationId": "3316524",
+      "name": "上虞区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081662"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3316525",
+      "osmRelationId": "3316525",
+      "name": "柯桥区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2407641694"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3316526",
+      "osmRelationId": "3316526",
+      "name": "越城区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244085092"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "80ff53f17c166f5fcaa38f00212d597cd4557a92ef7875d2244e0671242ea209",
+    "parentRawSha256": "58ce41b23c83e5d4703a0c01152c3fa615f7f72eb15296a7c371207fd21c6f0e",
+    "timestamp": "2026-11-20T23:35:47Z",
+    "parentTimestamp": "2026-11-21T03:18:05Z",
+    "relations": 7,
+    "offlineCache": true
+  }
+}

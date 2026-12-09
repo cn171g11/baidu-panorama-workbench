@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "320700",
+  "cityName": "连云港市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:26:51Z",
+  "parentTimestamp": "2026-11-21T03:11:02Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "bc07d1b85199ac61455fa183a4f47d1c1927c962d760f6235450200e0bbd4b1f",
+  "parentRawSha256": "69ea4373db25feb953d445d64f1b25fc2035ea5a6cb0f12f3506e897fe1a3f0c",
+  "sha256": "b852e79668763ec8c5c8c215ff4eccef02cceb12cd19965d8def1e928ede500b",
+  "bytes": 123906,
+  "parentBytes": 80239,
+  "parentSha256": "c78f89aab54bdbeb6866360d9078e7539741992f88694e085842b8dbbd5944a4",
+  "countyRelations": [
+    {
+      "id": "osm-r4574090",
+      "name": "东海县",
+      "osmRelationId": "4574090",
+      "adcode": null
+    },
+    {
+      "id": "osm-r4574112",
+      "name": "灌南县",
+      "osmRelationId": "4574112",
+      "adcode": null
+    },
+    {
+      "id": "osm-r4574136",
+      "name": "赣榆区",
+      "osmRelationId": "4574136",
+      "adcode": null
+    },
+    {
+      "id": "osm-r4574301",
+      "name": "灌云县",
+      "osmRelationId": "4574301",
+      "adcode": null
+    },
+    {
+      "id": "320703",
+      "name": "连云区",
+      "osmRelationId": "4574311",
+      "adcode": "320703"
+    },
+    {
+      "id": "320706",
+      "name": "海州区",
+      "osmRelationId": "4574684",
+      "adcode": "320706"
+    }
+  ],
+  "parentRelationId": "3320347",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "320700",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r4574090",
+      "osmRelationId": "4574090",
+      "name": "东海县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r4574112",
+      "osmRelationId": "4574112",
+      "name": "灌南县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r4574136",
+      "osmRelationId": "4574136",
+      "name": "赣榆区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r4574301",
+      "osmRelationId": "4574301",
+      "name": "灌云县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "320703",
+      "osmRelationId": "4574311",
+      "name": "连云区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "320706",
+      "osmRelationId": "4574684",
+      "name": "海州区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "bc07d1b85199ac61455fa183a4f47d1c1927c962d760f6235450200e0bbd4b1f",
+    "parentRawSha256": "69ea4373db25feb953d445d64f1b25fc2035ea5a6cb0f12f3506e897fe1a3f0c",
+    "timestamp": "2026-11-20T23:26:51Z",
+    "parentTimestamp": "2026-11-21T03:11:02Z",
+    "relations": 7,
+    "offlineCache": true
+  }
+}

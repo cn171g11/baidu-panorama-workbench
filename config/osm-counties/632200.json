@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "632200",
+  "cityName": "海北藏族自治州",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-25T23:39:48Z",
+  "parentTimestamp": "2026-11-25T23:42:39Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "51c8331848fe28b0938bc9ef52d2b5aa7c648b43eeda03a45cabc22884862984",
+  "parentRawSha256": "bab5442287e30fd962a170ec206e68c0d5cb79699ad8df511f38713ef030eaac",
+  "sha256": "2a2bcabd00cc7b26d7f0a67b364d3409d4d30eb316c4c3b55d27bc00d2a8bb24",
+  "bytes": 301174,
+  "parentBytes": 283094,
+  "parentSha256": "034d5de3a9f8c428ab765dfaebb785ed70fa17f947bdb050da3dc299906c3f7a",
+  "countyRelations": [
+    {
+      "id": "632221",
+      "name": "门源回族自治县",
+      "osmRelationId": "4516736",
+      "adcode": "632221"
+    },
+    {
+      "id": "632222",
+      "name": "祁连县",
+      "osmRelationId": "4543386",
+      "adcode": "632222"
+    },
+    {
+      "id": "632224",
+      "name": "刚察县",
+      "osmRelationId": "4543630",
+      "adcode": "632224"
+    },
+    {
+      "id": "632223",
+      "name": "海晏县",
+      "osmRelationId": "4543631",
+      "adcode": "632223"
+    }
+  ],
+  "parentRelationId": "2707655",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "632200",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "632221",
+      "osmRelationId": "4516736",
+      "name": "门源回族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1674414940"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "632222",
+      "osmRelationId": "4543386",
+      "name": "祁连县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3321558429"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "632224",
+      "osmRelationId": "4543630",
+      "name": "刚察县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "632223",
+      "osmRelationId": "4543631",
+      "name": "海晏县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1782481679"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "51c8331848fe28b0938bc9ef52d2b5aa7c648b43eeda03a45cabc22884862984",
+    "parentRawSha256": "bab5442287e30fd962a170ec206e68c0d5cb79699ad8df511f38713ef030eaac",
+    "timestamp": "2026-11-25T23:39:48Z",
+    "parentTimestamp": "2026-11-25T23:42:39Z",
+    "relations": 5,
+    "offlineCache": true
+  }
+}

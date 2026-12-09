@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "150100",
+  "cityName": "呼和浩特市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:15:25Z",
+  "parentTimestamp": "2026-11-21T02:58:56Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "a9ad13030e05a9d6bd9961f8bf91a0ce59611bca2f46a3328d9a6460f6883fb3",
+  "parentRawSha256": "3a17a589f13a405b0d01106376211145399af147d6981ddc89b655808dd74e70",
+  "sha256": "5f640f28bce77a168062c4850a30871fe8eaaacf3a95fdd4b1249268c4e77d4f",
+  "bytes": 182410,
+  "parentBytes": 107367,
+  "parentSha256": "ae41b154e65a8b541952c72a60c798fbed382a25c79b840b37b9ef512f02e6ee",
+  "countyRelations": [
+    {
+      "id": "150123",
+      "name": "和林格尔县",
+      "osmRelationId": "2127235",
+      "adcode": "150123"
+    },
+    {
+      "id": "150122",
+      "name": "托克托县",
+      "osmRelationId": "2127262",
+      "adcode": "150122"
+    },
+    {
+      "id": "150103",
+      "name": "回民区",
+      "osmRelationId": "2752844",
+      "adcode": "150103"
+    },
+    {
+      "id": "150124",
+      "name": "清水河县",
+      "osmRelationId": "2752845",
+      "adcode": "150124"
+    },
+    {
+      "id": "150105",
+      "name": "赛罕区",
+      "osmRelationId": "2752846",
+      "adcode": "150105"
+    },
+    {
+      "id": "150121",
+      "name": "土默特左旗",
+      "osmRelationId": "2752847",
+      "adcode": "150121"
+    },
+    {
+      "id": "150125",
+      "name": "武川县",
+      "osmRelationId": "2752848",
+      "adcode": "150125"
+    },
+    {
+      "id": "150102",
+      "name": "新城区",
+      "osmRelationId": "2752849",
+      "adcode": "150102"
+    },
+    {
+      "id": "150104",
+      "name": "玉泉区",
+      "osmRelationId": "2752850",
+      "adcode": "150104"
+    }
+  ],
+  "parentRelationId": "2752851",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "150100",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "150123",
+      "osmRelationId": "2127235",
+      "name": "和林格尔县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3699463613"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150122",
+      "osmRelationId": "2127262",
+      "name": "托克托县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "150103",
+      "osmRelationId": "2752844",
+      "name": "回民区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "150124",
+      "osmRelationId": "2752845",
+      "name": "清水河县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "150105",
+      "osmRelationId": "2752846",
+      "name": "赛罕区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "150121",
+      "osmRelationId": "2752847",
+      "name": "土默特左旗",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "150125",
+      "osmRelationId": "2752848",
+      "name": "武川县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "150102",
+      "osmRelationId": "2752849",
+      "name": "新城区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "150104",
+      "osmRelationId": "2752850",
+      "name": "玉泉区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "a9ad13030e05a9d6bd9961f8bf91a0ce59611bca2f46a3328d9a6460f6883fb3",
+    "parentRawSha256": "3a17a589f13a405b0d01106376211145399af147d6981ddc89b655808dd74e70",
+    "timestamp": "2026-11-20T23:15:25Z",
+    "parentTimestamp": "2026-11-21T02:58:56Z",
+    "relations": 10,
+    "offlineCache": true
+  }
+}

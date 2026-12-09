@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "150800",
+  "cityName": "巴彦淖尔市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:20:38Z",
+  "parentTimestamp": "2026-11-21T03:07:01Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "d121caed430a96810658e1574e27acc8fda2f2a051b9203a1ba3a69048cec830",
+  "parentRawSha256": "01ce1a4a4309cdf92914d3a6db9b992b107b6464b1efbb9928cf82fc97229b29",
+  "sha256": "5b1e9bf1cc5d9abfa350df0eee962e24de00344c0326ac3d531a430bc48fdbf2",
+  "bytes": 97866,
+  "parentBytes": 31654,
+  "parentSha256": "08bc5fd3f7a7fff9375d367a79c8aa7193d25c142dc412b67fde0dfa82d43ca3",
+  "countyRelations": [
+    {
+      "id": "osm-r2752806",
+      "name": "磴口县",
+      "osmRelationId": "2752806",
+      "adcode": null
+    },
+    {
+      "id": "150826",
+      "name": "杭锦后旗",
+      "osmRelationId": "2752807",
+      "adcode": "150826"
+    },
+    {
+      "id": "150802",
+      "name": "临河区",
+      "osmRelationId": "2752808",
+      "adcode": "150802"
+    },
+    {
+      "id": "150823",
+      "name": "乌拉特前旗",
+      "osmRelationId": "2752809",
+      "adcode": "150823"
+    },
+    {
+      "id": "150824",
+      "name": "乌拉特中旗 ᠤᠷᠠᠳ ᠤᠨ ᠳᠤᠮᠳᠠᠳᠤ ᠬᠣᠰᠢᠭᠤ",
+      "osmRelationId": "2752810",
+      "adcode": "150824"
+    },
+    {
+      "id": "150825",
+      "name": "乌拉特后旗 ᠤᠷᠠᠳ ᠤᠨ ᠬᠣᠶᠢᠲᠤ ᠬᠣᠰᠢᠭᠤ",
+      "osmRelationId": "2752811",
+      "adcode": "150825"
+    },
+    {
+      "id": "150821",
+      "name": "五原县",
+      "osmRelationId": "2752812",
+      "adcode": "150821"
+    }
+  ],
+  "parentRelationId": "2752813",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "150800",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r2752806",
+      "osmRelationId": "2752806",
+      "name": "磴口县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4761256592"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150826",
+      "osmRelationId": "2752807",
+      "name": "杭锦后旗",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080538"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150802",
+      "osmRelationId": "2752808",
+      "name": "临河区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "150823",
+      "osmRelationId": "2752809",
+      "name": "乌拉特前旗",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5110354041"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150824",
+      "osmRelationId": "2752810",
+      "name": "乌拉特中旗 ᠤᠷᠠᠳ ᠤᠨ ᠳᠤᠮᠳᠠᠳᠤ ᠬᠣᠰᠢᠭᠤ",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082002"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150825",
+      "osmRelationId": "2752811",
+      "name": "乌拉特后旗 ᠤᠷᠠᠳ ᠤᠨ ᠬᠣᠶᠢᠲᠤ ᠬᠣᠰᠢᠭᠤ",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4761329258"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150821",
+      "osmRelationId": "2752812",
+      "name": "五原县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082161"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "d121caed430a96810658e1574e27acc8fda2f2a051b9203a1ba3a69048cec830",
+    "parentRawSha256": "01ce1a4a4309cdf92914d3a6db9b992b107b6464b1efbb9928cf82fc97229b29",
+    "timestamp": "2026-11-20T23:20:38Z",
+    "parentTimestamp": "2026-11-21T03:07:01Z",
+    "relations": 8,
+    "offlineCache": true
+  }
+}

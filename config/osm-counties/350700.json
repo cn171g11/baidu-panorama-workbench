@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "350700",
+  "cityName": "南平市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:55:19Z",
+  "parentTimestamp": "2026-11-21T03:36:20Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "4526bdc1768d5a94dd887153abfe6946bd9e6457f05cc4f6dc2ab21b627d9bc0",
+  "parentRawSha256": "c5738de30990c1b209952c97c05535be15510723e7f40a71d3d40129ad365fb9",
+  "sha256": "7d98919367bafc56ed05db777f6ec19aa6f83b619c9b1d4ded4b8df2d9940443",
+  "bytes": 842352,
+  "parentBytes": 293216,
+  "parentSha256": "ab5e76d324b43c11efb80a4616fdd651e5b19e758fbe7db9516f90be7d0b5605",
+  "countyRelations": [
+    {
+      "id": "350723",
+      "name": "光泽县",
+      "osmRelationId": "3206291",
+      "adcode": "350723"
+    },
+    {
+      "id": "350783",
+      "name": "建瓯市",
+      "osmRelationId": "3206292",
+      "adcode": "350783"
+    },
+    {
+      "id": "350703",
+      "name": "建阳区",
+      "osmRelationId": "3206293",
+      "adcode": "350703"
+    },
+    {
+      "id": "350722",
+      "name": "浦城县",
+      "osmRelationId": "3206294",
+      "adcode": "350722"
+    },
+    {
+      "id": "350781",
+      "name": "邵武市",
+      "osmRelationId": "3206295",
+      "adcode": "350781"
+    },
+    {
+      "id": "350721",
+      "name": "顺昌县",
+      "osmRelationId": "3206296",
+      "adcode": "350721"
+    },
+    {
+      "id": "350724",
+      "name": "松溪县",
+      "osmRelationId": "3206297",
+      "adcode": "350724"
+    },
+    {
+      "id": "350782",
+      "name": "武夷山市",
+      "osmRelationId": "3206298",
+      "adcode": "350782"
+    },
+    {
+      "id": "osm-r3206299",
+      "name": "延平区",
+      "osmRelationId": "3206299",
+      "adcode": null
+    },
+    {
+      "id": "350725",
+      "name": "政和县",
+      "osmRelationId": "3206300",
+      "adcode": "350725"
+    }
+  ],
+  "parentRelationId": "3206301",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "350700",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "350723",
+      "osmRelationId": "3206291",
+      "name": "光泽县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4542409576"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "350783",
+      "osmRelationId": "3206292",
+      "name": "建瓯市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080747"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "350703",
+      "osmRelationId": "3206293",
+      "name": "建阳区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "350722",
+      "osmRelationId": "3206294",
+      "name": "浦城县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4255611673"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "350781",
+      "osmRelationId": "3206295",
+      "name": "邵武市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081611"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "350721",
+      "osmRelationId": "3206296",
+      "name": "顺昌县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081841"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "350724",
+      "osmRelationId": "3206297",
+      "name": "松溪县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "694034805"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "350782",
+      "osmRelationId": "3206298",
+      "name": "武夷山市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084431"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3206299",
+      "osmRelationId": "3206299",
+      "name": "延平区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "350725",
+      "osmRelationId": "3206300",
+      "name": "政和县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3864740031"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "4526bdc1768d5a94dd887153abfe6946bd9e6457f05cc4f6dc2ab21b627d9bc0",
+    "parentRawSha256": "c5738de30990c1b209952c97c05535be15510723e7f40a71d3d40129ad365fb9",
+    "timestamp": "2026-11-20T23:55:19Z",
+    "parentTimestamp": "2026-11-21T03:36:20Z",
+    "relations": 11,
+    "offlineCache": true
+  }
+}

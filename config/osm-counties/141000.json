@@ -1,0 +1,334 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "141000",
+  "cityName": "临汾市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:14:28Z",
+  "parentTimestamp": "2026-11-21T02:56:47Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "2f6b5b654d655233d34ce291e21d42941697489840f068f8213710d493c44db6",
+  "parentRawSha256": "00571b6ad74750c277d2ac202eafebe55a75a28e67aba81c68539ba2c3e59c25",
+  "sha256": "cf236f8df2eb4399c3291f605e957ac013706e48f0fc6e1041eec5b1acde41fe",
+  "bytes": 1084623,
+  "parentBytes": 352335,
+  "parentSha256": "ed291cf1573544f3378e563018e6978a6f95dec2474e327cba5fc6098067bace",
+  "countyRelations": [
+    {
+      "id": "osm-r3285986",
+      "name": "安泽县",
+      "osmRelationId": "3285986",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3285987",
+      "name": "大宁县",
+      "osmRelationId": "3285987",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3285988",
+      "name": "永和县",
+      "osmRelationId": "3285988",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3285989",
+      "name": "汾西县",
+      "osmRelationId": "3285989",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3285990",
+      "name": "浮山县",
+      "osmRelationId": "3285990",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3285991",
+      "name": "古县",
+      "osmRelationId": "3285991",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3285992",
+      "name": "洪洞县",
+      "osmRelationId": "3285992",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3285993",
+      "name": "侯马市",
+      "osmRelationId": "3285993",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3285994",
+      "name": "霍州市",
+      "osmRelationId": "3285994",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3285995",
+      "name": "吉县",
+      "osmRelationId": "3285995",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3285996",
+      "name": "蒲县",
+      "osmRelationId": "3285996",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3285997",
+      "name": "曲沃县",
+      "osmRelationId": "3285997",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3285998",
+      "name": "隰县",
+      "osmRelationId": "3285998",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3285999",
+      "name": "襄汾县",
+      "osmRelationId": "3285999",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3286000",
+      "name": "乡宁县",
+      "osmRelationId": "3286000",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3286001",
+      "name": "尧都区",
+      "osmRelationId": "3286001",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3286002",
+      "name": "翼城县",
+      "osmRelationId": "3286002",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3286003",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3285986",
+      "osmRelationId": "3285986",
+      "name": "安泽县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2244752371"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3285987",
+      "osmRelationId": "3285987",
+      "name": "大宁县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739038"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3285988",
+      "osmRelationId": "3285988",
+      "name": "永和县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2394928238"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3285989",
+      "osmRelationId": "3285989",
+      "name": "汾西县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5023302425"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3285990",
+      "osmRelationId": "3285990",
+      "name": "浮山县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3242470196"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3285991",
+      "osmRelationId": "3285991",
+      "name": "古县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3242470197"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3285992",
+      "osmRelationId": "3285992",
+      "name": "洪洞县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739039"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3285993",
+      "osmRelationId": "3285993",
+      "name": "侯马市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080548"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3285994",
+      "osmRelationId": "3285994",
+      "name": "霍州市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080773"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3285995",
+      "osmRelationId": "3285995",
+      "name": "吉县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3242471269"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3285996",
+      "osmRelationId": "3285996",
+      "name": "蒲县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3242468134"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3285997",
+      "osmRelationId": "3285997",
+      "name": "曲沃县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3233047840"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3285998",
+      "osmRelationId": "3285998",
+      "name": "隰县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3242456599"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3285999",
+      "osmRelationId": "3285999",
+      "name": "襄汾县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5251433494"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3286000",
+      "osmRelationId": "3286000",
+      "name": "乡宁县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3242471720"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3286001",
+      "osmRelationId": "3286001",
+      "name": "尧都区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082631"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3286002",
+      "osmRelationId": "3286002",
+      "name": "翼城县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2173732581"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "2f6b5b654d655233d34ce291e21d42941697489840f068f8213710d493c44db6",
+    "parentRawSha256": "00571b6ad74750c277d2ac202eafebe55a75a28e67aba81c68539ba2c3e59c25",
+    "timestamp": "2026-11-20T23:14:28Z",
+    "parentTimestamp": "2026-11-21T02:56:47Z",
+    "relations": 18,
+    "offlineCache": true
+  }
+}

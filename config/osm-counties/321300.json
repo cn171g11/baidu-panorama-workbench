@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "321300",
+  "cityName": "宿迁市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:31:50Z",
+  "parentTimestamp": "2026-11-21T03:15:05Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "153b3d9dbe13242497f245cf32edbfbaa8d87ed867490fb701e7478595fc552f",
+  "parentRawSha256": "1ca06729f2c000cde51ea90dfb216f5240bd28893e5d21ea360edaa71154f057",
+  "sha256": "498100bb1f7e72159847d59deb846cb12f36e9c355dd9c4e6173f6fae3051781",
+  "bytes": 174529,
+  "parentBytes": 94798,
+  "parentSha256": "b21476a50c37ce51dfc6df6165818309524e6592ac0e4dfab2dbe98c2b78294d",
+  "countyRelations": [
+    {
+      "id": "osm-r3293936",
+      "name": "沭阳县",
+      "osmRelationId": "3293936",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3293937",
+      "name": "泗洪县",
+      "osmRelationId": "3293937",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3293938",
+      "name": "泗阳县",
+      "osmRelationId": "3293938",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3293939",
+      "name": "宿城区",
+      "osmRelationId": "3293939",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3293940",
+      "name": "宿豫区",
+      "osmRelationId": "3293940",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3293941",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3293936",
+      "osmRelationId": "3293936",
+      "name": "沭阳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "8244498157"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3293937",
+      "osmRelationId": "3293937",
+      "name": "泗洪县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "8244498158"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3293938",
+      "osmRelationId": "3293938",
+      "name": "泗阳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3095213749"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3293939",
+      "osmRelationId": "3293939",
+      "name": "宿城区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "8148268158"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3293940",
+      "osmRelationId": "3293940",
+      "name": "宿豫区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "8146186021"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "153b3d9dbe13242497f245cf32edbfbaa8d87ed867490fb701e7478595fc552f",
+    "parentRawSha256": "1ca06729f2c000cde51ea90dfb216f5240bd28893e5d21ea360edaa71154f057",
+    "timestamp": "2026-11-20T23:31:50Z",
+    "parentTimestamp": "2026-11-21T03:15:05Z",
+    "relations": 6,
+    "offlineCache": true
+  }
+}

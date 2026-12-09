@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "131000",
+  "cityName": "廊坊市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:07:21Z",
+  "parentTimestamp": "2026-11-21T02:48:37Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "c29fecf83968feb10bf86aafad066e2215367dd60391b4b396bcf266a9dd8e2e",
+  "parentRawSha256": "f2855fab1d747acfd9ed829223470fc9d71e6047847c3e0b4cab1ba14e562a61",
+  "sha256": "cc9873e6bcd51c76e58b35f24f25f65e4cefbd0008b422183e4eb82d6e0c4dec",
+  "bytes": 202973,
+  "parentBytes": 109841,
+  "parentSha256": "432b517b82facf89d8a08924d950a5d60219a167275bb695964cb76bf8c508ab",
+  "countyRelations": [
+    {
+      "id": "131002",
+      "name": "安次区",
+      "osmRelationId": "2989319",
+      "adcode": "131002"
+    },
+    {
+      "id": "131081",
+      "name": "霸州市",
+      "osmRelationId": "2989320",
+      "adcode": "131081"
+    },
+    {
+      "id": "131028",
+      "name": "大厂回族自治县",
+      "osmRelationId": "2989321",
+      "adcode": "131028"
+    },
+    {
+      "id": "131025",
+      "name": "大城县",
+      "osmRelationId": "2989322",
+      "adcode": "131025"
+    },
+    {
+      "id": "131022",
+      "name": "固安县",
+      "osmRelationId": "2989323",
+      "adcode": "131022"
+    },
+    {
+      "id": "131003",
+      "name": "广阳区",
+      "osmRelationId": "2989324",
+      "adcode": "131003"
+    },
+    {
+      "id": "131082",
+      "name": "三河市",
+      "osmRelationId": "2989325",
+      "adcode": "131082"
+    },
+    {
+      "id": "131026",
+      "name": "文安县",
+      "osmRelationId": "2989326",
+      "adcode": "131026"
+    },
+    {
+      "id": "131024",
+      "name": "香河县",
+      "osmRelationId": "2989327",
+      "adcode": "131024"
+    },
+    {
+      "id": "131023",
+      "name": "永清县",
+      "osmRelationId": "2989328",
+      "adcode": "131023"
+    }
+  ],
+  "parentRelationId": "2989329",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "131000",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "131002",
+      "osmRelationId": "2989319",
+      "name": "安次区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4590285928"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "131081",
+      "osmRelationId": "2989320",
+      "name": "霸州市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244076670"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "131028",
+      "osmRelationId": "2989321",
+      "name": "大厂回族自治县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "131025",
+      "osmRelationId": "2989322",
+      "name": "大城县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244077949"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "131022",
+      "osmRelationId": "2989323",
+      "name": "固安县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080449"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "131003",
+      "osmRelationId": "2989324",
+      "name": "广阳区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084948"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "131082",
+      "osmRelationId": "2989325",
+      "name": "三河市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081701"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "131026",
+      "osmRelationId": "2989326",
+      "name": "文安县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081927"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "131024",
+      "osmRelationId": "2989327",
+      "name": "香河县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082141"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "131023",
+      "osmRelationId": "2989328",
+      "name": "永清县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3904067161"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "c29fecf83968feb10bf86aafad066e2215367dd60391b4b396bcf266a9dd8e2e",
+    "parentRawSha256": "f2855fab1d747acfd9ed829223470fc9d71e6047847c3e0b4cab1ba14e562a61",
+    "timestamp": "2026-11-20T23:07:21Z",
+    "parentTimestamp": "2026-11-21T02:48:37Z",
+    "relations": 11,
+    "offlineCache": true
+  }
+}

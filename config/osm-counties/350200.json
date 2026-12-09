@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "350200",
+  "cityName": "厦门市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:52:18Z",
+  "parentTimestamp": "2026-11-21T03:32:19Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "07456241b22adeb5fdf9cbba8043128b2709b8c8e8b456c2532a58feeaea6586",
+  "parentRawSha256": "a73ca3f04ddf70d8b215c50cf77f6a1aad9a9794302203666aab45277ac51127",
+  "sha256": "3db2789a53636ae08e3d98229b3f354f3277a0b38afac3cc68355b1e5ce6c994",
+  "bytes": 165895,
+  "parentBytes": 61537,
+  "parentSha256": "649c0b2fc7d34cd8eb5dc9cc93270a9c68b8354ebc457ee7a19087d69f05bc02",
+  "countyRelations": [
+    {
+      "id": "osm-r3243082",
+      "name": "海沧区",
+      "osmRelationId": "3243082",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3243083",
+      "name": "湖里区",
+      "osmRelationId": "3243083",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3243084",
+      "name": "集美区",
+      "osmRelationId": "3243084",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3243085",
+      "name": "思明区",
+      "osmRelationId": "3243085",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3243086",
+      "name": "同安区",
+      "osmRelationId": "3243086",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3243087",
+      "name": "翔安区",
+      "osmRelationId": "3243087",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3242930",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3243082",
+      "osmRelationId": "3243082",
+      "name": "海沧区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244085111"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3243083",
+      "osmRelationId": "3243083",
+      "name": "湖里区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3243084",
+      "osmRelationId": "3243084",
+      "name": "集美区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3243085",
+      "osmRelationId": "3243085",
+      "name": "思明区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3243086",
+      "osmRelationId": "3243086",
+      "name": "同安区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082058"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3243087",
+      "osmRelationId": "3243087",
+      "name": "翔安区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "07456241b22adeb5fdf9cbba8043128b2709b8c8e8b456c2532a58feeaea6586",
+    "parentRawSha256": "a73ca3f04ddf70d8b215c50cf77f6a1aad9a9794302203666aab45277ac51127",
+    "timestamp": "2026-11-20T23:52:18Z",
+    "parentTimestamp": "2026-11-21T03:32:19Z",
+    "relations": 7,
+    "offlineCache": true
+  }
+}

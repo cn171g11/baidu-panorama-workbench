@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "361000",
+  "cityName": "抚州市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-21T00:04:33Z",
+  "parentTimestamp": "2026-11-21T03:42:28Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "bae8d13042f2145693c18e73b9309dd16d50002b7176d0d793adbc83367fab45",
+  "parentRawSha256": "82b97b48616032ba0471f8bf42049375642f67dfc8241144527a1df3e1be0860",
+  "sha256": "0752310b10a291330ecbfac7a0b51ad95727f9775e2416575422ccfbad43f5ac",
+  "bytes": 1054725,
+  "parentBytes": 351192,
+  "parentSha256": "980de903f359f27c7309fa40f440fef89dc5742ffd74a4ac4f9677672405d934",
+  "countyRelations": [
+    {
+      "id": "361024",
+      "name": "崇仁县",
+      "osmRelationId": "3182594",
+      "adcode": "361024"
+    },
+    {
+      "id": "361003",
+      "name": "东乡区",
+      "osmRelationId": "3182595",
+      "adcode": "361003"
+    },
+    {
+      "id": "361030",
+      "name": "广昌县",
+      "osmRelationId": "3182596",
+      "adcode": "361030"
+    },
+    {
+      "id": "361027",
+      "name": "金溪县",
+      "osmRelationId": "3182597",
+      "adcode": "361027"
+    },
+    {
+      "id": "361025",
+      "name": "乐安县",
+      "osmRelationId": "3182598",
+      "adcode": "361025"
+    },
+    {
+      "id": "361022",
+      "name": "黎川县",
+      "osmRelationId": "3182599",
+      "adcode": "361022"
+    },
+    {
+      "id": "osm-r3182600",
+      "name": "临川区",
+      "osmRelationId": "3182600",
+      "adcode": null
+    },
+    {
+      "id": "361021",
+      "name": "南城县",
+      "osmRelationId": "3182601",
+      "adcode": "361021"
+    },
+    {
+      "id": "361023",
+      "name": "南丰县",
+      "osmRelationId": "3182602",
+      "adcode": "361023"
+    },
+    {
+      "id": "361026",
+      "name": "宜黄县",
+      "osmRelationId": "3182603",
+      "adcode": "361026"
+    },
+    {
+      "id": "361028",
+      "name": "资溪县",
+      "osmRelationId": "3182604",
+      "adcode": "361028"
+    }
+  ],
+  "parentRelationId": "3182605",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "361000",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "361024",
+      "osmRelationId": "3182594",
+      "name": "崇仁县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3101781956"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "361003",
+      "osmRelationId": "3182595",
+      "name": "东乡区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3101804644"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "361030",
+      "osmRelationId": "3182596",
+      "name": "广昌县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3101796927"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "361027",
+      "osmRelationId": "3182597",
+      "name": "金溪县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3101787959"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "361025",
+      "osmRelationId": "3182598",
+      "name": "乐安县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2318416323"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "361022",
+      "osmRelationId": "3182599",
+      "name": "黎川县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3101794136"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3182600",
+      "osmRelationId": "3182600",
+      "name": "临川区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081125"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "361021",
+      "osmRelationId": "3182601",
+      "name": "南城县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2456810822"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "361023",
+      "osmRelationId": "3182602",
+      "name": "南丰县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "856935353"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "361026",
+      "osmRelationId": "3182603",
+      "name": "宜黄县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "856909616"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "361028",
+      "osmRelationId": "3182604",
+      "name": "资溪县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1583788095"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "bae8d13042f2145693c18e73b9309dd16d50002b7176d0d793adbc83367fab45",
+    "parentRawSha256": "82b97b48616032ba0471f8bf42049375642f67dfc8241144527a1df3e1be0860",
+    "timestamp": "2026-11-21T00:04:33Z",
+    "parentTimestamp": "2026-11-21T03:42:28Z",
+    "relations": 12,
+    "offlineCache": true
+  }
+}

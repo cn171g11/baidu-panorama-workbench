@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "350500",
+  "cityName": "泉州市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:54:19Z",
+  "parentTimestamp": "2026-11-21T03:34:21Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "1e7d8179eadc24712366070c06396aa238f4eea09b66ef5cb81cfbc1826ced82",
+  "parentRawSha256": "c34af5884c0b89157fbd36320f8d426399e753b5828c52b6d19ef2aa4daaddd0",
+  "sha256": "52ca37bce33f39924295a87023adfea847bd2390a2b3e77f640eaa0799bae577",
+  "bytes": 587580,
+  "parentBytes": 226580,
+  "parentSha256": "0bae81f7ce3a6ee70a7167bd5331c3914573b40ba54e7748fdf6202869c534f4",
+  "countyRelations": [
+    {
+      "id": "osm-r2666967",
+      "name": "永春县",
+      "osmRelationId": "2666967",
+      "adcode": null
+    },
+    {
+      "id": "350524",
+      "name": "安溪县",
+      "osmRelationId": "2666979",
+      "adcode": "350524"
+    },
+    {
+      "id": "350526",
+      "name": "德化县",
+      "osmRelationId": "2666980",
+      "adcode": "350526"
+    },
+    {
+      "id": "350583",
+      "name": "南安市",
+      "osmRelationId": "3225833",
+      "adcode": "350583"
+    },
+    {
+      "id": "350502",
+      "name": "鲤城区",
+      "osmRelationId": "4078786",
+      "adcode": "350502"
+    },
+    {
+      "id": "350503",
+      "name": "丰泽区",
+      "osmRelationId": "4430443",
+      "adcode": "350503"
+    },
+    {
+      "id": "350521",
+      "name": "惠安县",
+      "osmRelationId": "4430444",
+      "adcode": "350521"
+    },
+    {
+      "id": "350582",
+      "name": "晋江市",
+      "osmRelationId": "4430445",
+      "adcode": "350582"
+    },
+    {
+      "id": "350504",
+      "name": "洛江区",
+      "osmRelationId": "4430446",
+      "adcode": "350504"
+    },
+    {
+      "id": "350505",
+      "name": "泉港区",
+      "osmRelationId": "4430447",
+      "adcode": "350505"
+    },
+    {
+      "id": "350581",
+      "name": "石狮市",
+      "osmRelationId": "4430448",
+      "adcode": "350581"
+    }
+  ],
+  "parentRelationId": "2666969",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "350500",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r2666967",
+      "osmRelationId": "2666967",
+      "name": "永春县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2671356431"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "350524",
+      "osmRelationId": "2666979",
+      "name": "安溪县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4438882009"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "350526",
+      "osmRelationId": "2666980",
+      "name": "德化县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2671361310"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "350583",
+      "osmRelationId": "3225833",
+      "name": "南安市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081435"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "350502",
+      "osmRelationId": "4078786",
+      "name": "鲤城区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244085122"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "350503",
+      "osmRelationId": "4430443",
+      "name": "丰泽区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "350521",
+      "osmRelationId": "4430444",
+      "name": "惠安县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "9917978247",
+        "10101650366"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "350582",
+      "osmRelationId": "4430445",
+      "name": "晋江市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080794"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "350504",
+      "osmRelationId": "4430446",
+      "name": "洛江区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "13528371946"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "350505",
+      "osmRelationId": "4430447",
+      "name": "泉港区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244085117"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "350581",
+      "osmRelationId": "4430448",
+      "name": "石狮市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084432"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "1e7d8179eadc24712366070c06396aa238f4eea09b66ef5cb81cfbc1826ced82",
+    "parentRawSha256": "c34af5884c0b89157fbd36320f8d426399e753b5828c52b6d19ef2aa4daaddd0",
+    "timestamp": "2026-11-20T23:54:19Z",
+    "parentTimestamp": "2026-11-21T03:34:21Z",
+    "relations": 12,
+    "offlineCache": true
+  }
+}

@@ -1,0 +1,351 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "360700",
+  "cityName": "赣州市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-21T00:01:33Z",
+  "parentTimestamp": "2026-11-21T03:40:08Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "54fd4478144bb4417a7d01357781ba8e75030f58189443d342254d96fc2bfc84",
+  "parentRawSha256": "7a8ecb029c2fecefb790cf1d41f335ca6a1b1669df7cc1e02382ff310e2c6a5c",
+  "sha256": "0e52c1b4dad367972f8bf7c6fa6c18e947397ee69228e3b3b2d6629c8198cb59",
+  "bytes": 1735362,
+  "parentBytes": 272965,
+  "parentSha256": "0e2ce4dd8d6f18b73e35fe0da48a4580e6650396b52325df2dabc3dd32184ef9",
+  "countyRelations": [
+    {
+      "id": "osm-r2221863",
+      "name": "定南县",
+      "osmRelationId": "2221863",
+      "adcode": null
+    },
+    {
+      "id": "360783",
+      "name": "龙南市",
+      "osmRelationId": "2221864",
+      "adcode": "360783"
+    },
+    {
+      "id": "360729",
+      "name": "全南县",
+      "osmRelationId": "2221865",
+      "adcode": "360729"
+    },
+    {
+      "id": "360726",
+      "name": "安远县",
+      "osmRelationId": "3180932",
+      "adcode": "360726"
+    },
+    {
+      "id": "360725",
+      "name": "崇义县",
+      "osmRelationId": "3180933",
+      "adcode": "360725"
+    },
+    {
+      "id": "360723",
+      "name": "大余县",
+      "osmRelationId": "3180934",
+      "adcode": "360723"
+    },
+    {
+      "id": "360704",
+      "name": "赣县区",
+      "osmRelationId": "3180935",
+      "adcode": "360704"
+    },
+    {
+      "id": "360733",
+      "name": "会昌县",
+      "osmRelationId": "3180936",
+      "adcode": "360733"
+    },
+    {
+      "id": "360703",
+      "name": "南康区",
+      "osmRelationId": "3180937",
+      "adcode": "360703"
+    },
+    {
+      "id": "360730",
+      "name": "宁都县",
+      "osmRelationId": "3180938",
+      "adcode": "360730"
+    },
+    {
+      "id": "360781",
+      "name": "瑞金市",
+      "osmRelationId": "3180939",
+      "adcode": "360781"
+    },
+    {
+      "id": "360724",
+      "name": "上犹县",
+      "osmRelationId": "3180940",
+      "adcode": "360724"
+    },
+    {
+      "id": "360735",
+      "name": "石城县",
+      "osmRelationId": "3180941",
+      "adcode": "360735"
+    },
+    {
+      "id": "osm-r3180942",
+      "name": "信丰县",
+      "osmRelationId": "3180942",
+      "adcode": null
+    },
+    {
+      "id": "360732",
+      "name": "兴国县",
+      "osmRelationId": "3180943",
+      "adcode": "360732"
+    },
+    {
+      "id": "360734",
+      "name": "寻乌县",
+      "osmRelationId": "3180944",
+      "adcode": "360734"
+    },
+    {
+      "id": "osm-r3180945",
+      "name": "于都县",
+      "osmRelationId": "3180945",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3180946",
+      "name": "章贡区",
+      "osmRelationId": "3180946",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3180745",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "360700",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r2221863",
+      "osmRelationId": "2221863",
+      "name": "定南县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2541877398"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "360783",
+      "osmRelationId": "2221864",
+      "name": "龙南市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1641971968"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "360729",
+      "osmRelationId": "2221865",
+      "name": "全南县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4558822542"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "360726",
+      "osmRelationId": "3180932",
+      "name": "安远县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5062063435"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "360725",
+      "osmRelationId": "3180933",
+      "name": "崇义县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1359254828"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "360723",
+      "osmRelationId": "3180934",
+      "name": "大余县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244078541"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "360704",
+      "osmRelationId": "3180935",
+      "name": "赣县区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2718259110"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "360733",
+      "osmRelationId": "3180936",
+      "name": "会昌县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5062077281"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "360703",
+      "osmRelationId": "3180937",
+      "name": "南康区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081474"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "360730",
+      "osmRelationId": "3180938",
+      "name": "宁都县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3006326986"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "360781",
+      "osmRelationId": "3180939",
+      "name": "瑞金市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3005001476"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "360724",
+      "osmRelationId": "3180940",
+      "name": "上犹县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4259890663"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "360735",
+      "osmRelationId": "3180941",
+      "name": "石城县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5062083266"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3180942",
+      "osmRelationId": "3180942",
+      "name": "信丰县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3153646201"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "360732",
+      "osmRelationId": "3180943",
+      "name": "兴国县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3798208904"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "360734",
+      "osmRelationId": "3180944",
+      "name": "寻乌县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5062082864"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3180945",
+      "osmRelationId": "3180945",
+      "name": "于都县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5062092507"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3180946",
+      "osmRelationId": "3180946",
+      "name": "章贡区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084400"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "54fd4478144bb4417a7d01357781ba8e75030f58189443d342254d96fc2bfc84",
+    "parentRawSha256": "7a8ecb029c2fecefb790cf1d41f335ca6a1b1669df7cc1e02382ff310e2c6a5c",
+    "timestamp": "2026-11-21T00:01:33Z",
+    "parentTimestamp": "2026-11-21T03:40:08Z",
+    "relations": 19,
+    "offlineCache": true
+  }
+}

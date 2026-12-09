@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "140600",
+  "cityName": "朔州市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:11:18Z",
+  "parentTimestamp": "2026-11-21T02:52:51Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "91ab556b7111d004717c2afe9994b6339fe7f4c45c51330a04186a0c89678f1d",
+  "parentRawSha256": "2df0e9290672e4a662c77b2a5a44d7ba5adbd3221e9760a2f089c0ba771e9ad4",
+  "sha256": "65f39b78a59398dc2a1e6fb241fbad7fb3aec944d68596afd73c384bd3748232",
+  "bytes": 310112,
+  "parentBytes": 147296,
+  "parentSha256": "6e6692c0735d966e3d5c6cf9d2afd93bb9b3386e8bed8e50aa8f354643b73563",
+  "countyRelations": [
+    {
+      "id": "osm-r3226534",
+      "name": "怀仁市",
+      "osmRelationId": "3226534",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3226535",
+      "name": "平鲁区",
+      "osmRelationId": "3226535",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3226536",
+      "name": "山阴县",
+      "osmRelationId": "3226536",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3226537",
+      "name": "朔城区",
+      "osmRelationId": "3226537",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3226538",
+      "name": "应县",
+      "osmRelationId": "3226538",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3226539",
+      "name": "右玉县",
+      "osmRelationId": "3226539",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3008553",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3226534",
+      "osmRelationId": "3226534",
+      "name": "怀仁市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3699463600"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3226535",
+      "osmRelationId": "3226535",
+      "name": "平鲁区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081565"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3226536",
+      "osmRelationId": "3226536",
+      "name": "山阴县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3699463601"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3226537",
+      "osmRelationId": "3226537",
+      "name": "朔城区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739781"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3226538",
+      "osmRelationId": "3226538",
+      "name": "应县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1697356006"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3226539",
+      "osmRelationId": "3226539",
+      "name": "右玉县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3699463603"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "91ab556b7111d004717c2afe9994b6339fe7f4c45c51330a04186a0c89678f1d",
+    "parentRawSha256": "2df0e9290672e4a662c77b2a5a44d7ba5adbd3221e9760a2f089c0ba771e9ad4",
+    "timestamp": "2026-11-20T23:11:18Z",
+    "parentTimestamp": "2026-11-21T02:52:51Z",
+    "relations": 7,
+    "offlineCache": true
+  }
+}

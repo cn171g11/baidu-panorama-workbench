@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "330400",
+  "cityName": "嘉兴市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:34:51Z",
+  "parentTimestamp": "2026-11-21T03:16:06Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "1f7dea3309bc8a37267aa361ce01f5650cee273b93236cffb0c9b509229fca53",
+  "parentRawSha256": "c62e87f9439582f3e2fadf5701bb7a262b7749581433567ffdbc73efdb9f08d7",
+  "sha256": "a16f02078df7a43ff25cf3cb888eeeb56c0cfab391c3718efd3dcc3c012377c4",
+  "bytes": 368207,
+  "parentBytes": 104751,
+  "parentSha256": "1a50ed15555755f387bf3deacbc62536a2ecb9255a44678fd025a894b0b993e1",
+  "countyRelations": [
+    {
+      "id": "osm-r4590513",
+      "name": "桐乡市",
+      "osmRelationId": "4590513",
+      "adcode": null
+    },
+    {
+      "id": "330481",
+      "name": "海宁市",
+      "osmRelationId": "4590545",
+      "adcode": "330481"
+    },
+    {
+      "id": "osm-r4590572",
+      "name": "平湖市",
+      "osmRelationId": "4590572",
+      "adcode": null
+    },
+    {
+      "id": "osm-r4590573",
+      "name": "海盐县",
+      "osmRelationId": "4590573",
+      "adcode": null
+    },
+    {
+      "id": "osm-r4590578",
+      "name": "南湖区",
+      "osmRelationId": "4590578",
+      "adcode": null
+    },
+    {
+      "id": "osm-r4590587",
+      "name": "嘉善县",
+      "osmRelationId": "4590587",
+      "adcode": null
+    },
+    {
+      "id": "osm-r4590588",
+      "name": "秀洲区",
+      "osmRelationId": "4590588",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3308626",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r4590513",
+      "osmRelationId": "4590513",
+      "name": "桐乡市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082026"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "330481",
+      "osmRelationId": "4590545",
+      "name": "海宁市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080526"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r4590572",
+      "osmRelationId": "4590572",
+      "name": "平湖市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081346"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r4590573",
+      "osmRelationId": "4590573",
+      "name": "海盐县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080531"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r4590578",
+      "osmRelationId": "4590578",
+      "name": "南湖区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244085095"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r4590587",
+      "osmRelationId": "4590587",
+      "name": "嘉善县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "855287547"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r4590588",
+      "osmRelationId": "4590588",
+      "name": "秀洲区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244085096"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "1f7dea3309bc8a37267aa361ce01f5650cee273b93236cffb0c9b509229fca53",
+    "parentRawSha256": "c62e87f9439582f3e2fadf5701bb7a262b7749581433567ffdbc73efdb9f08d7",
+    "timestamp": "2026-11-20T23:34:51Z",
+    "parentTimestamp": "2026-11-21T03:16:06Z",
+    "relations": 8,
+    "offlineCache": true
+  }
+}

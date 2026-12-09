@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "320400",
+  "cityName": "常州市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:24:50Z",
+  "parentTimestamp": "2026-11-21T03:10:02Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "6f2f457bd09ffd2bf47774875afd0fb39f5f47be5c2d2c0cb06ef0074aa76c9b",
+  "parentRawSha256": "9fd556a03655fbb905dd95e49026214e1455bee77150aed69f7286458448de36",
+  "sha256": "39d8dd3f155e6056faf3f737637e007ff50921b353ab21a73872c71133363b0c",
+  "bytes": 395393,
+  "parentBytes": 240089,
+  "parentSha256": "26345bd8bed62c99718678425c1ae995d5ee7fb4672b18ec14ce2a746a196382",
+  "countyRelations": [
+    {
+      "id": "osm-r3429663",
+      "name": "新北区",
+      "osmRelationId": "3429663",
+      "adcode": null
+    },
+    {
+      "id": "320413",
+      "name": "金坛区",
+      "osmRelationId": "5671324",
+      "adcode": "320413"
+    },
+    {
+      "id": "320402",
+      "name": "天宁区",
+      "osmRelationId": "5671326",
+      "adcode": "320402"
+    },
+    {
+      "id": "320412",
+      "name": "武进区",
+      "osmRelationId": "5671327",
+      "adcode": "320412"
+    },
+    {
+      "id": "320404",
+      "name": "钟楼区",
+      "osmRelationId": "5671328",
+      "adcode": "320404"
+    },
+    {
+      "id": "320481",
+      "name": "溧阳市",
+      "osmRelationId": "10809733",
+      "adcode": "320481"
+    }
+  ],
+  "parentRelationId": "3429666",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "320400",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3429663",
+      "osmRelationId": "3429663",
+      "name": "新北区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "320413",
+      "osmRelationId": "5671324",
+      "name": "金坛区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "11157659747"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "320402",
+      "osmRelationId": "5671326",
+      "name": "天宁区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "320412",
+      "osmRelationId": "5671327",
+      "name": "武进区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "320404",
+      "osmRelationId": "5671328",
+      "name": "钟楼区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "320481",
+      "osmRelationId": "10809733",
+      "name": "溧阳市",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "6f2f457bd09ffd2bf47774875afd0fb39f5f47be5c2d2c0cb06ef0074aa76c9b",
+    "parentRawSha256": "9fd556a03655fbb905dd95e49026214e1455bee77150aed69f7286458448de36",
+    "timestamp": "2026-11-20T23:24:50Z",
+    "parentTimestamp": "2026-11-21T03:10:02Z",
+    "relations": 7,
+    "offlineCache": true
+  }
+}

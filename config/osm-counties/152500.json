@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "152500",
+  "cityName": "锡林郭勒盟",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:22:31Z",
+  "parentTimestamp": "2026-11-21T03:08:01Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "8699c0da5eea7feaf9b8cd74a62d5e996f111f96ae0d67c8d288ce2f7a6b91c1",
+  "parentRawSha256": "7a32a24e447c109e0b6882edd3dcdce5dce8ef269f5a47534450067ac3a4be92",
+  "sha256": "d1c5fd3968369913a3cb2971d6ed47c21856fb202dec9df5263b3aabaa310f2e",
+  "bytes": 362859,
+  "parentBytes": 185896,
+  "parentSha256": "06008deff036d4be44fb5eb6212abdebca265c417cd7502989ce1d6d7b1af1ee",
+  "countyRelations": [
+    {
+      "id": "152522",
+      "name": "阿巴嘎旗",
+      "osmRelationId": "2753017",
+      "adcode": "152522"
+    },
+    {
+      "id": "152528",
+      "name": "镶黄旗 ᠬᠥᠪᠡᠭᠡᠲᠦ ᠰᠢᠷ᠎ᠠ ᠬᠣᠰᠢᠭᠤ",
+      "osmRelationId": "2753018",
+      "adcode": "152528"
+    },
+    {
+      "id": "152531",
+      "name": "多伦县",
+      "osmRelationId": "2753019",
+      "adcode": "152531"
+    },
+    {
+      "id": "152525",
+      "name": "东乌珠穆沁旗",
+      "osmRelationId": "2753020",
+      "adcode": "152525"
+    },
+    {
+      "id": "152530",
+      "name": "正蓝旗",
+      "osmRelationId": "2753022",
+      "adcode": "152530"
+    },
+    {
+      "id": "152529",
+      "name": "正镶白旗",
+      "osmRelationId": "2753023",
+      "adcode": "152529"
+    },
+    {
+      "id": "152523",
+      "name": "苏尼特左旗 ᠰᠥᠨᠡᠳ ᠵᠡᠭᠦᠨ ᠬᠣᠰᠢᠭᠤ",
+      "osmRelationId": "2753024",
+      "adcode": "152523"
+    },
+    {
+      "id": "152524",
+      "name": "苏尼特右旗 ᠰᠥᠨᠡᠳ ᠪᠠᠷᠠᠭᠤᠨ ᠬᠣᠰᠢᠭᠤ",
+      "osmRelationId": "2753025",
+      "adcode": "152524"
+    },
+    {
+      "id": "152527",
+      "name": "太仆寺旗",
+      "osmRelationId": "2753026",
+      "adcode": "152527"
+    },
+    {
+      "id": "152526",
+      "name": "西乌珠穆沁旗",
+      "osmRelationId": "2753027",
+      "adcode": "152526"
+    },
+    {
+      "id": "152502",
+      "name": "锡林浩特市",
+      "osmRelationId": "2753028",
+      "adcode": "152502"
+    }
+  ],
+  "parentRelationId": "2753029",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "152500",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [
+    {
+      "scope": "county",
+      "osmRelationId": "2753021",
+      "name": "二连浩特市",
+      "reason": "Invalid OSM county relation: member 11 has unsupported boundary role \"land_area\""
+    }
+  ],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "152522",
+      "osmRelationId": "2753017",
+      "name": "阿巴嘎旗",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2703829569"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "152528",
+      "osmRelationId": "2753018",
+      "name": "镶黄旗 ᠬᠥᠪᠡᠭᠡᠲᠦ ᠰᠢᠷ᠎ᠠ ᠬᠣᠰᠢᠭᠤ",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5116054528"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "152531",
+      "osmRelationId": "2753019",
+      "name": "多伦县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5116054527"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "152525",
+      "osmRelationId": "2753020",
+      "name": "东乌珠穆沁旗",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2703827557"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "152530",
+      "osmRelationId": "2753022",
+      "name": "正蓝旗",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "999334736"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "152529",
+      "osmRelationId": "2753023",
+      "name": "正镶白旗",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5116054525"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "152523",
+      "osmRelationId": "2753024",
+      "name": "苏尼特左旗 ᠰᠥᠨᠡᠳ ᠵᠡᠭᠦᠨ ᠬᠣᠰᠢᠭᠤ",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5045240331"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "152524",
+      "osmRelationId": "2753025",
+      "name": "苏尼特右旗 ᠰᠥᠨᠡᠳ ᠪᠠᠷᠠᠭᠤᠨ ᠬᠣᠰᠢᠭᠤ",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5116054522"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "152527",
+      "osmRelationId": "2753026",
+      "name": "太仆寺旗",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081746"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "152526",
+      "osmRelationId": "2753027",
+      "name": "西乌珠穆沁旗",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5116054523"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "152502",
+      "osmRelationId": "2753028",
+      "name": "锡林浩特市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5116054219"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "8699c0da5eea7feaf9b8cd74a62d5e996f111f96ae0d67c8d288ce2f7a6b91c1",
+    "parentRawSha256": "7a32a24e447c109e0b6882edd3dcdce5dce8ef269f5a47534450067ac3a4be92",
+    "timestamp": "2026-11-20T23:22:31Z",
+    "parentTimestamp": "2026-11-21T03:08:01Z",
+    "relations": 13,
+    "offlineCache": true
+  }
+}

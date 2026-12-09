@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "130800",
+  "cityName": "承德市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:05:21Z",
+  "parentTimestamp": "2026-11-21T02:46:25Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "61eb26dc82771c94909038b9550afcaf8e03815738ad42fda90de4b6989dbd7e",
+  "parentRawSha256": "d581c542912f4d62b59c9b7e4fffa84bca9faa22cda00cb7a0072379d487ab31",
+  "sha256": "8897671f9ff6f81cf09076076100f1c927dcd572e0a295e4b5bb313af3047a9c",
+  "bytes": 309078,
+  "parentBytes": 192276,
+  "parentSha256": "6a67b7c2a47823bfbb815c3062bdaafbe30b8a97afda48e1da386c989ac6dba2",
+  "countyRelations": [
+    {
+      "id": "130823",
+      "name": "平泉市",
+      "osmRelationId": "2144973",
+      "adcode": "130823"
+    },
+    {
+      "id": "130827",
+      "name": "宽城满族自治县",
+      "osmRelationId": "2145043",
+      "adcode": "130827"
+    },
+    {
+      "id": "130822",
+      "name": "兴隆县",
+      "osmRelationId": "2988999",
+      "adcode": "130822"
+    },
+    {
+      "id": "osm-r2989000",
+      "name": "鹰手营子矿区",
+      "osmRelationId": "2989000",
+      "adcode": null
+    },
+    {
+      "id": "130821",
+      "name": "承德县",
+      "osmRelationId": "2989028",
+      "adcode": "130821"
+    },
+    {
+      "id": "130826",
+      "name": "丰宁满族自治县",
+      "osmRelationId": "2989029",
+      "adcode": "130826"
+    },
+    {
+      "id": "130828",
+      "name": "围场满族蒙古族自治县",
+      "osmRelationId": "2989030",
+      "adcode": "130828"
+    },
+    {
+      "id": "130825",
+      "name": "隆化县",
+      "osmRelationId": "2989031",
+      "adcode": "130825"
+    },
+    {
+      "id": "130824",
+      "name": "滦平县",
+      "osmRelationId": "2989032",
+      "adcode": "130824"
+    },
+    {
+      "id": "130803",
+      "name": "双滦区",
+      "osmRelationId": "2989033",
+      "adcode": "130803"
+    },
+    {
+      "id": "130802",
+      "name": "双桥区",
+      "osmRelationId": "2989034",
+      "adcode": "130802"
+    }
+  ],
+  "parentRelationId": "2989561",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "130800",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "130823",
+      "osmRelationId": "2144973",
+      "name": "平泉市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3954607812"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130827",
+      "osmRelationId": "2145043",
+      "name": "宽城满族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3954601390"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130822",
+      "osmRelationId": "2988999",
+      "name": "兴隆县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1554634912"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2989000",
+      "osmRelationId": "2989000",
+      "name": "鹰手营子矿区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "7114563957"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130821",
+      "osmRelationId": "2989028",
+      "name": "承德县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244077740"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130826",
+      "osmRelationId": "2989029",
+      "name": "丰宁满族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244078651"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130828",
+      "osmRelationId": "2989030",
+      "name": "围场满族蒙古族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "829675329"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130825",
+      "osmRelationId": "2989031",
+      "name": "隆化县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6589739734"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130824",
+      "osmRelationId": "2989032",
+      "name": "滦平县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081241"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130803",
+      "osmRelationId": "2989033",
+      "name": "双滦区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739762"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130802",
+      "osmRelationId": "2989034",
+      "name": "双桥区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739761"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "61eb26dc82771c94909038b9550afcaf8e03815738ad42fda90de4b6989dbd7e",
+    "parentRawSha256": "d581c542912f4d62b59c9b7e4fffa84bca9faa22cda00cb7a0072379d487ab31",
+    "timestamp": "2026-11-20T23:05:21Z",
+    "parentTimestamp": "2026-11-21T02:46:25Z",
+    "relations": 12,
+    "offlineCache": true
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "150900",
+  "cityName": "乌兰察布市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:21:37Z",
+  "parentTimestamp": "2026-11-21T03:07:01Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "61183d85ee080a97d26b0744b8af427d4149551f9b4bd8e10341523f8f0c78fb",
+  "parentRawSha256": "44d002298b24054b84b38afd1d99391a55dfd9e973753e73d14862b23d55e7da",
+  "sha256": "5de7498c642f78536fa81a2fd7dea64826fd54cf2a74728d18df8663dc255cfa",
+  "bytes": 677441,
+  "parentBytes": 204765,
+  "parentSha256": "a78f3b2fbd84f3a91bf3b1115ab78d13ea7a74cce52f215e459cfb5159266dde",
+  "countyRelations": [
+    {
+      "id": "150926",
+      "name": "察哈尔右翼前旗",
+      "osmRelationId": "2103639",
+      "adcode": "150926"
+    },
+    {
+      "id": "150902",
+      "name": "集宁区",
+      "osmRelationId": "2103640",
+      "adcode": "150902"
+    },
+    {
+      "id": "150928",
+      "name": "察哈尔右翼后旗",
+      "osmRelationId": "2752968",
+      "adcode": "150928"
+    },
+    {
+      "id": "150927",
+      "name": "察哈尔右翼中旗",
+      "osmRelationId": "2752969",
+      "adcode": "150927"
+    },
+    {
+      "id": "150981",
+      "name": "丰镇市",
+      "osmRelationId": "2752970",
+      "adcode": "150981"
+    },
+    {
+      "id": "150922",
+      "name": "化德县",
+      "osmRelationId": "2752971",
+      "adcode": "150922"
+    },
+    {
+      "id": "150925",
+      "name": "凉城县",
+      "osmRelationId": "2752972",
+      "adcode": "150925"
+    },
+    {
+      "id": "150923",
+      "name": "商都县",
+      "osmRelationId": "2752973",
+      "adcode": "150923"
+    },
+    {
+      "id": "150929",
+      "name": "四子王旗",
+      "osmRelationId": "2752974",
+      "adcode": "150929"
+    },
+    {
+      "id": "150924",
+      "name": "兴和县",
+      "osmRelationId": "2752975",
+      "adcode": "150924"
+    },
+    {
+      "id": "150921",
+      "name": "卓资县",
+      "osmRelationId": "2752976",
+      "adcode": "150921"
+    }
+  ],
+  "parentRelationId": "2752977",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "150900",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "150926",
+      "osmRelationId": "2103639",
+      "name": "察哈尔右翼前旗",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5110406988"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150902",
+      "osmRelationId": "2103640",
+      "name": "集宁区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "150928",
+      "osmRelationId": "2752968",
+      "name": "察哈尔右翼后旗",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "150927",
+      "osmRelationId": "2752969",
+      "name": "察哈尔右翼中旗",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "150981",
+      "osmRelationId": "2752970",
+      "name": "丰镇市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244079533"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150922",
+      "osmRelationId": "2752971",
+      "name": "化德县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "150925",
+      "osmRelationId": "2752972",
+      "name": "凉城县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "150923",
+      "osmRelationId": "2752973",
+      "name": "商都县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "150929",
+      "osmRelationId": "2752974",
+      "name": "四子王旗",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5110406989"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150924",
+      "osmRelationId": "2752975",
+      "name": "兴和县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5258733715"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150921",
+      "osmRelationId": "2752976",
+      "name": "卓资县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "61183d85ee080a97d26b0744b8af427d4149551f9b4bd8e10341523f8f0c78fb",
+    "parentRawSha256": "44d002298b24054b84b38afd1d99391a55dfd9e973753e73d14862b23d55e7da",
+    "timestamp": "2026-11-20T23:21:37Z",
+    "parentTimestamp": "2026-11-21T03:07:01Z",
+    "relations": 12,
+    "offlineCache": true
+  }
+}

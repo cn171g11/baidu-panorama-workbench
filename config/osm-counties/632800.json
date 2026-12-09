@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "632800",
+  "cityName": "海西蒙古族藏族自治州",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-25T23:38:46Z",
+  "parentTimestamp": "2026-11-25T23:42:39Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "7db0e4f594275eb0213bdb5cbfa0977b696dc789c249602e9e6799968ca1f606",
+  "parentRawSha256": "b37262a1c36533fdcf061370863a31fb92abaca8290d2c513bdee2f635312024",
+  "sha256": "d0b90c30431a7688a97731a6e3c865cce9cc524d8f2bfbae370cf794b5484c5e",
+  "bytes": 346647,
+  "parentBytes": 300747,
+  "parentSha256": "8a56ed9e9772540d70b91e4d95b5e18f1d5753d6e2561c8b50cf19b63c8b36a8",
+  "countyRelations": [
+    {
+      "id": "632801",
+      "name": "格尔木市",
+      "osmRelationId": "2708757",
+      "adcode": "632801"
+    },
+    {
+      "id": "632821",
+      "name": "乌兰县",
+      "osmRelationId": "4489183",
+      "adcode": "632821"
+    },
+    {
+      "id": "632823",
+      "name": "天峻县",
+      "osmRelationId": "4489240",
+      "adcode": "632823"
+    },
+    {
+      "id": "632802",
+      "name": "德令哈市",
+      "osmRelationId": "4489246",
+      "adcode": "632802"
+    },
+    {
+      "id": "632822",
+      "name": "都兰县",
+      "osmRelationId": "4542232",
+      "adcode": "632822"
+    },
+    {
+      "id": "632857",
+      "name": "大柴旦行政委员会",
+      "osmRelationId": "5662610",
+      "adcode": "632857"
+    },
+    {
+      "id": "632803",
+      "name": "茫崖市",
+      "osmRelationId": "5662612",
+      "adcode": "632803"
+    }
+  ],
+  "parentRelationId": "2707989",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "632800",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "632801",
+      "osmRelationId": "2708757",
+      "name": "格尔木市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "315046176"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "632821",
+      "osmRelationId": "4489183",
+      "name": "乌兰县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3298702148"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "632823",
+      "osmRelationId": "4489240",
+      "name": "天峻县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "632802",
+      "osmRelationId": "4489246",
+      "name": "德令哈市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083618"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "632822",
+      "osmRelationId": "4542232",
+      "name": "都兰县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "632857",
+      "osmRelationId": "5662610",
+      "name": "大柴旦行政委员会",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "632803",
+      "osmRelationId": "5662612",
+      "name": "茫崖市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4483299030"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "7db0e4f594275eb0213bdb5cbfa0977b696dc789c249602e9e6799968ca1f606",
+    "parentRawSha256": "b37262a1c36533fdcf061370863a31fb92abaca8290d2c513bdee2f635312024",
+    "timestamp": "2026-11-25T23:38:46Z",
+    "parentTimestamp": "2026-11-25T23:42:39Z",
+    "relations": 8,
+    "offlineCache": true
+  }
+}

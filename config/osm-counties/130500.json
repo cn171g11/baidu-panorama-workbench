@@ -1,0 +1,345 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "130500",
+  "cityName": "邢台市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:03:20Z",
+  "parentTimestamp": "2026-11-21T02:44:19Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "c1d285908bfa9f135a0ab33c8b95bd011b83339fed8090a20f34f3ccac1c6960",
+  "parentRawSha256": "b2d484de89edc31a337b391de01589fb10835147b0a4463760b91485f279b1e1",
+  "sha256": "3787180fe5c94c1dfbc4c953a473df6f6b7016221f7f0391ad1c4f3c481dc261",
+  "bytes": 176013,
+  "parentBytes": 51473,
+  "parentSha256": "f442c73a9324d3bce2e20e52e10ffb61b7fb43ae9f279507773bc204ff7db45a",
+  "countyRelations": [
+    {
+      "id": "130535",
+      "name": "临西县",
+      "osmRelationId": "3290702",
+      "adcode": "130535"
+    },
+    {
+      "id": "130581",
+      "name": "南宫市",
+      "osmRelationId": "3290703",
+      "adcode": "130581"
+    },
+    {
+      "id": "130534",
+      "name": "清河县",
+      "osmRelationId": "3290704",
+      "adcode": "130534"
+    },
+    {
+      "id": "osm-r3290705",
+      "name": "威县",
+      "osmRelationId": "3290705",
+      "adcode": null
+    },
+    {
+      "id": "130530",
+      "name": "新河县",
+      "osmRelationId": "3290706",
+      "adcode": "130530"
+    },
+    {
+      "id": "130522",
+      "name": "临城县",
+      "osmRelationId": "3383301",
+      "adcode": "130522"
+    },
+    {
+      "id": "130528",
+      "name": "宁晋县",
+      "osmRelationId": "3383313",
+      "adcode": "130528"
+    },
+    {
+      "id": "130524",
+      "name": "柏乡县",
+      "osmRelationId": "3383329",
+      "adcode": "130524"
+    },
+    {
+      "id": "130523",
+      "name": "内丘县",
+      "osmRelationId": "3387288",
+      "adcode": "130523"
+    },
+    {
+      "id": "130531",
+      "name": "广宗县",
+      "osmRelationId": "5673952",
+      "adcode": "130531"
+    },
+    {
+      "id": "130529",
+      "name": "巨鹿县",
+      "osmRelationId": "5673953",
+      "adcode": "130529"
+    },
+    {
+      "id": "130525",
+      "name": "隆尧县",
+      "osmRelationId": "5673954",
+      "adcode": "130525"
+    },
+    {
+      "id": "130527",
+      "name": "南和区",
+      "osmRelationId": "5673955",
+      "adcode": "130527"
+    },
+    {
+      "id": "130532",
+      "name": "平乡县",
+      "osmRelationId": "5673956",
+      "adcode": "130532"
+    },
+    {
+      "id": "130503",
+      "name": "信都区",
+      "osmRelationId": "5673958",
+      "adcode": "130503"
+    },
+    {
+      "id": "130526",
+      "name": "任泽区",
+      "osmRelationId": "5673959",
+      "adcode": "130526"
+    },
+    {
+      "id": "130582",
+      "name": "沙河市",
+      "osmRelationId": "5673960",
+      "adcode": "130582"
+    },
+    {
+      "id": "130502",
+      "name": "襄都区",
+      "osmRelationId": "5673961",
+      "adcode": "130502"
+    }
+  ],
+  "parentRelationId": "3290707",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "130500",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "130535",
+      "osmRelationId": "3290702",
+      "name": "临西县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081051"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130581",
+      "osmRelationId": "3290703",
+      "name": "南宫市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081432"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130534",
+      "osmRelationId": "3290704",
+      "name": "清河县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081485"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3290705",
+      "osmRelationId": "3290705",
+      "name": "威县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081922"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130530",
+      "osmRelationId": "3290706",
+      "name": "新河县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "130522",
+      "osmRelationId": "3383301",
+      "name": "临城县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081126"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130528",
+      "osmRelationId": "3383313",
+      "name": "宁晋县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081321"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130524",
+      "osmRelationId": "3383329",
+      "name": "柏乡县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "130523",
+      "osmRelationId": "3387288",
+      "name": "内丘县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081452"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130531",
+      "osmRelationId": "5673952",
+      "name": "广宗县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082547"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130529",
+      "osmRelationId": "5673953",
+      "name": "巨鹿县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080922"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130525",
+      "osmRelationId": "5673954",
+      "name": "隆尧县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "130527",
+      "osmRelationId": "5673955",
+      "name": "南和区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081379"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130532",
+      "osmRelationId": "5673956",
+      "name": "平乡县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081546"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130503",
+      "osmRelationId": "5673958",
+      "name": "信都区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "130526",
+      "osmRelationId": "5673959",
+      "name": "任泽区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "130582",
+      "osmRelationId": "5673960",
+      "name": "沙河市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081641"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130502",
+      "osmRelationId": "5673961",
+      "name": "襄都区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "c1d285908bfa9f135a0ab33c8b95bd011b83339fed8090a20f34f3ccac1c6960",
+    "parentRawSha256": "b2d484de89edc31a337b391de01589fb10835147b0a4463760b91485f279b1e1",
+    "timestamp": "2026-11-20T23:03:20Z",
+    "parentTimestamp": "2026-11-21T02:44:19Z",
+    "relations": 19,
+    "offlineCache": true
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "321100",
+  "cityName": "镇江市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:29:48Z",
+  "parentTimestamp": "2026-11-21T03:13:03Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "c463aee76cbbc8ea00f6fe7319e299b6f2c6706d3658a91fa3f6605725f13a24",
+  "parentRawSha256": "eca1fe53ac8cf3c2fea4f1620089bbd1f6077cfd2d084a8a8923f91c6bd67849",
+  "sha256": "bd316fe77bb9173492e3abcc6238059e8c582c4d7da9c8b5220c78d2ffbbe268",
+  "bytes": 370051,
+  "parentBytes": 155435,
+  "parentSha256": "75c5b392b048da021f4a4090a80bc84811885368c0fcca7de96257414385f0c5",
+  "countyRelations": [
+    {
+      "id": "osm-r3429711",
+      "name": "扬中市",
+      "osmRelationId": "3429711",
+      "adcode": null
+    },
+    {
+      "id": "321112",
+      "name": "丹徒区",
+      "osmRelationId": "5670792",
+      "adcode": "321112"
+    },
+    {
+      "id": "321181",
+      "name": "丹阳市",
+      "osmRelationId": "5670793",
+      "adcode": "321181"
+    },
+    {
+      "id": "321102",
+      "name": "京口区",
+      "osmRelationId": "5670794",
+      "adcode": "321102"
+    },
+    {
+      "id": "321183",
+      "name": "句容市",
+      "osmRelationId": "5670798",
+      "adcode": "321183"
+    },
+    {
+      "id": "321111",
+      "name": "润州区",
+      "osmRelationId": "5670799",
+      "adcode": "321111"
+    }
+  ],
+  "parentRelationId": "3429680",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3429711",
+      "osmRelationId": "3429711",
+      "name": "扬中市",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "321112",
+      "osmRelationId": "5670792",
+      "name": "丹徒区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "321181",
+      "osmRelationId": "5670793",
+      "name": "丹阳市",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "321102",
+      "osmRelationId": "5670794",
+      "name": "京口区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "321183",
+      "osmRelationId": "5670798",
+      "name": "句容市",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "321111",
+      "osmRelationId": "5670799",
+      "name": "润州区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "c463aee76cbbc8ea00f6fe7319e299b6f2c6706d3658a91fa3f6605725f13a24",
+    "parentRawSha256": "eca1fe53ac8cf3c2fea4f1620089bbd1f6077cfd2d084a8a8923f91c6bd67849",
+    "timestamp": "2026-11-20T23:29:48Z",
+    "parentTimestamp": "2026-11-21T03:13:03Z",
+    "relations": 7,
+    "offlineCache": true
+  }
+}

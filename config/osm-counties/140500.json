@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "140500",
+  "cityName": "晋城市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:10:19Z",
+  "parentTimestamp": "2026-11-21T02:51:51Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "96db015e1da6928474866df43415f9862ea57b85fde4e2aac1986a11faea62b8",
+  "parentRawSha256": "7b4edfdb3e9709843e7e94d8808681556c140db11492bec39b21d9e58026694c",
+  "sha256": "dea50dd24f4616b8583e354c6c7675f5819660e78b515635dca606a8e903c5b4",
+  "bytes": 151363,
+  "parentBytes": 111178,
+  "parentSha256": "4eb3b5e9601fcc00d5d7016bba4e99598e3a056be0561a49148540ab69450c05",
+  "countyRelations": [
+    {
+      "id": "140524",
+      "name": "陵川县",
+      "osmRelationId": "3236755",
+      "adcode": "140524"
+    },
+    {
+      "id": "140502",
+      "name": "城区",
+      "osmRelationId": "3237067",
+      "adcode": "140502"
+    },
+    {
+      "id": "140581",
+      "name": "高平市",
+      "osmRelationId": "3237068",
+      "adcode": "140581"
+    },
+    {
+      "id": "140521",
+      "name": "沁水县",
+      "osmRelationId": "3237069",
+      "adcode": "140521"
+    },
+    {
+      "id": "140522",
+      "name": "阳城县",
+      "osmRelationId": "3237070",
+      "adcode": "140522"
+    },
+    {
+      "id": "140525",
+      "name": "泽州县",
+      "osmRelationId": "3237071",
+      "adcode": "140525"
+    }
+  ],
+  "parentRelationId": "3237073",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "140524",
+      "osmRelationId": "3236755",
+      "name": "陵川县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3242478475"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "140502",
+      "osmRelationId": "3237067",
+      "name": "城区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "11020151925"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "140581",
+      "osmRelationId": "3237068",
+      "name": "高平市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080161"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "140521",
+      "osmRelationId": "3237069",
+      "name": "沁水县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3217460902"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "140522",
+      "osmRelationId": "3237070",
+      "name": "阳城县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "140525",
+      "osmRelationId": "3237071",
+      "name": "泽州县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5209593122"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "96db015e1da6928474866df43415f9862ea57b85fde4e2aac1986a11faea62b8",
+    "parentRawSha256": "7b4edfdb3e9709843e7e94d8808681556c140db11492bec39b21d9e58026694c",
+    "timestamp": "2026-11-20T23:10:19Z",
+    "parentTimestamp": "2026-11-21T02:51:51Z",
+    "relations": 7,
+    "offlineCache": true
+  }
+}

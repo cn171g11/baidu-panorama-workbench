@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "140700",
+  "cityName": "晋中市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:11:18Z",
+  "parentTimestamp": "2026-11-21T02:52:51Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "73d54adf75e659fc57fd653cd7e1d289fefbd730ab9b571b788a3e9f6a18c3ca",
+  "parentRawSha256": "ebf2ac87c4fbf4cc4128f439bb9791cddb859dbb1ad95f219a64694cf6ed8b43",
+  "sha256": "c0688e0e460485b69229cee0e572741d328a58fe3929b0b64eb987164949b251",
+  "bytes": 554506,
+  "parentBytes": 259791,
+  "parentSha256": "629fefc51000acf4a366b6b46f913b9d12cafb2995828842194676a65467d0b2",
+  "countyRelations": [
+    {
+      "id": "osm-r3075779",
+      "name": "和顺县",
+      "osmRelationId": "3075779",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3075780",
+      "name": "左权县",
+      "osmRelationId": "3075780",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3298438",
+      "name": "介休市",
+      "osmRelationId": "3298438",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3298439",
+      "name": "灵石县",
+      "osmRelationId": "3298439",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3298440",
+      "name": "平遥县",
+      "osmRelationId": "3298440",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3441290",
+      "name": "祁县",
+      "osmRelationId": "3441290",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3441291",
+      "name": "寿阳县",
+      "osmRelationId": "3441291",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3441292",
+      "name": "太谷区",
+      "osmRelationId": "3441292",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3441293",
+      "name": "昔阳县",
+      "osmRelationId": "3441293",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3441294",
+      "name": "榆次区",
+      "osmRelationId": "3441294",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3441295",
+      "name": "榆社县",
+      "osmRelationId": "3441295",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3296587",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3075779",
+      "osmRelationId": "3075779",
+      "name": "和顺县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2379983028"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3075780",
+      "osmRelationId": "3075780",
+      "name": "左权县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082554"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3298438",
+      "osmRelationId": "3298438",
+      "name": "介休市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080884"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3298439",
+      "osmRelationId": "3298439",
+      "name": "灵石县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3230958963"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3298440",
+      "osmRelationId": "3298440",
+      "name": "平遥县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2483431928"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3441290",
+      "osmRelationId": "3441290",
+      "name": "祁县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081524"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3441291",
+      "osmRelationId": "3441291",
+      "name": "寿阳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081892"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3441292",
+      "osmRelationId": "3441292",
+      "name": "太谷区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081744"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3441293",
+      "osmRelationId": "3441293",
+      "name": "昔阳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3242485190"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3441294",
+      "osmRelationId": "3441294",
+      "name": "榆次区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739784"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3441295",
+      "osmRelationId": "3441295",
+      "name": "榆社县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1578026856"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "73d54adf75e659fc57fd653cd7e1d289fefbd730ab9b571b788a3e9f6a18c3ca",
+    "parentRawSha256": "ebf2ac87c4fbf4cc4128f439bb9791cddb859dbb1ad95f219a64694cf6ed8b43",
+    "timestamp": "2026-11-20T23:11:18Z",
+    "parentTimestamp": "2026-11-21T02:52:51Z",
+    "relations": 12,
+    "offlineCache": true
+  }
+}

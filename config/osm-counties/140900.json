@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "140900",
+  "cityName": "忻州市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:13:21Z",
+  "parentTimestamp": "2026-11-21T02:55:46Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "edc1660dacc0d325f4f248176a81be99a12278de82d0f520d646617ddb6f37a4",
+  "parentRawSha256": "9395a711d225cd9f1e2dc5f091b404c65cc5a234e56930eac803b40b271044ae",
+  "sha256": "b517e1646663a912122a3f125dad50128a83f58c7b752cb59a9303a1cc67f484",
+  "bytes": 709943,
+  "parentBytes": 246678,
+  "parentSha256": "d7f51f578c9966ea164ea248c663e5fb6a02630da40acedcd223526005f9ac85",
+  "countyRelations": [
+    {
+      "id": "osm-r3008555",
+      "name": "保德县",
+      "osmRelationId": "3008555",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3008556",
+      "name": "代县",
+      "osmRelationId": "3008556",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3008557",
+      "name": "定襄县",
+      "osmRelationId": "3008557",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3008558",
+      "name": "繁峙县",
+      "osmRelationId": "3008558",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3008559",
+      "name": "河曲县",
+      "osmRelationId": "3008559",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3008560",
+      "name": "静乐县",
+      "osmRelationId": "3008560",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3008561",
+      "name": "岢岚县",
+      "osmRelationId": "3008561",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3008562",
+      "name": "宁武县",
+      "osmRelationId": "3008562",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3008563",
+      "name": "偏关县",
+      "osmRelationId": "3008563",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3008564",
+      "name": "神池县",
+      "osmRelationId": "3008564",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3008565",
+      "name": "五台县",
+      "osmRelationId": "3008565",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3008566",
+      "name": "五寨县",
+      "osmRelationId": "3008566",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3008567",
+      "name": "忻府区",
+      "osmRelationId": "3008567",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3008568",
+      "name": "原平市",
+      "osmRelationId": "3008568",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3008569",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3008555",
+      "osmRelationId": "3008555",
+      "name": "保德县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6660788085"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3008556",
+      "osmRelationId": "3008556",
+      "name": "代县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3699463597"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3008557",
+      "osmRelationId": "3008557",
+      "name": "定襄县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3242441322"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3008558",
+      "osmRelationId": "3008558",
+      "name": "繁峙县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1697430705"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3008559",
+      "osmRelationId": "3008559",
+      "name": "河曲县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1696380140"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3008560",
+      "osmRelationId": "3008560",
+      "name": "静乐县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1697955607"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3008561",
+      "osmRelationId": "3008561",
+      "name": "岢岚县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1698277425"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3008562",
+      "osmRelationId": "3008562",
+      "name": "宁武县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "843585934"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3008563",
+      "osmRelationId": "3008563",
+      "name": "偏关县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3699463596"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3008564",
+      "osmRelationId": "3008564",
+      "name": "神池县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2361435763"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3008565",
+      "osmRelationId": "3008565",
+      "name": "五台县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3699463599"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3008566",
+      "osmRelationId": "3008566",
+      "name": "五寨县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3242444581"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3008567",
+      "osmRelationId": "3008567",
+      "name": "忻府区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739782"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3008568",
+      "osmRelationId": "3008568",
+      "name": "原平市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082353"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "edc1660dacc0d325f4f248176a81be99a12278de82d0f520d646617ddb6f37a4",
+    "parentRawSha256": "9395a711d225cd9f1e2dc5f091b404c65cc5a234e56930eac803b40b271044ae",
+    "timestamp": "2026-11-20T23:13:21Z",
+    "parentTimestamp": "2026-11-21T02:55:46Z",
+    "relations": 15,
+    "offlineCache": true
+  }
+}

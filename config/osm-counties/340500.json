@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "340500",
+  "cityName": "马鞍山市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:43:01Z",
+  "parentTimestamp": "2026-11-21T03:25:13Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "5ac5ca10a1c159d4644fc93ffadcab48914bae9530f6dff1671a68a0eef87553",
+  "parentRawSha256": "b1e9b19fc6791896b723641c59b8c0e0d4cbb3ae2259deb7b16b0a1aa19395da",
+  "sha256": "b4ce3f1fcbf4fe3bc38574076e05b29a5140d7444f9149c65313c65adf93c893",
+  "bytes": 189034,
+  "parentBytes": 127606,
+  "parentSha256": "34be226043d04a4d4a21d2f115a848ce41b837ca59b184983f9149dead752309",
+  "countyRelations": [
+    {
+      "id": "osm-r3260810",
+      "name": "博望区",
+      "osmRelationId": "3260810",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3260811",
+      "name": "当涂县",
+      "osmRelationId": "3260811",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3260812",
+      "name": "含山县",
+      "osmRelationId": "3260812",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3260813",
+      "name": "和县",
+      "osmRelationId": "3260813",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3260814",
+      "name": "花山区",
+      "osmRelationId": "3260814",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3260815",
+      "name": "雨山区",
+      "osmRelationId": "3260815",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3260816",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3260810",
+      "osmRelationId": "3260810",
+      "name": "博望区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2003143522"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3260811",
+      "osmRelationId": "3260811",
+      "name": "当涂县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3728599726"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3260812",
+      "osmRelationId": "3260812",
+      "name": "含山县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3728599725"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3260813",
+      "osmRelationId": "3260813",
+      "name": "和县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2671392424"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3260814",
+      "osmRelationId": "3260814",
+      "name": "花山区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083251"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3260815",
+      "osmRelationId": "3260815",
+      "name": "雨山区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3799390398"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "5ac5ca10a1c159d4644fc93ffadcab48914bae9530f6dff1671a68a0eef87553",
+    "parentRawSha256": "b1e9b19fc6791896b723641c59b8c0e0d4cbb3ae2259deb7b16b0a1aa19395da",
+    "timestamp": "2026-11-20T23:43:01Z",
+    "parentTimestamp": "2026-11-21T03:25:13Z",
+    "relations": 7,
+    "offlineCache": true
+  }
+}

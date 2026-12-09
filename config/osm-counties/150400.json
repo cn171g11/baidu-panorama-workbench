@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "150400",
+  "cityName": "赤峰市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:18:34Z",
+  "parentTimestamp": "2026-11-21T03:01:59Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "164549009fe5a2eeb0a32abfc6981f92b7888037cd4cb53df1e5c7d9e5745618",
+  "parentRawSha256": "24b48234f45747e61c33b50d6d74beab5ec114a23913ff7957bc34a3ea560e4a",
+  "sha256": "fbef14b0224c5fa3775c3acb15f365d3e4222544db9129fbb045b462b074b782",
+  "bytes": 404032,
+  "parentBytes": 176702,
+  "parentSha256": "33809d723e6eacce02b7a549520cc54a901e4d87668180ef427721acf62f98e9",
+  "countyRelations": [
+    {
+      "id": "150430",
+      "name": "敖汉旗",
+      "osmRelationId": "2753351",
+      "adcode": "150430"
+    },
+    {
+      "id": "150421",
+      "name": "阿鲁科尔沁旗",
+      "osmRelationId": "2753352",
+      "adcode": "150421"
+    },
+    {
+      "id": "150422",
+      "name": "巴林左旗",
+      "osmRelationId": "2753353",
+      "adcode": "150422"
+    },
+    {
+      "id": "150423",
+      "name": "巴林右旗",
+      "osmRelationId": "2753354",
+      "adcode": "150423"
+    },
+    {
+      "id": "150425",
+      "name": "克什克腾旗 ᠬᠡᠰᠢᠭᠲᠡᠨ ᠬᠣᠰᠢᠭᠤ",
+      "osmRelationId": "2753355",
+      "adcode": "150425"
+    },
+    {
+      "id": "150402",
+      "name": "红山区",
+      "osmRelationId": "2753356",
+      "adcode": "150402"
+    },
+    {
+      "id": "150428",
+      "name": "喀喇沁旗",
+      "osmRelationId": "2753357",
+      "adcode": "150428"
+    },
+    {
+      "id": "150424",
+      "name": "林西县",
+      "osmRelationId": "2753358",
+      "adcode": "150424"
+    },
+    {
+      "id": "150429",
+      "name": "宁城县",
+      "osmRelationId": "2753359",
+      "adcode": "150429"
+    },
+    {
+      "id": "150426",
+      "name": "翁牛特旗",
+      "osmRelationId": "2753360",
+      "adcode": "150426"
+    },
+    {
+      "id": "150404",
+      "name": "松山区",
+      "osmRelationId": "2753361",
+      "adcode": "150404"
+    },
+    {
+      "id": "150403",
+      "name": "元宝山区",
+      "osmRelationId": "2753362",
+      "adcode": "150403"
+    }
+  ],
+  "parentRelationId": "2753364",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "150400",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "150430",
+      "osmRelationId": "2753351",
+      "name": "敖汉旗",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2289219894"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150421",
+      "osmRelationId": "2753352",
+      "name": "阿鲁科尔沁旗",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2288701952"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150422",
+      "osmRelationId": "2753353",
+      "name": "巴林左旗",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2289263602"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150423",
+      "osmRelationId": "2753354",
+      "name": "巴林右旗",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4457871530"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150425",
+      "osmRelationId": "2753355",
+      "name": "克什克腾旗 ᠬᠡᠰᠢᠭᠲᠡᠨ ᠬᠣᠰᠢᠭᠤ",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1552608673"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150402",
+      "osmRelationId": "2753356",
+      "name": "红山区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "11266636910"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150428",
+      "osmRelationId": "2753357",
+      "name": "喀喇沁旗",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2296721877"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150424",
+      "osmRelationId": "2753358",
+      "name": "林西县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5110427824"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150429",
+      "osmRelationId": "2753359",
+      "name": "宁城县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081340"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150426",
+      "osmRelationId": "2753360",
+      "name": "翁牛特旗",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5110427825"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150404",
+      "osmRelationId": "2753361",
+      "name": "松山区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "150403",
+      "osmRelationId": "2753362",
+      "name": "元宝山区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5110427822"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "164549009fe5a2eeb0a32abfc6981f92b7888037cd4cb53df1e5c7d9e5745618",
+    "parentRawSha256": "24b48234f45747e61c33b50d6d74beab5ec114a23913ff7957bc34a3ea560e4a",
+    "timestamp": "2026-11-20T23:18:34Z",
+    "parentTimestamp": "2026-11-21T03:01:59Z",
+    "relations": 13,
+    "offlineCache": true
+  }
+}

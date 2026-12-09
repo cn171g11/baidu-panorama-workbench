@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "320200",
+  "cityName": "无锡市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:23:48Z",
+  "parentTimestamp": "2026-11-21T03:09:02Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "970805d019386e75b8d43832efef2dcc8a3e88841dbb3888e147bf51d7061cef",
+  "parentRawSha256": "58eaed656a079a2db771feb115116c8a1fdcdda2cf95dc31cc1c80904fa4bac8",
+  "sha256": "e0533092fad49f1f5ac71825bac6c0d5a029c85e9c78a27222e6e21e9479edb8",
+  "bytes": 304271,
+  "parentBytes": 188372,
+  "parentSha256": "d999aeb6712bbec549f89eab3eafa56493d905110f3e9eb56cde4b784d2283a9",
+  "countyRelations": [
+    {
+      "id": "320211",
+      "name": "滨湖区",
+      "osmRelationId": "5672129",
+      "adcode": "320211"
+    },
+    {
+      "id": "320206",
+      "name": "惠山区",
+      "osmRelationId": "5672132",
+      "adcode": "320206"
+    },
+    {
+      "id": "osm-r5672133",
+      "name": "江阴市",
+      "osmRelationId": "5672133",
+      "adcode": null
+    },
+    {
+      "id": "osm-r5672134",
+      "name": "梁溪区",
+      "osmRelationId": "5672134",
+      "adcode": null
+    },
+    {
+      "id": "320282",
+      "name": "宜兴市",
+      "osmRelationId": "5672135",
+      "adcode": "320282"
+    },
+    {
+      "id": "320214",
+      "name": "新吴区",
+      "osmRelationId": "5672136",
+      "adcode": "320214"
+    },
+    {
+      "id": "320205",
+      "name": "锡山区",
+      "osmRelationId": "5672137",
+      "adcode": "320205"
+    }
+  ],
+  "parentRelationId": "4430942",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "320200",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "320211",
+      "osmRelationId": "5672129",
+      "name": "滨湖区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "320206",
+      "osmRelationId": "5672132",
+      "name": "惠山区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r5672133",
+      "osmRelationId": "5672133",
+      "name": "江阴市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080740"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r5672134",
+      "osmRelationId": "5672134",
+      "name": "梁溪区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "320282",
+      "osmRelationId": "5672135",
+      "name": "宜兴市",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "320214",
+      "osmRelationId": "5672136",
+      "name": "新吴区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "320205",
+      "osmRelationId": "5672137",
+      "name": "锡山区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740018"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "970805d019386e75b8d43832efef2dcc8a3e88841dbb3888e147bf51d7061cef",
+    "parentRawSha256": "58eaed656a079a2db771feb115116c8a1fdcdda2cf95dc31cc1c80904fa4bac8",
+    "timestamp": "2026-11-20T23:23:48Z",
+    "parentTimestamp": "2026-11-21T03:09:02Z",
+    "relations": 8,
+    "offlineCache": true
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "341800",
+  "cityName": "宣城市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:49:20Z",
+  "parentTimestamp": "2026-11-21T03:30:21Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "cc9f47a1691e09ce29274e69d4c4f56a14cc3014ecb49cbeaa509021e6d38fe6",
+  "parentRawSha256": "b05774903a876186c844aed42e0ce342d97b3c02eea5d9b6acf617e0f4551921",
+  "sha256": "00ac03b71b035bb5255d8bd8814ffa702690970db9b1c60ed3206f716e8b116d",
+  "bytes": 413928,
+  "parentBytes": 226888,
+  "parentSha256": "f9fafed75fd556982f26b269221711b579ff56c4fcf1d924599429af59ebc529",
+  "countyRelations": [
+    {
+      "id": "osm-r3164905",
+      "name": "泾县",
+      "osmRelationId": "3164905",
+      "adcode": null
+    },
+    {
+      "id": "341882",
+      "name": "广德市",
+      "osmRelationId": "3222242",
+      "adcode": "341882"
+    },
+    {
+      "id": "341825",
+      "name": "旌德县",
+      "osmRelationId": "3222243",
+      "adcode": "341825"
+    },
+    {
+      "id": "341824",
+      "name": "绩溪县",
+      "osmRelationId": "3222244",
+      "adcode": "341824"
+    },
+    {
+      "id": "osm-r3222245",
+      "name": "郎溪县",
+      "osmRelationId": "3222245",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3222246",
+      "name": "宁国市",
+      "osmRelationId": "3222246",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3222247",
+      "name": "宣州区",
+      "osmRelationId": "3222247",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3222248",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3164905",
+      "osmRelationId": "3164905",
+      "name": "泾县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080828"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "341882",
+      "osmRelationId": "3222242",
+      "name": "广德市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3728601227"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "341825",
+      "osmRelationId": "3222243",
+      "name": "旌德县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080869"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "341824",
+      "osmRelationId": "3222244",
+      "name": "绩溪县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3222245",
+      "osmRelationId": "3222245",
+      "name": "郎溪县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3728601228"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3222246",
+      "osmRelationId": "3222246",
+      "name": "宁国市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1675935515"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3222247",
+      "osmRelationId": "3222247",
+      "name": "宣州区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082470"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "cc9f47a1691e09ce29274e69d4c4f56a14cc3014ecb49cbeaa509021e6d38fe6",
+    "parentRawSha256": "b05774903a876186c844aed42e0ce342d97b3c02eea5d9b6acf617e0f4551921",
+    "timestamp": "2026-11-20T23:49:20Z",
+    "parentTimestamp": "2026-11-21T03:30:21Z",
+    "relations": 8,
+    "offlineCache": true
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "360400",
+  "cityName": "九江市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:59:25Z",
+  "parentTimestamp": "2026-11-21T03:39:17Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "113928c03bade8c3dc732bda7084304792699b0c34ae4df8130c936a26a02908",
+  "parentRawSha256": "a3023909d21000e8478ba7184622be34068ca3cca7fc02b66b09a1c175d6ba23",
+  "sha256": "4ddf9eccfcbecf8729bfff48b0e63d9743424dd174640eea5336d252a7bb9685",
+  "bytes": 973700,
+  "parentBytes": 264712,
+  "parentSha256": "c3ecc20a8d2d757041c96daa0ca2cbc2446be03398cf12245ee5691edfe37cbd",
+  "countyRelations": [
+    {
+      "id": "360426",
+      "name": "德安县",
+      "osmRelationId": "3190440",
+      "adcode": "360426"
+    },
+    {
+      "id": "360428",
+      "name": "都昌县",
+      "osmRelationId": "3190441",
+      "adcode": "360428"
+    },
+    {
+      "id": "360482",
+      "name": "共青城市",
+      "osmRelationId": "3190442",
+      "adcode": "360482"
+    },
+    {
+      "id": "360429",
+      "name": "湖口县",
+      "osmRelationId": "3190443",
+      "adcode": "360429"
+    },
+    {
+      "id": "360404",
+      "name": "柴桑区",
+      "osmRelationId": "3190444",
+      "adcode": "360404"
+    },
+    {
+      "id": "360402",
+      "name": "濂溪区",
+      "osmRelationId": "3190445",
+      "adcode": "360402"
+    },
+    {
+      "id": "360430",
+      "name": "彭泽县",
+      "osmRelationId": "3190446",
+      "adcode": "360430"
+    },
+    {
+      "id": "360481",
+      "name": "瑞昌市",
+      "osmRelationId": "3190447",
+      "adcode": "360481"
+    },
+    {
+      "id": "360423",
+      "name": "武宁县",
+      "osmRelationId": "3190448",
+      "adcode": "360423"
+    },
+    {
+      "id": "360483",
+      "name": "庐山市",
+      "osmRelationId": "3190449",
+      "adcode": "360483"
+    },
+    {
+      "id": "osm-r3190450",
+      "name": "修水县",
+      "osmRelationId": "3190450",
+      "adcode": null
+    },
+    {
+      "id": "360403",
+      "name": "浔阳区",
+      "osmRelationId": "3190451",
+      "adcode": "360403"
+    },
+    {
+      "id": "360425",
+      "name": "永修县",
+      "osmRelationId": "3190452",
+      "adcode": "360425"
+    }
+  ],
+  "parentRelationId": "3190361",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "360400",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "360426",
+      "osmRelationId": "3190440",
+      "name": "德安县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3555859274"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "360428",
+      "osmRelationId": "3190441",
+      "name": "都昌县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3004960788"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "360482",
+      "osmRelationId": "3190442",
+      "name": "共青城市",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "360429",
+      "osmRelationId": "3190443",
+      "name": "湖口县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2703829094"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "360404",
+      "osmRelationId": "3190444",
+      "name": "柴桑区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3451759881"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "360402",
+      "osmRelationId": "3190445",
+      "name": "濂溪区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "734889499"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "360430",
+      "osmRelationId": "3190446",
+      "name": "彭泽县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3004949859"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "360481",
+      "osmRelationId": "3190447",
+      "name": "瑞昌市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3004938108"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "360423",
+      "osmRelationId": "3190448",
+      "name": "武宁县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "635983277"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "360483",
+      "osmRelationId": "3190449",
+      "name": "庐山市",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3190450",
+      "osmRelationId": "3190450",
+      "name": "修水县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3016045676"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "360403",
+      "osmRelationId": "3190451",
+      "name": "浔阳区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084395"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "360425",
+      "osmRelationId": "3190452",
+      "name": "永修县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2703828852"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "113928c03bade8c3dc732bda7084304792699b0c34ae4df8130c936a26a02908",
+    "parentRawSha256": "a3023909d21000e8478ba7184622be34068ca3cca7fc02b66b09a1c175d6ba23",
+    "timestamp": "2026-11-20T23:59:25Z",
+    "parentTimestamp": "2026-11-21T03:39:17Z",
+    "relations": 14,
+    "offlineCache": true
+  }
+}

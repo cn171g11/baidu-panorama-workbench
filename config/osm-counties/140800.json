@@ -1,0 +1,265 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "140800",
+  "cityName": "运城市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:12:20Z",
+  "parentTimestamp": "2026-11-21T02:53:51Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "29ada8e6f6a14b98d7c15074f965a3e2150045aa145e679856ed63c5c376e121",
+  "parentRawSha256": "a815289ee3f330440b1ab24d7605c8330f7c4efc0e01f733bcf1a6959952fb21",
+  "sha256": "619992cdb2587d276f952f23ab78b1a1f701fbf56e401b9208cf97ff168691b5",
+  "bytes": 275617,
+  "parentBytes": 176200,
+  "parentSha256": "7682760052ee30071774602ff174e70275bf3843ea06a2070a534125295d229b",
+  "countyRelations": [
+    {
+      "id": "140882",
+      "name": "河津市",
+      "osmRelationId": "3224216",
+      "adcode": "140882"
+    },
+    {
+      "id": "140826",
+      "name": "绛县",
+      "osmRelationId": "3224217",
+      "adcode": "140826"
+    },
+    {
+      "id": "140824",
+      "name": "稷山县",
+      "osmRelationId": "3224218",
+      "adcode": "140824"
+    },
+    {
+      "id": "140821",
+      "name": "临猗县",
+      "osmRelationId": "3224219",
+      "adcode": "140821"
+    },
+    {
+      "id": "140829",
+      "name": "平陆县",
+      "osmRelationId": "3224220",
+      "adcode": "140829"
+    },
+    {
+      "id": "140830",
+      "name": "芮城县",
+      "osmRelationId": "3224221",
+      "adcode": "140830"
+    },
+    {
+      "id": "140822",
+      "name": "万荣县",
+      "osmRelationId": "3224222",
+      "adcode": "140822"
+    },
+    {
+      "id": "140823",
+      "name": "闻喜县",
+      "osmRelationId": "3224223",
+      "adcode": "140823"
+    },
+    {
+      "id": "140828",
+      "name": "夏县",
+      "osmRelationId": "3224224",
+      "adcode": "140828"
+    },
+    {
+      "id": "140825",
+      "name": "新绛县",
+      "osmRelationId": "3224225",
+      "adcode": "140825"
+    },
+    {
+      "id": "140802",
+      "name": "盐湖区",
+      "osmRelationId": "3224226",
+      "adcode": "140802"
+    },
+    {
+      "id": "140881",
+      "name": "永济市",
+      "osmRelationId": "3224227",
+      "adcode": "140881"
+    },
+    {
+      "id": "140827",
+      "name": "垣曲县",
+      "osmRelationId": "3224228",
+      "adcode": "140827"
+    }
+  ],
+  "parentRelationId": "3224229",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "140882",
+      "osmRelationId": "3224216",
+      "name": "河津市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080483"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "140826",
+      "osmRelationId": "3224217",
+      "name": "绛县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3233047089"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "140824",
+      "osmRelationId": "3224218",
+      "name": "稷山县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1609056551"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "140821",
+      "osmRelationId": "3224219",
+      "name": "临猗县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3230959252"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "140829",
+      "osmRelationId": "3224220",
+      "name": "平陆县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2990350401"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "140830",
+      "osmRelationId": "3224221",
+      "name": "芮城县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3095396554"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "140822",
+      "osmRelationId": "3224222",
+      "name": "万荣县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3230959489"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "140823",
+      "osmRelationId": "3224223",
+      "name": "闻喜县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3230960361"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "140828",
+      "osmRelationId": "3224224",
+      "name": "夏县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082104"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "140825",
+      "osmRelationId": "3224225",
+      "name": "新绛县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082388"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "140802",
+      "osmRelationId": "3224226",
+      "name": "盐湖区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739040"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "140881",
+      "osmRelationId": "3224227",
+      "name": "永济市",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "140827",
+      "osmRelationId": "3224228",
+      "name": "垣曲县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3174134498"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "29ada8e6f6a14b98d7c15074f965a3e2150045aa145e679856ed63c5c376e121",
+    "parentRawSha256": "a815289ee3f330440b1ab24d7605c8330f7c4efc0e01f733bcf1a6959952fb21",
+    "timestamp": "2026-11-20T23:12:20Z",
+    "parentTimestamp": "2026-11-21T02:53:51Z",
+    "relations": 14,
+    "offlineCache": true
+  }
+}

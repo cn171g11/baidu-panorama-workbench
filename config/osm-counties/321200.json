@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "321200",
+  "cityName": "泰州市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:30:49Z",
+  "parentTimestamp": "2026-11-21T03:14:05Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "e10bbfa07352187b70f81015b4015b1a7b71e2c56643e17869ef3e8ee62f123e",
+  "parentRawSha256": "f95151e568fb6f7992933cc582bfd14c8cf3dee06373b9c055550860b17c3967",
+  "sha256": "7b9bdeb7065f2709ddeea32b865b1c056e7563d81e0dec0387b3eb18838873bd",
+  "bytes": 124385,
+  "parentBytes": 75621,
+  "parentSha256": "aca8f3cbb30b1bcd5a74e8804bc3c339e3dc461cfde02974ee0596c882850458",
+  "countyRelations": [
+    {
+      "id": "321281",
+      "name": "兴化市",
+      "osmRelationId": "5669757",
+      "adcode": "321281"
+    },
+    {
+      "id": "321203",
+      "name": "高港区",
+      "osmRelationId": "5670545",
+      "adcode": "321203"
+    },
+    {
+      "id": "321202",
+      "name": "海陵区",
+      "osmRelationId": "5670546",
+      "adcode": "321202"
+    },
+    {
+      "id": "osm-r5670547",
+      "name": "姜堰区",
+      "osmRelationId": "5670547",
+      "adcode": null
+    },
+    {
+      "id": "osm-r5670548",
+      "name": "靖江市",
+      "osmRelationId": "5670548",
+      "adcode": null
+    },
+    {
+      "id": "osm-r5670549",
+      "name": "泰兴市",
+      "osmRelationId": "5670549",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "4430874",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "321200",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "321281",
+      "osmRelationId": "5669757",
+      "name": "兴化市",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "321203",
+      "osmRelationId": "5670545",
+      "name": "高港区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "321202",
+      "osmRelationId": "5670546",
+      "name": "海陵区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r5670547",
+      "osmRelationId": "5670547",
+      "name": "姜堰区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r5670548",
+      "osmRelationId": "5670548",
+      "name": "靖江市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080803"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r5670549",
+      "osmRelationId": "5670549",
+      "name": "泰兴市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081766"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "e10bbfa07352187b70f81015b4015b1a7b71e2c56643e17869ef3e8ee62f123e",
+    "parentRawSha256": "f95151e568fb6f7992933cc582bfd14c8cf3dee06373b9c055550860b17c3967",
+    "timestamp": "2026-11-20T23:30:49Z",
+    "parentTimestamp": "2026-11-21T03:14:05Z",
+    "relations": 7,
+    "offlineCache": true
+  }
+}

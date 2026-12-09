@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "360100",
+  "cityName": "南昌市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:57:19Z",
+  "parentTimestamp": "2026-11-21T03:37:21Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "3ad273ebf96a89da6eb3ebb296dd70fae729098cb6e20d455b488f159903c454",
+  "parentRawSha256": "96f9945a36e4765679463f7bd769ed59a15ab4577a9bbc05b3166561adcc1439",
+  "sha256": "7eaeaeca281b2d20e39eabbb2f0f6948bd5707c16fcea404ef90c49872c5ccb7",
+  "bytes": 904411,
+  "parentBytes": 346673,
+  "parentSha256": "45cdd11018987e25052f32304e3b1b0f580ffe30e19f06090cd998c79efb0e6e",
+  "countyRelations": [
+    {
+      "id": "360102",
+      "name": "东湖区",
+      "osmRelationId": "3170007",
+      "adcode": "360102"
+    },
+    {
+      "id": "360103",
+      "name": "西湖区",
+      "osmRelationId": "3170011",
+      "adcode": "360103"
+    },
+    {
+      "id": "360104",
+      "name": "青云谱区",
+      "osmRelationId": "3170019",
+      "adcode": "360104"
+    },
+    {
+      "id": "osm-r3170024",
+      "name": "青山湖区",
+      "osmRelationId": "3170024",
+      "adcode": null
+    },
+    {
+      "id": "360123",
+      "name": "安义县",
+      "osmRelationId": "3170059",
+      "adcode": "360123"
+    },
+    {
+      "id": "360112",
+      "name": "新建区",
+      "osmRelationId": "3170064",
+      "adcode": "360112"
+    },
+    {
+      "id": "360121",
+      "name": "南昌县",
+      "osmRelationId": "3170091",
+      "adcode": "360121"
+    },
+    {
+      "id": "osm-r3170100",
+      "name": "进贤县",
+      "osmRelationId": "3170100",
+      "adcode": null
+    },
+    {
+      "id": "360113",
+      "name": "红谷滩区",
+      "osmRelationId": "3474630",
+      "adcode": "360113"
+    }
+  ],
+  "parentRelationId": "3169865",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "360100",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "360102",
+      "osmRelationId": "3170007",
+      "name": "东湖区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "360103",
+      "osmRelationId": "3170011",
+      "name": "西湖区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084396"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "360104",
+      "osmRelationId": "3170019",
+      "name": "青云谱区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3170024",
+      "osmRelationId": "3170024",
+      "name": "青山湖区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "360123",
+      "osmRelationId": "3170059",
+      "name": "安义县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2703828321"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "360112",
+      "osmRelationId": "3170064",
+      "name": "新建区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2884972115"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "360121",
+      "osmRelationId": "3170091",
+      "name": "南昌县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2703827784"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3170100",
+      "osmRelationId": "3170100",
+      "name": "进贤县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3006309951"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "360113",
+      "osmRelationId": "3474630",
+      "name": "红谷滩区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3161201204"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "3ad273ebf96a89da6eb3ebb296dd70fae729098cb6e20d455b488f159903c454",
+    "parentRawSha256": "96f9945a36e4765679463f7bd769ed59a15ab4577a9bbc05b3166561adcc1439",
+    "timestamp": "2026-11-20T23:57:19Z",
+    "parentTimestamp": "2026-11-21T03:37:21Z",
+    "relations": 10,
+    "offlineCache": true
+  }
+}

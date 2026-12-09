@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "140200",
+  "cityName": "大同市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:09:16Z",
+  "parentTimestamp": "2026-11-21T02:50:47Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "6a64c6d30576bd16cca926bcca8434abf4d0661395d726cef8923b52e4603754",
+  "parentRawSha256": "19df2b3eae34ba8426d3a59b117227268006f8ee96b9c48eae71e2f33039f6e5",
+  "sha256": "8f40475475576e4d94ea3742db59e311ac92f975d8ffe8d202c53d34b3b9e13c",
+  "bytes": 653892,
+  "parentBytes": 309004,
+  "parentSha256": "f64c6d4339c7582a82c73c78373e50164fd7fb152c6c1e53c143829b1fe8f7a4",
+  "countyRelations": [
+    {
+      "id": "osm-r3230498",
+      "name": "平城区",
+      "osmRelationId": "3230498",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3230499",
+      "name": "云州区",
+      "osmRelationId": "3230499",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3230500",
+      "name": "广灵县",
+      "osmRelationId": "3230500",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3230501",
+      "name": "浑源县",
+      "osmRelationId": "3230501",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3230502",
+      "name": "灵丘县",
+      "osmRelationId": "3230502",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3230503",
+      "name": "云冈区",
+      "osmRelationId": "3230503",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3230504",
+      "name": "天镇县",
+      "osmRelationId": "3230504",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3230505",
+      "name": "新荣区",
+      "osmRelationId": "3230505",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3230506",
+      "name": "阳高县",
+      "osmRelationId": "3230506",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3230507",
+      "name": "左云县",
+      "osmRelationId": "3230507",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3008552",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3230498",
+      "osmRelationId": "3230498",
+      "name": "平城区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4457812381"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3230499",
+      "osmRelationId": "3230499",
+      "name": "云州区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6665871527"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3230500",
+      "osmRelationId": "3230500",
+      "name": "广灵县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3699463606"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3230501",
+      "osmRelationId": "3230501",
+      "name": "浑源县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080673"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3230502",
+      "osmRelationId": "3230502",
+      "name": "灵丘县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2419708438"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3230503",
+      "osmRelationId": "3230503",
+      "name": "云冈区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740082"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3230504",
+      "osmRelationId": "3230504",
+      "name": "天镇县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1597596253"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3230505",
+      "osmRelationId": "3230505",
+      "name": "新荣区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740083"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3230506",
+      "osmRelationId": "3230506",
+      "name": "阳高县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1597596270"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3230507",
+      "osmRelationId": "3230507",
+      "name": "左云县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740081"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "6a64c6d30576bd16cca926bcca8434abf4d0661395d726cef8923b52e4603754",
+    "parentRawSha256": "19df2b3eae34ba8426d3a59b117227268006f8ee96b9c48eae71e2f33039f6e5",
+    "timestamp": "2026-11-20T23:09:16Z",
+    "parentTimestamp": "2026-11-21T02:50:47Z",
+    "relations": 11,
+    "offlineCache": true
+  }
+}

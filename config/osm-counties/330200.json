@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "330200",
+  "cityName": "宁波市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:32:45Z",
+  "parentTimestamp": "2026-11-21T03:15:05Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "a36ae4faf4cd0ea5eae77417b31f113e102198f91569f4ab6dd8cbbfaaa69a65",
+  "parentRawSha256": "9f42f0b4175bd08f2814e4b838daf8828c0ada6d1b799aa0dd51df131141af61",
+  "sha256": "3b76237243d972fc5c46c54193bae867aa2e88d63dffe59719756f292b39875a",
+  "bytes": 1339331,
+  "parentBytes": 344493,
+  "parentSha256": "68aa01f3c60e1702389fb06f4736a3d70462bf6935521e7d62deb479a7ada795",
+  "countyRelations": [
+    {
+      "id": "osm-r3199272",
+      "name": "宁海县",
+      "osmRelationId": "3199272",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3199281",
+      "name": "象山县",
+      "osmRelationId": "3199281",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3316384",
+      "name": "奉化区",
+      "osmRelationId": "3316384",
+      "adcode": null
+    },
+    {
+      "id": "osm-r4571617",
+      "name": "海曙区",
+      "osmRelationId": "4571617",
+      "adcode": null
+    },
+    {
+      "id": "osm-r4571618",
+      "name": "江北区",
+      "osmRelationId": "4571618",
+      "adcode": null
+    },
+    {
+      "id": "osm-r4571619",
+      "name": "镇海区",
+      "osmRelationId": "4571619",
+      "adcode": null
+    },
+    {
+      "id": "osm-r4571794",
+      "name": "北仑区",
+      "osmRelationId": "4571794",
+      "adcode": null
+    },
+    {
+      "id": "osm-r4571847",
+      "name": "鄞州区",
+      "osmRelationId": "4571847",
+      "adcode": null
+    },
+    {
+      "id": "osm-r4571866",
+      "name": "慈溪市",
+      "osmRelationId": "4571866",
+      "adcode": null
+    },
+    {
+      "id": "osm-r4571867",
+      "name": "余姚市",
+      "osmRelationId": "4571867",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3478607",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3199272",
+      "osmRelationId": "3199272",
+      "name": "宁海县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081322"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3199281",
+      "osmRelationId": "3199281",
+      "name": "象山县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082146"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3316384",
+      "osmRelationId": "3316384",
+      "name": "奉化区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244078803"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r4571617",
+      "osmRelationId": "4571617",
+      "name": "海曙区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244085103"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r4571618",
+      "osmRelationId": "4571618",
+      "name": "江北区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244085097"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r4571619",
+      "osmRelationId": "4571619",
+      "name": "镇海区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083096"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r4571794",
+      "osmRelationId": "4571794",
+      "name": "北仑区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084443"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r4571847",
+      "osmRelationId": "4571847",
+      "name": "鄞州区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082281"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r4571866",
+      "osmRelationId": "4571866",
+      "name": "慈溪市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244077923"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r4571867",
+      "osmRelationId": "4571867",
+      "name": "余姚市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082817"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "a36ae4faf4cd0ea5eae77417b31f113e102198f91569f4ab6dd8cbbfaaa69a65",
+    "parentRawSha256": "9f42f0b4175bd08f2814e4b838daf8828c0ada6d1b799aa0dd51df131141af61",
+    "timestamp": "2026-11-20T23:32:45Z",
+    "parentTimestamp": "2026-11-21T03:15:05Z",
+    "relations": 11,
+    "offlineCache": true
+  }
+}

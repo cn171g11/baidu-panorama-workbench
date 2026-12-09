@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "350800",
+  "cityName": "龙岩市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:56:20Z",
+  "parentTimestamp": "2026-11-21T03:36:20Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "16144b0cc68e10e5fd9253071239faf824cc6e859bff69e75a6a620b6c49b733",
+  "parentRawSha256": "44b1cbacb3146482bc5e176dbd9f2b4d401a9f60a11596c4c233cfc1cb3babcc",
+  "sha256": "2fbe805aa1010738fccb808a1ddbfeeaf54063a01e84187e1b527be84d2cad40",
+  "bytes": 785914,
+  "parentBytes": 228647,
+  "parentSha256": "db04d745ea3c4e55dcf67a5a90409743ba37ccffe5e7f9dfdc3953c831f627b8",
+  "countyRelations": [
+    {
+      "id": "350821",
+      "name": "长汀县",
+      "osmRelationId": "3144717",
+      "adcode": "350821"
+    },
+    {
+      "id": "350825",
+      "name": "连城县",
+      "osmRelationId": "3144718",
+      "adcode": "350825"
+    },
+    {
+      "id": "350823",
+      "name": "上杭县",
+      "osmRelationId": "3144719",
+      "adcode": "350823"
+    },
+    {
+      "id": "350824",
+      "name": "武平县",
+      "osmRelationId": "3144720",
+      "adcode": "350824"
+    },
+    {
+      "id": "350802",
+      "name": "新罗区",
+      "osmRelationId": "3144721",
+      "adcode": "350802"
+    },
+    {
+      "id": "350803",
+      "name": "永定区",
+      "osmRelationId": "3144722",
+      "adcode": "350803"
+    },
+    {
+      "id": "350881",
+      "name": "漳平市",
+      "osmRelationId": "3144723",
+      "adcode": "350881"
+    }
+  ],
+  "parentRelationId": "3144724",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "350800",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "350821",
+      "osmRelationId": "3144717",
+      "name": "长汀县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244077101"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "350825",
+      "osmRelationId": "3144718",
+      "name": "连城县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080980"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "350823",
+      "osmRelationId": "3144719",
+      "name": "上杭县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081666"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "350824",
+      "osmRelationId": "3144720",
+      "name": "武平县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082223"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "350802",
+      "osmRelationId": "3144721",
+      "name": "新罗区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244085118"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "350803",
+      "osmRelationId": "3144722",
+      "name": "永定区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082324"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "350881",
+      "osmRelationId": "3144723",
+      "name": "漳平市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082885"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "16144b0cc68e10e5fd9253071239faf824cc6e859bff69e75a6a620b6c49b733",
+    "parentRawSha256": "44b1cbacb3146482bc5e176dbd9f2b4d401a9f60a11596c4c233cfc1cb3babcc",
+    "timestamp": "2026-11-20T23:56:20Z",
+    "parentTimestamp": "2026-11-21T03:36:20Z",
+    "relations": 8,
+    "offlineCache": true
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "340400",
+  "cityName": "淮南市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:42:04Z",
+  "parentTimestamp": "2026-11-21T03:25:13Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "9addb438eb24b01b74115867d63d659abfd40b0132a72dc22bf8a76d4a3c95ad",
+  "parentRawSha256": "6322864439d2c873ea09eab4024a89192d6dba0c8c84c6b030ac1ac6b8d6f5cd",
+  "sha256": "26948246db2d56063de6d328c085282f1bc28f2e8496ed115ce4f76a2019d722",
+  "bytes": 399490,
+  "parentBytes": 320546,
+  "parentSha256": "2e751123533ed7cc166445ad13d7d7a9f81a7eedffd24b433184a9bfd84d8a69",
+  "countyRelations": [
+    {
+      "id": "osm-r3243390",
+      "name": "寿县",
+      "osmRelationId": "3243390",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3262704",
+      "name": "八公山区",
+      "osmRelationId": "3262704",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3262705",
+      "name": "大通区",
+      "osmRelationId": "3262705",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3262706",
+      "name": "凤台县",
+      "osmRelationId": "3262706",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3262707",
+      "name": "潘集区",
+      "osmRelationId": "3262707",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3262708",
+      "name": "田家庵区",
+      "osmRelationId": "3262708",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3262709",
+      "name": "谢家集区",
+      "osmRelationId": "3262709",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3262360",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3243390",
+      "osmRelationId": "3243390",
+      "name": "寿县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2467826658"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3262704",
+      "osmRelationId": "3262704",
+      "name": "八公山区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083305"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3262705",
+      "osmRelationId": "3262705",
+      "name": "大通区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083309"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3262706",
+      "osmRelationId": "3262706",
+      "name": "凤台县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3727881148"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3262707",
+      "osmRelationId": "3262707",
+      "name": "潘集区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083320"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3262708",
+      "osmRelationId": "3262708",
+      "name": "田家庵区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083314"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3262709",
+      "osmRelationId": "3262709",
+      "name": "谢家集区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083292"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "9addb438eb24b01b74115867d63d659abfd40b0132a72dc22bf8a76d4a3c95ad",
+    "parentRawSha256": "6322864439d2c873ea09eab4024a89192d6dba0c8c84c6b030ac1ac6b8d6f5cd",
+    "timestamp": "2026-11-20T23:42:04Z",
+    "parentTimestamp": "2026-11-21T03:25:13Z",
+    "relations": 8,
+    "offlineCache": true
+  }
+}

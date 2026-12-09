@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "350900",
+  "cityName": "宁德市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:56:20Z",
+  "parentTimestamp": "2026-11-21T03:37:21Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "9a1af51d62cbe267856525d92343ac7027cf47ac8fba41554c5c079c1a63fbaa",
+  "parentRawSha256": "bc0bf01c8bf82becdaa668d6634f8edf00595f8c90b7e51a5506ecf19c20c509",
+  "sha256": "5b2e8ed3c9a0dff1c46a9cc8b8074ab6e45761ff6d237ec428b6eed17214cc47",
+  "bytes": 713916,
+  "parentBytes": 233849,
+  "parentSha256": "03de0cdf39300654944ff6bbc6f56f7b3a6fc55b532baa8038cc414e32f2fc6b",
+  "countyRelations": [
+    {
+      "id": "osm-r3239346",
+      "name": "福鼎市",
+      "osmRelationId": "3239346",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3239536",
+      "name": "苍南县",
+      "osmRelationId": "3239536",
+      "adcode": null
+    },
+    {
+      "id": "350902",
+      "name": "蕉城区",
+      "osmRelationId": "3241357",
+      "adcode": "350902"
+    },
+    {
+      "id": "osm-r3277228",
+      "name": "福安市",
+      "osmRelationId": "3277228",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3277229",
+      "name": "古田县",
+      "osmRelationId": "3277229",
+      "adcode": null
+    },
+    {
+      "id": "350923",
+      "name": "屏南县",
+      "osmRelationId": "3277230",
+      "adcode": "350923"
+    },
+    {
+      "id": "350924",
+      "name": "寿宁县",
+      "osmRelationId": "3277231",
+      "adcode": "350924"
+    },
+    {
+      "id": "350921",
+      "name": "霞浦县",
+      "osmRelationId": "3277232",
+      "adcode": "350921"
+    },
+    {
+      "id": "350926",
+      "name": "柘荣县",
+      "osmRelationId": "3277233",
+      "adcode": "350926"
+    },
+    {
+      "id": "350925",
+      "name": "周宁县",
+      "osmRelationId": "3277234",
+      "adcode": "350925"
+    }
+  ],
+  "parentRelationId": "3277236",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3239346",
+      "osmRelationId": "3239346",
+      "name": "福鼎市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244079224"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3239536",
+      "osmRelationId": "3239536",
+      "name": "苍南县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "350902",
+      "osmRelationId": "3241357",
+      "name": "蕉城区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5099717281"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3277228",
+      "osmRelationId": "3277228",
+      "name": "福安市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244079389"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3277229",
+      "osmRelationId": "3277229",
+      "name": "古田县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "857454603"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "350923",
+      "osmRelationId": "3277230",
+      "name": "屏南县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3558148322"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "350924",
+      "osmRelationId": "3277231",
+      "name": "寿宁县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3887112562"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "350921",
+      "osmRelationId": "3277232",
+      "name": "霞浦县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4255597789"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "350926",
+      "osmRelationId": "3277233",
+      "name": "柘荣县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4255601497"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "350925",
+      "osmRelationId": "3277234",
+      "name": "周宁县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082519"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "9a1af51d62cbe267856525d92343ac7027cf47ac8fba41554c5c079c1a63fbaa",
+    "parentRawSha256": "bc0bf01c8bf82becdaa668d6634f8edf00595f8c90b7e51a5506ecf19c20c509",
+    "timestamp": "2026-11-20T23:56:20Z",
+    "parentTimestamp": "2026-11-21T03:37:21Z",
+    "relations": 11,
+    "offlineCache": true
+  }
+}

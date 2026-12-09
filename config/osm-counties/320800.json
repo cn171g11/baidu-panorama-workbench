@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "320800",
+  "cityName": "淮安市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:27:51Z",
+  "parentTimestamp": "2026-11-21T03:12:01Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "f7d7fb295186ecbb310dd3dfeebf879ad2afb926b91204533346960c5289470d",
+  "parentRawSha256": "af0e7d503a0c2912bb0462c36340c48cfb27a75e3572b22b41c5df623a5e5afa",
+  "sha256": "3a68b0eb5623c21d8011fc37910d47295b51c11af85cdf28441520006ff5b556",
+  "bytes": 161045,
+  "parentBytes": 89069,
+  "parentSha256": "fb71ec861379cae26fecef398ba0e4350bdd15be818a657f3fd3a316c43e4c1d",
+  "countyRelations": [
+    {
+      "id": "320826",
+      "name": "涟水县",
+      "osmRelationId": "3492115",
+      "adcode": "320826"
+    },
+    {
+      "id": "320813",
+      "name": "洪泽区",
+      "osmRelationId": "5669084",
+      "adcode": "320813"
+    },
+    {
+      "id": "320803",
+      "name": "淮安区",
+      "osmRelationId": "5669085",
+      "adcode": "320803"
+    },
+    {
+      "id": "320804",
+      "name": "淮阴区",
+      "osmRelationId": "5669086",
+      "adcode": "320804"
+    },
+    {
+      "id": "320831",
+      "name": "金湖县",
+      "osmRelationId": "5669087",
+      "adcode": "320831"
+    },
+    {
+      "id": "320830",
+      "name": "盱眙县",
+      "osmRelationId": "5669090",
+      "adcode": "320830"
+    },
+    {
+      "id": "osm-r13084604",
+      "name": "清江浦区",
+      "osmRelationId": "13084604",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3429722",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "320800",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "320826",
+      "osmRelationId": "3492115",
+      "name": "涟水县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "320813",
+      "osmRelationId": "5669084",
+      "name": "洪泽区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "320803",
+      "osmRelationId": "5669085",
+      "name": "淮安区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "320804",
+      "osmRelationId": "5669086",
+      "name": "淮阴区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "320831",
+      "osmRelationId": "5669087",
+      "name": "金湖县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "320830",
+      "osmRelationId": "5669090",
+      "name": "盱眙县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4333214678"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r13084604",
+      "osmRelationId": "13084604",
+      "name": "清江浦区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "f7d7fb295186ecbb310dd3dfeebf879ad2afb926b91204533346960c5289470d",
+    "parentRawSha256": "af0e7d503a0c2912bb0462c36340c48cfb27a75e3572b22b41c5df623a5e5afa",
+    "timestamp": "2026-11-20T23:27:51Z",
+    "parentTimestamp": "2026-11-21T03:12:01Z",
+    "relations": 8,
+    "offlineCache": true
+  }
+}

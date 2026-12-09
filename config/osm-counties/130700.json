@@ -1,0 +1,316 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "130700",
+  "cityName": "张家口市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:04:20Z",
+  "parentTimestamp": "2026-11-21T02:45:32Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "80a919fcbbb37e7585e6eaa461eb60bab59c51a8b160c247f978f62d587ab03c",
+  "parentRawSha256": "4e3078eb4d93a16c783f2e707c513166bb0e5f2ceeaf4df7465d7e211d799b76",
+  "sha256": "fae81f55dfa0cd98eae6a70da6d70f74769cc4097c21b3e44602df81e546e99b",
+  "bytes": 489200,
+  "parentBytes": 302663,
+  "parentSha256": "22db0b51b136025a64cefdddde5003381a12169ac9b514f417a2af23677179bf",
+  "countyRelations": [
+    {
+      "id": "130724",
+      "name": "沽源县",
+      "osmRelationId": "2990672",
+      "adcode": "130724"
+    },
+    {
+      "id": "130725",
+      "name": "尚义县",
+      "osmRelationId": "2990718",
+      "adcode": "130725"
+    },
+    {
+      "id": "osm-r2990909",
+      "name": "康保县",
+      "osmRelationId": "2990909",
+      "adcode": null
+    },
+    {
+      "id": "130722",
+      "name": "张北县",
+      "osmRelationId": "2990910",
+      "adcode": "130722"
+    },
+    {
+      "id": "130728",
+      "name": "怀安县",
+      "osmRelationId": "3007835",
+      "adcode": "130728"
+    },
+    {
+      "id": "130730",
+      "name": "怀来县",
+      "osmRelationId": "3295552",
+      "adcode": "130730"
+    },
+    {
+      "id": "130703",
+      "name": "桥西区",
+      "osmRelationId": "3295553",
+      "adcode": "130703"
+    },
+    {
+      "id": "130729",
+      "name": "万全区",
+      "osmRelationId": "3295554",
+      "adcode": "130729"
+    },
+    {
+      "id": "130726",
+      "name": "蔚县",
+      "osmRelationId": "3295570",
+      "adcode": "130726"
+    },
+    {
+      "id": "130727",
+      "name": "阳原县",
+      "osmRelationId": "3295751",
+      "adcode": "130727"
+    },
+    {
+      "id": "130731",
+      "name": "涿鹿县",
+      "osmRelationId": "3295824",
+      "adcode": "130731"
+    },
+    {
+      "id": "osm-r3883180",
+      "name": "赤城县",
+      "osmRelationId": "3883180",
+      "adcode": null
+    },
+    {
+      "id": "130709",
+      "name": "崇礼区",
+      "osmRelationId": "5658710",
+      "adcode": "130709"
+    },
+    {
+      "id": "130702",
+      "name": "桥东区",
+      "osmRelationId": "5659832",
+      "adcode": "130702"
+    },
+    {
+      "id": "130706",
+      "name": "下花园区",
+      "osmRelationId": "5659833",
+      "adcode": "130706"
+    },
+    {
+      "id": "130705",
+      "name": "宣化区",
+      "osmRelationId": "5659835",
+      "adcode": "130705"
+    }
+  ],
+  "parentRelationId": "3295555",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "130700",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "130724",
+      "osmRelationId": "2990672",
+      "name": "沽源县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080423"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130725",
+      "osmRelationId": "2990718",
+      "name": "尚义县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081660"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2990909",
+      "osmRelationId": "2990909",
+      "name": "康保县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3968286787"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130722",
+      "osmRelationId": "2990910",
+      "name": "张北县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2511292494"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130728",
+      "osmRelationId": "3007835",
+      "name": "怀安县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5031882010"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130730",
+      "osmRelationId": "3295552",
+      "name": "怀来县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3968286788"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130703",
+      "osmRelationId": "3295553",
+      "name": "桥西区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740285"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130729",
+      "osmRelationId": "3295554",
+      "name": "万全区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740084"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130726",
+      "osmRelationId": "3295570",
+      "name": "蔚县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3699463607"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130727",
+      "osmRelationId": "3295751",
+      "name": "阳原县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3699463608"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130731",
+      "osmRelationId": "3295824",
+      "name": "涿鹿县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082509"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3883180",
+      "osmRelationId": "3883180",
+      "name": "赤城县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "287007451"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130709",
+      "osmRelationId": "5658710",
+      "name": "崇礼区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2417978287"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130702",
+      "osmRelationId": "5659832",
+      "name": "桥东区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740286"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130706",
+      "osmRelationId": "5659833",
+      "name": "下花园区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740287"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130705",
+      "osmRelationId": "5659835",
+      "name": "宣化区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "80a919fcbbb37e7585e6eaa461eb60bab59c51a8b160c247f978f62d587ab03c",
+    "parentRawSha256": "4e3078eb4d93a16c783f2e707c513166bb0e5f2ceeaf4df7465d7e211d799b76",
+    "timestamp": "2026-11-20T23:04:20Z",
+    "parentTimestamp": "2026-11-21T02:45:32Z",
+    "relations": 17,
+    "offlineCache": true
+  }
+}

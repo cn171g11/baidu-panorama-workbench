@@ -1,0 +1,402 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "130600",
+  "cityName": "保定市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:03:20Z",
+  "parentTimestamp": "2026-11-21T02:45:32Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "52bbc0f3f9cadba0b7ab697352d7897aaf8877d5e35ee8a77454cafc4805fab5",
+  "parentRawSha256": "a5f930f0ef5411d9195f72d945d3fe1e88ae450c232f84368dfd50a53fd8b4c2",
+  "sha256": "52d3bab2c296f0f3ff1b63533488ffb070764314a7ef1a00fbb5440739c306d0",
+  "bytes": 296640,
+  "parentBytes": 147089,
+  "parentSha256": "c8e92753acbca59a40e2f00b68b19cbba695f98e83deb6d2a931bab3a3f067cb",
+  "countyRelations": [
+    {
+      "id": "130624",
+      "name": "阜平县",
+      "osmRelationId": "3442994",
+      "adcode": "130624"
+    },
+    {
+      "id": "130634",
+      "name": "曲阳县",
+      "osmRelationId": "3551443",
+      "adcode": "130634"
+    },
+    {
+      "id": "130627",
+      "name": "唐县",
+      "osmRelationId": "3551814",
+      "adcode": "130627"
+    },
+    {
+      "id": "130630",
+      "name": "涞源县",
+      "osmRelationId": "3551845",
+      "adcode": "130630"
+    },
+    {
+      "id": "130633",
+      "name": "易县",
+      "osmRelationId": "3551873",
+      "adcode": "130633"
+    },
+    {
+      "id": "130623",
+      "name": "涞水县",
+      "osmRelationId": "3551914",
+      "adcode": "130623"
+    },
+    {
+      "id": "130681",
+      "name": "涿州市",
+      "osmRelationId": "3551920",
+      "adcode": "130681"
+    },
+    {
+      "id": "130684",
+      "name": "高碑店市",
+      "osmRelationId": "3551966",
+      "adcode": "130684"
+    },
+    {
+      "id": "130683",
+      "name": "安国市",
+      "osmRelationId": "3560109",
+      "adcode": "130683"
+    },
+    {
+      "id": "130637",
+      "name": "博野县",
+      "osmRelationId": "3560110",
+      "adcode": "130637"
+    },
+    {
+      "id": "130682",
+      "name": "定州市",
+      "osmRelationId": "3560111",
+      "adcode": "130682"
+    },
+    {
+      "id": "130635",
+      "name": "蠡县",
+      "osmRelationId": "3560112",
+      "adcode": "130635"
+    },
+    {
+      "id": "130626",
+      "name": "定兴县",
+      "osmRelationId": "3560171",
+      "adcode": "130626"
+    },
+    {
+      "id": "130628",
+      "name": "高阳县",
+      "osmRelationId": "5674884",
+      "adcode": "130628"
+    },
+    {
+      "id": "130602",
+      "name": "竞秀区",
+      "osmRelationId": "5674885",
+      "adcode": "130602"
+    },
+    {
+      "id": "130603",
+      "name": "莲池区",
+      "osmRelationId": "5674886",
+      "adcode": "130603"
+    },
+    {
+      "id": "130621",
+      "name": "满城区",
+      "osmRelationId": "5674887",
+      "adcode": "130621"
+    },
+    {
+      "id": "130606",
+      "name": "清苑区",
+      "osmRelationId": "5674888",
+      "adcode": "130606"
+    },
+    {
+      "id": "130636",
+      "name": "顺平县",
+      "osmRelationId": "5674889",
+      "adcode": "130636"
+    },
+    {
+      "id": "130631",
+      "name": "望都县",
+      "osmRelationId": "5674890",
+      "adcode": "130631"
+    },
+    {
+      "id": "130607",
+      "name": "徐水区",
+      "osmRelationId": "5674891",
+      "adcode": "130607"
+    }
+  ],
+  "parentRelationId": "3442995",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "130600",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "130624",
+      "osmRelationId": "3442994",
+      "name": "阜平县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080025"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130634",
+      "osmRelationId": "3551443",
+      "name": "曲阳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081740"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130627",
+      "osmRelationId": "3551814",
+      "name": "唐县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081798"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130630",
+      "osmRelationId": "3551845",
+      "name": "涞源县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3968220236"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130633",
+      "osmRelationId": "3551873",
+      "name": "易县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082339"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130623",
+      "osmRelationId": "3551914",
+      "name": "涞水县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1583033201"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130681",
+      "osmRelationId": "3551920",
+      "name": "涿州市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082508"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130684",
+      "osmRelationId": "3551966",
+      "name": "高碑店市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082101"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130683",
+      "osmRelationId": "3560109",
+      "name": "安国市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244075751"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130637",
+      "osmRelationId": "3560110",
+      "name": "博野县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244076968"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130682",
+      "osmRelationId": "3560111",
+      "name": "定州市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244078602"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130635",
+      "osmRelationId": "3560112",
+      "name": "蠡县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081085"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130626",
+      "osmRelationId": "3560171",
+      "name": "定兴县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244078571"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130628",
+      "osmRelationId": "5674884",
+      "name": "高阳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080146"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130602",
+      "osmRelationId": "5674885",
+      "name": "竞秀区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "13695231927"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130603",
+      "osmRelationId": "5674886",
+      "name": "莲池区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "13695231926"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130621",
+      "osmRelationId": "5674887",
+      "name": "满城区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081174"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130606",
+      "osmRelationId": "5674888",
+      "name": "清苑区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081532"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130636",
+      "osmRelationId": "5674889",
+      "name": "顺平县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081990"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130631",
+      "osmRelationId": "5674890",
+      "name": "望都县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081992"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130607",
+      "osmRelationId": "5674891",
+      "name": "徐水区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082448"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "52bbc0f3f9cadba0b7ab697352d7897aaf8877d5e35ee8a77454cafc4805fab5",
+    "parentRawSha256": "a5f930f0ef5411d9195f72d945d3fe1e88ae450c232f84368dfd50a53fd8b4c2",
+    "timestamp": "2026-11-20T23:03:20Z",
+    "parentTimestamp": "2026-11-21T02:45:32Z",
+    "relations": 22,
+    "offlineCache": true
+  }
+}

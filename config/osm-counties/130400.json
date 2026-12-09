@@ -1,0 +1,347 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "130400",
+  "cityName": "邯郸市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:02:21Z",
+  "parentTimestamp": "2026-11-21T02:43:35Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "376527269229bd4ac6f107f5a58677e808e8639809110ed593d07574003ecb92",
+  "parentRawSha256": "95562e71b8f59d51002906598c166eafb68b91e9079de8ebfe0916774a5fc67f",
+  "sha256": "67d37959af44bf4f252f94b6807ad9e6fc4f9538e0975015f214f25ac83f4e30",
+  "bytes": 173702,
+  "parentBytes": 68639,
+  "parentSha256": "8b4318f9da842a2800ab8bd24ba25d8f36021a68bab44a2c0a9e9e25fcc28cab",
+  "countyRelations": [
+    {
+      "id": "130425",
+      "name": "大名县",
+      "osmRelationId": "4437713",
+      "adcode": "130425"
+    },
+    {
+      "id": "130406",
+      "name": "峰峰矿区",
+      "osmRelationId": "4437714",
+      "adcode": "130406"
+    },
+    {
+      "id": "osm-r4437715",
+      "name": "涉县",
+      "osmRelationId": "4437715",
+      "adcode": null
+    },
+    {
+      "id": "130481",
+      "name": "武安市",
+      "osmRelationId": "4437716",
+      "adcode": "130481"
+    },
+    {
+      "id": "130424",
+      "name": "成安县",
+      "osmRelationId": "5674419",
+      "adcode": "130424"
+    },
+    {
+      "id": "130427",
+      "name": "磁县",
+      "osmRelationId": "5674420",
+      "adcode": "130427"
+    },
+    {
+      "id": "130428",
+      "name": "肥乡区",
+      "osmRelationId": "5674422",
+      "adcode": "130428"
+    },
+    {
+      "id": "130404",
+      "name": "复兴区",
+      "osmRelationId": "5674423",
+      "adcode": "130404"
+    },
+    {
+      "id": "130432",
+      "name": "广平县",
+      "osmRelationId": "5674424",
+      "adcode": "130432"
+    },
+    {
+      "id": "130433",
+      "name": "馆陶县",
+      "osmRelationId": "5674425",
+      "adcode": "130433"
+    },
+    {
+      "id": "130421",
+      "name": "丛台区",
+      "osmRelationId": "5674426",
+      "adcode": "130421"
+    },
+    {
+      "id": "130402",
+      "name": "邯山区",
+      "osmRelationId": "5674427",
+      "adcode": "130402"
+    },
+    {
+      "id": "130431",
+      "name": "鸡泽县",
+      "osmRelationId": "5674428",
+      "adcode": "130431"
+    },
+    {
+      "id": "130423",
+      "name": "临漳县",
+      "osmRelationId": "5674429",
+      "adcode": "130423"
+    },
+    {
+      "id": "130430",
+      "name": "邱县",
+      "osmRelationId": "5674430",
+      "adcode": "130430"
+    },
+    {
+      "id": "130435",
+      "name": "曲周县",
+      "osmRelationId": "5674431",
+      "adcode": "130435"
+    },
+    {
+      "id": "130434",
+      "name": "魏县",
+      "osmRelationId": "5674432",
+      "adcode": "130434"
+    },
+    {
+      "id": "130408",
+      "name": "永年区",
+      "osmRelationId": "5674433",
+      "adcode": "130408"
+    }
+  ],
+  "parentRelationId": "3290701",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "130400",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "130425",
+      "osmRelationId": "4437713",
+      "name": "大名县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3648471068"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130406",
+      "osmRelationId": "4437714",
+      "name": "峰峰矿区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3648458739"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r4437715",
+      "osmRelationId": "4437715",
+      "name": "涉县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081630"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130481",
+      "osmRelationId": "4437716",
+      "name": "武安市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082235"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130424",
+      "osmRelationId": "5674419",
+      "name": "成安县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244077321"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130427",
+      "osmRelationId": "5674420",
+      "name": "磁县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244077924"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130428",
+      "osmRelationId": "5674422",
+      "name": "肥乡区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "130404",
+      "osmRelationId": "5674423",
+      "name": "复兴区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084965"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130432",
+      "osmRelationId": "5674424",
+      "name": "广平县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "130433",
+      "osmRelationId": "5674425",
+      "name": "馆陶县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "130421",
+      "osmRelationId": "5674426",
+      "name": "丛台区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084964"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130402",
+      "osmRelationId": "5674427",
+      "name": "邯山区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5204154278"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130431",
+      "osmRelationId": "5674428",
+      "name": "鸡泽县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082543"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130423",
+      "osmRelationId": "5674429",
+      "name": "临漳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081043"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130430",
+      "osmRelationId": "5674430",
+      "name": "邱县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081521"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130435",
+      "osmRelationId": "5674431",
+      "name": "曲周县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081742"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130434",
+      "osmRelationId": "5674432",
+      "name": "魏县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081921"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130408",
+      "osmRelationId": "5674433",
+      "name": "永年区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "376527269229bd4ac6f107f5a58677e808e8639809110ed593d07574003ecb92",
+    "parentRawSha256": "95562e71b8f59d51002906598c166eafb68b91e9079de8ebfe0916774a5fc67f",
+    "timestamp": "2026-11-20T23:02:21Z",
+    "parentTimestamp": "2026-11-21T02:43:35Z",
+    "relations": 19,
+    "offlineCache": true
+  }
+}

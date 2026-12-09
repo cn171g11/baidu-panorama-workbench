@@ -1,0 +1,249 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "361100",
+  "cityName": "上饶市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-21T00:04:33Z",
+  "parentTimestamp": "2026-11-21T03:43:31Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "32a2eff58ec6d26036e2b3b187d578b1a7cb0cac4dd6ab6120a6b549acede09b",
+  "parentRawSha256": "b95f1adbeee90beeab7e901412806e34e61017f265d25100dbbc61f08cd3d156",
+  "sha256": "4f090a1283a502d720d5c43b70132fecf4ce420fe7188bce677a1f04b2418ec9",
+  "bytes": 1430699,
+  "parentBytes": 656275,
+  "parentSha256": "63a861ca07ff6559006b81bc3f9b99a5f0af5108436c16ddf7e56f4fa20d84f0",
+  "countyRelations": [
+    {
+      "id": "361181",
+      "name": "德兴市",
+      "osmRelationId": "3046285",
+      "adcode": "361181"
+    },
+    {
+      "id": "361103",
+      "name": "广丰区",
+      "osmRelationId": "3046779",
+      "adcode": "361103"
+    },
+    {
+      "id": "361125",
+      "name": "横峰县",
+      "osmRelationId": "3046780",
+      "adcode": "361125"
+    },
+    {
+      "id": "361128",
+      "name": "鄱阳县",
+      "osmRelationId": "3046781",
+      "adcode": "361128"
+    },
+    {
+      "id": "361104",
+      "name": "广信区",
+      "osmRelationId": "3046782",
+      "adcode": "361104"
+    },
+    {
+      "id": "361129",
+      "name": "万年县",
+      "osmRelationId": "3046783",
+      "adcode": "361129"
+    },
+    {
+      "id": "361130",
+      "name": "婺源县",
+      "osmRelationId": "3046784",
+      "adcode": "361130"
+    },
+    {
+      "id": "361102",
+      "name": "信州区",
+      "osmRelationId": "3046785",
+      "adcode": "361102"
+    },
+    {
+      "id": "361124",
+      "name": "铅山县",
+      "osmRelationId": "3046786",
+      "adcode": "361124"
+    },
+    {
+      "id": "361126",
+      "name": "弋阳县",
+      "osmRelationId": "3046787",
+      "adcode": "361126"
+    },
+    {
+      "id": "361127",
+      "name": "余干县",
+      "osmRelationId": "3046788",
+      "adcode": "361127"
+    },
+    {
+      "id": "361123",
+      "name": "玉山县",
+      "osmRelationId": "3046789",
+      "adcode": "361123"
+    }
+  ],
+  "parentRelationId": "3046790",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "361100",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "361181",
+      "osmRelationId": "3046285",
+      "name": "德兴市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3004970319"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "361103",
+      "osmRelationId": "3046779",
+      "name": "广丰区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "655338345"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "361125",
+      "osmRelationId": "3046780",
+      "name": "横峰县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2703828816"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "361128",
+      "osmRelationId": "3046781",
+      "name": "鄱阳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2703828927"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "361104",
+      "osmRelationId": "3046782",
+      "name": "广信区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3016089171"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "361129",
+      "osmRelationId": "3046783",
+      "name": "万年县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081995"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "361130",
+      "osmRelationId": "3046784",
+      "name": "婺源县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "673351120"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "361102",
+      "osmRelationId": "3046785",
+      "name": "信州区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084394"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "361124",
+      "osmRelationId": "3046786",
+      "name": "铅山县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2576548625"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "361126",
+      "osmRelationId": "3046787",
+      "name": "弋阳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2576548731"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "361127",
+      "osmRelationId": "3046788",
+      "name": "余干县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3016061281"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "361123",
+      "osmRelationId": "3046789",
+      "name": "玉山县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2576546013"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "32a2eff58ec6d26036e2b3b187d578b1a7cb0cac4dd6ab6120a6b549acede09b",
+    "parentRawSha256": "b95f1adbeee90beeab7e901412806e34e61017f265d25100dbbc61f08cd3d156",
+    "timestamp": "2026-11-21T00:04:33Z",
+    "parentTimestamp": "2026-11-21T03:43:31Z",
+    "relations": 13,
+    "offlineCache": true
+  }
+}

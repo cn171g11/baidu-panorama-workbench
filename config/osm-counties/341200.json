@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "341200",
+  "cityName": "阜阳市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:46:20Z",
+  "parentTimestamp": "2026-11-21T03:28:21Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "70913c232b3e3df0cf1654357d13e8b863d23dd3f460fb8a613a38184737d916",
+  "parentRawSha256": "f6e9a482cb34ab52c66d4cd545c673969c4a98fda73cb02d5840329449631b00",
+  "sha256": "1a3236bf3853335d23c619cfdd4178140cb36a84665bd27f580a12ee6c275850",
+  "bytes": 556173,
+  "parentBytes": 196174,
+  "parentSha256": "a09262a5145c2cbcb8b1dd97d817bd51678da7bb1a4e5692a0b0ab21a0f7ebf6",
+  "countyRelations": [
+    {
+      "id": "osm-r3245996",
+      "name": "阜南县",
+      "osmRelationId": "3245996",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3245997",
+      "name": "界首市",
+      "osmRelationId": "3245997",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3245998",
+      "name": "临泉县",
+      "osmRelationId": "3245998",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3245999",
+      "name": "太和县",
+      "osmRelationId": "3245999",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3246000",
+      "name": "颍东区",
+      "osmRelationId": "3246000",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3246001",
+      "name": "颍泉区",
+      "osmRelationId": "3246001",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3246002",
+      "name": "颍上县",
+      "osmRelationId": "3246002",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3246003",
+      "name": "颍州区",
+      "osmRelationId": "3246003",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3246004",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3245996",
+      "osmRelationId": "3245996",
+      "name": "阜南县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244079160"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3245997",
+      "osmRelationId": "3245997",
+      "name": "界首市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080887"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3245998",
+      "osmRelationId": "3245998",
+      "name": "临泉县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "638181255"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3245999",
+      "osmRelationId": "3245999",
+      "name": "太和县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2489230286"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3246000",
+      "osmRelationId": "3246000",
+      "name": "颍东区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3246001",
+      "osmRelationId": "3246001",
+      "name": "颍泉区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083340"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3246002",
+      "osmRelationId": "3246002",
+      "name": "颍上县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082288"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3246003",
+      "osmRelationId": "3246003",
+      "name": "颍州区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "70913c232b3e3df0cf1654357d13e8b863d23dd3f460fb8a613a38184737d916",
+    "parentRawSha256": "f6e9a482cb34ab52c66d4cd545c673969c4a98fda73cb02d5840329449631b00",
+    "timestamp": "2026-11-20T23:46:20Z",
+    "parentTimestamp": "2026-11-21T03:28:21Z",
+    "relations": 9,
+    "offlineCache": true
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "341500",
+  "cityName": "六安市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:47:19Z",
+  "parentTimestamp": "2026-11-21T03:29:21Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "2d6bbf747016a378d51b37c2a41062cba543ac234b2a7b34de4b14c4ade089f3",
+  "parentRawSha256": "720b1da3abcb3f464127135a6b88d8e5dbf49db92fe990d38955b019eee489de",
+  "sha256": "0fd038d82644d8034e8e18e279d68b6c37b922b935549c2f20768dd92a1e9a6c",
+  "bytes": 769621,
+  "parentBytes": 261310,
+  "parentSha256": "7bbde7b0cc717c922cd1a6dc69ac799ea8a048fdb3c9dbbe25774191015e0cd0",
+  "countyRelations": [
+    {
+      "id": "341522",
+      "name": "霍邱县",
+      "osmRelationId": "3243386",
+      "adcode": "341522"
+    },
+    {
+      "id": "osm-r3243387",
+      "name": "霍山县",
+      "osmRelationId": "3243387",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3243388",
+      "name": "金安区",
+      "osmRelationId": "3243388",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3243389",
+      "name": "金寨县",
+      "osmRelationId": "3243389",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3243391",
+      "name": "舒城县",
+      "osmRelationId": "3243391",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3243392",
+      "name": "裕安区",
+      "osmRelationId": "3243392",
+      "adcode": null
+    },
+    {
+      "id": "osm-r5921582",
+      "name": "叶集区",
+      "osmRelationId": "5921582",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3243393",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "341522",
+      "osmRelationId": "3243386",
+      "name": "霍邱县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "895284326"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3243387",
+      "osmRelationId": "3243387",
+      "name": "霍山县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "430561658"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3243388",
+      "osmRelationId": "3243388",
+      "name": "金安区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3013745202"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3243389",
+      "osmRelationId": "3243389",
+      "name": "金寨县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080946"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3243391",
+      "osmRelationId": "3243391",
+      "name": "舒城县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "430562976"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3243392",
+      "osmRelationId": "3243392",
+      "name": "裕安区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3013746154"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r5921582",
+      "osmRelationId": "5921582",
+      "name": "叶集区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3976104468"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "2d6bbf747016a378d51b37c2a41062cba543ac234b2a7b34de4b14c4ade089f3",
+    "parentRawSha256": "720b1da3abcb3f464127135a6b88d8e5dbf49db92fe990d38955b019eee489de",
+    "timestamp": "2026-11-20T23:47:19Z",
+    "parentTimestamp": "2026-11-21T03:29:21Z",
+    "relations": 8,
+    "offlineCache": true
+  }
+}

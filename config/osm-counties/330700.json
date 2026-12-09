@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "330700",
+  "cityName": "金华市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-20T23:36:48Z",
+  "parentTimestamp": "2026-11-21T03:18:05Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "a885eb34ed515e9402b1281a75f8de11e02bba91e727cc26420c216dbf5d3d2d",
+  "parentRawSha256": "2b2fbdbd3031604e0ad1e6363648d9838f02a5932870555ac4567ffe97d35003",
+  "sha256": "caef759a1273c83caf6677c3ede853d6eff43a437eb6d34d3e1d797e3213b3b7",
+  "bytes": 3268982,
+  "parentBytes": 1299050,
+  "parentSha256": "b76a6fa85ca638d5b99652ce27058912999316af3988a62744513df6a9a81ebe",
+  "countyRelations": [
+    {
+      "id": "osm-r3411717",
+      "name": "东阳市",
+      "osmRelationId": "3411717",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3411718",
+      "name": "磐安县",
+      "osmRelationId": "3411718",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3411719",
+      "name": "永康市",
+      "osmRelationId": "3411719",
+      "adcode": null
+    },
+    {
+      "id": "330723",
+      "name": "武义县",
+      "osmRelationId": "3411907",
+      "adcode": "330723"
+    },
+    {
+      "id": "osm-r4483293",
+      "name": "金东区",
+      "osmRelationId": "4483293",
+      "adcode": null
+    },
+    {
+      "id": "osm-r4483294",
+      "name": "兰溪市",
+      "osmRelationId": "4483294",
+      "adcode": null
+    },
+    {
+      "id": "osm-r4483295",
+      "name": "浦江县",
+      "osmRelationId": "4483295",
+      "adcode": null
+    },
+    {
+      "id": "330702",
+      "name": "婺城区",
+      "osmRelationId": "4483296",
+      "adcode": "330702"
+    },
+    {
+      "id": "osm-r4483297",
+      "name": "义乌市",
+      "osmRelationId": "4483297",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3411720",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "330700",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3411717",
+      "osmRelationId": "3411717",
+      "name": "东阳市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244078633"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3411718",
+      "osmRelationId": "3411718",
+      "name": "磐安县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081368"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3411719",
+      "osmRelationId": "3411719",
+      "name": "永康市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082316"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "330723",
+      "osmRelationId": "3411907",
+      "name": "武义县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082158"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r4483293",
+      "osmRelationId": "4483293",
+      "name": "金东区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3014050936"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r4483294",
+      "osmRelationId": "4483294",
+      "name": "兰溪市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3168267218"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r4483295",
+      "osmRelationId": "4483295",
+      "name": "浦江县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5099912772"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "330702",
+      "osmRelationId": "4483296",
+      "name": "婺城区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3015753491"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r4483297",
+      "osmRelationId": "4483297",
+      "name": "义乌市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3607282024"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification.",
+  "sourceReceipt": {
+    "provider": "OpenStreetMap Overpass API",
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "rawSha256": "a885eb34ed515e9402b1281a75f8de11e02bba91e727cc26420c216dbf5d3d2d",
+    "parentRawSha256": "2b2fbdbd3031604e0ad1e6363648d9838f02a5932870555ac4567ffe97d35003",
+    "timestamp": "2026-11-20T23:36:48Z",
+    "parentTimestamp": "2026-11-21T03:18:05Z",
+    "relations": 10,
+    "offlineCache": true
+  }
+}
