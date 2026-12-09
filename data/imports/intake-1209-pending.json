@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "sourceZip": "12.9.zip",
+  "sourceZipSha256": "72669e80a12064ddaae2e9013e6e5d377badf42311c5403115ee4398f844ff5e",
+  "reason": "No unique strict city polygon or exact archive key. Not included in any collection.",
+  "datavBoundaryManifestSha256": "dc7fc43bc831068cd309d1e850a9c0f5e35c94451ca70df718c30e6a2ccf4cac",
+  "records": [
+    {
+      "panoid": "09016800122103051411493835O",
+      "city": null,
+      "sourceFile": "baidu-090-0012-5O-crawler-results.json",
+      "sourceSha256": "992bfe121be7b008e256d135f73c149738cb6f07c83f00fdd6e70c255a5d6969",
+      "sourceRecordIndex": 5811,
+      "assignment": {
+        "id": null,
+        "method": "unassigned",
+        "datavInside": [],
+        "datavBoundary": [],
+        "osmInside": []
+      },
+      "originalRecord": {
+        "id": "09016800122103051411493835O",
+        "sid": "09016800122103051411493835O",
+        "x": 13407062.16,
+        "y": 4284226.88,
+        "lng": 120.43637808962941,
+        "lat": 36.065337976170355,
+        "gapId": "gaps:after-last:2021-03-05:40409324:57600000:168",
+        "sourceType": "hidden",
+        "movementCount": 0,
+        "verification": {
+          "mode": "metadata-only"
+        },
+        "capture": "210305141149383",
+        "roadName": "未知路段",
+        "timeLine": [
+          "09016800122103051411493835O",
+          "09016800121706200851493695L",
+          "09016800011604231527123325T",
+          "09016800011507080320368181A",
+          "01016800001404241137025796N"
+        ],
+        "panoId": "09016800122103051411493835O",
+        "source": "baidu",
+        "isHidden": true
+      },
+      "sdata": {
+        "status": "verified",
+        "verdict": "unknown",
+        "reason": "mixed-four-fields",
+        "fields": {
+          "Roads": 0,
+          "Links": 0,
+          "HasTopo": 0,
+          "TimeLine": 5
+        },
+        "providerPresent": true,
+        "providerCode": 9,
+        "responseSha256": "b3922b790cd66e50d2760c0191f03c2f4f6ac852e86c28d65562724fae4b9e46",
+        "fetchedAt": "2026-12-09T16:54:57.249Z"
+      }
+    },
+    {
+      "panoid": "09016800122103051412503125O",
+      "city": null,
+      "sourceFile": "baidu-090-0012-5O-crawler-results.json",
+      "sourceSha256": "992bfe121be7b008e256d135f73c149738cb6f07c83f00fdd6e70c255a5d6969",
+      "sourceRecordIndex": 5845,
+      "assignment": {
+        "id": null,
+        "method": "unassigned",
+        "datavInside": [],
+        "datavBoundary": [],
+        "osmInside": []
+      },
+      "originalRecord": {
+        "id": "09016800122103051412503125O",
+        "sid": "09016800122103051412503125O",
+        "x": 13407034.64,
+        "y": 4284157.55,
+        "lng": 120.43613087595308,
+        "lat": 36.06483229864194,
+        "gapId": "gaps:after-last:2021-03-05:40409324:57600000:168",
+        "sourceType": "hidden",
+        "movementCount": 0,
+        "verification": {
+          "mode": "metadata-only"
+        },
+        "capture": "210305141250312",
+        "roadName": "未知路段",
+        "timeLine": [
+          "09016800122103051412503125O",
+          "09016800011604231527210155T",
+          "09016800011507080320458831A",
+          "01016800001404241137158746N"
+        ],
+        "panoId": "09016800122103051412503125O",
+        "source": "baidu",
+        "isHidden": true
+      },
+      "sdata": {
+        "status": "verified",
+        "verdict": "unknown",
+        "reason": "mixed-four-fields",
+        "fields": {
+          "Roads": 0,
+          "Links": 0,
+          "HasTopo": 0,
+          "TimeLine": 4
+        },
+        "providerPresent": true,
+        "providerCode": 9,
+        "responseSha256": "b3922b790cd66e50d2760c0191f03c2f4f6ac852e86c28d65562724fae4b9e46",
+        "fetchedAt": "2026-12-09T16:54:57.249Z"
+      }
+    }
+  ]
+}
