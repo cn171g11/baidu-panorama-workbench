@@ -1,4 +1,4 @@
-﻿import test from 'node:test';
+import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
@@ -23,9 +23,20 @@ test('release notes are versioned, ordered, and shipped with the site', async ()
     assert(release.changes.every(change => typeof change === 'string' && change.trim()));
   }
   const policy = notes.releases.find(r=>r.version==='1.11.0');
-  const currentPolicy = notes.releases.find(r=>r.hiddenPolicy?.policy===notes.releases[0].hiddenPolicy.policy);
-  assert.equal(notes.current.version,'1.16.0');
-  assert.equal(currentPolicy.version,notes.current.version);
+  const currentPolicy = notes.releases[0];
+  assert.equal(currentPolicy.hiddenPolicy?.policy,'sdata-four-field-2026-12-06');
+  const priorAudit = notes.releases.find(r=>r.version==='1.16.0').hiddenPolicy;
+  assert.equal(priorAudit.hiddenCount,2268073, 'The earlier release must retain its own receipt');
+  assert.equal(priorAudit.idsSha256,'b973eb6dadf83d3018bf66abb0e324bbbe3aa704ac1a15812e862285d4124653');
+  const dec8 = notes.releases.find(r=>r.version==='1.17.0');
+  const intake8=JSON.parse(await readFile(path.join(root,'data/imports/intake-1208.json'),'utf8'));
+  assert.deepEqual(dec8.cityAdditions,Object.entries(intake8.byCity).map(([id,{name,added,merged}])=>({id,name,added,merged})));
+  assert.equal(dec8.importCounts.packageRecords,intake8.txt.original+intake8.zip.original);
+  assert.equal(dec8.importCounts.rawRecords,intake8.txt.archived+intake8.zip.archived);
+  assert.equal(dec8.importCounts.pendingCity,intake8.zip.pending);
+  assert.equal(dec8.importCounts.existingIds,intake8.txt.merged+intake8.zip.merged);
+  assert.equal(dec8.importCounts.uniquePanoids,intake8.archive.after-intake8.archive.before);
+  assert.equal(dec8.hiddenPolicy.hiddenCount,2300868);
   const auditReceipt = JSON.parse(await readFile(path.join(root,'config/reviews/hidden-four-field-audit.json'),'utf8'));
   const flagReceipt = JSON.parse(await readFile(path.join(root,'config/reviews/source-hidden-flags.json'),'utf8'));
   const currentAudit = JSON.parse(await readFile(path.join(root,'config/streetview-audit.json'),'utf8'));

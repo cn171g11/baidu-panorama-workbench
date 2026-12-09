@@ -3,36 +3,36 @@
   "scope": "canonical-and-input-rows-separate",
   "policy": "sdata-four-field-2026-12-06",
   "catalog": {
-    "rows": 21486730,
+    "rows": 21554235,
     "byCategory": {
-      "hidden": 2268073,
-      "time-machine": 115848,
+      "hidden": 2300868,
+      "time-machine": 116941,
       "regular": 322602,
-      "unknown": 18780207
+      "unknown": 18813824
     },
     "byStatus": {
-      "source-isHidden-true": 2268073,
+      "source-isHidden-true": 2300868,
       "user-confirmed-hidden": 0,
-      "time-machine-manual-confirmed": 1013,
+      "time-machine-manual-confirmed": 2106,
       "time-machine-history-only": 114835,
       "regular-confirmed": 322602,
-      "unknown": 18780207,
+      "unknown": 18813824,
       "access-error": 0,
       "time-machine-roundtrip": 0,
       "time-machine-one-way": 0
     },
     "bySource": {
-      "hidden": 2268073,
-      "time-machine": 116073,
+      "hidden": 2300868,
+      "time-machine": 117166,
       "regular": 322369,
-      "unknown": 637839,
+      "unknown": 671456,
       "missing": 18142376,
       "other": 0
     },
     "byBasis": {
-      "sdata-four-field-confirmed": 2268073,
-      "sdata-four-field-time-machine": 1013,
-      "sdata-four-field-not-confirmed": 625619,
+      "sdata-four-field-confirmed": 2300868,
+      "sdata-four-field-time-machine": 2106,
+      "sdata-four-field-not-confirmed": 659236,
       "supp23-overlap-user-confirmed": 150995,
       "tumushuke-user-confirmed-source": 11796,
       "binzhou-user-confirmed-source": 0,
@@ -46,26 +46,26 @@
     },
     "sourceByStatus": {
       "unknown": {
-        "unknown": 637831,
+        "unknown": 671448,
         "time-machine-manual-confirmed": 8
       },
       "hidden": {
-        "source-isHidden-true": 2268073
+        "source-isHidden-true": 2300868
+      },
+      "time-machine": {
+        "time-machine-manual-confirmed": 2098,
+        "regular-confirmed": 233,
+        "time-machine-history-only": 114835
       },
       "missing": {
         "unknown": 18142376
-      },
-      "time-machine": {
-        "time-machine-manual-confirmed": 1005,
-        "regular-confirmed": 233,
-        "time-machine-history-only": 114835
       },
       "regular": {
         "regular-confirmed": 322369
       }
     },
     "collections": 396,
-    "files": 662
+    "files": 663
   },
   "uploads": {
     "rows": 0,
