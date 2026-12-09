@@ -51,7 +51,8 @@ test('HTTP errors, oversized bodies and invalid JSON/UTF-8 reject instead of ret
 
 function collectionFixture(t,{badHash=false}={}) {
   const rows=['one','two','three'].map(id=>[id,116.4,39.9,'Tiny Road','2025-01-02',45,false,true,'baidu']);
-  const city={id:'392001',adcode:'392001',coordinateSystem:'BD-09',count:3,shardMaxRows:2,files:['baidu/392001/points-001.json','baidu/392001/points-002.json']};
+  const id='110000';
+  const city={id,adcode:id,coordinateSystem:'BD-09',count:3,shardMaxRows:2,files:[`baidu/${id}/points-001.json`,`baidu/${id}/points-002.json`]};
   const manifest={schemaVersion:1,provider:'baidu',codec:'gzip',source:'github-pages',assets:{}};
   const payloads=new Map();
   for(const [i,logical]of city.files.entries()){

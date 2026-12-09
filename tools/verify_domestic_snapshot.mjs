@@ -10,6 +10,8 @@ import {fileURLToPath} from 'node:url';
 import {Transform} from 'node:stream';
 import {pipeline} from 'node:stream/promises';
 import {createGunzip} from 'node:zlib';
+import {execFileSync} from 'node:child_process';
+import {PUBLIC_MODULES} from './build_site.mjs';
 import {streamRecords} from './audit_uploaded_streetview.mjs';
 import {verifyFourFieldCitySet} from './verified_hidden_four_field.mjs';
 import {categoryFor} from '../city-viewer/js/classification.js';
@@ -29,6 +31,12 @@ async function files(dir,prefix=''){
 async function main(){
   const [site,revision,output,...extra]=process.argv.slice(2);assert(!extra.length&&/^dist\/[a-zA-Z0-9_-]+$/.test(site)&&/^[0-9a-f]{40}$/.test(revision)&&/^dist\/[\w-]+\.json$/.test(output),'Usage: verify_domestic_snapshot.mjs dist/SITE COMMIT dist/NEW-REPORT.json');
   const dest=path.resolve(root,site),data=path.join(dest,'city-viewer/data');assert.equal(await realpath(dest),dest);
+  const entries=['index.html','city-viewer/index.html','city-viewer/report.html','city-viewer/css/theme.css','config/release-notes.json','config/streetview-audit.json',...PUBLIC_MODULES.map(name=>'city-viewer/js/'+name)];
+  for(const name of entries){
+    const fromGit=execFileSync('git',['show',revision+':'+name],{cwd:root,encoding:'utf8',maxBuffer:4*1024*1024});
+    const published=await readFile(path.join(dest,name),'utf8');
+    assert.equal(published.replaceAll('\r\n','\n'),fromGit.replaceAll('\r\n','\n'),'Stale or different published module/entry: '+name);
+  }
   const [build,catalog,national,manifest,stats,sourceArchive,r8,r9,receipt,notes,publication]=await Promise.all([
     path.join(dest,'build.json'),path.join(data,'catalog.json'),path.join(data,'national-catalog.json'),path.join(data,'asset-manifest.json'),path.join(data,'imports/source-summary.json'),path.join(root,'data/catalog.json'),path.join(root,'data/imports/intake-1208.json'),path.join(root,'data/imports/intake-1209.json'),path.join(root,'config/reviews/hidden-four-field-audit.json'),path.join(dest,'config/release-notes.json'),path.join(dest,'publication.json')].map(json));
   assert.equal(build.commit,revision);assert.equal(manifest.revision,revision);assert.equal(publication.commit,revision);assert.equal(manifest.source,'github-pages');assert.equal(manifest.codec,'gzip');assert.equal(catalog.provider,'baidu');assert.equal(build.publishedDataSource,'github-pages');
