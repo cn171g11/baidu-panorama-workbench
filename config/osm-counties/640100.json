@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "640100",
+  "cityName": "银川市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-21T02:21:53Z",
+  "parentTimestamp": "2026-11-21T02:21:53Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "a056f891de69662c88f91072baef4d4d668940b30406b23b94072fe9891891ba",
+  "parentRawSha256": "a056f891de69662c88f91072baef4d4d668940b30406b23b94072fe9891891ba",
+  "sha256": "833486513c64278fb3ecc196c2aa57774be20ff08ce0b92d420b1117d567a470",
+  "bytes": 43954,
+  "parentBytes": 16655,
+  "parentSha256": "34ee42ea35c55411959b73d7f9c6a5a06cd35ddbff9856c86ac1768a1d11362c",
+  "countyRelations": [
+    {
+      "id": "osm-r3307199",
+      "name": "贺兰县",
+      "osmRelationId": "3307199",
+      "adcode": null
+    },
+    {
+      "id": "640106",
+      "name": "金凤区",
+      "osmRelationId": "3307200",
+      "adcode": "640106"
+    },
+    {
+      "id": "640181",
+      "name": "灵武市",
+      "osmRelationId": "3307201",
+      "adcode": "640181"
+    },
+    {
+      "id": "640104",
+      "name": "兴庆区",
+      "osmRelationId": "3307202",
+      "adcode": "640104"
+    },
+    {
+      "id": "osm-r3307203",
+      "name": "西夏区",
+      "osmRelationId": "3307203",
+      "adcode": null
+    },
+    {
+      "id": "640121",
+      "name": "永宁县",
+      "osmRelationId": "3307204",
+      "adcode": "640121"
+    }
+  ],
+  "parentRelationId": "3307138",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "640100",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3307199",
+      "osmRelationId": "3307199",
+      "name": "贺兰县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3191032972"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "640106",
+      "osmRelationId": "3307200",
+      "name": "金凤区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083630"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "640181",
+      "osmRelationId": "3307201",
+      "name": "灵武市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081144"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "640104",
+      "osmRelationId": "3307202",
+      "name": "兴庆区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083629"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3307203",
+      "osmRelationId": "3307203",
+      "name": "西夏区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083631"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "640121",
+      "osmRelationId": "3307204",
+      "name": "永宁县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3628168982"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "Native WGS84 OSM county polygons plus independent parent relation fence. Admin-centre association is not official administrative certification.",
+  "sourceReceipt": {
+    "method": "POST",
+    "query": "[out:json][timeout:110][maxsize:33554432];(rel[\"boundary\"=\"administrative\"][\"admin_level\"~\"^(4|5|6)$\"][\"division_code\"=\"640100\"];rel[\"boundary\"=\"administrative\"][\"admin_level\"~\"^(4|5|6)$\"][\"name\"=\"银川市\"];rel[\"boundary\"=\"administrative\"][\"admin_level\"~\"^(4|5|6)$\"][\"name:zh\"=\"银川市\"];)->.city;.city out body bb;.city map_to_area->.area;rel[\"boundary\"=\"administrative\"][\"admin_level\"=\"6\"](area.area)->.counties;.counties out body geom;",
+    "querySha256": "ad2e6d65396f191c0fe3e5c57fd40e1b8e698964c8812685c9741956946e1cbb",
+    "queryFileSha256": "480efb988031fddfb33c4670893488d46e9141717f7db14a03119e20054bc95b",
+    "fetchReceiptSha256": "62947d1114f0808926ed550c928e9c73ef69374bb7208a7a859b89d820d734ac",
+    "rawBytes": 119755,
+    "responseRelationCount": 7,
+    "osmBase": "2026-11-21T02:21:53Z",
+    "areasBase": "2026-11-20T20:44:57Z",
+    "parentInput": "same-raw-response; no separate parent response",
+    "parentGeometryBasis": "Exact parent relation member references and roles; coordinates copied by native way ID from the same Overpass out geom result. No polygon union, simplification or reprojection.",
+    "boundaryWayMembers": 27,
+    "distinctWayRefs": 27,
+    "resolvedDistinctWayRefs": 27,
+    "memberPositions": 691,
+    "exactOverpassBounds": {
+      "minlon": 105.8149212,
+      "minlat": 37.6413078,
+      "maxlon": 106.877757,
+      "maxlat": 38.8768348
+    },
+    "orderedMemberGeometrySha256": "5e4aeba5a1980028a528517ce38412f6796b90102318b71a40236d5599798b03"
+  }
+}

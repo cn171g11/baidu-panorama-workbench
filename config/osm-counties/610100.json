@@ -1,0 +1,273 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "610100",
+  "cityName": "西安市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-21T02:11:38Z",
+  "parentTimestamp": "2026-11-21T02:11:38Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "44dd524a7a7dfc86fdf823add053d15541759ff9c4e5ff9f59d31cbb8e44874d",
+  "parentRawSha256": "44dd524a7a7dfc86fdf823add053d15541759ff9c4e5ff9f59d31cbb8e44874d",
+  "sha256": "9f0efeaf2cb4a4f43d021e14618cf3ca9b4ea910c6f3f26654c84044705eb64c",
+  "bytes": 986557,
+  "parentBytes": 378561,
+  "parentSha256": "652512943143c3de9a53d1f244d11f46691a3593999f291fc3c84a5b288ee09c",
+  "countyRelations": [
+    {
+      "id": "osm-r3226087",
+      "name": "灞桥区",
+      "osmRelationId": "3226087",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3226088",
+      "name": "碑林区",
+      "osmRelationId": "3226088",
+      "adcode": null
+    },
+    {
+      "id": "610116",
+      "name": "长安区",
+      "osmRelationId": "3226089",
+      "adcode": "610116"
+    },
+    {
+      "id": "610117",
+      "name": "高陵区",
+      "osmRelationId": "3226090",
+      "adcode": "610117"
+    },
+    {
+      "id": "610118",
+      "name": "鄠邑区",
+      "osmRelationId": "3226091",
+      "adcode": "610118"
+    },
+    {
+      "id": "osm-r3226092",
+      "name": "蓝田县",
+      "osmRelationId": "3226092",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3226093",
+      "name": "莲湖区",
+      "osmRelationId": "3226093",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3226094",
+      "name": "临潼区",
+      "osmRelationId": "3226094",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3226095",
+      "name": "未央区",
+      "osmRelationId": "3226095",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3226096",
+      "name": "新城区",
+      "osmRelationId": "3226096",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3226097",
+      "name": "阎良区",
+      "osmRelationId": "3226097",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3226098",
+      "name": "雁塔区",
+      "osmRelationId": "3226098",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3226099",
+      "name": "周至县",
+      "osmRelationId": "3226099",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3226004",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3226087",
+      "osmRelationId": "3226087",
+      "name": "灞桥区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3226088",
+      "osmRelationId": "3226088",
+      "name": "碑林区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "610116",
+      "osmRelationId": "3226089",
+      "name": "长安区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740006"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "610117",
+      "osmRelationId": "3226090",
+      "name": "高陵区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3011780865"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "610118",
+      "osmRelationId": "3226091",
+      "name": "鄠邑区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2637978431"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3226092",
+      "osmRelationId": "3226092",
+      "name": "蓝田县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081013"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3226093",
+      "osmRelationId": "3226093",
+      "name": "莲湖区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3226094",
+      "osmRelationId": "3226094",
+      "name": "临潼区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081158"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3226095",
+      "osmRelationId": "3226095",
+      "name": "未央区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3226096",
+      "osmRelationId": "3226096",
+      "name": "新城区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3226097",
+      "osmRelationId": "3226097",
+      "name": "阎良区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084975"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3226098",
+      "osmRelationId": "3226098",
+      "name": "雁塔区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3226099",
+      "osmRelationId": "3226099",
+      "name": "周至县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3011789815"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "Native WGS84 OSM county polygons plus independent parent relation fence. Admin-centre association is not official administrative certification.",
+  "sourceReceipt": {
+    "method": "POST",
+    "query": "[out:json][timeout:110][maxsize:33554432];(rel[\"boundary\"=\"administrative\"][\"admin_level\"~\"^(4|5|6)$\"][\"division_code\"=\"610100\"];rel[\"boundary\"=\"administrative\"][\"admin_level\"~\"^(4|5|6)$\"][\"name\"=\"西安市\"];rel[\"boundary\"=\"administrative\"][\"admin_level\"~\"^(4|5|6)$\"][\"name:zh\"=\"西安市\"];)->.city;.city out body bb;.city map_to_area->.area;rel[\"boundary\"=\"administrative\"][\"admin_level\"=\"6\"](area.area)->.counties;.counties out body geom;",
+    "querySha256": "7863fcc8574a3761304bc634b1fbec9f26eb71324ded578c20216eb2fff922b2",
+    "queryFileSha256": "2de738886b6c3fdd3fafd5542693af84b873fc5eceaa5cf21b09133b91d7997b",
+    "fetchReceiptSha256": "27d53f5a691622ea33afe1d183173230859ea5233d8e9fb6e4f2eb4d839d8569",
+    "rawBytes": 2121148,
+    "responseRelationCount": 14,
+    "osmBase": "2026-11-21T02:11:38Z",
+    "areasBase": "2026-11-21T00:23:55Z",
+    "parentInput": "same-raw-response; no separate parent response",
+    "parentGeometryBasis": "Exact parent relation member references and roles; coordinates copied by native way ID from the same Overpass out geom result. No polygon union, simplification or reprojection.",
+    "boundaryWayMembers": 54,
+    "distinctWayRefs": 54,
+    "resolvedDistinctWayRefs": 54,
+    "memberPositions": 15322,
+    "exactOverpassBounds": {
+      "minlon": 107.6584146,
+      "minlat": 33.6961251,
+      "maxlon": 109.8238395,
+      "maxlat": 34.743794
+    },
+    "orderedMemberGeometrySha256": "2cf6701f15fd81b9805527345ed7a2be37392999b1e4740fdea3cac88b05abd9"
+  }
+}

@@ -1,0 +1,685 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "500000",
+  "cityName": "重庆市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-21T01:31:10Z",
+  "parentTimestamp": "2026-11-21T01:31:10Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "c43e363ea299a7910c38cf9b870688ac8d8980ae9de87caaf90f73b783c06f44",
+  "parentRawSha256": "c43e363ea299a7910c38cf9b870688ac8d8980ae9de87caaf90f73b783c06f44",
+  "sha256": "1c5ffa2e45a885e18acdc3b7036486df804844b38be6bb37336d1d5f6fce72b3",
+  "bytes": 1496294,
+  "parentBytes": 374426,
+  "parentSha256": "303487818c2e3e4afd67bc32470529a87a7b18a5f09040ebd4879a4ceb7ce7dd",
+  "countyRelations": [
+    {
+      "id": "500229",
+      "name": "城口县",
+      "osmRelationId": "2089846",
+      "adcode": "500229"
+    },
+    {
+      "id": "500223",
+      "name": "潼南区",
+      "osmRelationId": "2194821",
+      "adcode": "500223"
+    },
+    {
+      "id": "500236",
+      "name": "奉节县",
+      "osmRelationId": "2692014",
+      "adcode": "500236"
+    },
+    {
+      "id": "500154",
+      "name": "开州区",
+      "osmRelationId": "2692015",
+      "adcode": "500154"
+    },
+    {
+      "id": "500155",
+      "name": "梁平区",
+      "osmRelationId": "2692016",
+      "adcode": "500155"
+    },
+    {
+      "id": "500101",
+      "name": "万州区",
+      "osmRelationId": "2692017",
+      "adcode": "500101"
+    },
+    {
+      "id": "500237",
+      "name": "巫山县",
+      "osmRelationId": "2692018",
+      "adcode": "500237"
+    },
+    {
+      "id": "500238",
+      "name": "巫溪县",
+      "osmRelationId": "2692019",
+      "adcode": "500238"
+    },
+    {
+      "id": "500235",
+      "name": "云阳县",
+      "osmRelationId": "2692020",
+      "adcode": "500235"
+    },
+    {
+      "id": "500233",
+      "name": "忠县",
+      "osmRelationId": "2692021",
+      "adcode": "500233"
+    },
+    {
+      "id": "500243",
+      "name": "彭水苗族土家族自治县",
+      "osmRelationId": "2693031",
+      "adcode": "500243"
+    },
+    {
+      "id": "500114",
+      "name": "黔江区",
+      "osmRelationId": "2693032",
+      "adcode": "500114"
+    },
+    {
+      "id": "osm-r2693033",
+      "name": "石柱土家族自治县",
+      "osmRelationId": "2693033",
+      "adcode": null
+    },
+    {
+      "id": "500241",
+      "name": "秀山土家族苗族自治县",
+      "osmRelationId": "2693034",
+      "adcode": "500241"
+    },
+    {
+      "id": "500242",
+      "name": "酉阳土家族苗族自治县",
+      "osmRelationId": "2693035",
+      "adcode": "500242"
+    },
+    {
+      "id": "500231",
+      "name": "垫江县",
+      "osmRelationId": "2693275",
+      "adcode": "500231"
+    },
+    {
+      "id": "500230",
+      "name": "丰都县",
+      "osmRelationId": "2693276",
+      "adcode": "500230"
+    },
+    {
+      "id": "500102",
+      "name": "涪陵区",
+      "osmRelationId": "2693277",
+      "adcode": "500102"
+    },
+    {
+      "id": "500119",
+      "name": "南川区",
+      "osmRelationId": "2693278",
+      "adcode": "500119"
+    },
+    {
+      "id": "500156",
+      "name": "武隆区",
+      "osmRelationId": "2693279",
+      "adcode": "500156"
+    },
+    {
+      "id": "500108",
+      "name": "南岸区",
+      "osmRelationId": "2693315",
+      "adcode": "500108"
+    },
+    {
+      "id": "500113",
+      "name": "巴南区",
+      "osmRelationId": "2693394",
+      "adcode": "500113"
+    },
+    {
+      "id": "500109",
+      "name": "北碚区",
+      "osmRelationId": "2693395",
+      "adcode": "500109"
+    },
+    {
+      "id": "500227",
+      "name": "璧山区",
+      "osmRelationId": "2693396",
+      "adcode": "500227"
+    },
+    {
+      "id": "500115",
+      "name": "长寿区",
+      "osmRelationId": "2693397",
+      "adcode": "500115"
+    },
+    {
+      "id": "500111",
+      "name": "大足区",
+      "osmRelationId": "2693398",
+      "adcode": "500111"
+    },
+    {
+      "id": "500117",
+      "name": "合川区",
+      "osmRelationId": "2693399",
+      "adcode": "500117"
+    },
+    {
+      "id": "500116",
+      "name": "江津区",
+      "osmRelationId": "2693400",
+      "adcode": "500116"
+    },
+    {
+      "id": "500110",
+      "name": "綦江区",
+      "osmRelationId": "2693401",
+      "adcode": "500110"
+    },
+    {
+      "id": "500226",
+      "name": "荣昌区",
+      "osmRelationId": "2693402",
+      "adcode": "500226"
+    },
+    {
+      "id": "500224",
+      "name": "铜梁区",
+      "osmRelationId": "2693403",
+      "adcode": "500224"
+    },
+    {
+      "id": "500118",
+      "name": "永川区",
+      "osmRelationId": "2693404",
+      "adcode": "500118"
+    },
+    {
+      "id": "500106",
+      "name": "沙坪坝区",
+      "osmRelationId": "4738519",
+      "adcode": "500106"
+    },
+    {
+      "id": "500104",
+      "name": "大渡口区",
+      "osmRelationId": "4738522",
+      "adcode": "500104"
+    },
+    {
+      "id": "500103",
+      "name": "渝中区",
+      "osmRelationId": "4738525",
+      "adcode": "500103"
+    },
+    {
+      "id": "osm-r14481498",
+      "name": "九龙坡区",
+      "osmRelationId": "14481498",
+      "adcode": null
+    },
+    {
+      "id": "osm-r19798221",
+      "name": "两江新区",
+      "osmRelationId": "19798221",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "913069",
+  "parentAdminLevel": 4,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "500229",
+      "osmRelationId": "2089846",
+      "name": "城口县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2550272335"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "500223",
+      "osmRelationId": "2194821",
+      "name": "潼南区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4970347696"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "500236",
+      "osmRelationId": "2692014",
+      "name": "奉节县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3049831804"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "500154",
+      "osmRelationId": "2692015",
+      "name": "开州区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1798680272"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "500155",
+      "osmRelationId": "2692016",
+      "name": "梁平区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080984"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "500101",
+      "osmRelationId": "2692017",
+      "name": "万州区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081989"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "500237",
+      "osmRelationId": "2692018",
+      "name": "巫山县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082200"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "500238",
+      "osmRelationId": "2692019",
+      "name": "巫溪县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082202"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "500235",
+      "osmRelationId": "2692020",
+      "name": "云阳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3049830431"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "500233",
+      "osmRelationId": "2692021",
+      "name": "忠县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083178"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "500243",
+      "osmRelationId": "2693031",
+      "name": "彭水苗族土家族自治县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "500114",
+      "osmRelationId": "2693032",
+      "name": "黔江区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081585"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2693033",
+      "osmRelationId": "2693033",
+      "name": "石柱土家族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3182246039"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "500241",
+      "osmRelationId": "2693034",
+      "name": "秀山土家族苗族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082419"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "500242",
+      "osmRelationId": "2693035",
+      "name": "酉阳土家族苗族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082360"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "500231",
+      "osmRelationId": "2693275",
+      "name": "垫江县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244078535"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "500230",
+      "osmRelationId": "2693276",
+      "name": "丰都县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3182070032"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "500102",
+      "osmRelationId": "2693277",
+      "name": "涪陵区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244079115"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "500119",
+      "osmRelationId": "2693278",
+      "name": "南川区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2703827781"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "500156",
+      "osmRelationId": "2693279",
+      "name": "武隆区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082224"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "500108",
+      "osmRelationId": "2693315",
+      "name": "南岸区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6227074891"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "500113",
+      "osmRelationId": "2693394",
+      "name": "巴南区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084675"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "500109",
+      "osmRelationId": "2693395",
+      "name": "北碚区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6546353838"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "500227",
+      "osmRelationId": "2693396",
+      "name": "璧山区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6110354388"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "500115",
+      "osmRelationId": "2693397",
+      "name": "长寿区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244077015"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "500111",
+      "osmRelationId": "2693398",
+      "name": "大足区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6110354386"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "500117",
+      "osmRelationId": "2693399",
+      "name": "合川区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080471"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "500116",
+      "osmRelationId": "2693400",
+      "name": "江津区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080763"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "500110",
+      "osmRelationId": "2693401",
+      "name": "綦江区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2703829261"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "500226",
+      "osmRelationId": "2693402",
+      "name": "荣昌区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1585115414"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "500224",
+      "osmRelationId": "2693403",
+      "name": "铜梁区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5273600151"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "500118",
+      "osmRelationId": "2693404",
+      "name": "永川区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1586701921"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "500106",
+      "osmRelationId": "4738519",
+      "name": "沙坪坝区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084733"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "500104",
+      "osmRelationId": "4738522",
+      "name": "大渡口区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084740"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "500103",
+      "osmRelationId": "4738525",
+      "name": "渝中区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r14481498",
+      "osmRelationId": "14481498",
+      "name": "九龙坡区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244085046"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r19798221",
+      "osmRelationId": "19798221",
+      "name": "两江新区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "8033147979"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "Native WGS84 OSM county polygons plus independent parent relation fence. Admin-centre association is not official administrative certification.",
+  "sourceReceipt": {
+    "method": "POST",
+    "query": "[out:json][timeout:110][maxsize:33554432];(rel[\"boundary\"=\"administrative\"][\"admin_level\"~\"^(4|5|6)$\"][\"division_code\"=\"500000\"];rel[\"boundary\"=\"administrative\"][\"admin_level\"~\"^(4|5|6)$\"][\"name\"=\"重庆市\"];rel[\"boundary\"=\"administrative\"][\"admin_level\"~\"^(4|5|6)$\"][\"name:zh\"=\"重庆市\"];)->.city;.city out body bb;.city map_to_area->.area;rel[\"boundary\"=\"administrative\"][\"admin_level\"=\"6\"](area.area)->.counties;.counties out body geom;",
+    "querySha256": "7e2cfd76ee38d7fd5e10f19be9eba37bfbfcbac8bff0e37dcbc4f3f81bdddc7c",
+    "queryFileSha256": "768e94d16f49e21c890eda7b0b5aaae09744d695714dc1431ab3bdf4e05d5bde",
+    "fetchReceiptSha256": "96ec8d14bfbdb4e79e549b3ed3218fcfd47b52662d96cefc2cf8a57960d6dd10",
+    "rawBytes": 3548184,
+    "responseRelationCount": 38,
+    "osmBase": "2026-11-21T01:31:10Z",
+    "areasBase": "2026-11-20T18:43:21Z",
+    "parentInput": "same-raw-response; no separate parent response",
+    "parentGeometryBasis": "Exact parent relation member references and roles; coordinates copied by native way ID from the same Overpass out geom result. No polygon union, simplification or reprojection.",
+    "boundaryWayMembers": 291,
+    "distinctWayRefs": 291,
+    "resolvedDistinctWayRefs": 291,
+    "memberPositions": 15413,
+    "exactOverpassBounds": {
+      "minlon": 105.2868306,
+      "minlat": 28.161744,
+      "maxlon": 110.1944429,
+      "maxlat": 32.2041587
+    },
+    "orderedMemberGeometrySha256": "8978b26c662d392c884c6f1c957902ee194d1ce287a504811f30106bcbb33007"
+  }
+}

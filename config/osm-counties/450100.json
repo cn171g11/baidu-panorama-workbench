@@ -1,0 +1,252 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "450100",
+  "cityName": "南宁市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-21T01:13:32Z",
+  "parentTimestamp": "2026-11-21T01:13:32Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "4ae2a8eb6bda3af22379545cb8b2dc58dec2471fb0523c92b0c24b3e248d6116",
+  "parentRawSha256": "4ae2a8eb6bda3af22379545cb8b2dc58dec2471fb0523c92b0c24b3e248d6116",
+  "sha256": "c8de0f2d11d757085f6e422af5d6632a6e6bb3c624f95c8e9d558729a8a2a42d",
+  "bytes": 697465,
+  "parentBytes": 320654,
+  "parentSha256": "81218fdb474c5e1ed9e5993ec2ceec7a612154f629d8a008e40b25781a259b0b",
+  "countyRelations": [
+    {
+      "id": "450126",
+      "name": "宾阳县",
+      "osmRelationId": "2775761",
+      "adcode": "450126"
+    },
+    {
+      "id": "450127",
+      "name": "横州市",
+      "osmRelationId": "2775762",
+      "adcode": "450127"
+    },
+    {
+      "id": "450105",
+      "name": "江南区",
+      "osmRelationId": "2775763",
+      "adcode": "450105"
+    },
+    {
+      "id": "450108",
+      "name": "良庆区",
+      "osmRelationId": "2775764",
+      "adcode": "450108"
+    },
+    {
+      "id": "450124",
+      "name": "马山县",
+      "osmRelationId": "2775766",
+      "adcode": "450124"
+    },
+    {
+      "id": "450103",
+      "name": "青秀区",
+      "osmRelationId": "2775767",
+      "adcode": "450103"
+    },
+    {
+      "id": "osm-r2775768",
+      "name": "上林县",
+      "osmRelationId": "2775768",
+      "adcode": null
+    },
+    {
+      "id": "450110",
+      "name": "武鸣区",
+      "osmRelationId": "2775769",
+      "adcode": "450110"
+    },
+    {
+      "id": "450102",
+      "name": "兴宁区",
+      "osmRelationId": "2775770",
+      "adcode": "450102"
+    },
+    {
+      "id": "450107",
+      "name": "西乡塘区",
+      "osmRelationId": "2775771",
+      "adcode": "450107"
+    },
+    {
+      "id": "450109",
+      "name": "邕宁区",
+      "osmRelationId": "2775772",
+      "adcode": "450109"
+    }
+  ],
+  "parentRelationId": "2775778",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "450100",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [
+    {
+      "scope": "county",
+      "osmRelationId": "2775765",
+      "name": "隆安县",
+      "reason": "Invalid OSM county relation: member 86 (outer) is relation, not a way; fetch and resolve nested relation geometry explicitly"
+    }
+  ],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "450126",
+      "osmRelationId": "2775761",
+      "name": "宾阳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "907143208"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "450127",
+      "osmRelationId": "2775762",
+      "name": "横州市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4806284892"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "450105",
+      "osmRelationId": "2775763",
+      "name": "江南区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740053"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "450108",
+      "osmRelationId": "2775764",
+      "name": "良庆区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740052"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "450124",
+      "osmRelationId": "2775766",
+      "name": "马山县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5041457829"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "450103",
+      "osmRelationId": "2775767",
+      "name": "青秀区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740055"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2775768",
+      "osmRelationId": "2775768",
+      "name": "上林县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5117985361"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "450110",
+      "osmRelationId": "2775769",
+      "name": "武鸣区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5040156973"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "450102",
+      "osmRelationId": "2775770",
+      "name": "兴宁区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740056"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "450107",
+      "osmRelationId": "2775771",
+      "name": "西乡塘区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740051"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "450109",
+      "osmRelationId": "2775772",
+      "name": "邕宁区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740054"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "Native WGS84 OSM county polygons plus independent parent relation fence. Admin-centre association is not official administrative certification.",
+  "sourceReceipt": {
+    "method": "POST",
+    "query": "[out:json][timeout:110][maxsize:33554432];(rel[\"boundary\"=\"administrative\"][\"admin_level\"~\"^(4|5|6)$\"][\"division_code\"=\"450100\"];rel[\"boundary\"=\"administrative\"][\"admin_level\"~\"^(4|5|6)$\"][\"name\"=\"南宁市\"];rel[\"boundary\"=\"administrative\"][\"admin_level\"~\"^(4|5|6)$\"][\"name:zh\"=\"南宁市\"];)->.city;.city out body bb;.city map_to_area->.area;rel[\"boundary\"=\"administrative\"][\"admin_level\"=\"6\"](area.area)->.counties;.counties out body geom;",
+    "querySha256": "f0b9410b296e48ba0c1562c3b87b3cf38ba4bcbb8b224f64639eabc9144a58d3",
+    "queryFileSha256": "2f9cde9f57abf079fc82f745927b8946dc012287b1a3a1cec86a44ac16eab347",
+    "fetchReceiptSha256": "2fff71e415700faeb9c78e8653af10bac1f295387432cfb958f323b729da414d",
+    "rawBytes": 1825708,
+    "responseRelationCount": 13,
+    "osmBase": "2026-11-21T01:13:32Z",
+    "areasBase": "2026-11-20T20:44:57Z",
+    "parentInput": "same-raw-response; no separate parent response",
+    "parentGeometryBasis": "Exact parent relation member references and roles; coordinates copied by native way ID from the same Overpass out geom result. No polygon union, simplification or reprojection.",
+    "boundaryWayMembers": 112,
+    "distinctWayRefs": 112,
+    "resolvedDistinctWayRefs": 112,
+    "memberPositions": 13040,
+    "exactOverpassBounds": {
+      "minlon": 107.3245594,
+      "minlat": 22.2065209,
+      "maxlon": 109.6181782,
+      "maxlat": 24.0347846
+    },
+    "orderedMemberGeometrySha256": "3c46641583ee3c0dca9ef809fbcd79d2a664208cee5bd85a6ffd6eadec1d23e1"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "460100",
+  "cityName": "海口市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-11-21T01:29:03Z",
+  "parentTimestamp": "2026-11-21T01:29:03Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "rawSha256": "e85e19b7d584073dcd81baa29e969122cdb84e4b3f6faa1e39f020d3e96ecc79",
+  "parentRawSha256": "e85e19b7d584073dcd81baa29e969122cdb84e4b3f6faa1e39f020d3e96ecc79",
+  "sha256": "cb38caabca0ec1bdf9987bed508a427ea9a488815118f05690a7a6e9c0fb7a0d",
+  "bytes": 38481,
+  "parentBytes": 15104,
+  "parentSha256": "74337f5c9a9ad27bc432d8414c378f04f5753ceb54b3830f8eac16fde5cae857",
+  "countyRelations": [
+    {
+      "id": "460105",
+      "name": "秀英区",
+      "osmRelationId": "5401872",
+      "adcode": "460105"
+    },
+    {
+      "id": "460106",
+      "name": "龙华区",
+      "osmRelationId": "5401982",
+      "adcode": "460106"
+    },
+    {
+      "id": "460107",
+      "name": "琼山区",
+      "osmRelationId": "5402022",
+      "adcode": "460107"
+    },
+    {
+      "id": "osm-r5402054",
+      "name": "美兰区",
+      "osmRelationId": "5402054",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "2784613",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "460100",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "460105",
+      "osmRelationId": "5401872",
+      "name": "秀英区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "460106",
+      "osmRelationId": "5401982",
+      "name": "龙华区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3673313351"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "460107",
+      "osmRelationId": "5402022",
+      "name": "琼山区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081513"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r5402054",
+      "osmRelationId": "5402054",
+      "name": "美兰区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084826"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "Native WGS84 OSM county polygons plus independent parent relation fence. Admin-centre association is not official administrative certification.",
+  "sourceReceipt": {
+    "method": "POST",
+    "query": "[out:json][timeout:110][maxsize:33554432];(rel[\"boundary\"=\"administrative\"][\"admin_level\"~\"^(4|5|6)$\"][\"division_code\"=\"460100\"];rel[\"boundary\"=\"administrative\"][\"admin_level\"~\"^(4|5|6)$\"][\"name\"=\"海口市\"];rel[\"boundary\"=\"administrative\"][\"admin_level\"~\"^(4|5|6)$\"][\"name:zh\"=\"海口市\"];)->.city;.city out body bb;.city map_to_area->.area;rel[\"boundary\"=\"administrative\"][\"admin_level\"=\"6\"](area.area)->.counties;.counties out body geom;",
+    "querySha256": "463129795ba8fdd1c4807fdad393ee28bd952bdae9210f37a3fa1a6033657b34",
+    "queryFileSha256": "666ba181b41abb35afd1a6826164d50b08c4366c07d5bb4b1178dfd0c246d32e",
+    "fetchReceiptSha256": "13cc10d26852a357954e63ec1ff02bc1608caf5b3a585eed3027fb016696d156",
+    "rawBytes": 107637,
+    "responseRelationCount": 5,
+    "osmBase": "2026-11-21T01:29:03Z",
+    "areasBase": "2026-11-20T18:43:21Z",
+    "parentInput": "same-raw-response; no separate parent response",
+    "parentGeometryBasis": "Exact parent relation member references and roles; coordinates copied by native way ID from the same Overpass out geom result. No polygon union, simplification or reprojection.",
+    "boundaryWayMembers": 19,
+    "distinctWayRefs": 19,
+    "resolvedDistinctWayRefs": 19,
+    "memberPositions": 620,
+    "exactOverpassBounds": {
+      "minlon": 110.1030823,
+      "minlat": 19.5259404,
+      "maxlon": 110.7080691,
+      "maxlat": 20.1321729
+    },
+    "orderedMemberGeometrySha256": "0093f56416fdb0ca2d7c1ff5309fe765209ebd2928071c42990ed6ee281f89c3"
+  }
+}
