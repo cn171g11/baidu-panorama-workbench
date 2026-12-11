@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "provider": "baidu",
   "coordinateSystem": "BD-09",
-  "updatedAt": "2026-12-09T17:01:59.823Z",
-  "total": 21613822,
+  "updatedAt": "2026-12-11T18:18:24.476Z",
+  "total": 21688134,
   "collections": [
     {
       "id": "110000",
@@ -11,11 +11,11 @@
       "name": "北京市",
       "province": "北京市",
       "coordinateSystem": "BD-09",
-      "count": 19150,
+      "count": 25004,
       "bounds": [
         115.8615389019972,
         39.495072569454564,
-        117.15293922008892,
+        117.15546265009701,
         40.569059544592186
       ],
       "files": [
@@ -86,7 +86,13 @@
         "12.7.zip",
         "baidu-090-0012-5D-crawler-results.json",
         "baidu-090-0012-5E-crawler-results.json",
-        "baidu-090-0012-5H-crawler-results.json"
+        "baidu-090-0012-5H-crawler-results.json",
+        "baidu-090-0012-4C-crawler-results.json",
+        "baidu-090-0012-5A-crawler-results.json",
+        "baidu-090-0012-5Q-crawler-results.json",
+        "baidu-090-0012-6D-crawler-results.json",
+        "baidu-090-0012-6G-crawler-results.json",
+        "baidu-090-0012-6I-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -103,7 +109,7 @@
       "name": "天津市",
       "province": "天津市",
       "coordinateSystem": "BD-09",
-      "count": 32573,
+      "count": 32834,
       "bounds": [
         116.87782570172244,
         38.56510570166568,
@@ -167,7 +173,13 @@
         "12.7.zip",
         "baidu-090-0012-5G-crawler-results.json",
         "baidu-090-0012-5H-crawler-results.json",
-        "baidu-090-0012-5O-crawler-results.json"
+        "baidu-090-0012-5O-crawler-results.json",
+        "baidu-090-0012-4B-crawler-results.json",
+        "baidu-090-0012-4E-crawler-results.json",
+        "baidu-090-0012-5A-crawler-results.json",
+        "baidu-090-0012-6B-crawler-results.json",
+        "baidu-090-0012-6D-crawler-results.json",
+        "baidu-090-0012-6G-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -185,7 +197,7 @@
       "name": "石家庄市",
       "province": "河北省",
       "coordinateSystem": "BD-09",
-      "count": 120762,
+      "count": 121324,
       "bounds": [
         113.65144294048658,
         36.84786535313534,
@@ -215,7 +227,10 @@
         "baidu-090-0012-3O-crawler-results.json",
         "baidu-090-0012-4A-crawler-results.json",
         "baidu-090-0012-5G-crawler-results.json",
-        "baidu-090-0012-5O-crawler-results.json"
+        "baidu-090-0012-5O-crawler-results.json",
+        "baidu-090-0012-4B-crawler-results.json",
+        "baidu-090-0012-4C-crawler-results.json",
+        "baidu-090-0012-4E-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -232,7 +247,7 @@
       "name": "唐山市",
       "province": "河北省",
       "coordinateSystem": "BD-09",
-      "count": 121950,
+      "count": 122513,
       "bounds": [
         117.60598217691941,
         38.9876408129619,
@@ -265,7 +280,8 @@
         "12.6.zip",
         "12.7.zip",
         "baidu-090-0012-5F-crawler-results.json",
-        "baidu-090-0012-5H-crawler-results.json"
+        "baidu-090-0012-5H-crawler-results.json",
+        "baidu-090-0012-5Q-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -282,7 +298,7 @@
       "name": "秦皇岛市",
       "province": "河北省",
       "coordinateSystem": "BD-09",
-      "count": 116078,
+      "count": 116079,
       "bounds": [
         118.78610301352104,
         39.46833449412648,
@@ -307,7 +323,8 @@
         "baidu-090-0001-8K-crawler-results.json",
         "baidu-090-0001-8Q-crawler-results.json",
         "baidu-090-0012-4A-crawler-results.json",
-        "baidu-090-0012-5G-crawler-results.json"
+        "baidu-090-0012-5G-crawler-results.json",
+        "baidu-090-0012-6D-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -402,7 +419,7 @@
       "name": "保定市",
       "province": "河北省",
       "coordinateSystem": "BD-09",
-      "count": 112723,
+      "count": 112758,
       "bounds": [
         114.18254452127675,
         38.39611423906482,
@@ -423,7 +440,10 @@
         "baidu-090-0001-8K-crawler-results.json",
         "12.6.zip",
         "12.7.zip",
-        "baidu-090-0012-4A-crawler-results.json"
+        "baidu-090-0012-4A-crawler-results.json",
+        "baidu-090-0012-4B-crawler-results.json",
+        "baidu-090-0012-6B-crawler-results.json",
+        "baidu-090-0012-6D-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -440,7 +460,7 @@
       "name": "张家口市",
       "province": "河北省",
       "coordinateSystem": "BD-09",
-      "count": 120701,
+      "count": 120703,
       "bounds": [
         113.96965036575321,
         39.82795285635583,
@@ -471,7 +491,8 @@
         "12.6.zip",
         "12.7.zip",
         "baidu-090-0012-5F-crawler-results.json",
-        "baidu-090-0012-5O-crawler-results.json"
+        "baidu-090-0012-5O-crawler-results.json",
+        "baidu-090-0012-4B-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -523,7 +544,7 @@
       "name": "沧州市",
       "province": "河北省",
       "coordinateSystem": "BD-09",
-      "count": 106648,
+      "count": 106651,
       "bounds": [
         115.81588992487951,
         37.61740872726458,
@@ -542,7 +563,8 @@
         "baidu-090-0001-7F-crawler-results.json",
         "baidu-090-0001-7G-crawler-results.json",
         "baidu-090-0001-7K-crawler-results.json",
-        "baidu-090-0012-3O-crawler-results.json"
+        "baidu-090-0012-3O-crawler-results.json",
+        "baidu-090-0012-6B-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -559,7 +581,7 @@
       "name": "廊坊市",
       "province": "河北省",
       "coordinateSystem": "BD-09",
-      "count": 109272,
+      "count": 110897,
       "bounds": [
         115.89012567824125,
         38.690884673873576,
@@ -578,7 +600,9 @@
         "baidu-090-0001-2I-crawler-results.json",
         "12.6.zip",
         "12.7.zip",
-        "baidu-090-0012-5H-crawler-results.json"
+        "baidu-090-0012-5H-crawler-results.json",
+        "baidu-090-0012-4C-crawler-results.json",
+        "baidu-090-0012-5Q-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -595,7 +619,7 @@
       "name": "衡水市",
       "province": "河北省",
       "coordinateSystem": "BD-09",
-      "count": 102934,
+      "count": 103349,
       "bounds": [
         115.2016381947038,
         37.335672818706335,
@@ -612,7 +636,8 @@
         "baidu-090-0001-7B-crawler-results.json",
         "12.6.zip",
         "12.7.zip",
-        "baidu-090-0012-2S-crawler-results.json"
+        "baidu-090-0012-2S-crawler-results.json",
+        "baidu-090-0012-6I-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -629,7 +654,7 @@
       "name": "太原市",
       "province": "山西省",
       "coordinateSystem": "BD-09",
-      "count": 121225,
+      "count": 121557,
       "bounds": [
         111.76685865182804,
         37.58461606722143,
@@ -662,7 +687,11 @@
         "baidu-090-0012-5D-crawler-results.json",
         "baidu-090-0012-5G-crawler-results.json",
         "baidu-090-0012-5H-crawler-results.json",
-        "baidu-090-0012-5L-crawler-results.json"
+        "baidu-090-0012-5L-crawler-results.json",
+        "baidu-090-0012-5R-crawler-results.json",
+        "baidu-090-0012-5X-crawler-results.json",
+        "baidu-090-0012-6B-crawler-results.json",
+        "baidu-090-0012-6I-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -720,12 +749,12 @@
       "name": "阳泉市",
       "province": "山西省",
       "coordinateSystem": "BD-09",
-      "count": 14080,
+      "count": 14097,
       "bounds": [
         113.37938908634037,
         37.77468080242153,
         113.93892894612583,
-        37.95038902976647
+        38.524065628942076
       ],
       "files": [
         "baidu/140300/points-001.json"
@@ -738,7 +767,8 @@
         "baidu-020-0000-6A-crawler-results.json",
         "baidu-090-0001-2B-crawler-results.json",
         "12.6.zip",
-        "12.7.zip"
+        "12.7.zip",
+        "baidu-090-0012-6I-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -867,7 +897,7 @@
       "name": "晋中市",
       "province": "山西省",
       "coordinateSystem": "BD-09",
-      "count": 110428,
+      "count": 110431,
       "bounds": [
         111.77196001640479,
         36.841252001173174,
@@ -893,7 +923,8 @@
         "12.6.zip",
         "12.7.zip",
         "baidu-090-0012-4A-crawler-results.json",
-        "baidu-090-0012-5E-crawler-results.json"
+        "baidu-090-0012-5E-crawler-results.json",
+        "baidu-090-0012-4E-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -947,7 +978,7 @@
       "name": "忻州市",
       "province": "山西省",
       "coordinateSystem": "BD-09",
-      "count": 59691,
+      "count": 59694,
       "bounds": [
         109.71760360888783,
         38.227553012282726,
@@ -974,7 +1005,8 @@
         "baidu-090-0001-8K-crawler-results.json",
         "12.6.zip",
         "12.7.zip",
-        "baidu-090-0012-5O-crawler-results.json"
+        "baidu-090-0012-5O-crawler-results.json",
+        "baidu-090-0012-6I-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -1065,7 +1097,7 @@
       "name": "呼和浩特市",
       "province": "内蒙古自治区",
       "coordinateSystem": "BD-09",
-      "count": 105873,
+      "count": 105888,
       "bounds": [
         110.90526059990432,
         39.901920169226386,
@@ -1092,7 +1124,8 @@
         "baidu-090-0001-7M-crawler-results.json",
         "baidu-090-0001-8G-crawler-results.json",
         "12.6.zip",
-        "12.7.zip"
+        "12.7.zip",
+        "baidu-090-0012-6G-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -1109,7 +1142,7 @@
       "name": "包头市",
       "province": "内蒙古自治区",
       "coordinateSystem": "BD-09",
-      "count": 113505,
+      "count": 113512,
       "bounds": [
         109.4128840968457,
         40.533813699211734,
@@ -1131,7 +1164,8 @@
         "baidu-090-0001-7J-crawler-results.json",
         "baidu-090-0001-8E-crawler-results.json",
         "12.6.zip",
-        "12.7.zip"
+        "12.7.zip",
+        "baidu-090-0012-4C-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -1809,7 +1843,7 @@
       "name": "沈阳市",
       "province": "辽宁省",
       "coordinateSystem": "BD-09",
-      "count": 24029,
+      "count": 24981,
       "bounds": [
         122.70999885742204,
         41.48363224213457,
@@ -1850,7 +1884,10 @@
         "baidu-090-0001-8L-crawler-results.json",
         "baidu-090-0001-8Q-crawler-results.json",
         "baidu-090-0001-9F-crawler-results.json",
-        "baidu-090-0012-5G-crawler-results.json"
+        "baidu-090-0012-5G-crawler-results.json",
+        "baidu-090-0012-6B-crawler-results.json",
+        "baidu-090-0012-6D-crawler-results.json",
+        "baidu-090-0012-6G-crawler-results.json"
       ],
       "shardMaxRows": 22954
     },
@@ -1860,7 +1897,7 @@
       "name": "大连市",
       "province": "辽宁省",
       "coordinateSystem": "BD-09",
-      "count": 12125,
+      "count": 12430,
       "bounds": [
         121.1438108363723,
         38.74910490079625,
@@ -1884,7 +1921,10 @@
         "baidu-090-0001-8N-crawler-results.json",
         "baidu-090-0001-8Q-crawler-results.json",
         "12.6.zip",
-        "12.7.zip"
+        "12.7.zip",
+        "baidu-090-0012-5Q-crawler-results.json",
+        "baidu-090-0012-6D-crawler-results.json",
+        "baidu-090-0012-6G-crawler-results.json"
       ]
     },
     {
@@ -1893,7 +1933,7 @@
       "name": "鞍山市",
       "province": "辽宁省",
       "coordinateSystem": "BD-09",
-      "count": 797,
+      "count": 931,
       "bounds": [
         122.38814794066022,
         40.326408376847766,
@@ -1914,7 +1954,9 @@
         "baidu-090-0001-7O-crawler-results.json",
         "baidu-090-0001-8G-crawler-results.json",
         "12.6.zip",
-        "12.7.zip"
+        "12.7.zip",
+        "baidu-090-0012-6D-crawler-results.json",
+        "baidu-090-0012-6G-crawler-results.json"
       ]
     },
     {
@@ -1980,7 +2022,7 @@
       "name": "丹东市",
       "province": "辽宁省",
       "coordinateSystem": "BD-09",
-      "count": 1877,
+      "count": 1880,
       "bounds": [
         124.06242978236999,
         39.85352604852512,
@@ -1998,7 +2040,8 @@
         "baidu-090-0001-7N-crawler-results.json",
         "baidu-090-0001-8G-crawler-results.json",
         "12.6.zip",
-        "12.7.zip"
+        "12.7.zip",
+        "baidu-090-0012-4B-crawler-results.json"
       ]
     },
     {
@@ -2231,7 +2274,7 @@
       "name": "长春市",
       "province": "吉林省",
       "coordinateSystem": "BD-09",
-      "count": 15450,
+      "count": 15459,
       "bounds": [
         125.09757893170209,
         43.51072138184406,
@@ -2260,7 +2303,8 @@
         "baidu-090-0001-9I-crawler-results.json",
         "12.6.zip",
         "12.7.zip",
-        "baidu-090-0012-4A-crawler-results.json"
+        "baidu-090-0012-4A-crawler-results.json",
+        "baidu-090-0012-6G-crawler-results.json"
       ]
     },
     {
@@ -2269,7 +2313,7 @@
       "name": "吉林市",
       "province": "吉林省",
       "coordinateSystem": "BD-09",
-      "count": 11534,
+      "count": 11547,
       "bounds": [
         125.81762954712977,
         42.797886992424665,
@@ -2290,7 +2334,8 @@
         "baidu-090-0001-8O-crawler-results.json",
         "12.6.zip",
         "12.7.zip",
-        "baidu-090-0012-4A-crawler-results.json"
+        "baidu-090-0012-4A-crawler-results.json",
+        "baidu-090-0012-4B-crawler-results.json"
       ]
     },
     {
@@ -2465,10 +2510,10 @@
       "name": "延边朝鲜族自治州",
       "province": "吉林省",
       "coordinateSystem": "BD-09",
-      "count": 1128,
+      "count": 1231,
       "bounds": [
         127.78108051385955,
-        42.87494594937697,
+        42.5428534407864,
         129.55286183053636,
         43.7673150013929
       ],
@@ -2478,7 +2523,8 @@
       "sources": [
         "baidu-010-0000-6O-crawler-results.json",
         "baidu-090-0000-5C-crawler-results.json",
-        "baidu-090-0012-4A-crawler-results.json"
+        "baidu-090-0012-4A-crawler-results.json",
+        "baidu-090-0012-4B-crawler-results.json"
       ]
     },
     {
@@ -2487,7 +2533,7 @@
       "name": "哈尔滨市",
       "province": "黑龙江省",
       "coordinateSystem": "BD-09",
-      "count": 25549,
+      "count": 25936,
       "bounds": [
         126.03012828717321,
         44.90742286272931,
@@ -2513,7 +2559,8 @@
         "baidu-090-0001-7E-crawler-results.json",
         "baidu-090-0001-7G-crawler-results.json",
         "baidu-090-0001-7K-crawler-results.json",
-        "baidu-090-0001-8K-crawler-results.json"
+        "baidu-090-0001-8K-crawler-results.json",
+        "baidu-090-0012-5Q-crawler-results.json"
       ],
       "shardMaxRows": 22357
     },
@@ -2627,7 +2674,7 @@
       "name": "大庆市",
       "province": "黑龙江省",
       "coordinateSystem": "BD-09",
-      "count": 27243,
+      "count": 27244,
       "bounds": [
         124.02810075810206,
         45.49893608535884,
@@ -2649,7 +2696,8 @@
         "baidu-090-0001-2M-crawler-results.json",
         "baidu-090-0001-7G-crawler-results.json",
         "baidu-090-0001-7I-crawler-results.json",
-        "baidu-090-0012-5G-crawler-results.json"
+        "baidu-090-0012-5G-crawler-results.json",
+        "baidu-090-0012-5Q-crawler-results.json"
       ],
       "shardMaxRows": 27160
     },
@@ -2833,7 +2881,7 @@
       "name": "上海市",
       "province": "上海市",
       "coordinateSystem": "BD-09",
-      "count": 124084,
+      "count": 125236,
       "bounds": [
         120.87343902364023,
         30.7052692440497,
@@ -2932,7 +2980,16 @@
         "baidu-090-0012-5K-crawler-results.json",
         "baidu-090-0012-5L-crawler-results.json",
         "baidu-090-0012-5N-crawler-results.json",
-        "baidu-090-0012-5O-crawler-results.json"
+        "baidu-090-0012-5O-crawler-results.json",
+        "baidu-090-0012-5A-crawler-results.json",
+        "baidu-090-0012-5R-crawler-results.json",
+        "baidu-090-0012-5S-crawler-results.json",
+        "baidu-090-0012-5X-crawler-results.json",
+        "baidu-090-0012-5Y-crawler-results.json",
+        "baidu-090-0012-6A-crawler-results.json",
+        "baidu-090-0012-6C-crawler-results.json",
+        "baidu-090-0012-6D-crawler-results.json",
+        "baidu-090-0012-6I-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -2950,7 +3007,7 @@
       "name": "南京市",
       "province": "江苏省",
       "coordinateSystem": "BD-09",
-      "count": 112324,
+      "count": 112640,
       "bounds": [
         118.47388525555658,
         31.304163941009396,
@@ -3008,7 +3065,13 @@
         "baidu-090-0012-5H-crawler-results.json",
         "baidu-090-0012-5K-crawler-results.json",
         "baidu-090-0012-5L-crawler-results.json",
-        "baidu-090-0012-5O-crawler-results.json"
+        "baidu-090-0012-5O-crawler-results.json",
+        "baidu-090-0012-5Q-crawler-results.json",
+        "baidu-090-0012-5R-crawler-results.json",
+        "baidu-090-0012-5X-crawler-results.json",
+        "baidu-090-0012-6B-crawler-results.json",
+        "baidu-090-0012-6G-crawler-results.json",
+        "baidu-090-0012-6L-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -3025,12 +3088,12 @@
       "name": "无锡市",
       "province": "江苏省",
       "coordinateSystem": "BD-09",
-      "count": 17419,
+      "count": 19419,
       "bounds": [
         119.58365897919685,
         31.176159170907173,
         120.60196885276112,
-        31.95127360716602
+        31.952702246810677
       ],
       "files": [
         "baidu/320200/points-001.json"
@@ -3080,7 +3143,17 @@
         "baidu-090-0012-5H-crawler-results.json",
         "baidu-090-0012-5K-crawler-results.json",
         "baidu-090-0012-5L-crawler-results.json",
-        "baidu-090-0012-5O-crawler-results.json"
+        "baidu-090-0012-5O-crawler-results.json",
+        "baidu-090-0012-5A-crawler-results.json",
+        "baidu-090-0012-5Q-crawler-results.json",
+        "baidu-090-0012-5R-crawler-results.json",
+        "baidu-090-0012-5T-crawler-results.json",
+        "baidu-090-0012-5X-crawler-results.json",
+        "baidu-090-0012-5Y-crawler-results.json",
+        "baidu-090-0012-5Z-crawler-results.json",
+        "baidu-090-0012-6A-crawler-results.json",
+        "baidu-090-0012-6B-crawler-results.json",
+        "baidu-090-0012-6G-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -3097,7 +3170,7 @@
       "name": "徐州市",
       "province": "江苏省",
       "coordinateSystem": "BD-09",
-      "count": 111631,
+      "count": 116140,
       "bounds": [
         116.37991236264787,
         33.76552891066599,
@@ -3142,7 +3215,15 @@
         "baidu-090-0012-5F-crawler-results.json",
         "baidu-090-0012-5L-crawler-results.json",
         "baidu-090-0012-5N-crawler-results.json",
-        "baidu-090-0012-5O-crawler-results.json"
+        "baidu-090-0012-5O-crawler-results.json",
+        "baidu-090-0012-5A-crawler-results.json",
+        "baidu-090-0012-5R-crawler-results.json",
+        "baidu-090-0012-5S-crawler-results.json",
+        "baidu-090-0012-5Z-crawler-results.json",
+        "baidu-090-0012-6B-crawler-results.json",
+        "baidu-090-0012-6C-crawler-results.json",
+        "baidu-090-0012-6D-crawler-results.json",
+        "baidu-090-0012-6G-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -3159,7 +3240,7 @@
       "name": "常州市",
       "province": "江苏省",
       "coordinateSystem": "BD-09",
-      "count": 134647,
+      "count": 134744,
       "bounds": [
         119.31211074556893,
         31.25664435960382,
@@ -3207,7 +3288,12 @@
         "baidu-090-0012-3O-crawler-results.json",
         "baidu-090-0012-5D-crawler-results.json",
         "baidu-090-0012-5F-crawler-results.json",
-        "baidu-090-0012-5L-crawler-results.json"
+        "baidu-090-0012-5L-crawler-results.json",
+        "baidu-090-0012-5Q-crawler-results.json",
+        "baidu-090-0012-5R-crawler-results.json",
+        "baidu-090-0012-5X-crawler-results.json",
+        "baidu-090-0012-6B-crawler-results.json",
+        "baidu-090-0012-6C-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -3224,7 +3310,7 @@
       "name": "苏州市",
       "province": "江苏省",
       "coordinateSystem": "BD-09",
-      "count": 118907,
+      "count": 119953,
       "bounds": [
         119.67536303616627,
         30.604978594455705,
@@ -3295,7 +3381,17 @@
         "baidu-090-0012-5E-crawler-results.json",
         "baidu-090-0012-5G-crawler-results.json",
         "baidu-090-0012-5H-crawler-results.json",
-        "baidu-090-0012-5L-crawler-results.json"
+        "baidu-090-0012-5L-crawler-results.json",
+        "baidu-090-0012-5A-crawler-results.json",
+        "baidu-090-0012-5Q-crawler-results.json",
+        "baidu-090-0012-5R-crawler-results.json",
+        "baidu-090-0012-5T-crawler-results.json",
+        "baidu-090-0012-5X-crawler-results.json",
+        "baidu-090-0012-5Y-crawler-results.json",
+        "baidu-090-0012-6B-crawler-results.json",
+        "baidu-090-0012-6G-crawler-results.json",
+        "baidu-090-0012-6I-crawler-results.json",
+        "baidu-090-0012-6L-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -3312,7 +3408,7 @@
       "name": "南通市",
       "province": "江苏省",
       "coordinateSystem": "BD-09",
-      "count": 125470,
+      "count": 126256,
       "bounds": [
         120.2732022412002,
         31.69964191461018,
@@ -3352,7 +3448,11 @@
         "baidu-090-0012-5D-crawler-results.json",
         "baidu-090-0012-5E-crawler-results.json",
         "baidu-090-0012-5F-crawler-results.json",
-        "baidu-090-0012-5G-crawler-results.json"
+        "baidu-090-0012-5G-crawler-results.json",
+        "baidu-090-0012-5A-crawler-results.json",
+        "baidu-090-0012-5Q-crawler-results.json",
+        "baidu-090-0012-6B-crawler-results.json",
+        "baidu-090-0012-6I-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -3369,7 +3469,7 @@
       "name": "连云港市",
       "province": "江苏省",
       "coordinateSystem": "BD-09",
-      "count": 121331,
+      "count": 122438,
       "bounds": [
         117.58311643897679,
         33.30835756327922,
@@ -3403,7 +3503,13 @@
         "12.7.zip",
         "baidu-090-0012-2R-crawler-results.json",
         "baidu-090-0012-3O-crawler-results.json",
-        "baidu-090-0012-5H-crawler-results.json"
+        "baidu-090-0012-5H-crawler-results.json",
+        "baidu-090-0012-5A-crawler-results.json",
+        "baidu-090-0012-5Q-crawler-results.json",
+        "baidu-090-0012-5X-crawler-results.json",
+        "baidu-090-0012-6B-crawler-results.json",
+        "baidu-090-0012-6G-crawler-results.json",
+        "baidu-090-0012-6I-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -3462,7 +3568,7 @@
       "name": "盐城市",
       "province": "江苏省",
       "coordinateSystem": "BD-09",
-      "count": 109274,
+      "count": 109790,
       "bounds": [
         119.56304248800028,
         32.79378705464017,
@@ -3489,7 +3595,10 @@
         "baidu-090-0001-6Q-crawler-results.json",
         "baidu-090-0012-5D-crawler-results.json",
         "baidu-090-0012-5F-crawler-results.json",
-        "baidu-090-0012-5G-crawler-results.json"
+        "baidu-090-0012-5G-crawler-results.json",
+        "baidu-090-0012-5A-crawler-results.json",
+        "baidu-090-0012-5Q-crawler-results.json",
+        "baidu-090-0012-6G-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -3506,7 +3615,7 @@
       "name": "扬州市",
       "province": "江苏省",
       "coordinateSystem": "BD-09",
-      "count": 121630,
+      "count": 121633,
       "bounds": [
         119.03599624537269,
         32.23381216388017,
@@ -3535,7 +3644,8 @@
         "baidu-090-0012-3O-crawler-results.json",
         "baidu-090-0012-5H-crawler-results.json",
         "baidu-090-0012-5K-crawler-results.json",
-        "baidu-090-0012-5O-crawler-results.json"
+        "baidu-090-0012-5O-crawler-results.json",
+        "baidu-090-0012-5A-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -3552,7 +3662,7 @@
       "name": "镇江市",
       "province": "江苏省",
       "coordinateSystem": "BD-09",
-      "count": 125731,
+      "count": 125737,
       "bounds": [
         118.98796717348455,
         31.738461526865358,
@@ -3584,7 +3694,8 @@
         "baidu-090-0001-6O-crawler-results.json",
         "baidu-090-0012-5D-crawler-results.json",
         "baidu-090-0012-5F-crawler-results.json",
-        "baidu-090-0012-5L-crawler-results.json"
+        "baidu-090-0012-5L-crawler-results.json",
+        "baidu-090-0012-5Q-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -3601,7 +3712,7 @@
       "name": "泰州市",
       "province": "江苏省",
       "coordinateSystem": "BD-09",
-      "count": 101436,
+      "count": 101548,
       "bounds": [
         119.69425098748017,
         31.957054043118465,
@@ -3627,7 +3738,10 @@
         "baidu-090-0012-5D-crawler-results.json",
         "baidu-090-0012-5E-crawler-results.json",
         "baidu-090-0012-5L-crawler-results.json",
-        "baidu-090-0012-5O-crawler-results.json"
+        "baidu-090-0012-5O-crawler-results.json",
+        "baidu-090-0012-5T-crawler-results.json",
+        "baidu-090-0012-6B-crawler-results.json",
+        "baidu-090-0012-6G-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -3644,7 +3758,7 @@
       "name": "宿迁市",
       "province": "江苏省",
       "coordinateSystem": "BD-09",
-      "count": 113286,
+      "count": 113347,
       "bounds": [
         118.02293454208937,
         33.33992841060604,
@@ -3675,7 +3789,11 @@
         "baidu-090-0012-2R-crawler-results.json",
         "baidu-090-0012-5C-crawler-results.json",
         "baidu-090-0012-5L-crawler-results.json",
-        "baidu-090-0012-5N-crawler-results.json"
+        "baidu-090-0012-5N-crawler-results.json",
+        "baidu-090-0012-5A-crawler-results.json",
+        "baidu-090-0012-5S-crawler-results.json",
+        "baidu-090-0012-6C-crawler-results.json",
+        "baidu-090-0012-6G-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -3692,7 +3810,7 @@
       "name": "杭州市",
       "province": "浙江省",
       "coordinateSystem": "BD-09",
-      "count": 128490,
+      "count": 133802,
       "bounds": [
         118.90045128629433,
         28.879181007532733,
@@ -3751,7 +3869,16 @@
         "baidu-090-0012-5F-crawler-results.json",
         "baidu-090-0012-5G-crawler-results.json",
         "baidu-090-0012-5K-crawler-results.json",
-        "baidu-090-0012-5O-crawler-results.json"
+        "baidu-090-0012-5O-crawler-results.json",
+        "baidu-090-0012-5Q-crawler-results.json",
+        "baidu-090-0012-5T-crawler-results.json",
+        "baidu-090-0012-5X-crawler-results.json",
+        "baidu-090-0012-5Y-crawler-results.json",
+        "baidu-090-0012-5Z-crawler-results.json",
+        "baidu-090-0012-6B-crawler-results.json",
+        "baidu-090-0012-6D-crawler-results.json",
+        "baidu-090-0012-6G-crawler-results.json",
+        "baidu-090-0012-6I-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -3768,7 +3895,7 @@
       "name": "宁波市",
       "province": "浙江省",
       "coordinateSystem": "BD-09",
-      "count": 114173,
+      "count": 115906,
       "bounds": [
         120.99210652896659,
         29.196233127146108,
@@ -3819,7 +3946,20 @@
         "baidu-090-0012-5H-crawler-results.json",
         "baidu-090-0012-5K-crawler-results.json",
         "baidu-090-0012-5L-crawler-results.json",
-        "baidu-090-0012-5N-crawler-results.json"
+        "baidu-090-0012-5N-crawler-results.json",
+        "baidu-090-0012-5A-crawler-results.json",
+        "baidu-090-0012-5Q-crawler-results.json",
+        "baidu-090-0012-5R-crawler-results.json",
+        "baidu-090-0012-5S-crawler-results.json",
+        "baidu-090-0012-5T-crawler-results.json",
+        "baidu-090-0012-5X-crawler-results.json",
+        "baidu-090-0012-5Y-crawler-results.json",
+        "baidu-090-0012-5Z-crawler-results.json",
+        "baidu-090-0012-6B-crawler-results.json",
+        "baidu-090-0012-6D-crawler-results.json",
+        "baidu-090-0012-6G-crawler-results.json",
+        "baidu-090-0012-6I-crawler-results.json",
+        "baidu-090-0012-6L-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -3836,7 +3976,7 @@
       "name": "温州市",
       "province": "浙江省",
       "coordinateSystem": "BD-09",
-      "count": 112371,
+      "count": 112649,
       "bounds": [
         119.70967864933756,
         27.501511714990535,
@@ -3872,7 +4012,8 @@
         "baidu-090-0012-2R-crawler-results.json",
         "baidu-090-0012-5F-crawler-results.json",
         "baidu-090-0012-5H-crawler-results.json",
-        "baidu-090-0012-5O-crawler-results.json"
+        "baidu-090-0012-5O-crawler-results.json",
+        "baidu-090-0012-4B-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -3889,7 +4030,7 @@
       "name": "嘉兴市",
       "province": "浙江省",
       "coordinateSystem": "BD-09",
-      "count": 115384,
+      "count": 116099,
       "bounds": [
         120.32088025529502,
         30.298997573975782,
@@ -3928,7 +4069,14 @@
         "baidu-090-0012-5E-crawler-results.json",
         "baidu-090-0012-5G-crawler-results.json",
         "baidu-090-0012-5H-crawler-results.json",
-        "baidu-090-0012-5K-crawler-results.json"
+        "baidu-090-0012-5K-crawler-results.json",
+        "baidu-090-0012-5Q-crawler-results.json",
+        "baidu-090-0012-5T-crawler-results.json",
+        "baidu-090-0012-5Y-crawler-results.json",
+        "baidu-090-0012-5Z-crawler-results.json",
+        "baidu-090-0012-6B-crawler-results.json",
+        "baidu-090-0012-6D-crawler-results.json",
+        "baidu-090-0012-6G-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -3945,7 +4093,7 @@
       "name": "湖州市",
       "province": "浙江省",
       "coordinateSystem": "BD-09",
-      "count": 119664,
+      "count": 120514,
       "bounds": [
         119.58547535293805,
         30.433889436515546,
@@ -3976,7 +4124,9 @@
         "baidu-090-0001-6Q-crawler-results.json",
         "baidu-090-0001-8J-crawler-results.json",
         "baidu-090-0012-2R-crawler-results.json",
-        "baidu-090-0012-5D-crawler-results.json"
+        "baidu-090-0012-5D-crawler-results.json",
+        "baidu-090-0012-6B-crawler-results.json",
+        "baidu-090-0012-6C-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -3993,7 +4143,7 @@
       "name": "绍兴市",
       "province": "浙江省",
       "coordinateSystem": "BD-09",
-      "count": 107558,
+      "count": 108331,
       "bounds": [
         120.01524795829118,
         29.363249198267656,
@@ -4028,7 +4178,12 @@
         "baidu-090-0012-5H-crawler-results.json",
         "baidu-090-0012-5L-crawler-results.json",
         "baidu-090-0012-5N-crawler-results.json",
-        "baidu-090-0012-5O-crawler-results.json"
+        "baidu-090-0012-5O-crawler-results.json",
+        "baidu-090-0012-5A-crawler-results.json",
+        "baidu-090-0012-5S-crawler-results.json",
+        "baidu-090-0012-6C-crawler-results.json",
+        "baidu-090-0012-6D-crawler-results.json",
+        "baidu-090-0012-6G-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -4045,7 +4200,7 @@
       "name": "金华市",
       "province": "浙江省",
       "coordinateSystem": "BD-09",
-      "count": 136271,
+      "count": 136900,
       "bounds": [
         119.27437951241357,
         28.774555415224928,
@@ -4077,7 +4232,10 @@
         "baidu-090-0012-3O-crawler-results.json",
         "baidu-090-0012-5D-crawler-results.json",
         "baidu-090-0012-5F-crawler-results.json",
-        "baidu-090-0012-5H-crawler-results.json"
+        "baidu-090-0012-5H-crawler-results.json",
+        "baidu-090-0012-4B-crawler-results.json",
+        "baidu-090-0012-6B-crawler-results.json",
+        "baidu-090-0012-6G-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -4094,9 +4252,9 @@
       "name": "衢州市",
       "province": "浙江省",
       "coordinateSystem": "BD-09",
-      "count": 108778,
+      "count": 108782,
       "bounds": [
-        118.38414478840721,
+        118.35941794111719,
         28.28934132734857,
         119.33451150407146,
         29.22413193319248
@@ -4114,7 +4272,9 @@
         "baidu-090-0001-5C-crawler-results.json",
         "baidu-090-0001-5K-crawler-results.json",
         "baidu-090-0001-6L-crawler-results.json",
-        "baidu-090-0001-6Q-crawler-results.json"
+        "baidu-090-0001-6Q-crawler-results.json",
+        "baidu-090-0012-6B-crawler-results.json",
+        "baidu-090-0012-6G-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -4131,7 +4291,7 @@
       "name": "舟山市",
       "province": "浙江省",
       "coordinateSystem": "BD-09",
-      "count": 54878,
+      "count": 54879,
       "bounds": [
         121.7667358515862,
         29.742398940670796,
@@ -4152,7 +4312,8 @@
         "baidu-090-0001-6L-crawler-results.json",
         "baidu-090-0001-6Q-crawler-results.json",
         "baidu-090-0012-5C-crawler-results.json",
-        "baidu-090-0012-5H-crawler-results.json"
+        "baidu-090-0012-5H-crawler-results.json",
+        "baidu-090-0012-6G-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -4169,7 +4330,7 @@
       "name": "台州市",
       "province": "浙江省",
       "coordinateSystem": "BD-09",
-      "count": 121002,
+      "count": 121005,
       "bounds": [
         120.50854910520223,
         28.08242170994556,
@@ -4196,7 +4357,8 @@
         "baidu-090-0012-4A-crawler-results.json",
         "baidu-090-0012-5D-crawler-results.json",
         "baidu-090-0012-5F-crawler-results.json",
-        "baidu-090-0012-5G-crawler-results.json"
+        "baidu-090-0012-5G-crawler-results.json",
+        "baidu-090-0012-6D-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -4213,7 +4375,7 @@
       "name": "丽水市",
       "province": "浙江省",
       "coordinateSystem": "BD-09",
-      "count": 53012,
+      "count": 53597,
       "bounds": [
         118.76656463249746,
         27.619009818527136,
@@ -4235,7 +4397,8 @@
         "baidu-090-0001-5X-crawler-results.json",
         "baidu-090-0001-6O-crawler-results.json",
         "12.6.zip",
-        "12.7.zip"
+        "12.7.zip",
+        "baidu-090-0012-6B-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -4252,7 +4415,7 @@
       "name": "合肥市",
       "province": "安徽省",
       "coordinateSystem": "BD-09",
-      "count": 122263,
+      "count": 123250,
       "bounds": [
         116.7389105698623,
         31.23551159062466,
@@ -4306,7 +4469,14 @@
         "baidu-090-0012-5G-crawler-results.json",
         "baidu-090-0012-5H-crawler-results.json",
         "baidu-090-0012-5L-crawler-results.json",
-        "baidu-090-0012-5O-crawler-results.json"
+        "baidu-090-0012-5O-crawler-results.json",
+        "baidu-090-0012-5A-crawler-results.json",
+        "baidu-090-0012-5S-crawler-results.json",
+        "baidu-090-0012-6B-crawler-results.json",
+        "baidu-090-0012-6C-crawler-results.json",
+        "baidu-090-0012-6D-crawler-results.json",
+        "baidu-090-0012-6G-crawler-results.json",
+        "baidu-090-0012-6I-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -4323,7 +4493,7 @@
       "name": "芜湖市",
       "province": "安徽省",
       "coordinateSystem": "BD-09",
-      "count": 110170,
+      "count": 110181,
       "bounds": [
         117.99342915863083,
         30.708539178990343,
@@ -4352,7 +4522,9 @@
         "streetview-panoids (1).txt",
         "baidu-090-0012-5G-crawler-results.json",
         "baidu-090-0012-5H-crawler-results.json",
-        "baidu-090-0012-5O-crawler-results.json"
+        "baidu-090-0012-5O-crawler-results.json",
+        "baidu-090-0012-5X-crawler-results.json",
+        "baidu-090-0012-6G-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -4369,7 +4541,7 @@
       "name": "蚌埠市",
       "province": "安徽省",
       "coordinateSystem": "BD-09",
-      "count": 103490,
+      "count": 103583,
       "bounds": [
         117.16036361819253,
         32.84966974694659,
@@ -4391,7 +4563,10 @@
         "12.7.zip",
         "baidu-090-0012-3O-crawler-results.json",
         "baidu-090-0012-5C-crawler-results.json",
-        "baidu-090-0012-5O-crawler-results.json"
+        "baidu-090-0012-5O-crawler-results.json",
+        "baidu-090-0012-5A-crawler-results.json",
+        "baidu-090-0012-5S-crawler-results.json",
+        "baidu-090-0012-6D-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -4550,7 +4725,7 @@
       "name": "安庆市",
       "province": "安徽省",
       "coordinateSystem": "BD-09",
-      "count": 101397,
+      "count": 101483,
       "bounds": [
         116.10519721306648,
         30.099155838814536,
@@ -4575,7 +4750,10 @@
         "baidu-090-0012-2R-crawler-results.json",
         "baidu-090-0012-3O-crawler-results.json",
         "baidu-090-0012-5F-crawler-results.json",
-        "baidu-090-0012-5H-crawler-results.json"
+        "baidu-090-0012-5H-crawler-results.json",
+        "baidu-090-0012-5X-crawler-results.json",
+        "baidu-090-0012-6C-crawler-results.json",
+        "baidu-090-0012-6D-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -4631,7 +4809,7 @@
       "name": "滁州市",
       "province": "安徽省",
       "coordinateSystem": "BD-09",
-      "count": 100244,
+      "count": 100252,
       "bounds": [
         117.41197738169325,
         32.06517843896206,
@@ -4654,7 +4832,9 @@
         "12.7.zip",
         "baidu-090-0012-3O-crawler-results.json",
         "baidu-090-0012-5G-crawler-results.json",
-        "baidu-090-0012-5O-crawler-results.json"
+        "baidu-090-0012-5O-crawler-results.json",
+        "baidu-090-0012-6B-crawler-results.json",
+        "baidu-090-0012-6L-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -4671,11 +4851,11 @@
       "name": "阜阳市",
       "province": "安徽省",
       "coordinateSystem": "BD-09",
-      "count": 102643,
+      "count": 102716,
       "bounds": [
         115.24262976156565,
         32.55510958184823,
-        116.3322602751027,
+        116.3380346394211,
         33.29317392251781
       ],
       "files": [
@@ -4692,7 +4872,10 @@
         "12.7.zip",
         "baidu-090-0012-3O-crawler-results.json",
         "baidu-090-0012-5G-crawler-results.json",
-        "baidu-090-0012-5H-crawler-results.json"
+        "baidu-090-0012-5H-crawler-results.json",
+        "baidu-090-0012-5X-crawler-results.json",
+        "baidu-090-0012-6G-crawler-results.json",
+        "baidu-090-0012-6L-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -4746,7 +4929,7 @@
       "name": "六安市",
       "province": "安徽省",
       "coordinateSystem": "BD-09",
-      "count": 110343,
+      "count": 110380,
       "bounds": [
         115.77186303920824,
         31.18221765100099,
@@ -4767,7 +4950,8 @@
         "baidu-090-0001-5X-crawler-results.json",
         "12.6.zip",
         "12.7.zip",
-        "baidu-090-0012-2R-crawler-results.json"
+        "baidu-090-0012-2R-crawler-results.json",
+        "baidu-090-0012-6D-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -4894,7 +5078,7 @@
       "name": "福州市",
       "province": "福建省",
       "coordinateSystem": "BD-09",
-      "count": 118127,
+      "count": 118158,
       "bounds": [
         118.86124527944713,
         25.481841228111477,
@@ -4942,7 +5126,10 @@
         "baidu-090-0012-2R-crawler-results.json",
         "baidu-090-0012-3O-crawler-results.json",
         "baidu-090-0012-5E-crawler-results.json",
-        "baidu-090-0012-5K-crawler-results.json"
+        "baidu-090-0012-5K-crawler-results.json",
+        "baidu-090-0012-5A-crawler-results.json",
+        "baidu-090-0012-5Q-crawler-results.json",
+        "baidu-090-0012-5R-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -4959,7 +5146,7 @@
       "name": "厦门市",
       "province": "福建省",
       "coordinateSystem": "BD-09",
-      "count": 104753,
+      "count": 104974,
       "bounds": [
         117.9161651670336,
         24.42836458144074,
@@ -5008,7 +5195,10 @@
         "baidu-090-0012-5E-crawler-results.json",
         "baidu-090-0012-5F-crawler-results.json",
         "baidu-090-0012-5K-crawler-results.json",
-        "baidu-090-0012-5O-crawler-results.json"
+        "baidu-090-0012-5O-crawler-results.json",
+        "baidu-090-0012-5Q-crawler-results.json",
+        "baidu-090-0012-5R-crawler-results.json",
+        "baidu-090-0012-6D-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -5025,7 +5215,7 @@
       "name": "莆田市",
       "province": "福建省",
       "coordinateSystem": "BD-09",
-      "count": 56575,
+      "count": 56586,
       "bounds": [
         118.66504586822394,
         25.06416184176404,
@@ -5048,7 +5238,8 @@
         "baidu-090-0001-6I-crawler-results.json",
         "12.6.zip",
         "12.7.zip",
-        "baidu-090-0012-2R-crawler-results.json"
+        "baidu-090-0012-2R-crawler-results.json",
+        "baidu-090-0012-6L-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -5172,7 +5363,7 @@
       "name": "漳州市",
       "province": "福建省",
       "coordinateSystem": "BD-09",
-      "count": 106618,
+      "count": 106659,
       "bounds": [
         116.98637952890168,
         23.58338406779918,
@@ -5204,7 +5395,9 @@
         "baidu-090-0012-3O-crawler-results.json",
         "baidu-090-0012-5C-crawler-results.json",
         "baidu-090-0012-5K-crawler-results.json",
-        "baidu-090-0012-5L-crawler-results.json"
+        "baidu-090-0012-5L-crawler-results.json",
+        "baidu-090-0012-6B-crawler-results.json",
+        "baidu-090-0012-6I-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -5338,7 +5531,7 @@
       "name": "南昌市",
       "province": "江西省",
       "coordinateSystem": "BD-09",
-      "count": 110216,
+      "count": 111812,
       "bounds": [
         115.51667543547458,
         28.287491552025337,
@@ -5379,7 +5572,12 @@
         "baidu-090-0012-5K-crawler-results.json",
         "baidu-090-0012-5L-crawler-results.json",
         "baidu-090-0012-5N-crawler-results.json",
-        "baidu-090-0012-5O-crawler-results.json"
+        "baidu-090-0012-5O-crawler-results.json",
+        "baidu-090-0012-5S-crawler-results.json",
+        "baidu-090-0012-6B-crawler-results.json",
+        "baidu-090-0012-6C-crawler-results.json",
+        "baidu-090-0012-6D-crawler-results.json",
+        "baidu-090-0012-6G-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -5473,7 +5671,7 @@
       "name": "九江市",
       "province": "江西省",
       "coordinateSystem": "BD-09",
-      "count": 113327,
+      "count": 113328,
       "bounds": [
         114.54121879088416,
         28.93308723259265,
@@ -5501,7 +5699,8 @@
         "12.6.zip",
         "12.7.zip",
         "baidu-090-0012-2S-crawler-results.json",
-        "baidu-090-0012-3O-crawler-results.json"
+        "baidu-090-0012-3O-crawler-results.json",
+        "baidu-090-0012-5X-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -5587,7 +5786,7 @@
       "name": "赣州市",
       "province": "江西省",
       "coordinateSystem": "BD-09",
-      "count": 107064,
+      "count": 107090,
       "bounds": [
         114.30190291911345,
         24.730227803032506,
@@ -5615,7 +5814,9 @@
         "12.7.zip",
         "baidu-090-0012-2R-crawler-results.json",
         "baidu-090-0012-5D-crawler-results.json",
-        "baidu-090-0012-5F-crawler-results.json"
+        "baidu-090-0012-5F-crawler-results.json",
+        "baidu-090-0012-6B-crawler-results.json",
+        "baidu-090-0012-6G-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -5754,7 +5955,7 @@
       "name": "上饶市",
       "province": "江西省",
       "coordinateSystem": "BD-09",
-      "count": 118451,
+      "count": 119257,
       "bounds": [
         116.38892740390936,
         28.00683941526384,
@@ -5779,7 +5980,10 @@
         "baidu-090-0001-6W-crawler-results.json",
         "12.6.zip",
         "12.7.zip",
-        "baidu-090-0012-2R-crawler-results.json"
+        "baidu-090-0012-2R-crawler-results.json",
+        "baidu-090-0012-6B-crawler-results.json",
+        "baidu-090-0012-6D-crawler-results.json",
+        "baidu-090-0012-6G-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -5796,7 +6000,7 @@
       "name": "济南市",
       "province": "山东省",
       "coordinateSystem": "BD-09",
-      "count": 114612,
+      "count": 115378,
       "bounds": [
         116.29833895367693,
         36.0509636706008,
@@ -5844,7 +6048,12 @@
         "baidu-090-0012-5F-crawler-results.json",
         "baidu-090-0012-5H-crawler-results.json",
         "baidu-090-0012-5K-crawler-results.json",
-        "baidu-090-0012-5O-crawler-results.json"
+        "baidu-090-0012-5O-crawler-results.json",
+        "baidu-090-0012-5A-crawler-results.json",
+        "baidu-090-0012-5Y-crawler-results.json",
+        "baidu-090-0012-5Z-crawler-results.json",
+        "baidu-090-0012-6B-crawler-results.json",
+        "baidu-090-0012-6C-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -5861,7 +6070,7 @@
       "name": "青岛市",
       "province": "山东省",
       "coordinateSystem": "BD-09",
-      "count": 129898,
+      "count": 131240,
       "bounds": [
         119.54049333333975,
         35.59793969918475,
@@ -5918,7 +6127,13 @@
         "baidu-090-0012-5K-crawler-results.json",
         "baidu-090-0012-5L-crawler-results.json",
         "baidu-090-0012-5N-crawler-results.json",
-        "baidu-090-0012-5O-crawler-results.json"
+        "baidu-090-0012-5O-crawler-results.json",
+        "baidu-090-0012-5A-crawler-results.json",
+        "baidu-090-0012-5Q-crawler-results.json",
+        "baidu-090-0012-5S-crawler-results.json",
+        "baidu-090-0012-5Y-crawler-results.json",
+        "baidu-090-0012-6C-crawler-results.json",
+        "baidu-090-0012-6D-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -5935,7 +6150,7 @@
       "name": "淄博市",
       "province": "山东省",
       "coordinateSystem": "BD-09",
-      "count": 111918,
+      "count": 111920,
       "bounds": [
         117.70012522317897,
         36.17505664723947,
@@ -5964,7 +6179,8 @@
         "baidu-090-0012-3O-crawler-results.json",
         "baidu-090-0012-5D-crawler-results.json",
         "baidu-090-0012-5G-crawler-results.json",
-        "baidu-090-0012-5H-crawler-results.json"
+        "baidu-090-0012-5H-crawler-results.json",
+        "baidu-090-0012-5X-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -5981,7 +6197,7 @@
       "name": "枣庄市",
       "province": "山东省",
       "coordinateSystem": "BD-09",
-      "count": 101936,
+      "count": 101951,
       "bounds": [
         116.83989556003858,
         34.55778896278212,
@@ -6000,7 +6216,10 @@
         "baidu-090-0012-3O-crawler-results.json",
         "baidu-090-0012-5D-crawler-results.json",
         "baidu-090-0012-5E-crawler-results.json",
-        "baidu-090-0012-5G-crawler-results.json"
+        "baidu-090-0012-5G-crawler-results.json",
+        "baidu-090-0012-5R-crawler-results.json",
+        "baidu-090-0012-5X-crawler-results.json",
+        "baidu-090-0012-6L-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -6059,7 +6278,7 @@
       "name": "烟台市",
       "province": "山东省",
       "coordinateSystem": "BD-09",
-      "count": 145036,
+      "count": 145158,
       "bounds": [
         119.75202874025425,
         36.594419712074654,
@@ -6092,7 +6311,8 @@
         "baidu-090-0001-7O-crawler-results.json",
         "baidu-090-0001-8D-crawler-results.json",
         "baidu-090-0012-3O-crawler-results.json",
-        "baidu-090-0012-5O-crawler-results.json"
+        "baidu-090-0012-5O-crawler-results.json",
+        "baidu-090-0012-6D-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -6109,7 +6329,7 @@
       "name": "潍坊市",
       "province": "山东省",
       "coordinateSystem": "BD-09",
-      "count": 126656,
+      "count": 126684,
       "bounds": [
         118.23549473592963,
         35.911594076402864,
@@ -6138,7 +6358,11 @@
         "baidu-090-0012-5E-crawler-results.json",
         "baidu-090-0012-5F-crawler-results.json",
         "baidu-090-0012-5K-crawler-results.json",
-        "baidu-090-0012-5O-crawler-results.json"
+        "baidu-090-0012-5O-crawler-results.json",
+        "baidu-090-0012-5Q-crawler-results.json",
+        "baidu-090-0012-5T-crawler-results.json",
+        "baidu-090-0012-5Y-crawler-results.json",
+        "baidu-090-0012-5Z-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -6197,7 +6421,7 @@
       "name": "泰安市",
       "province": "山东省",
       "coordinateSystem": "BD-09",
-      "count": 107783,
+      "count": 107789,
       "bounds": [
         116.443463460789,
         35.75397428924222,
@@ -6222,7 +6446,8 @@
         "baidu-090-0001-8D-crawler-results.json",
         "12.6.zip",
         "12.7.zip",
-        "baidu-090-0012-2R-crawler-results.json"
+        "baidu-090-0012-2R-crawler-results.json",
+        "baidu-090-0012-4B-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -6239,7 +6464,7 @@
       "name": "威海市",
       "province": "山东省",
       "coordinateSystem": "BD-09",
-      "count": 126088,
+      "count": 126113,
       "bounds": [
         121.18530006448668,
         36.816343346692314,
@@ -6264,7 +6489,8 @@
         "baidu-090-0001-6P-crawler-results.json",
         "baidu-090-0001-8D-crawler-results.json",
         "baidu-090-0012-3O-crawler-results.json",
-        "baidu-090-0012-5E-crawler-results.json"
+        "baidu-090-0012-5E-crawler-results.json",
+        "baidu-090-0012-6D-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -6316,7 +6542,7 @@
       "name": "临沂市",
       "province": "山东省",
       "coordinateSystem": "BD-09",
-      "count": 101013,
+      "count": 102134,
       "bounds": [
         117.50041766249261,
         34.39523168053526,
@@ -6344,7 +6570,12 @@
         "baidu-090-0012-5F-crawler-results.json",
         "baidu-090-0012-5G-crawler-results.json",
         "baidu-090-0012-5K-crawler-results.json",
-        "baidu-090-0012-5O-crawler-results.json"
+        "baidu-090-0012-5O-crawler-results.json",
+        "baidu-090-0012-5Q-crawler-results.json",
+        "baidu-090-0012-5T-crawler-results.json",
+        "baidu-090-0012-5Y-crawler-results.json",
+        "baidu-090-0012-5Z-crawler-results.json",
+        "baidu-090-0012-6G-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -6361,7 +6592,7 @@
       "name": "德州市",
       "province": "山东省",
       "coordinateSystem": "BD-09",
-      "count": 107440,
+      "count": 107441,
       "bounds": [
         115.96622399186936,
         36.73417248047747,
@@ -6383,7 +6614,8 @@
         "baidu-090-0001-4E-crawler-results.json",
         "baidu-090-0001-5H-crawler-results.json",
         "baidu-090-0001-6B-crawler-results.json",
-        "baidu-090-0001-5X-crawler-results.json"
+        "baidu-090-0001-5X-crawler-results.json",
+        "baidu-090-0012-5Q-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -6486,7 +6718,7 @@
       "name": "菏泽市",
       "province": "山东省",
       "coordinateSystem": "BD-09",
-      "count": 104299,
+      "count": 104300,
       "bounds": [
         114.99278817763643,
         34.57666588584097,
@@ -6506,7 +6738,8 @@
         "baidu-090-0001-8D-crawler-results.json",
         "12.6.zip",
         "12.7.zip",
-        "baidu-090-0012-5F-crawler-results.json"
+        "baidu-090-0012-5F-crawler-results.json",
+        "baidu-090-0012-6B-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -6557,7 +6790,7 @@
       "name": "郑州市",
       "province": "河南省",
       "coordinateSystem": "BD-09",
-      "count": 46106,
+      "count": 50877,
       "bounds": [
         112.7474688889023,
         34.30659094700093,
@@ -6605,7 +6838,16 @@
         "baidu-090-0012-5E-crawler-results.json",
         "baidu-090-0012-5F-crawler-results.json",
         "baidu-090-0012-5G-crawler-results.json",
-        "baidu-090-0012-5K-crawler-results.json"
+        "baidu-090-0012-5K-crawler-results.json",
+        "baidu-090-0012-5Q-crawler-results.json",
+        "baidu-090-0012-5R-crawler-results.json",
+        "baidu-090-0012-5T-crawler-results.json",
+        "baidu-090-0012-5X-crawler-results.json",
+        "baidu-090-0012-5Y-crawler-results.json",
+        "baidu-090-0012-6B-crawler-results.json",
+        "baidu-090-0012-6D-crawler-results.json",
+        "baidu-090-0012-6G-crawler-results.json",
+        "baidu-090-0012-6I-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -6623,7 +6865,7 @@
       "name": "开封市",
       "province": "河南省",
       "coordinateSystem": "BD-09",
-      "count": 100908,
+      "count": 101031,
       "bounds": [
         114.00324591385977,
         34.29036956765049,
@@ -6650,7 +6892,9 @@
         "12.6.zip",
         "12.7.zip",
         "baidu-090-0012-2S-crawler-results.json",
-        "baidu-090-0012-5F-crawler-results.json"
+        "baidu-090-0012-5F-crawler-results.json",
+        "baidu-090-0012-5A-crawler-results.json",
+        "baidu-090-0012-5X-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -6667,7 +6911,7 @@
       "name": "洛阳市",
       "province": "河南省",
       "coordinateSystem": "BD-09",
-      "count": 128533,
+      "count": 134276,
       "bounds": [
         111.33869776948788,
         33.69587241733038,
@@ -6707,7 +6951,13 @@
         "baidu-090-0012-5F-crawler-results.json",
         "baidu-090-0012-5K-crawler-results.json",
         "baidu-090-0012-5N-crawler-results.json",
-        "baidu-090-0012-5O-crawler-results.json"
+        "baidu-090-0012-5O-crawler-results.json",
+        "baidu-090-0012-4E-crawler-results.json",
+        "baidu-090-0012-5A-crawler-results.json",
+        "baidu-090-0012-5Q-crawler-results.json",
+        "baidu-090-0012-5T-crawler-results.json",
+        "baidu-090-0012-5Z-crawler-results.json",
+        "baidu-090-0012-6C-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -6724,7 +6974,7 @@
       "name": "平顶山市",
       "province": "河南省",
       "coordinateSystem": "BD-09",
-      "count": 113593,
+      "count": 113742,
       "bounds": [
         112.26610747968361,
         33.283359311688784,
@@ -6750,7 +7000,9 @@
         "12.7.zip",
         "baidu-090-0012-2R-crawler-results.json",
         "baidu-090-0012-5F-crawler-results.json",
-        "baidu-090-0012-5L-crawler-results.json"
+        "baidu-090-0012-5L-crawler-results.json",
+        "baidu-090-0012-5A-crawler-results.json",
+        "baidu-090-0012-6D-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -6843,11 +7095,11 @@
       "name": "新乡市",
       "province": "河南省",
       "coordinateSystem": "BD-09",
-      "count": 10585,
+      "count": 10769,
       "bounds": [
         113.46011243641689,
         34.88373924147865,
-        114.71482254392018,
+        114.71608493265335,
         35.78322318230163
       ],
       "files": [
@@ -6875,7 +7127,11 @@
         "baidu-090-0012-3O-crawler-results.json",
         "baidu-090-0012-5C-crawler-results.json",
         "baidu-090-0012-5D-crawler-results.json",
-        "baidu-090-0012-5G-crawler-results.json"
+        "baidu-090-0012-5G-crawler-results.json",
+        "baidu-090-0012-5Q-crawler-results.json",
+        "baidu-090-0012-5R-crawler-results.json",
+        "baidu-090-0012-5X-crawler-results.json",
+        "baidu-090-0012-6B-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -6892,7 +7148,7 @@
       "name": "焦作市",
       "province": "河南省",
       "coordinateSystem": "BD-09",
-      "count": 117668,
+      "count": 118351,
       "bounds": [
         112.64563814408835,
         34.8440643293298,
@@ -6919,7 +7175,9 @@
         "baidu-090-0001-6S-crawler-results.json",
         "12.6.zip",
         "12.7.zip",
-        "baidu-090-0012-5D-crawler-results.json"
+        "baidu-090-0012-5D-crawler-results.json",
+        "baidu-090-0012-5R-crawler-results.json",
+        "baidu-090-0012-5X-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -7081,7 +7339,7 @@
       "name": "南阳市",
       "province": "河南省",
       "coordinateSystem": "BD-09",
-      "count": 106070,
+      "count": 106426,
       "bounds": [
         111.4626297542911,
         31.672490458903408,
@@ -7104,7 +7362,9 @@
         "12.6.zip",
         "12.7.zip",
         "baidu-090-0012-3O-crawler-results.json",
-        "baidu-090-0012-5H-crawler-results.json"
+        "baidu-090-0012-5H-crawler-results.json",
+        "baidu-090-0012-5R-crawler-results.json",
+        "baidu-090-0012-6I-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -7163,7 +7423,7 @@
       "name": "信阳市",
       "province": "河南省",
       "coordinateSystem": "BD-09",
-      "count": 105622,
+      "count": 105715,
       "bounds": [
         113.76114188908514,
         31.60284536472839,
@@ -7188,7 +7448,12 @@
         "baidu-090-0012-5D-crawler-results.json",
         "baidu-090-0012-5E-crawler-results.json",
         "baidu-090-0012-5F-crawler-results.json",
-        "baidu-090-0012-5H-crawler-results.json"
+        "baidu-090-0012-5H-crawler-results.json",
+        "baidu-090-0012-5Q-crawler-results.json",
+        "baidu-090-0012-5T-crawler-results.json",
+        "baidu-090-0012-5Z-crawler-results.json",
+        "baidu-090-0012-6B-crawler-results.json",
+        "baidu-090-0012-6I-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -7205,7 +7470,7 @@
       "name": "周口市",
       "province": "河南省",
       "coordinateSystem": "BD-09",
-      "count": 106820,
+      "count": 106936,
       "bounds": [
         114.28061211295363,
         33.3487750602176,
@@ -7225,7 +7490,8 @@
         "baidu-090-0001-5S-crawler-results.json",
         "baidu-090-0001-6S-crawler-results.json",
         "12.6.zip",
-        "12.7.zip"
+        "12.7.zip",
+        "baidu-090-0012-5X-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -7242,7 +7508,7 @@
       "name": "驻马店市",
       "province": "河南省",
       "coordinateSystem": "BD-09",
-      "count": 103512,
+      "count": 103632,
       "bounds": [
         113.2981578052471,
         32.59055853448039,
@@ -7266,7 +7532,10 @@
         "baidu-090-0012-3O-crawler-results.json",
         "baidu-090-0012-5D-crawler-results.json",
         "baidu-090-0012-5G-crawler-results.json",
-        "baidu-090-0012-5H-crawler-results.json"
+        "baidu-090-0012-5H-crawler-results.json",
+        "baidu-090-0012-5X-crawler-results.json",
+        "baidu-090-0012-6B-crawler-results.json",
+        "baidu-090-0012-6L-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -7312,7 +7581,7 @@
       "name": "武汉市",
       "province": "湖北省",
       "coordinateSystem": "BD-09",
-      "count": 127264,
+      "count": 128718,
       "bounds": [
         113.71587573545405,
         30.006679705247493,
@@ -7370,7 +7639,10 @@
         "baidu-090-0012-2S-crawler-results.json",
         "baidu-090-0012-5E-crawler-results.json",
         "baidu-090-0012-5F-crawler-results.json",
-        "baidu-090-0012-5H-crawler-results.json"
+        "baidu-090-0012-5H-crawler-results.json",
+        "baidu-090-0012-5A-crawler-results.json",
+        "baidu-090-0012-5X-crawler-results.json",
+        "baidu-090-0012-6B-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -7463,7 +7735,7 @@
       "name": "宜昌市",
       "province": "湖北省",
       "coordinateSystem": "BD-09",
-      "count": 106684,
+      "count": 106689,
       "bounds": [
         110.75453418177926,
         30.360563667902163,
@@ -7494,7 +7766,8 @@
         "baidu-090-0001-9G-crawler-results.json",
         "baidu-090-0001-9M-crawler-results.json",
         "12.6.zip",
-        "12.7.zip"
+        "12.7.zip",
+        "baidu-090-0012-6I-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -7636,7 +7909,7 @@
       "name": "孝感市",
       "province": "湖北省",
       "coordinateSystem": "BD-09",
-      "count": 51883,
+      "count": 52309,
       "bounds": [
         113.40451370331839,
         30.394800875757483,
@@ -7665,7 +7938,9 @@
         "baidu-090-0001-9N-crawler-results.json",
         "12.6.zip",
         "12.7.zip",
-        "baidu-090-0012-2R-crawler-results.json"
+        "baidu-090-0012-2R-crawler-results.json",
+        "baidu-090-0012-5Q-crawler-results.json",
+        "baidu-090-0012-6G-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -7720,7 +7995,7 @@
       "name": "黄冈市",
       "province": "湖北省",
       "coordinateSystem": "BD-09",
-      "count": 102498,
+      "count": 102503,
       "bounds": [
         114.52285860898213,
         29.752153206341283,
@@ -7748,7 +8023,8 @@
         "12.7.zip",
         "baidu-090-0012-2R-crawler-results.json",
         "baidu-090-0012-2S-crawler-results.json",
-        "baidu-090-0012-5E-crawler-results.json"
+        "baidu-090-0012-5E-crawler-results.json",
+        "baidu-090-0012-6B-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -8007,7 +8283,7 @@
       "name": "长沙市",
       "province": "湖南省",
       "coordinateSystem": "BD-09",
-      "count": 119013,
+      "count": 119411,
       "bounds": [
         112.49004191381346,
         27.86300761767947,
@@ -8045,7 +8321,10 @@
         "baidu-090-0012-2R-crawler-results.json",
         "baidu-090-0012-2S-crawler-results.json",
         "baidu-090-0012-5E-crawler-results.json",
-        "baidu-090-0012-5H-crawler-results.json"
+        "baidu-090-0012-5H-crawler-results.json",
+        "baidu-090-0012-5X-crawler-results.json",
+        "baidu-090-0012-6G-crawler-results.json",
+        "baidu-090-0012-6I-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -8062,7 +8341,7 @@
       "name": "株洲市",
       "province": "湖南省",
       "coordinateSystem": "BD-09",
-      "count": 105901,
+      "count": 106164,
       "bounds": [
         113.01071209401017,
         26.414031707434802,
@@ -8086,7 +8365,8 @@
         "12.6.zip",
         "12.7.zip",
         "baidu-090-0012-2S-crawler-results.json",
-        "baidu-090-0012-5E-crawler-results.json"
+        "baidu-090-0012-5E-crawler-results.json",
+        "baidu-090-0012-6I-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -8103,7 +8383,7 @@
       "name": "湘潭市",
       "province": "湖南省",
       "coordinateSystem": "BD-09",
-      "count": 107141,
+      "count": 109608,
       "bounds": [
         112.13204228514287,
         27.363357738078985,
@@ -8125,7 +8405,8 @@
         "baidu-090-0001-9A-crawler-results.json",
         "baidu-090-0001-9N-crawler-results.json",
         "baidu-090-0012-2S-crawler-results.json",
-        "baidu-090-0012-5E-crawler-results.json"
+        "baidu-090-0012-5E-crawler-results.json",
+        "baidu-090-0012-6I-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -8142,7 +8423,7 @@
       "name": "衡阳市",
       "province": "湖南省",
       "coordinateSystem": "BD-09",
-      "count": 111150,
+      "count": 111312,
       "bounds": [
         111.96352879525958,
         26.160977805465674,
@@ -8171,7 +8452,8 @@
         "12.6.zip",
         "12.7.zip",
         "baidu-090-0012-2S-crawler-results.json",
-        "baidu-090-0012-5E-crawler-results.json"
+        "baidu-090-0012-5E-crawler-results.json",
+        "baidu-090-0012-6I-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -8188,7 +8470,7 @@
       "name": "邵阳市",
       "province": "湖南省",
       "coordinateSystem": "BD-09",
-      "count": 100874,
+      "count": 100876,
       "bounds": [
         110.15111925125838,
         26.35096952818944,
@@ -8208,7 +8490,8 @@
         "12.6.zip",
         "12.7.zip",
         "baidu-090-0012-2S-crawler-results.json",
-        "baidu-090-0012-5E-crawler-results.json"
+        "baidu-090-0012-5E-crawler-results.json",
+        "baidu-090-0012-4C-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -8225,7 +8508,7 @@
       "name": "岳阳市",
       "province": "湖南省",
       "coordinateSystem": "BD-09",
-      "count": 102195,
+      "count": 102205,
       "bounds": [
         112.41922211251618,
         28.66812470831254,
@@ -8248,7 +8531,9 @@
         "12.6.zip",
         "12.7.zip",
         "baidu-090-0012-5E-crawler-results.json",
-        "baidu-090-0012-5F-crawler-results.json"
+        "baidu-090-0012-5F-crawler-results.json",
+        "baidu-090-0012-5Q-crawler-results.json",
+        "baidu-090-0012-5S-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -8265,7 +8550,7 @@
       "name": "常德市",
       "province": "湖南省",
       "coordinateSystem": "BD-09",
-      "count": 56047,
+      "count": 56330,
       "bounds": [
         111.24958081854976,
         28.60576673431653,
@@ -8283,7 +8568,10 @@
         "baidu-090-0001-2E-crawler-results.json",
         "baidu-090-0001-6G-crawler-results.json",
         "baidu-090-0001-9A-crawler-results.json",
-        "baidu-090-0012-5L-crawler-results.json"
+        "baidu-090-0012-5L-crawler-results.json",
+        "baidu-090-0012-5Q-crawler-results.json",
+        "baidu-090-0012-5R-crawler-results.json",
+        "baidu-090-0012-5X-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -8553,7 +8841,7 @@
       "name": "广州市",
       "province": "广东省",
       "coordinateSystem": "BD-09",
-      "count": 181665,
+      "count": 183084,
       "bounds": [
         112.87475966359739,
         22.30565909586403,
@@ -8639,7 +8927,13 @@
         "baidu-090-0012-3O-crawler-results.json",
         "baidu-090-0012-5E-crawler-results.json",
         "baidu-090-0012-5L-crawler-results.json",
-        "baidu-090-0012-5O-crawler-results.json"
+        "baidu-090-0012-5O-crawler-results.json",
+        "baidu-090-0012-5A-crawler-results.json",
+        "baidu-090-0012-5Q-crawler-results.json",
+        "baidu-090-0012-5R-crawler-results.json",
+        "baidu-090-0012-6B-crawler-results.json",
+        "baidu-090-0012-6G-crawler-results.json",
+        "baidu-090-0012-6I-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -8656,11 +8950,11 @@
       "name": "韶关市",
       "province": "广东省",
       "coordinateSystem": "BD-09",
-      "count": 56220,
+      "count": 56424,
       "bounds": [
         112.96222910836387,
         23.94999018427441,
-        114.39653644786718,
+        114.56911854306493,
         25.374316618465958
       ],
       "files": [
@@ -8682,7 +8976,9 @@
         "baidu-090-0001-9N-crawler-results.json",
         "12.6.zip",
         "12.7.zip",
-        "baidu-090-0012-5E-crawler-results.json"
+        "baidu-090-0012-5E-crawler-results.json",
+        "baidu-090-0012-5A-crawler-results.json",
+        "baidu-090-0012-5X-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -8699,7 +8995,7 @@
       "name": "深圳市",
       "province": "广东省",
       "coordinateSystem": "BD-09",
-      "count": 114559,
+      "count": 114889,
       "bounds": [
         113.76838298014302,
         22.463259105542395,
@@ -8761,7 +9057,11 @@
         "baidu-090-0012-3O-crawler-results.json",
         "baidu-090-0012-5E-crawler-results.json",
         "baidu-090-0012-5H-crawler-results.json",
-        "baidu-090-0012-5O-crawler-results.json"
+        "baidu-090-0012-5O-crawler-results.json",
+        "baidu-090-0012-5A-crawler-results.json",
+        "baidu-090-0012-5Q-crawler-results.json",
+        "baidu-090-0012-5R-crawler-results.json",
+        "baidu-090-0012-6G-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -8778,7 +9078,7 @@
       "name": "珠海市",
       "province": "广东省",
       "coordinateSystem": "BD-09",
-      "count": 114246,
+      "count": 114249,
       "bounds": [
         113.13665659257015,
         21.921324464924606,
@@ -8806,7 +9106,8 @@
         "12.6.zip",
         "12.7.zip",
         "baidu-090-0012-2A-crawler-results.json",
-        "baidu-090-0012-5E-crawler-results.json"
+        "baidu-090-0012-5E-crawler-results.json",
+        "baidu-090-0012-6G-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -8829,7 +9130,7 @@
       "name": "汕头市",
       "province": "广东省",
       "coordinateSystem": "BD-09",
-      "count": 108440,
+      "count": 108447,
       "bounds": [
         116.3029990920753,
         23.104477507312087,
@@ -8855,7 +9156,8 @@
         "baidu-090-0001-9R-crawler-results.json",
         "12.6.zip",
         "12.7.zip",
-        "baidu-090-0012-5O-crawler-results.json"
+        "baidu-090-0012-5O-crawler-results.json",
+        "baidu-090-0012-5R-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -8872,7 +9174,7 @@
       "name": "佛山市",
       "province": "广东省",
       "coordinateSystem": "BD-09",
-      "count": 129151,
+      "count": 129215,
       "bounds": [
         112.30805078704621,
         22.179708031169703,
@@ -8928,7 +9230,10 @@
         "baidu-090-0012-2A-crawler-results.json",
         "baidu-090-0012-2S-crawler-results.json",
         "baidu-090-0012-5E-crawler-results.json",
-        "baidu-090-0012-5H-crawler-results.json"
+        "baidu-090-0012-5H-crawler-results.json",
+        "baidu-090-0012-5A-crawler-results.json",
+        "baidu-090-0012-5X-crawler-results.json",
+        "baidu-090-0012-6I-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -8945,7 +9250,7 @@
       "name": "江门市",
       "province": "广东省",
       "coordinateSystem": "BD-09",
-      "count": 129155,
+      "count": 130170,
       "bounds": [
         112.17371180315935,
         21.725823784258395,
@@ -8973,7 +9278,9 @@
         "baidu-090-0001-8P-crawler-results.json",
         "baidu-090-0001-8V-crawler-results.json",
         "baidu-090-0001-8W-crawler-results.json",
-        "baidu-090-0001-8Y-crawler-results.json"
+        "baidu-090-0001-8Y-crawler-results.json",
+        "baidu-090-0012-5A-crawler-results.json",
+        "baidu-090-0012-5X-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -8990,7 +9297,7 @@
       "name": "湛江市",
       "province": "广东省",
       "coordinateSystem": "BD-09",
-      "count": 117418,
+      "count": 117423,
       "bounds": [
         109.06213593634074,
         20.272799048965506,
@@ -9013,7 +9320,8 @@
         "baidu-090-0001-8P-crawler-results.json",
         "baidu-090-0001-8V-crawler-results.json",
         "12.6.zip",
-        "12.7.zip"
+        "12.7.zip",
+        "baidu-090-0012-5A-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -9110,7 +9418,7 @@
       "name": "惠州市",
       "province": "广东省",
       "coordinateSystem": "BD-09",
-      "count": 136716,
+      "count": 138646,
       "bounds": [
         113.85147296121617,
         22.56194572687475,
@@ -9139,7 +9447,10 @@
         "baidu-090-0001-9P-crawler-results.json",
         "baidu-090-0012-3O-crawler-results.json",
         "baidu-090-0012-5D-crawler-results.json",
-        "baidu-090-0012-5H-crawler-results.json"
+        "baidu-090-0012-5H-crawler-results.json",
+        "baidu-090-0012-5A-crawler-results.json",
+        "baidu-090-0012-5Q-crawler-results.json",
+        "baidu-090-0012-5R-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -9156,7 +9467,7 @@
       "name": "梅州市",
       "province": "广东省",
       "coordinateSystem": "BD-09",
-      "count": 106053,
+      "count": 106405,
       "bounds": [
         115.40334630379066,
         23.53366225798472,
@@ -9185,7 +9496,8 @@
         "baidu-090-0001-9G-crawler-results.json",
         "baidu-090-0001-9M-crawler-results.json",
         "baidu-090-0001-9N-crawler-results.json",
-        "baidu-090-0001-9O-crawler-results.json"
+        "baidu-090-0001-9O-crawler-results.json",
+        "baidu-090-0012-5A-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -9239,7 +9551,7 @@
       "name": "河源市",
       "province": "广东省",
       "coordinateSystem": "BD-09",
-      "count": 59084,
+      "count": 59578,
       "bounds": [
         114.48306940913982,
         23.329096641574512,
@@ -9261,7 +9573,8 @@
         "baidu-090-0001-9C-crawler-results.json",
         "baidu-090-0001-9N-crawler-results.json",
         "baidu-090-0001-9O-crawler-results.json",
-        "baidu-090-0012-5D-crawler-results.json"
+        "baidu-090-0012-5D-crawler-results.json",
+        "baidu-090-0012-6G-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -9320,11 +9633,11 @@
       "name": "清远市",
       "province": "广东省",
       "coordinateSystem": "BD-09",
-      "count": 110164,
+      "count": 111000,
       "bounds": [
         111.94924546816398,
         23.469269964583997,
-        113.63671299691401,
+        113.87697513599161,
         25.087850527708888
       ],
       "files": [
@@ -9349,7 +9662,10 @@
         "baidu-090-0001-8Y-crawler-results.json",
         "12.6.zip",
         "12.7.zip",
-        "baidu-090-0012-5D-crawler-results.json"
+        "baidu-090-0012-5D-crawler-results.json",
+        "baidu-090-0012-5A-crawler-results.json",
+        "baidu-090-0012-5X-crawler-results.json",
+        "baidu-090-0012-6G-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -9366,7 +9682,7 @@
       "name": "东莞市",
       "province": "广东省",
       "coordinateSystem": "BD-09",
-      "count": 116566,
+      "count": 117481,
       "bounds": [
         113.54089532955442,
         22.666432593583945,
@@ -9406,7 +9722,12 @@
         "baidu-090-0001-9B-crawler-results.json",
         "baidu-090-0001-9P-crawler-results.json",
         "baidu-090-0001-9R-crawler-results.json",
-        "baidu-090-0012-2R-crawler-results.json"
+        "baidu-090-0012-2R-crawler-results.json",
+        "baidu-090-0012-5A-crawler-results.json",
+        "baidu-090-0012-5Q-crawler-results.json",
+        "baidu-090-0012-5X-crawler-results.json",
+        "baidu-090-0012-6B-crawler-results.json",
+        "baidu-090-0012-6G-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -9423,7 +9744,7 @@
       "name": "中山市",
       "province": "广东省",
       "coordinateSystem": "BD-09",
-      "count": 109075,
+      "count": 109122,
       "bounds": [
         113.16598184402771,
         22.229602144959664,
@@ -9454,7 +9775,9 @@
         "baidu-090-0001-9B-crawler-results.json",
         "baidu-090-0012-2A-crawler-results.json",
         "baidu-090-0012-2S-crawler-results.json",
-        "baidu-090-0012-5D-crawler-results.json"
+        "baidu-090-0012-5D-crawler-results.json",
+        "baidu-090-0012-5A-crawler-results.json",
+        "baidu-090-0012-6G-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -9471,7 +9794,7 @@
       "name": "潮州市",
       "province": "广东省",
       "coordinateSystem": "BD-09",
-      "count": 53698,
+      "count": 55922,
       "bounds": [
         116.4422921410175,
         23.435275961162247,
@@ -9494,7 +9817,8 @@
         "baidu-090-0001-6P-crawler-results.json",
         "baidu-090-0001-8X-crawler-results.json",
         "baidu-090-0001-9R-crawler-results.json",
-        "baidu-090-0012-5L-crawler-results.json"
+        "baidu-090-0012-5L-crawler-results.json",
+        "baidu-090-0012-5A-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -9511,7 +9835,7 @@
       "name": "揭阳市",
       "province": "广东省",
       "coordinateSystem": "BD-09",
-      "count": 109352,
+      "count": 109358,
       "bounds": [
         115.750772337629,
         22.942728052156987,
@@ -9535,7 +9859,8 @@
         "baidu-090-0001-8M-crawler-results.json",
         "baidu-090-0001-8Y-crawler-results.json",
         "12.6.zip",
-        "12.7.zip"
+        "12.7.zip",
+        "baidu-090-0012-5R-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -9593,7 +9918,7 @@
       "name": "南宁市",
       "province": "广西壮族自治区",
       "coordinateSystem": "BD-09",
-      "count": 123438,
+      "count": 123604,
       "bounds": [
         107.58549828528803,
         22.26145086834492,
@@ -9633,7 +9958,8 @@
         "12.6.zip",
         "12.7.zip",
         "baidu-090-0012-2S-crawler-results.json",
-        "baidu-090-0012-5E-crawler-results.json"
+        "baidu-090-0012-5E-crawler-results.json",
+        "baidu-090-0012-5X-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -9650,7 +9976,7 @@
       "name": "柳州市",
       "province": "广西壮族自治区",
       "coordinateSystem": "BD-09",
-      "count": 111537,
+      "count": 112144,
       "bounds": [
         108.97712129104058,
         23.953849057890196,
@@ -9677,7 +10003,8 @@
         "baidu-090-0001-8Y-crawler-results.json",
         "12.6.zip",
         "12.7.zip",
-        "baidu-090-0012-2S-crawler-results.json"
+        "baidu-090-0012-2S-crawler-results.json",
+        "baidu-090-0012-5X-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -9694,7 +10021,7 @@
       "name": "桂林市",
       "province": "广西壮族自治区",
       "coordinateSystem": "BD-09",
-      "count": 109496,
+      "count": 109570,
       "bounds": [
         109.65123193365143,
         24.424066845459887,
@@ -9723,7 +10050,8 @@
         "baidu-090-0001-8X-crawler-results.json",
         "baidu-090-0001-8Y-crawler-results.json",
         "12.6.zip",
-        "12.7.zip"
+        "12.7.zip",
+        "baidu-090-0012-5X-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -9859,7 +10187,7 @@
       "name": "钦州市",
       "province": "广西壮族自治区",
       "coordinateSystem": "BD-09",
-      "count": 69324,
+      "count": 69335,
       "bounds": [
         108.20474644601448,
         21.60547601834442,
@@ -9884,7 +10212,8 @@
         "baidu-090-0001-8X-crawler-results.json",
         "baidu-090-0001-9R-crawler-results.json",
         "12.6.zip",
-        "12.7.zip"
+        "12.7.zip",
+        "baidu-090-0012-6G-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -9978,11 +10307,11 @@
       "name": "百色市",
       "province": "广西壮族自治区",
       "coordinateSystem": "BD-09",
-      "count": 51221,
+      "count": 51222,
       "bounds": [
         105.66895871936396,
         22.99476183627851,
-        107.58370230308252,
+        107.8151701210509,
         24.78582436239044
       ],
       "files": [
@@ -9999,7 +10328,8 @@
         "baidu-090-0001-8X-crawler-results.json",
         "12.6.zip",
         "12.7.zip",
-        "baidu-090-0012-5L-crawler-results.json"
+        "baidu-090-0012-5L-crawler-results.json",
+        "baidu-090-0012-6I-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -10164,7 +10494,7 @@
       "name": "海口市",
       "province": "海南省",
       "coordinateSystem": "BD-09",
-      "count": 105257,
+      "count": 105260,
       "bounds": [
         109.84314807867295,
         18.397524481014692,
@@ -10195,7 +10525,9 @@
         "baidu-090-0001-8Y-crawler-results.json",
         "12.6.zip",
         "12.7.zip",
-        "baidu-090-0012-2R-crawler-results.json"
+        "baidu-090-0012-2R-crawler-results.json",
+        "baidu-090-0012-5Q-crawler-results.json",
+        "baidu-090-0012-5R-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -10697,7 +11029,7 @@
       "name": "重庆市",
       "province": "重庆市",
       "coordinateSystem": "BD-09",
-      "count": 111861,
+      "count": 112080,
       "bounds": [
         105.40117447574184,
         28.3724732174803,
@@ -10748,7 +11080,12 @@
         "baidu-090-0012-5H-crawler-results.json",
         "baidu-090-0012-5K-crawler-results.json",
         "baidu-090-0012-5L-crawler-results.json",
-        "baidu-090-0012-5O-crawler-results.json"
+        "baidu-090-0012-5O-crawler-results.json",
+        "baidu-090-0012-4C-crawler-results.json",
+        "baidu-090-0012-5A-crawler-results.json",
+        "baidu-090-0012-5Q-crawler-results.json",
+        "baidu-090-0012-5X-crawler-results.json",
+        "baidu-090-0012-6G-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -10765,7 +11102,7 @@
       "name": "成都市",
       "province": "四川省",
       "coordinateSystem": "BD-09",
-      "count": 122718,
+      "count": 123345,
       "bounds": [
         103.44773612396234,
         30.190916302876442,
@@ -10802,7 +11139,12 @@
         "baidu-090-0012-2S-crawler-results.json",
         "baidu-090-0012-5E-crawler-results.json",
         "baidu-090-0012-5L-crawler-results.json",
-        "baidu-090-0012-5O-crawler-results.json"
+        "baidu-090-0012-5O-crawler-results.json",
+        "baidu-090-0012-5A-crawler-results.json",
+        "baidu-090-0012-5Q-crawler-results.json",
+        "baidu-090-0012-5R-crawler-results.json",
+        "baidu-090-0012-5X-crawler-results.json",
+        "baidu-090-0012-6I-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -10927,7 +11269,7 @@
       "name": "德阳市",
       "province": "四川省",
       "coordinateSystem": "BD-09",
-      "count": 104727,
+      "count": 104730,
       "bounds": [
         104.02262380287743,
         30.90337037222002,
@@ -10949,7 +11291,8 @@
         "baidu-090-0001-6B-crawler-results.json",
         "12.6.zip",
         "12.7.zip",
-        "baidu-090-0012-5L-crawler-results.json"
+        "baidu-090-0012-5L-crawler-results.json",
+        "baidu-090-0012-5A-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -10966,7 +11309,7 @@
       "name": "绵阳市",
       "province": "四川省",
       "coordinateSystem": "BD-09",
-      "count": 111543,
+      "count": 111546,
       "bounds": [
         104.42066755570676,
         31.07351801220466,
@@ -10992,7 +11335,8 @@
         "baidu-090-0001-9E-crawler-results.json",
         "12.6.zip",
         "12.7.zip",
-        "baidu-090-0012-5L-crawler-results.json"
+        "baidu-090-0012-5L-crawler-results.json",
+        "baidu-090-0012-5X-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -11473,7 +11817,7 @@
       "name": "甘孜藏族自治州",
       "province": "四川省",
       "coordinateSystem": "BD-09",
-      "count": 20860,
+      "count": 20903,
       "bounds": [
         98.0980735442582,
         28.17284985861659,
@@ -11493,7 +11837,10 @@
         "baidu-090-0001-9E-crawler-results.json",
         "12.6.zip",
         "12.7.zip",
-        "baidu-090-0012-3O-crawler-results.json"
+        "baidu-090-0012-3O-crawler-results.json",
+        "baidu-090-0012-5Q-crawler-results.json",
+        "baidu-090-0012-5R-crawler-results.json",
+        "baidu-090-0012-6I-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -11628,7 +11975,7 @@
       "name": "遵义市",
       "province": "贵州省",
       "coordinateSystem": "BD-09",
-      "count": 53607,
+      "count": 53675,
       "bounds": [
         105.6899660645637,
         27.214714229423695,
@@ -11654,7 +12001,8 @@
         "baidu-090-0001-8C-crawler-results.json",
         "baidu-090-0001-8G-crawler-results.json",
         "12.6.zip",
-        "12.7.zip"
+        "12.7.zip",
+        "baidu-090-0012-6I-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -11816,10 +12164,10 @@
       "name": "黔东南苗族侗族自治州",
       "province": "贵州省",
       "coordinateSystem": "BD-09",
-      "count": 27737,
+      "count": 27738,
       "bounds": [
         107.5285193956228,
-        25.732049449164588,
+        25.725748210137347,
         109.23250927795128,
         27.189649573898745
       ],
@@ -11834,7 +12182,8 @@
         "baidu-090-0001-5X-crawler-results.json",
         "baidu-090-0001-6G-crawler-results.json",
         "12.6.zip",
-        "12.7.zip"
+        "12.7.zip",
+        "baidu-090-0012-5X-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -11892,7 +12241,7 @@
       "name": "昆明市",
       "province": "云南省",
       "coordinateSystem": "BD-09",
-      "count": 116883,
+      "count": 116979,
       "bounds": [
         102.38183481893397,
         24.494973472785,
@@ -11930,7 +12279,8 @@
         "12.7.zip",
         "baidu-090-0012-2S-crawler-results.json",
         "baidu-090-0012-3O-crawler-results.json",
-        "baidu-090-0012-5E-crawler-results.json"
+        "baidu-090-0012-5E-crawler-results.json",
+        "baidu-090-0012-5X-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -12367,7 +12717,7 @@
       "name": "大理白族自治州",
       "province": "云南省",
       "coordinateSystem": "BD-09",
-      "count": 110739,
+      "count": 111019,
       "bounds": [
         99.1062550488335,
         24.747562677652507,
@@ -12399,7 +12749,9 @@
         "12.6.zip",
         "12.7.zip",
         "baidu-090-0012-3O-crawler-results.json",
-        "baidu-090-0012-5L-crawler-results.json"
+        "baidu-090-0012-5L-crawler-results.json",
+        "baidu-090-0012-5A-crawler-results.json",
+        "baidu-090-0012-5Q-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -12485,7 +12837,7 @@
       "name": "迪庆藏族自治州",
       "province": "云南省",
       "coordinateSystem": "BD-09",
-      "count": 32791,
+      "count": 32831,
       "bounds": [
         98.9158766836918,
         26.880442772203374,
@@ -12503,7 +12855,8 @@
         "baidu-090-0001-6B-crawler-results.json",
         "baidu-090-0001-6J-crawler-results.json",
         "baidu-090-0001-6L-crawler-results.json",
-        "baidu-090-0001-6N-crawler-results.json"
+        "baidu-090-0001-6N-crawler-results.json",
+        "baidu-090-0012-5Q-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -12520,7 +12873,7 @@
       "name": "拉萨市",
       "province": "西藏自治区",
       "coordinateSystem": "BD-09",
-      "count": 135298,
+      "count": 135303,
       "bounds": [
         89.99161966435473,
         29.252013508708725,
@@ -12540,7 +12893,8 @@
         "baidu-090-0001-2S-crawler-results.json",
         "12.6.zip",
         "12.7.zip",
-        "baidu-090-0012-5L-crawler-results.json"
+        "baidu-090-0012-5L-crawler-results.json",
+        "baidu-090-0012-5R-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 2,
@@ -12568,7 +12922,7 @@
       "name": "日喀则市",
       "province": "西藏自治区",
       "coordinateSystem": "BD-09",
-      "count": 26339,
+      "count": 26340,
       "bounds": [
         85.97111061503097,
         27.47540020399537,
@@ -12588,7 +12942,8 @@
         "baidu-090-0001-7M-crawler-results.json",
         "12.6.zip",
         "12.7.zip",
-        "baidu-090-0012-5L-crawler-results.json"
+        "baidu-090-0012-5L-crawler-results.json",
+        "baidu-090-0012-5Q-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -12605,7 +12960,7 @@
       "name": "昌都市",
       "province": "西藏自治区",
       "coordinateSystem": "BD-09",
-      "count": 4428,
+      "count": 4471,
       "bounds": [
         95.59187971878346,
         29.667894703671173,
@@ -12620,7 +12975,8 @@
         "baidu-090-0001-7I-crawler-results.json",
         "baidu-090-0001-7O-crawler-results.json",
         "12.6.zip",
-        "12.7.zip"
+        "12.7.zip",
+        "baidu-090-0012-6I-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -12636,7 +12992,7 @@
       "name": "林芝市",
       "province": "西藏自治区",
       "coordinateSystem": "BD-09",
-      "count": 12478,
+      "count": 13131,
       "bounds": [
         92.33222428850613,
         28.662221185394632,
@@ -12651,7 +13007,9 @@
         "baidu-010-0000-5B-crawler-results.json",
         "baidu-090-0001-2R-crawler-results.json",
         "baidu-090-0001-2S-crawler-results.json",
-        "baidu-090-0012-5L-crawler-results.json"
+        "baidu-090-0012-5L-crawler-results.json",
+        "baidu-090-0012-5Q-crawler-results.json",
+        "baidu-090-0012-5R-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -12667,7 +13025,7 @@
       "name": "山南市",
       "province": "西藏自治区",
       "coordinateSystem": "BD-09",
-      "count": 14656,
+      "count": 14681,
       "bounds": [
         90.19916488795587,
         27.99454835141102,
@@ -12681,7 +13039,8 @@
         "山南市（10000 个位置）.json",
         "baidu-010-0000-5B-crawler-results.json",
         "baidu-090-0001-2S-crawler-results.json",
-        "baidu-090-0012-5L-crawler-results.json"
+        "baidu-090-0012-5L-crawler-results.json",
+        "baidu-090-0012-5Q-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -12697,7 +13056,7 @@
       "name": "那曲市",
       "province": "西藏自治区",
       "coordinateSystem": "BD-09",
-      "count": 9276,
+      "count": 9277,
       "bounds": [
         87.23085429311604,
         30.640307293322387,
@@ -12713,7 +13072,8 @@
         "baidu-090-0001-7I-crawler-results.json",
         "baidu-090-0001-7O-crawler-results.json",
         "12.6.zip",
-        "12.7.zip"
+        "12.7.zip",
+        "baidu-090-0012-5R-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -12729,7 +13089,7 @@
       "name": "阿里地区",
       "province": "西藏自治区",
       "coordinateSystem": "BD-09",
-      "count": 2705,
+      "count": 2732,
       "bounds": [
         79.79903599713927,
         30.285221560753694,
@@ -12744,7 +13104,8 @@
         "baidu-090-0001-7K-crawler-results.json",
         "baidu-090-0001-7M-crawler-results.json",
         "12.6.zip",
-        "12.7.zip"
+        "12.7.zip",
+        "baidu-090-0012-5R-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -12760,7 +13121,7 @@
       "name": "西安市",
       "province": "陕西省",
       "coordinateSystem": "BD-09",
-      "count": 141655,
+      "count": 142613,
       "bounds": [
         107.9826601842253,
         33.74366345575056,
@@ -12799,7 +13160,14 @@
         "baidu-090-0012-5C-crawler-results.json",
         "baidu-090-0012-5D-crawler-results.json",
         "baidu-090-0012-5F-crawler-results.json",
-        "baidu-090-0012-5O-crawler-results.json"
+        "baidu-090-0012-5O-crawler-results.json",
+        "baidu-090-0012-5Q-crawler-results.json",
+        "baidu-090-0012-5R-crawler-results.json",
+        "baidu-090-0012-5S-crawler-results.json",
+        "baidu-090-0012-5T-crawler-results.json",
+        "baidu-090-0012-5X-crawler-results.json",
+        "baidu-090-0012-5Y-crawler-results.json",
+        "baidu-090-0012-6B-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -12849,7 +13217,7 @@
       "name": "宝鸡市",
       "province": "陕西省",
       "coordinateSystem": "BD-09",
-      "count": 119089,
+      "count": 119947,
       "bounds": [
         106.34993287744048,
         33.70206607726133,
@@ -12875,7 +13243,8 @@
         "12.7.zip",
         "baidu-090-0012-5C-crawler-results.json",
         "baidu-090-0012-5L-crawler-results.json",
-        "baidu-090-0012-5N-crawler-results.json"
+        "baidu-090-0012-5N-crawler-results.json",
+        "baidu-090-0012-5A-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -12892,7 +13261,7 @@
       "name": "咸阳市",
       "province": "陕西省",
       "coordinateSystem": "BD-09",
-      "count": 121514,
+      "count": 121515,
       "bounds": [
         107.7100176348251,
         34.21662561641199,
@@ -12922,7 +13291,8 @@
         "12.6.zip",
         "12.7.zip",
         "baidu-090-0012-2R-crawler-results.json",
-        "baidu-090-0012-5D-crawler-results.json"
+        "baidu-090-0012-5D-crawler-results.json",
+        "baidu-090-0012-5X-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -13115,7 +13485,7 @@
       "name": "兰州市",
       "province": "甘肃省",
       "coordinateSystem": "BD-09",
-      "count": 102557,
+      "count": 102620,
       "bounds": [
         102.8373210909415,
         35.8000217045148,
@@ -13141,7 +13511,9 @@
         "baidu-090-0001-8Q-crawler-results.json",
         "baidu-090-0001-9I-crawler-results.json",
         "12.6.zip",
-        "12.7.zip"
+        "12.7.zip",
+        "baidu-090-0012-6B-crawler-results.json",
+        "baidu-090-0012-6G-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -13563,7 +13935,7 @@
       "name": "西宁市",
       "province": "青海省",
       "coordinateSystem": "BD-09",
-      "count": 100997,
+      "count": 101101,
       "bounds": [
         101.10197421802833,
         36.483056393734365,
@@ -13587,7 +13959,9 @@
         "baidu-090-0001-7N-crawler-results.json",
         "baidu-090-0001-7P-crawler-results.json",
         "12.6.zip",
-        "12.7.zip"
+        "12.7.zip",
+        "baidu-090-0012-5Q-crawler-results.json",
+        "baidu-090-0012-5T-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -13958,7 +14332,7 @@
       "name": "乌鲁木齐市",
       "province": "新疆维吾尔自治区",
       "coordinateSystem": "BD-09",
-      "count": 22919,
+      "count": 22930,
       "bounds": [
         87.22636150793844,
         43.272454357582035,
@@ -13985,7 +14359,8 @@
         "12.6.zip",
         "12.7.zip",
         "baidu-090-0012-2R-crawler-results.json",
-        "baidu-090-0012-5O-crawler-results.json"
+        "baidu-090-0012-5O-crawler-results.json",
+        "baidu-090-0012-6B-crawler-results.json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -14861,11 +15236,11 @@
     }
   ],
   "importSummary": {
-    "sourceFiles": 711,
-    "rawRecords": 22073158,
-    "uniquePanoids": 21613822,
+    "sourceFiles": 729,
+    "rawRecords": 22147471,
+    "uniquePanoids": 21688134,
     "exactDuplicates": 352145,
-    "differingDuplicates": 107191,
+    "differingDuplicates": 107192,
     "invalidRecords": 0,
     "inputCoordinateSystem": "mixed",
     "archiveCoordinateSystem": "BD-09",
@@ -24007,6 +24382,312 @@
         "invalidRecords": 0,
         "existingIds": 0,
         "pendingRecords": 2
+      },
+      {
+        "name": "baidu-090-0012-4B-crawler-results.json",
+        "bytes": 411086,
+        "sha256": "fba116b60a419f352a32a885935fbd96e4452252c19f126480b9437e85c80733",
+        "sourceBatch": "baidu-crawler-20261211",
+        "inputCoordinateSystem": "BD-09",
+        "sourceZip": "12.11.zip",
+        "sourceZipSha256": "c1115ac4c059b0766caa28e2d498f36d4987958a3631a82c3a14f4b7e12abda1",
+        "inputRecords": 865,
+        "rawRecords": 865,
+        "uniquePanoids": 865,
+        "exactDuplicates": 0,
+        "differingDuplicates": 0,
+        "invalidRecords": 0,
+        "existingIds": 0,
+        "pendingRecords": 0
+      },
+      {
+        "name": "baidu-090-0012-4C-crawler-results.json",
+        "bytes": 1593552,
+        "sha256": "da6a860c488dd921c274a3bd9b3a048281db5575a4fab381f816a0747a88bb5d",
+        "sourceBatch": "baidu-crawler-20261211",
+        "inputCoordinateSystem": "BD-09",
+        "sourceZip": "12.11.zip",
+        "sourceZipSha256": "c1115ac4c059b0766caa28e2d498f36d4987958a3631a82c3a14f4b7e12abda1",
+        "inputRecords": 3237,
+        "rawRecords": 3237,
+        "uniquePanoids": 3237,
+        "exactDuplicates": 0,
+        "differingDuplicates": 0,
+        "invalidRecords": 0,
+        "existingIds": 0,
+        "pendingRecords": 0
+      },
+      {
+        "name": "baidu-090-0012-4E-crawler-results.json",
+        "bytes": 818261,
+        "sha256": "0ee0050e59ca5727d7de592ff2a321fca19a9674f6429521cae6297d6110df51",
+        "sourceBatch": "baidu-crawler-20261211",
+        "inputCoordinateSystem": "BD-09",
+        "sourceZip": "12.11.zip",
+        "sourceZipSha256": "c1115ac4c059b0766caa28e2d498f36d4987958a3631a82c3a14f4b7e12abda1",
+        "inputRecords": 1726,
+        "rawRecords": 1726,
+        "uniquePanoids": 1726,
+        "exactDuplicates": 0,
+        "differingDuplicates": 0,
+        "invalidRecords": 0,
+        "existingIds": 0,
+        "pendingRecords": 0
+      },
+      {
+        "name": "baidu-090-0012-5A-crawler-results.json",
+        "bytes": 6803806,
+        "sha256": "47a368cc9c6c16836f7c85d685d2215ebc16ce93ec74f8a084c9396442741c6c",
+        "sourceBatch": "baidu-crawler-20261211",
+        "inputCoordinateSystem": "BD-09",
+        "sourceZip": "12.11.zip",
+        "sourceZipSha256": "c1115ac4c059b0766caa28e2d498f36d4987958a3631a82c3a14f4b7e12abda1",
+        "inputRecords": 13470,
+        "rawRecords": 13470,
+        "uniquePanoids": 13470,
+        "exactDuplicates": 0,
+        "differingDuplicates": 0,
+        "invalidRecords": 0,
+        "existingIds": 0,
+        "pendingRecords": 0
+      },
+      {
+        "name": "baidu-090-0012-5Q-crawler-results.json",
+        "bytes": 3737436,
+        "sha256": "225026bbd71c7fac5b2cff75556b28df31fa65dc9a8a9497196bc2296dd00b40",
+        "sourceBatch": "baidu-crawler-20261211",
+        "inputCoordinateSystem": "BD-09",
+        "sourceZip": "12.11.zip",
+        "sourceZipSha256": "c1115ac4c059b0766caa28e2d498f36d4987958a3631a82c3a14f4b7e12abda1",
+        "inputRecords": 7497,
+        "rawRecords": 7497,
+        "uniquePanoids": 7497,
+        "exactDuplicates": 0,
+        "differingDuplicates": 0,
+        "invalidRecords": 0,
+        "existingIds": 0,
+        "pendingRecords": 0
+      },
+      {
+        "name": "baidu-090-0012-5R-crawler-results.json",
+        "bytes": 1901826,
+        "sha256": "797e2903fc741c41c44b725f987e3ee1112939aada6e97e37622ca0fc9fc4629",
+        "sourceBatch": "baidu-crawler-20261211",
+        "inputCoordinateSystem": "BD-09",
+        "sourceZip": "12.11.zip",
+        "sourceZipSha256": "c1115ac4c059b0766caa28e2d498f36d4987958a3631a82c3a14f4b7e12abda1",
+        "inputRecords": 3778,
+        "rawRecords": 3778,
+        "uniquePanoids": 3777,
+        "exactDuplicates": 0,
+        "differingDuplicates": 1,
+        "invalidRecords": 0,
+        "existingIds": 1,
+        "pendingRecords": 0
+      },
+      {
+        "name": "baidu-090-0012-5S-crawler-results.json",
+        "bytes": 701654,
+        "sha256": "33c9bcc3395fb2b434c7e4481ec12d2cdb08444b1258da74a9fc6854b08f6e11",
+        "sourceBatch": "baidu-crawler-20261211",
+        "inputCoordinateSystem": "BD-09",
+        "sourceZip": "12.11.zip",
+        "sourceZipSha256": "c1115ac4c059b0766caa28e2d498f36d4987958a3631a82c3a14f4b7e12abda1",
+        "inputRecords": 1485,
+        "rawRecords": 1485,
+        "uniquePanoids": 1485,
+        "exactDuplicates": 0,
+        "differingDuplicates": 0,
+        "invalidRecords": 0,
+        "existingIds": 0,
+        "pendingRecords": 0
+      },
+      {
+        "name": "baidu-090-0012-5T-crawler-results.json",
+        "bytes": 2176292,
+        "sha256": "484b6662c1c89491665fb39e7673acfa41d6428c5b4ce8019598ee20c3e25f08",
+        "sourceBatch": "baidu-crawler-20261211",
+        "inputCoordinateSystem": "BD-09",
+        "sourceZip": "12.11.zip",
+        "sourceZipSha256": "c1115ac4c059b0766caa28e2d498f36d4987958a3631a82c3a14f4b7e12abda1",
+        "inputRecords": 4596,
+        "rawRecords": 4596,
+        "uniquePanoids": 4596,
+        "exactDuplicates": 0,
+        "differingDuplicates": 0,
+        "invalidRecords": 0,
+        "existingIds": 0,
+        "pendingRecords": 0
+      },
+      {
+        "name": "baidu-090-0012-5X-crawler-results.json",
+        "bytes": 1967551,
+        "sha256": "9427a36f94f4f1c880ed2853e5418a1a963e704438c144158e87d6a94b17317d",
+        "sourceBatch": "baidu-crawler-20261211",
+        "inputCoordinateSystem": "BD-09",
+        "sourceZip": "12.11.zip",
+        "sourceZipSha256": "c1115ac4c059b0766caa28e2d498f36d4987958a3631a82c3a14f4b7e12abda1",
+        "inputRecords": 3748,
+        "rawRecords": 3748,
+        "uniquePanoids": 3748,
+        "exactDuplicates": 0,
+        "differingDuplicates": 0,
+        "invalidRecords": 0,
+        "existingIds": 0,
+        "pendingRecords": 0
+      },
+      {
+        "name": "baidu-090-0012-5Y-crawler-results.json",
+        "bytes": 984553,
+        "sha256": "f6a8f6d02568bbd3a9fff603aa22404fe2dc98dcd6d7de09e433ab37b1686040",
+        "sourceBatch": "baidu-crawler-20261211",
+        "inputCoordinateSystem": "BD-09",
+        "sourceZip": "12.11.zip",
+        "sourceZipSha256": "c1115ac4c059b0766caa28e2d498f36d4987958a3631a82c3a14f4b7e12abda1",
+        "inputRecords": 2082,
+        "rawRecords": 2082,
+        "uniquePanoids": 2082,
+        "exactDuplicates": 0,
+        "differingDuplicates": 0,
+        "invalidRecords": 0,
+        "existingIds": 0,
+        "pendingRecords": 0
+      },
+      {
+        "name": "baidu-090-0012-5Z-crawler-results.json",
+        "bytes": 2415482,
+        "sha256": "b0f9b1d7fa6697d3aa9d7a8e91f61b5d839a91de7f87f47b95f284319b9b9a15",
+        "sourceBatch": "baidu-crawler-20261211",
+        "inputCoordinateSystem": "BD-09",
+        "sourceZip": "12.11.zip",
+        "sourceZipSha256": "c1115ac4c059b0766caa28e2d498f36d4987958a3631a82c3a14f4b7e12abda1",
+        "inputRecords": 5207,
+        "rawRecords": 5207,
+        "uniquePanoids": 5207,
+        "exactDuplicates": 0,
+        "differingDuplicates": 0,
+        "invalidRecords": 0,
+        "existingIds": 0,
+        "pendingRecords": 0
+      },
+      {
+        "name": "baidu-090-0012-6A-crawler-results.json",
+        "bytes": 91418,
+        "sha256": "05a1ef3fb8cab485bb04d4951da6b847ccf311dd00a485452701712b0fa58673",
+        "sourceBatch": "baidu-crawler-20261211",
+        "inputCoordinateSystem": "BD-09",
+        "sourceZip": "12.11.zip",
+        "sourceZipSha256": "c1115ac4c059b0766caa28e2d498f36d4987958a3631a82c3a14f4b7e12abda1",
+        "inputRecords": 187,
+        "rawRecords": 187,
+        "uniquePanoids": 187,
+        "exactDuplicates": 0,
+        "differingDuplicates": 0,
+        "invalidRecords": 0,
+        "existingIds": 0,
+        "pendingRecords": 0
+      },
+      {
+        "name": "baidu-090-0012-6B-crawler-results.json",
+        "bytes": 1874605,
+        "sha256": "e7586b03311ccf4400994570fcad8bf834b697b9872601c9f93cbd8f6379118c",
+        "sourceBatch": "baidu-crawler-20261211",
+        "inputCoordinateSystem": "BD-09",
+        "sourceZip": "12.11.zip",
+        "sourceZipSha256": "c1115ac4c059b0766caa28e2d498f36d4987958a3631a82c3a14f4b7e12abda1",
+        "inputRecords": 3773,
+        "rawRecords": 3773,
+        "uniquePanoids": 3773,
+        "exactDuplicates": 0,
+        "differingDuplicates": 0,
+        "invalidRecords": 0,
+        "existingIds": 0,
+        "pendingRecords": 0
+      },
+      {
+        "name": "baidu-090-0012-6C-crawler-results.json",
+        "bytes": 891807,
+        "sha256": "ec863df6ad36ddc008fe2e933019d63982ebc50df901ca06af03d4e66489da60",
+        "sourceBatch": "baidu-crawler-20261211",
+        "inputCoordinateSystem": "BD-09",
+        "sourceZip": "12.11.zip",
+        "sourceZipSha256": "c1115ac4c059b0766caa28e2d498f36d4987958a3631a82c3a14f4b7e12abda1",
+        "inputRecords": 1897,
+        "rawRecords": 1897,
+        "uniquePanoids": 1897,
+        "exactDuplicates": 0,
+        "differingDuplicates": 0,
+        "invalidRecords": 0,
+        "existingIds": 0,
+        "pendingRecords": 0
+      },
+      {
+        "name": "baidu-090-0012-6D-crawler-results.json",
+        "bytes": 2773951,
+        "sha256": "187bf32e9576cad63f5a5ea1670c2620413e7f17f0beb8e89dcd7637e1319073",
+        "sourceBatch": "baidu-crawler-20261211",
+        "inputCoordinateSystem": "BD-09",
+        "sourceZip": "12.11.zip",
+        "sourceZipSha256": "c1115ac4c059b0766caa28e2d498f36d4987958a3631a82c3a14f4b7e12abda1",
+        "inputRecords": 5571,
+        "rawRecords": 5571,
+        "uniquePanoids": 5571,
+        "exactDuplicates": 0,
+        "differingDuplicates": 0,
+        "invalidRecords": 0,
+        "existingIds": 0,
+        "pendingRecords": 0
+      },
+      {
+        "name": "baidu-090-0012-6G-crawler-results.json",
+        "bytes": 4162471,
+        "sha256": "3b185dba64714f8572b73849957d77f5928e9902a25a7df3c7fe54c0f1fb7b88",
+        "sourceBatch": "baidu-crawler-20261211",
+        "inputCoordinateSystem": "BD-09",
+        "sourceZip": "12.11.zip",
+        "sourceZipSha256": "c1115ac4c059b0766caa28e2d498f36d4987958a3631a82c3a14f4b7e12abda1",
+        "inputRecords": 7761,
+        "rawRecords": 7761,
+        "uniquePanoids": 7761,
+        "exactDuplicates": 0,
+        "differingDuplicates": 0,
+        "invalidRecords": 0,
+        "existingIds": 0,
+        "pendingRecords": 0
+      },
+      {
+        "name": "baidu-090-0012-6I-crawler-results.json",
+        "bytes": 3458709,
+        "sha256": "0c1dc87f511fcbe7a9fe0f8496ce5818282a7171c796fc212f068f1a920721e6",
+        "sourceBatch": "baidu-crawler-20261211",
+        "inputCoordinateSystem": "BD-09",
+        "sourceZip": "12.11.zip",
+        "sourceZipSha256": "c1115ac4c059b0766caa28e2d498f36d4987958a3631a82c3a14f4b7e12abda1",
+        "inputRecords": 7188,
+        "rawRecords": 7188,
+        "uniquePanoids": 7188,
+        "exactDuplicates": 0,
+        "differingDuplicates": 0,
+        "invalidRecords": 0,
+        "existingIds": 0,
+        "pendingRecords": 0
+      },
+      {
+        "name": "baidu-090-0012-6L-crawler-results.json",
+        "bytes": 117953,
+        "sha256": "254dab8a473999d085ff06ee20d445bdf1719bd7a481c7df0fe0d2bd9c9c40e5",
+        "sourceBatch": "baidu-crawler-20261211",
+        "inputCoordinateSystem": "BD-09",
+        "sourceZip": "12.11.zip",
+        "sourceZipSha256": "c1115ac4c059b0766caa28e2d498f36d4987958a3631a82c3a14f4b7e12abda1",
+        "inputRecords": 245,
+        "rawRecords": 245,
+        "uniquePanoids": 245,
+        "exactDuplicates": 0,
+        "differingDuplicates": 0,
+        "invalidRecords": 0,
+        "existingIds": 0,
+        "pendingRecords": 0
       }
     ],
     "inputCoordinateSystems": [

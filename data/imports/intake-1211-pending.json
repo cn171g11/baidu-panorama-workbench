@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "sourceZip": "12.11.zip",
+  "sourceZipSha256": "c1115ac4c059b0766caa28e2d498f36d4987958a3631a82c3a14f4b7e12abda1",
+  "reason": "No unique strict city polygon or exact archive key. Not included in any collection.",
+  "datavBoundaryManifestSha256": "dc7fc43bc831068cd309d1e850a9c0f5e35c94451ca70df718c30e6a2ccf4cac",
+  "records": []
+}
