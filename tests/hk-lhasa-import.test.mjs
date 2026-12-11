@@ -19,7 +19,7 @@ for(const spec of specs)test('Published-source archive '+spec.id+' supplements l
   const check1130=(r,id)=>{const m=r[9];assert.equal(r[0],id);assert.equal(m.extra.originalRecord.panoId,id);assert.equal(m.extra.originalRecord.isHidden,true);assert.equal(m.originalMetadataOnly,true);assert.equal(m.cityAssignment.id,spec.id);const a=m.extra.hiddenAudit;assert.equal(a?.policy,'sdata-four-field-2026-12-06');assert.equal(m.sourceType,a.result==='confirmed'?'hidden':a.result==='time-machine'?'time-machine':'unknown');assert.equal(m.isHidden===true,a.result==='confirmed');};
   for(const file of city.files){let n=0;for await(const {row}of streamRows('data/'+file)){
     n++;
-    const {added:isNew,historicObservations}=intake.observe(row);if(isNew)continue;
+    const {added:isNew,historicObservations,historicRow}=intake.observe(row);if(isNew)continue;
     if(row[9]?.extra?.sourceBatch===batch){check1130(row,row[0]);crawler1130++;continue;}
     const allObservations=historicObservations,recent=allObservations.filter(o=>o.variant?.[9]?.extra?.sourceBatch===batch);
     for(const o of recent){const vm=o.variant[9];assert.equal(o.variant[0],row[0]);assert.equal(vm.extra.originalRecord.panoId,row[0]);assert.equal(vm.extra.originalRecord.isHidden,true);merged1130++;}
@@ -31,7 +31,7 @@ for(const spec of specs)test('Published-source archive '+spec.id+' supplements l
     if (crawler && !prior) { if (row[9].extra.sourceBatch==='baidu-11.24') newBatch++; continue; }
     const archived = Array.isArray(prior) ? prior : prior?.variant;
     const earlierObservations = archived ? priorObservations.slice(0, -1) : [];
-    const original = archived && earlierObservations.length ? [...archived.slice(0,9), {...archived[9], observations: earlierObservations}] : archived ?? row;
+    const original = archived && earlierObservations.length ? [...archived.slice(0,9), {...archived[9], observations: earlierObservations}] : archived ?? historicRow;
     assert(previousId===null||previousId<original[0],'Original panoid order');previousId=original[0];count++;
     if(original[9]?.extra?.sourceFile==='data_'+spec.id+'.js'){
       source++;assert.equal(original[9].extra.sourceSha256,spec.sha);assert.equal(original[9].extra.sourceCoordinateSystem,'BD-09');

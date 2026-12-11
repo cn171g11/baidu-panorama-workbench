@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import { validatePublicAudit } from '../city-viewer/js/streetview-audit.js';
 
@@ -38,7 +39,11 @@ test('checked-in public counters reconcile; old release semantics are historical
   assert.equal(s.catalog.byBasis['sdata-four-field-confirmed'],audit.hiddenCount);
   assert.equal(s.catalog.byStatus['time-machine-manual-confirmed'],s.catalog.byBasis['sdata-four-field-time-machine']);
   assert.equal(s.catalog.byCategory.regular,s.catalog.byStatus['regular-confirmed']);
-  const currentInput=JSON.parse(await readFile('data/imports/intake-1209.json','utf8'));
+  const inputPath=release.intakeReceipt?.path;
+  assert.match(inputPath,/^data\/imports\/intake-\d{4}\.json$/);
+  const bytes=await readFile(inputPath);
+  assert.equal(createHash('sha256').update(bytes).digest('hex'),release.intakeReceipt.sha256);
+  const currentInput=JSON.parse(bytes);
   assert.equal(s.uploads.rows,currentInput.original);
   assert.equal(s.uploads.files,currentInput.members.length);
   assert.equal(s.uploads.bySource.hidden,currentInput.original);

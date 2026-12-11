@@ -3,36 +3,36 @@
   "scope": "canonical-and-input-rows-separate",
   "policy": "sdata-four-field-2026-12-06",
   "catalog": {
-    "rows": 21613822,
+    "rows": 21688134,
     "byCategory": {
-      "hidden": 2321694,
-      "time-machine": 118711,
-      "regular": 322602,
-      "unknown": 18850815
+      "hidden": 2359191,
+      "time-machine": 119660,
+      "regular": 322601,
+      "unknown": 18886682
     },
     "byStatus": {
-      "source-isHidden-true": 2321694,
+      "source-isHidden-true": 2359191,
       "user-confirmed-hidden": 0,
-      "time-machine-manual-confirmed": 3876,
+      "time-machine-manual-confirmed": 4825,
       "time-machine-history-only": 114835,
-      "regular-confirmed": 322602,
-      "unknown": 18850815,
+      "regular-confirmed": 322601,
+      "unknown": 18886682,
       "access-error": 0,
       "time-machine-roundtrip": 0,
       "time-machine-one-way": 0
     },
     "bySource": {
-      "hidden": 2321694,
-      "time-machine": 118936,
-      "regular": 322369,
-      "unknown": 708447,
+      "hidden": 2359191,
+      "time-machine": 119885,
+      "regular": 322368,
+      "unknown": 744314,
       "missing": 18142376,
       "other": 0
     },
     "byBasis": {
-      "sdata-four-field-confirmed": 2321694,
-      "sdata-four-field-time-machine": 3876,
-      "sdata-four-field-not-confirmed": 696227,
+      "sdata-four-field-confirmed": 2359191,
+      "sdata-four-field-time-machine": 4825,
+      "sdata-four-field-not-confirmed": 732094,
       "supp23-overlap-user-confirmed": 150995,
       "tumushuke-user-confirmed-source": 11796,
       "binzhou-user-confirmed-source": 0,
@@ -42,18 +42,18 @@
       "alxa-user-directed-hidden-batch": 0,
       "xinxiang-user-directed-hidden": 0,
       "binzhou-official-browser": 0,
-      "regular-unverified-source": 159811
+      "regular-unverified-source": 159810
     },
     "sourceByStatus": {
       "unknown": {
-        "unknown": 708439,
+        "unknown": 744306,
         "time-machine-manual-confirmed": 8
       },
       "hidden": {
-        "source-isHidden-true": 2321694
+        "source-isHidden-true": 2359191
       },
       "time-machine": {
-        "time-machine-manual-confirmed": 3868,
+        "time-machine-manual-confirmed": 4817,
         "regular-confirmed": 233,
         "time-machine-history-only": 114835
       },
@@ -61,48 +61,48 @@
         "unknown": 18142376
       },
       "regular": {
-        "regular-confirmed": 322369
+        "regular-confirmed": 322368
       }
     },
     "collections": 396,
     "files": 665
   },
   "uploads": {
-    "rows": 59589,
-    "files": 8,
+    "rows": 74313,
+    "files": 18,
     "bySource": {
-      "hidden": 59589
+      "hidden": 74313
     },
     "byCategory": {
-      "hidden": 20826,
-      "unknown": 36993,
-      "time-machine": 1770
+      "hidden": 37497,
+      "unknown": 35867,
+      "time-machine": 949
     },
     "byStatus": {
-      "source-isHidden-true": 20826,
-      "unknown": 36993,
-      "time-machine-manual-confirmed": 1770
+      "source-isHidden-true": 37497,
+      "unknown": 35867,
+      "time-machine-manual-confirmed": 949
     },
     "byBasis": {
-      "sdata-four-field-confirmed": 20826,
-      "sdata-four-field-not-confirmed": 36993,
-      "sdata-four-field-time-machine": 1770
+      "sdata-four-field-confirmed": 37497,
+      "sdata-four-field-not-confirmed": 35867,
+      "sdata-four-field-time-machine": 949
     },
     "sourceByStatus": {
       "hidden": {
-        "source-isHidden-true": 20826,
-        "unknown": 36993,
-        "time-machine-manual-confirmed": 1770
+        "source-isHidden-true": 37497,
+        "unknown": 35867,
+        "time-machine-manual-confirmed": 949
       }
     },
     "timelineEmpty": 0,
-    "timelineSingle": 22537,
-    "timelineMultiple": 37052,
+    "timelineSingle": 38890,
+    "timelineMultiple": 35423,
     "timelineMissing": 0,
-    "movementZero": 53048,
-    "movementPositive": 6541,
+    "movementZero": 68823,
+    "movementPositive": 5490,
     "movementMissing": 0,
     "movementInvalid": 0,
-    "metadataOnly": 59589
+    "metadataOnly": 74313
   }
 }
