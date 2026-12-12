@@ -2,6 +2,8 @@
 
 **Independent metadata store and viewer for Baidu Street View only.** The viewer is available at <https://cn171g11.github.io/baidu-panorama-workbench/city-viewer/> and the published-corpus report at <https://cn171g11.github.io/baidu-panorama-workbench/city-viewer/report.html>.
 
+**License: [MIT](LICENSE).** The project's own code, tools, interface and documentation are MIT-licensed; third-party material keeps its own terms (see [License](#license)).
+
 ## National corpus (v1.2)
 
 - 280 city collections and **18,991,223 unique Baidu panoids**, imported from 281 user-supplied JSON files containing 19,012,500 records.
@@ -37,6 +39,27 @@ node tools/validate_data.mjs "D:\full\path\to\dist\import-stage\data"
 
 The importer is bounded-memory and uses SQLite for global duplicate detection. Use a new empty output directory and an explicit source coordinate system. The source manifest records input basenames, bytes, SHA-256 and record counts; it contains no machine-specific paths. A temporary point-index database remains under ignored `dist/` and is never published.
 
+## Local Baidu metadata scanner
+
+A standalone bounded scanner is available through [the Windows launcher](<百度街景扫描器.bat>) or [the Node.js CLI](<tools/baidu_scan.mjs>) (Node.js 24+, no npm dependencies). It uses independent coarse/fine spatial queues, Baidu `Links` and `Roads.Panos`, gap probes, SQLite checkpoints and a single conservative request gate; timeline IDs remain separate from road topology. It does not download imagery, infer hidden status, overwrite canonical data or publish scans automatically.
+
+```powershell
+npm run scan:baidu -- --help
+npm run test:scanner
+```
+
+See the [Chinese scanner guide](<docs/scanner-guide.md>), [protocol evidence](<docs/scanner-protocol.md>) and [bounded live verification](<docs/scanner-verification.md>). Web metadata access requires an explicit opt-in after checking applicable permissions/terms. HTTP limits or challenges stop requests; this is not a limit-bypass tool or a claim of complete coverage.
+
+## Android APK
+
+An independent Android 8.0+ app is implemented under `android/` and `mobile/`. It bundles only the interface and city catalog: users download a GitHub city, paste a public Google Drive/GitHub HTTPS file link, or import JSON/GZ/single-city ZIP through Android's system file picker. Metadata is streamed into a private city SQLite database, then automatically opened. Failed/cancelled imports do not replace an existing city. Maps query bounded viewport data and paginate records.
+
+- [APK beginner guide](docs/android-guide.md)
+- [Build and verification record](docs/android-verification.md)
+- [Native interface contract](docs/android-contract.md)
+
+Build with `node tools/prepare_android_assets.mjs` and `tools/build_apk.ps1 -SkipAssets` using a local JDK 17 and Android SDK 35. Output and signing material stay in ignored `dist/`. Retry restarts the file; Drive must be publicly downloadable. Metadata can be used offline; external maps and panorama imagery cannot. The APK has been compiled, aligned, signed and audited, but needs installation testing on a real Android device before broad distribution.
+
 ## Layout and privacy
 
 ```text
@@ -50,3 +73,14 @@ config/cities.json           # independent public administrative mapping
 ```
 
 `agent.md` and `history.md` are local-only AI handoff files and remain Git-ignored. Build artifacts and SQLite indexes are also ignored and excluded from Pages. Never use `git add -f` for those files. See [data format](docs/data-format.md) and [architecture](docs/architecture.md) for the schema and validation contract.
+
+## License
+
+This project's own source code, tools, interface and documentation are released under the [MIT License](LICENSE).
+
+The MIT license does not cover, and does not grant any rights to, the following third-party material:
+
+- Baidu Street View panorama metadata and imagery remain subject to Baidu's own terms and applicable law. The project stores metadata only; it downloads no imagery and links to Baidu's official viewer. The license grants no permission to copy, redistribute or reuse Baidu imagery or services.
+- OpenStreetMap boundary data (`config/osm-counties/`, `config/scanner-boundaries/`) is **© OpenStreetMap contributors**, licensed under the [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/); see the [OSM copyright notice](https://www.openstreetmap.org/copyright).
+- The bundled Leaflet files under `city-viewer/vendor/leaflet/` keep their own [BSD-2-Clause license](city-viewer/vendor/leaflet/LICENSE).
+

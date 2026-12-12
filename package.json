@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
   "description": "Independent Baidu-only street-view metadata workbench",
+  "license": "MIT",
   "engines": { "node": ">=24" },
   "scripts": {
     "test": "node --max-old-space-size=128 --test --test-concurrency=1 tests/*.test.mjs",
@@ -14,6 +15,8 @@
     "test:browser": "node tools/browser_smoke.mjs --site-root dist/pages --ui-fixture",
     "test:data-browser": "node tools/browser_data_check.mjs --site-root dist/pages",
     "import": "node tools/import_baidu.mjs",
-    "import:directory": "node tools/import_directory.mjs"
+    "import:directory": "node tools/import_directory.mjs",
+    "scan:baidu": "node --max-old-space-size=128 tools/baidu_scan.mjs",
+    "test:scanner": "node --max-old-space-size=128 --test --test-concurrency=1 tests/scanner-*.test.mjs"
   }
 }

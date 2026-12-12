@@ -18,7 +18,7 @@
 
 Pages 按[发布配置](<../config/pages-publication.json>)构建完整的同源 gzip 快照。`catalog.total` 是实际托管的街景数，`publication.sourceCities/sourcePanoids` 是国内源目录的规模；28 个非中国集合仍在完整归档中，不在查看器或 GitHub Raw 备选站点列出。构建只读归档，校验 gzip 与明文字节数和 SHA，成功后再替换旧站点。详细操作见[分批发布](<pages-batches.md>)。
 
-县级分片用 OSM 父市界和县界在 WGS84 下对 BD-09 街景做空间归属。选市载入该市已发布的街景；有县界时可限到一个县/区，未匹配不冒充县内点。县选择、隐藏类型筛选和蓝点图层各有明确的范围，参见[县级规则](<county-shards.md>)。
+县级查看已接入：正式Pages可启用 `countyShards:true`，按已提交的OSM县界与父市界WGS84空间归属生成最多25,000点的县级gzip，所有未匹配/歧义点独立保留。原城市归档不变；发布城市 `files` 为县片扁平目录，`sourceFiles`/manifest `sources`保留原归档SHA。2026-11-22用户允许市级载入：选市自动读取该市全部已发布街景，县区仍可进一步缩小；蓝点选市立即取消省级/旧市，只读取构建期生成的完整市分片（源未匹配与无县界点保留）。大型街景集合先确认内存占用，快速切换取消旧请求。报告仍仅读小目录。见[市级按需加载](<blue-city-shards.md>)和[县级规则](<county-shards.md>)。
 
 ## 地图、报告与官网入口
 
@@ -42,3 +42,7 @@ Pages 按[发布配置](<../config/pages-publication.json>)构建完整的同源
 - 网页任务写：city-viewer/index.html、city-viewer/report.html、city-viewer/css/**、city-viewer/js/app.js、map.js、report.js、根 index.html、favicon.svg、tests/ui-*.test.mjs。
 - 主任务写：package.json、tools/build_site.mjs、tools/serve.mjs、tools/browser_smoke.mjs、tests/build-*.test.mjs、.github/workflows/pages.yml、第三方 vendor、README.md、.gitignore、.gitattributes、.nojekyll、本地 agent.md/history.md。
 - agent.md/history.md 仅为本地 AI 交接记录；Git 忽略且发布白名单绝不包含。测试用合成数据只在 tests 或临时目录中，绝不发布到网站。
+
+## 许可
+
+本项目自有代码、工具、界面与文档采用 [MIT 许可](<../LICENSE>)发布，根目录 `LICENSE` 为唯一权威文本，`package.json` 的 `license` 字段与之保持一致。第三方素材不在 MIT 范围内：百度街景元数据与影像仍受百度条款及法律约束（本项目不下载影像，只链接官网）；`config/osm-counties/`、`config/scanner-boundaries/` 的 OSM 边界为 © OpenStreetMap contributors，ODbL 1.0；`city-viewer/vendor/leaflet/` 保留其 BSD-2-Clause 许可。详见 [README 许可说明](<../README.md#license>)。
