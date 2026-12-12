@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "provider": "baidu",
   "coordinateSystem": "BD-09",
-  "updatedAt": "2026-12-11T18:18:24.476Z",
-  "total": 21688134,
+  "updatedAt": "2026-12-12T15:35:25.498Z",
+  "total": 21689420,
   "collections": [
     {
       "id": "110000",
@@ -4693,7 +4693,7 @@
       "name": "铜陵市",
       "province": "安徽省",
       "coordinateSystem": "BD-09",
-      "count": 30177,
+      "count": 31463,
       "bounds": [
         117.21761497104356,
         30.700854945422012,
@@ -4708,7 +4708,8 @@
         "铜陵市（30000 个位置）.json",
         "baidu-090-0000-5U-crawler-results.json",
         "baidu-090-0001-5L-crawler-results.json",
-        "baidu-090-0001-6D-crawler-results.json"
+        "baidu-090-0001-6D-crawler-results.json",
+        "streetview-points (3).json"
       ],
       "summary": {
         "sourceFiles": 1,
@@ -15237,11 +15238,11 @@
     }
   ],
   "importSummary": {
-    "sourceFiles": 729,
-    "rawRecords": 22147471,
-    "uniquePanoids": 21688134,
+    "sourceFiles": 730,
+    "rawRecords": 22148776,
+    "uniquePanoids": 21689420,
     "exactDuplicates": 352145,
-    "differingDuplicates": 107192,
+    "differingDuplicates": 107211,
     "invalidRecords": 0,
     "inputCoordinateSystem": "mixed",
     "archiveCoordinateSystem": "BD-09",
@@ -24688,6 +24689,22 @@
         "differingDuplicates": 0,
         "invalidRecords": 0,
         "existingIds": 0,
+        "pendingRecords": 0
+      },
+      {
+        "name": "streetview-points (3).json",
+        "city": "340700",
+        "bytes": 336441,
+        "sha256": "74c629b06fd398522949cae6a3af1324cca7638a1b44caa57160a9385fb4d488",
+        "sourceBatch": "baidu-yunyou-20261212",
+        "inputCoordinateSystem": "GCJ-02",
+        "inputRecords": 1305,
+        "rawRecords": 1305,
+        "uniquePanoids": 1286,
+        "exactDuplicates": 0,
+        "differingDuplicates": 19,
+        "invalidRecords": 0,
+        "existingIds": 19,
         "pendingRecords": 0
       }
     ],

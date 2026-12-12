@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "batch": "baidu-yunyou-20261212",
+  "source": {
+    "name": "streetview-points (3).json",
+    "city": "340700",
+    "bytes": 336441,
+    "sha256": "74c629b06fd398522949cae6a3af1324cca7638a1b44caa57160a9385fb4d488",
+    "sourceBatch": "baidu-yunyou-20261212",
+    "inputCoordinateSystem": "GCJ-02",
+    "inputRecords": 1305,
+    "rawRecords": 1305,
+    "uniquePanoids": 1286,
+    "exactDuplicates": 0,
+    "differingDuplicates": 19,
+    "invalidRecords": 0,
+    "existingIds": 19,
+    "pendingRecords": 0
+  },
+  "members": [
+    {
+      "name": "streetview-points (3).json",
+      "city": "340700",
+      "bytes": 336441,
+      "sha256": "74c629b06fd398522949cae6a3af1324cca7638a1b44caa57160a9385fb4d488",
+      "sourceBatch": "baidu-yunyou-20261212",
+      "inputCoordinateSystem": "GCJ-02",
+      "inputRecords": 1305,
+      "rawRecords": 1305,
+      "uniquePanoids": 1286,
+      "exactDuplicates": 0,
+      "differingDuplicates": 19,
+      "invalidRecords": 0,
+      "existingIds": 19,
+      "pendingRecords": 0
+    }
+  ],
+  "original": 1305,
+  "archived": 1305,
+  "duplicateInInput": 0,
+  "pendingCity": 0,
+  "added": 1286,
+  "merged": 19,
+  "mergedPanoids": [
+    "09010200001409170916213465U",
+    "09010200001409170922389395U",
+    "09010200001409170922197985U",
+    "09010200001409170918403285U",
+    "09010200001409170921402015U",
+    "09010200011605251229175016D",
+    "09010200011606180827405736D",
+    "09010200011606180825404506D",
+    "09010200011606180825207896D",
+    "09010200011606180826008546D",
+    "09010200011606210800003816D",
+    "09010200011606210807204536D",
+    "09010200011606210806404106D",
+    "09010200011606210800405636D",
+    "09010200011606210807005796D",
+    "09010200011606210801005136D",
+    "09010200011606210804406566D",
+    "09010200011606210805210656D",
+    "09010200011606210759405206D"
+  ],
+  "addedHiddenIdsSha256": "29aab832006c6e1a10670ef1b364753010f386efb5f315e75458f3feec5ed45a",
+  "archive": {
+    "before": 21688134,
+    "after": 21689420,
+    "collections": 396,
+    "shards": 665
+  },
+  "evidence": {
+    "policy": "sdata-four-field-2026-12-06",
+    "verified": 1305,
+    "pending": 0,
+    "inputSourceTypes": {
+      "missing": 1305
+    },
+    "inputVerdicts": {
+      "hidden": 1296,
+      "time-machine": 0,
+      "unknown-mixed": 9,
+      "pending-evidence": 0
+    },
+    "addedVerdicts": {
+      "hidden": 1277,
+      "time-machine": 0,
+      "unknown-mixed": 9,
+      "pending-evidence": 0
+    },
+    "mergedVerdicts": {
+      "hidden": 19,
+      "time-machine": 0,
+      "unknown-mixed": 0,
+      "pending-evidence": 0
+    }
+  },
+  "byCity": {
+    "340700": {
+      "before": 30177,
+      "after": 31463,
+      "added": 1286,
+      "merged": 19,
+      "verdicts": {
+        "hidden": 1277,
+        "time-machine": 0,
+        "unknown-mixed": 9,
+        "pending-evidence": 0
+      },
+      "mergedVerdicts": {
+        "hidden": 19,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "addedHiddenIdsSha256": "29aab832006c6e1a10670ef1b364753010f386efb5f315e75458f3feec5ed45a"
+    }
+  }
+}

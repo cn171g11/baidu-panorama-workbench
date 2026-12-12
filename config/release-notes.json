@@ -2,14 +2,55 @@
   "schemaVersion": 1,
   "project": "baidu-panorama-workbench",
   "current": {
-    "version": "1.19.0",
+    "version": "1.20.0",
     "date": "2026-12-12",
     "highlights": [
-      "12.11.zip 共 18 个来源文件、74,313 个唯一百度 panoid。74,312 个新主键按自身 BD-09 坐标归入 141 城；1 条追加到已有主键，不重复计点。无城市待定记录。",
-      "新增主键的四字段结论：隐藏 37,497、时光机 949、字段混合 35,866、缺证 0。隐藏和时光机按国内发布策略进入查看器，混合和缺证保留在归档，不当作隐藏发布。"
+      "铜陵市云游图导出 1,305 个百度街景点，新增 1,286 个，另有 19 个已有点补充来源记录。",
+      "逐点核验百度原始响应：新增隐藏街景 1,277 个；另有 9 个字段混合，仅归档，不进入公开图层。"
     ]
   },
   "releases": [
+    {
+      "version": "1.20.0",
+      "date": "2026-12-12",
+      "title": "铜陵市街景补充与四字段核验",
+      "changes": [
+        "铜陵市云游图导出 1,305 个百度街景点，新增 1,286 个，另有 19 个已有点补充来源记录。",
+        "逐点核验百度原始响应：新增隐藏街景 1,277 个；另有 9 个字段混合，仅归档，不进入公开图层。"
+      ],
+      "importCounts": {
+        "packageRecords": 1305,
+        "rawRecords": 1305,
+        "uniquePanoids": 1286,
+        "existingIds": 19,
+        "existingObservations": 19,
+        "exactDuplicates": 0,
+        "differingDuplicates": 19,
+        "invalidRecords": 0,
+        "pendingCity": 0,
+        "sourceFiles": 1
+      },
+      "cityAdditions": [
+        {
+          "id": "340700",
+          "name": "铜陵市",
+          "added": 1286,
+          "merged": 19
+        }
+      ],
+      "hiddenPolicy": {
+        "policy": "sdata-four-field-2026-12-06",
+        "hiddenCount": 2360468,
+        "idsSha256": "0a6c58aad85623c2d89381794507c2c1992bff65df7b93e0e97cac691e109b86",
+        "reviewedTargets": 3097396,
+        "auditedAt": "2026-12-12T15:35:25.498Z"
+      },
+      "intakeReceipt": {
+        "path": "data/imports/intake-1212.json",
+        "sha256": "12a0aa67c822772ddc1f7e49cddcec345c7ae9f8cda45078744ce5527c1979d0",
+        "citiesWithAdditions": 1
+      }
+    },
     {
       "version": "1.19.0",
       "date": "2026-12-12",
