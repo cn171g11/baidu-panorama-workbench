@@ -159,7 +159,7 @@ test('overlapping county street markers retain their red centres and share coord
   const street=[row('close-A','hidden'),row('close-B','hidden')];street[1][1]+=.0001;
   const blue=[['shared-blue',...street[0].slice(1,9),{blueDot:true}]];
   const left=projectForBasemap(...street[0].slice(1,3),'amap')[0],right=projectForBasemap(...street[1].slice(1,3),'amap')[0];
-  const probes=[{x:40,y:40},{x:36,y:40}];let circles=[];
+  const probes=[{x:40,y:40},{x:36,y:40},{x:39.5,y:40},{x:46.8,y:40}];let circles=[];
   const paint=(colour,inside)=>{for(const p of probes)if(circles.some(([x,y,r])=>inside(Math.hypot(x-p.x,y-p.y),r)))p.colour=colour;};
   const ctx={setTransform(){},clearRect(){probes.forEach(p=>{p.colour=null;});},beginPath(){circles=[];},moveTo(){},arc(x,y,r){circles.push([x,y,r]);},
     fill(){paint(this.fillStyle,(d,r)=>d<=r);},stroke(){paint(this.strokeStyle,(d,r)=>Math.abs(d-r)<=this.lineWidth/2);}};
@@ -170,7 +170,10 @@ test('overlapping county street markers retain their red centres and share coord
   globalThis.L={map:()=>map,DomUtil:{create:()=>({style:{},getContext:()=>ctx}),setPosition(){}},Layer,tileLayer:()=>({addTo(){}})};
   t.after(()=>{if(before.L)globalThis.L=before.L;else delete globalThis.L;if(before.frame)globalThis.requestAnimationFrame=before.frame;else delete globalThis.requestAnimationFrame;});
   const state=createMap({classList:{toggle(){}},dispatchEvent(){}});assert(state);
-  renderMap(state,street,'points');state.canvasLayer.draw();assert.equal(probes[0].colour,'#FF1A1A','Dense white outlines must not cover the hidden centre');
+  renderMap(state,street,'points');state.canvasLayer.draw();
+  assert.equal(probes[0].colour,'#FF1A1A','Dense white outlines must not cover the hidden centre');
+  assert.equal(probes[2].colour,'#fff','Each overlapping outlined point must retain its own white contour');
+  assert.equal(probes[3].colour,'#fff','Outlined points must retain a crisp visible outer white border');
   renderMap(state,street,'points',[],blue);state.canvasLayer.draw();
-  assert.deepEqual(probes.map(p=>p.colour),['#27A9FF','#FF1A1A'],'Coincident blue and hidden records must both be visible');
+  assert.deepEqual(probes.slice(0,2).map(p=>p.colour),['#27A9FF','#FF1A1A'],'Coincident blue and hidden records must both be visible');
 });

@@ -46,12 +46,17 @@ function frameFor(state){
 function pixelFor(point,frame){let x=(frame.useGcj?point.gcjWorldX:point.worldX)*frame.scale-frame.originX;x+=Math.round((frame.width/2-x)/frame.worldWidth)*frame.worldWidth;return {x,y:(frame.useGcj?point.gcjWorldY:point.worldY)*frame.scale-frame.originY,point};}
 function inside(pixel,frame){return pixel.x>=0&&pixel.x<=frame.width&&pixel.y>=0&&pixel.y<=frame.height;}
 function drawBatch(ctx,pixels,color,radius,outline=false){
-  // Stroke first. In dense clusters, stroking hundreds of overlapping rings last
-  // can cover every red centre even though both the list and drawn count are correct.
-  const finish=()=>{if(outline){ctx.strokeStyle='#fff';ctx.lineWidth=1.3;ctx.stroke();}ctx.fill();};
+  if(!pixels.length)return;
+  if(outline){
+    // Draw each outlined point with stroke before fill so every dot keeps a crisp
+    // white contour while overlapping clusters never bury the coloured centre.
+    ctx.fillStyle=color;ctx.strokeStyle='#fff';ctx.lineWidth=2.2;
+    for(const pixel of pixels){ctx.beginPath();ctx.arc(pixel.x,pixel.y,radius,0,Math.PI*2);ctx.stroke();ctx.fill();}
+    return;
+  }
   ctx.fillStyle=color;ctx.beginPath();let count=0;
-  for(const pixel of pixels){ctx.moveTo(pixel.x+radius,pixel.y);ctx.arc(pixel.x,pixel.y,radius,0,Math.PI*2);if(++count%20000===0){finish();ctx.beginPath();}}
-  finish();
+  for(const pixel of pixels){ctx.moveTo(pixel.x+radius,pixel.y);ctx.arc(pixel.x,pixel.y,radius,0,Math.PI*2);if(++count%20000===0){ctx.fill();ctx.beginPath();}}
+  ctx.fill();
 }
 export function createMap(container){
   if(!globalThis.L||!container)return null;

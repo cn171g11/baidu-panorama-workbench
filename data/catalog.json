@@ -7339,10 +7339,10 @@
       "name": "南阳市",
       "province": "河南省",
       "coordinateSystem": "BD-09",
-      "count": 106426,
+      "count": 105595,
       "bounds": [
         111.4626297542911,
-        31.672490458903408,
+        32.32014129662115,
         113.5091784223552,
         33.680859566870915
       ],
@@ -7360,7 +7360,6 @@
         "baidu-090-0001-6C-crawler-results.json",
         "baidu-090-0001-5X-crawler-results.json",
         "12.6.zip",
-        "12.7.zip",
         "baidu-090-0012-3O-crawler-results.json",
         "baidu-090-0012-5H-crawler-results.json",
         "baidu-090-0012-5R-crawler-results.json",
@@ -8078,7 +8077,7 @@
       "name": "随州市",
       "province": "湖北省",
       "coordinateSystem": "BD-09",
-      "count": 43320,
+      "count": 44151,
       "bounds": [
         113.18519169441286,
         31.40788551216322,
@@ -8098,7 +8097,9 @@
         "baidu-090-0000-5W-crawler-results.json",
         "baidu-090-0001-2J-crawler-results.json",
         "baidu-090-0001-5X-crawler-results.json",
-        "baidu-090-0001-9K-crawler-results.json"
+        "baidu-090-0001-9K-crawler-results.json",
+        "12.6.zip",
+        "12.7.zip"
       ],
       "summary": {
         "sourceFiles": 1,
