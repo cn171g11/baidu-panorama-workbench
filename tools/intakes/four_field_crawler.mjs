@@ -22,6 +22,8 @@ const work='dist/'+code+'-intake',geo='dist/1130-import/geo',archive='data',evid
 const receiptRel='imports/intake-'+code+'.json',pendingRel='imports/intake-'+code+'-pending.json',policy='sdata-four-field-2026-12-06';
 const boundarySha='dc7fc43bc831068cd309d1e850a9c0f5e35c94451ca70df718c30e6a2ccf4cac';
 const maxBytes=90*1024**2, maxRows=180000;
+const memberMaxBytes=spec.memberMaxBytes??12*1024**2;
+assert(Number.isSafeInteger(memberMaxBytes)&&memberMaxBytes>=1&&memberMaxBytes<=16*1024**2,'Invalid ZIP member byte limit');
 const hash=b=>createHash('sha256').update(b).digest('hex');
 const idDigest=ids=>hash([...ids].sort().map(id=>id+'\n').join(''));
 const add=(o,k,n=1)=>{o[k]=(o[k]??0)+n;};
@@ -49,7 +51,7 @@ function* entries(zipFile){
     assert.equal(bytes.readUInt32LE(p),0x02014b50);const n=bytes.readUInt16LE(p+28),size=bytes.readUInt32LE(p+20),len=bytes.readUInt32LE(p+24);
     const l=bytes.readUInt32LE(p+42),m=bytes.readUInt16LE(p+10),name=bytes.toString('utf8',p+46,p+46+n);p+=46+n+bytes.readUInt16LE(p+30)+bytes.readUInt16LE(p+32);
     assert.match(name,memberPattern);assert(!names.has(name));names.add(name);
-    assert.equal(bytes.readUInt32LE(l),0x04034b50);assert.equal(bytes.readUInt16LE(l+8),m);assert([0,8].includes(m)&&len<12*1024**2);
+    assert.equal(bytes.readUInt32LE(l),0x04034b50);assert.equal(bytes.readUInt16LE(l+8),m);assert([0,8].includes(m)&&len<=memberMaxBytes);
     const start=l+30+bytes.readUInt16LE(l+26)+bytes.readUInt16LE(l+28),compressed=bytes.subarray(start,start+size);
     const data=m===0?compressed:inflateRawSync(compressed,{maxOutputLength:len});assert.equal(data.length,len);
     yield {name,bytes:len,sha256:hash(data),records:JSON.parse(data)};
@@ -287,7 +289,7 @@ async function verify(r){
   for(const r of pending.records){const t=query.get(r.panoid),d=JSON.parse(t.e);assert.equal(t.city,null);assert.equal(r.city,null);assert(!seen.has(t.id));seen.add(t.id);assert.deepEqual(r.originalRecord,JSON.parse(t.raw));assert.equal(r.sourceRecordIndex,t.idx);assert.equal(r.sourceSha256,src.get(t.name).sha256);assert.deepEqual(r.assignment,JSON.parse(t.assignment));assert.equal(r.sdata.status,d.status);assert.equal(r.sdata.verdict,d.verdict);assert.equal(r.sdata.responseSha256,d.responseSha256);add(memberStats.get(t.name).all,keyFor(d));if(d.verdict==='hidden'){allConfirmed.push(t.id);memberStats.get(t.name).ids.push(t.id);}}
   assert.equal(seen.size,prepared.inputRecords);assert.equal(idDigest(seen),idSha);assert.equal(pending.records.length,receipt.pendingCity);assert.equal(idDigest(allConfirmed),receipt.confirmedInputIdsSha256);assert.equal(idDigest(hidden),receipt.addedHiddenIdsSha256);
   assert.equal((await fileFingerprint(run+'/added-hidden-ids.txt')).sha256,receipt.addedHiddenIdsSha256);
-  for(const s of receipt.members){const a=memberStats.get(s.name);assert.deepEqual(s.verdicts,a.all);assert.deepEqual(s.archivedVerdicts,a.in);assert.equal(idDigest(a.ids),s.confirmedIdsSha256);assert.equal(idDigest(a.inIds),s.archivedConfirmedIdsSha256);if(!spec.historicalSchema){assert.deepEqual(a.added,s.addedVerdicts);assert.deepEqual(a.merged,s.mergedVerdicts);}}
+  for(const s of receipt.members){const a=memberStats.get(s.name);assert.deepEqual(s.verdicts,a.all);assert.deepEqual(s.archivedVerdicts,a.in);assert.equal(idDigest(a.ids),s.confirmedIdsSha256);assert.equal(idDigest(a.inIds),s.archivedConfirmedIdsSha256);if(!spec.historicalSchema){assert(s.addedVerdicts||s.inputRecords===0);assert(s.mergedVerdicts||s.inputRecords===0);assert.deepEqual(a.added,s.addedVerdicts??counts());assert.deepEqual(a.merged,s.mergedVerdicts??counts());}}
   for(const[id,ct]of Object.entries(receipt.byCity)){assert.deepEqual(cityStats.get(id).types,ct.verdicts);assert.equal(ct.addedHiddenIdsSha256,idDigest(cityStats.get(id).ids));assert.equal(ct.after,cities.get(id).count);assert.equal(ct.added,ct.after-ct.before);assert.equal(ct.merged,Object.values(cityStats.get(id).merged).reduce((n,v)=>n+v,0));if(!spec.historicalSchema){assert.deepEqual(ct.mergedVerdicts,cityStats.get(id).merged);assert.equal(ct.addedTimeMachineIdsSha256,idDigest(cityStats.get(id).tm));}}
   assert.equal(seenMerged.size,receipt.merged);if(!spec.historicalSchema){assert.equal(receipt.addedTimeMachineIdsSha256,idDigest(time));assert.equal(receipt.mergedExistingIdsSha256,idDigest(seenMerged));}
   db.close();const result={verified:true,applied,ids:seen.size,added:receipt.added,merged:receipt.merged,pendingCity:pending.records.length,archivedVerdicts:receipt.evidence.archivedVerdicts,oldShardRowsCompared,...(spec.historicalSchema?{}:{oldPrimariesCompared}),outputShards:plan.files.length-4,largestShardBytes:largest,sourceZipSha256:zipSha,planSha256:(await fileFingerprint(run+'/plan.json')).sha256,fullCatalogValidation:false};

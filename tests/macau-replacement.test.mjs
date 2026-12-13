@@ -72,7 +72,7 @@ test('090063 records moved to Zhuhai keep coordinates and unique global ownershi
   assert.deepEqual(summary, { schemaVersion: 1, provider: 'baidu', ...catalog.importSummary });
   assert.equal(summary.rawRecords, summary.uniquePanoids + summary.exactDuplicates + summary.differingDuplicates + summary.invalidRecords);
   assert.equal(summary.files.find(f => f.city === '820000').rawRecords, 24796);
-  assert.equal(summary.files.find(f => f.city === '440400').rawRecords, 102720);
+  assert.equal(summary.files.find(f => f.city === '440400').rawRecords,102720);
   const membership = JSON.parse(await readFile('data/imports/source-memberships.json', 'utf8'));
   const movedMembers = membership.entries.filter(e => e.previousCollection === '820000');
   assert.equal(movedMembers.length, 2720);

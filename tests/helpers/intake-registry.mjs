@@ -8,6 +8,7 @@ import { categoryFor } from '../../city-viewer/js/classification.js';
 import { mcToBd09 } from '../../tools/crawler_bd09mc.mjs';
 
 const ZIP8='baidu-crawler-20261208', TXT8='baidu-sdata-list-20261208', ZIP9='baidu-crawler-20261209', ZIP11='baidu-crawler-20261211';
+const ZIP13='baidu-crawler-20261213';
 const policy='sdata-four-field-2026-12-06', shaPattern=/^[a-f0-9]{64}$/;
 const counts=()=>({hidden:0,'time-machine':0,unknown:0});
 const json=async name=>JSON.parse(await readFile(new URL('../../data/imports/'+name+'.json',import.meta.url),'utf8'));
@@ -30,7 +31,7 @@ const originalSets={
 export async function recentIntakes(city) {
   const [registry,r8,memberships]=await Promise.all(['source-summary','intake-1208','existing-ids'].map(json));
   const sources=new Map(), seen=new Map(), perBatch=new Map();
-  const batches=[ZIP8,TXT8,ZIP9,ZIP11];
+  const batches=[ZIP8,TXT8,ZIP9,ZIP11,ZIP13];
   for(const f of registry.files.filter(f=>batches.includes(f.sourceBatch))){
     assert.match(f.sha256,shaPattern);const key=f.name+'@'+f.sha256;
     assert(!sources.has(key),'duplicate registered source: '+key);sources.set(key,f);
@@ -40,8 +41,10 @@ export async function recentIntakes(city) {
   const r9=await json('intake-1209').catch(error=>{if(error.code==='ENOENT')return null;throw error;});
   assert.equal(Boolean(r9),has9,'12.9 city receipt and registered source members must appear together');
   const r11=await json('intake-1211').catch(error=>{if(error.code==='ENOENT')return null;throw error;});
+  const r13=await json('intake-1213').catch(error=>{if(error.code==='ENOENT')return null;throw error;});
   assert.equal(Boolean(r11),[...sources.values()].some(f=>f.sourceBatch===ZIP11),'12.11 receipt and registered members must appear together');
-  const s8=r8.byCity[city.id],s9=r9?.byCity[city.id],s11=r11?.byCity[city.id];
+  assert.equal(Boolean(r13),[...sources.values()].some(f=>f.sourceBatch===ZIP13),'12.13 receipt and registered members must appear together');
+  const s8=r8.byCity[city.id],s9=r9?.byCity[city.id],s11=r11?.byCity[city.id],s13=r13?.byCity[city.id];
   const merged11=new Map((r11?.mergedObservations??[]).map(d=>[d.panoid,d]));
   if(r11){
     assert.equal(r11.batch,ZIP11);assert.equal(merged11.size,r11.merged);assert.equal(r11.merged,1);
@@ -74,7 +77,7 @@ export async function recentIntakes(city) {
       assert(Number.isSafeInteger(x.sourceLine)&&x.sourceLine>=1&&x.sourceLine<=f.inputRecords);
       assert.deepEqual([m.x,m.y],[Number(x.sdataCoordinates.X)/100,Number(x.sdataCoordinates.Y)/100]);assert.deepEqual(variant.slice(1,3),mcToBd09(m.x,m.y));
     }else{
-      const zip=batch===ZIP8?r8.zip:batch===ZIP9?r9.source:r11.source;
+      const zip=batch===ZIP8?r8.zip:batch===ZIP9?r9.source:batch===ZIP11?r11.source:r13.source;
       assert.equal(x.sourceZipSha256,zip.sha256);assert.equal(f.sourceZipSha256,x.sourceZipSha256);
       assert(Number.isSafeInteger(x.sourceRecordIndex)&&x.sourceRecordIndex>=1&&x.sourceRecordIndex<=f.inputRecords);
       assert.equal(raw.id,id);assert.equal(raw.panoId,id);assert.equal(raw.sid,id);assert.equal(raw.source,'baidu');assert.equal(raw.isHidden,true);assert.equal(raw.sourceType,'hidden');
@@ -85,21 +88,21 @@ export async function recentIntakes(city) {
     const evidence=m.verification?.sdataFourField;
     let type='unknown';
     if(x.classificationPending){
-      assert(batch===ZIP9||batch===ZIP11);assert.equal(x.classificationPending.policy,policy);assert(x.classificationPending.reason);assert(!x.hiddenAudit&&!evidence);
+      assert(batch===ZIP9||batch===ZIP11||batch===ZIP13);assert.equal(x.classificationPending.policy,policy);assert(x.classificationPending.reason);assert(!x.hiddenAudit&&!evidence);
     }else{
       assert.match(x.sdataResponseSha256,shaPattern);assert.equal(evidence?.policy,policy);const {Roads,Links,HasTopo,TimeLine}=evidence;
-      if(batch===ZIP11){assert.equal(x.hiddenAudit?.providerPresent,true);assert(Object.hasOwn(x.hiddenAudit,'providerCode'));assert([Roads,Links,TimeLine].every(n=>Number.isSafeInteger(n)&&n>=0)&&Number.isFinite(HasTopo));}
-      if((batch!==ZIP9&&batch!==ZIP11)||x.hiddenAudit?.providerPresent===true){
+      if(batch===ZIP11||batch===ZIP13){assert.equal(x.hiddenAudit?.providerPresent,true);assert(Object.hasOwn(x.hiddenAudit,'providerCode'));assert([Roads,Links,TimeLine].every(n=>Number.isSafeInteger(n)&&n>=0)&&Number.isFinite(HasTopo));}
+      if((batch!==ZIP9&&batch!==ZIP11&&batch!==ZIP13)||x.hiddenAudit?.providerPresent===true){
         if(Roads===0&&Links===0&&HasTopo===0&&TimeLine===1)type='hidden';
         if(Roads>0&&Links>0&&HasTopo===1&&TimeLine>1)type='time-machine';
       }
-      if(!obs||batch===ZIP11){assert.equal(x.hiddenAudit?.policy,policy);assert.deepEqual(x.hiddenAudit.fields,{Roads,Links,HasTopo,TimeLine});assert.equal(x.hiddenAudit.result,{'hidden':'confirmed','time-machine':'time-machine',unknown:'not-confirmed'}[type]);}
+      if(!obs||batch===ZIP11||batch===ZIP13){assert.equal(x.hiddenAudit?.policy,policy);assert.deepEqual(x.hiddenAudit.fields,{Roads,Links,HasTopo,TimeLine});assert.equal(x.hiddenAudit.result,{'hidden':'confirmed','time-machine':'time-machine',unknown:'not-confirmed'}[type]);}
     }
     assert.equal(categoryFor(variant),type);assert.equal(m.sourceType,type);assert.equal(m.isHidden,type==='hidden');
     if(detail){assert.equal(categoryFor(row),detail.current.category);assert.equal(detail.sourceVerdict,x.classificationPending?null:type);assert.equal(x.sdataResponseSha256??null,detail.sourceResponseSha256);}
     else if(obs)assert.equal(categoryFor(row),type,'existing primary must reflect its own four-field verdict');
     if(!obs)added++;
-    rows.set(id,{type,source:f.name,index:x.sourceRecordIndex??x.sourceLine,raw});return true;
+    rows.set(id,{type,...(batch===ZIP13?{receiptVerdict:x.classificationPending?'pending-evidence':type==='unknown'?'unknown-mixed':type}:{}),source:f.name,index:x.sourceRecordIndex??x.sourceLine,raw});return true;
   }
   return {
     observe(row){
@@ -123,11 +126,11 @@ export async function recentIntakes(city) {
       return {added:record(row,null),historicObservations,historicRow};
     },
     finish(){
-      const z=get(ZIP8,'added'),t=get(TXT8,'added'),n=get(ZIP9,'added'),latest=get(ZIP11,'added');
-      assert.deepEqual([z.size,get(ZIP8,'merged').size,t.size,get(TXT8,'merged').size,n.size,get(ZIP9,'merged').size,latest.size,get(ZIP11,'merged').size],
-        [s8?.zipAdded??0,s8?.zipMerged??0,s8?.txtAdded??0,s8?.txtMerged??0,s9?.added??0,s9?.merged??0,s11?.added??0,s11?.merged??0],city.id+' intake membership');
-      for(const batch of [ZIP8,TXT8,...(r9?[ZIP9]:[]),...(r11?[ZIP11]:[])])for(const kind of ['added','merged']){
-        const map=get(batch,kind),expected=originalSets[city.id+':'+batch+':'+kind];
+      const z=get(ZIP8,'added'),t=get(TXT8,'added'),n=get(ZIP9,'added'),latest=get(ZIP11,'added'),newest=get(ZIP13,'added');
+      assert.deepEqual([z.size,get(ZIP8,'merged').size,t.size,get(TXT8,'merged').size,n.size,get(ZIP9,'merged').size,latest.size,get(ZIP11,'merged').size,newest.size,get(ZIP13,'merged').size],
+        [s8?.zipAdded??0,s8?.zipMerged??0,s8?.txtAdded??0,s8?.txtMerged??0,s9?.added??0,s9?.merged??0,s11?.added??0,s11?.merged??0,s13?.added??0,s13?.merged??0],city.id+' intake membership');
+      for(const batch of [ZIP8,TXT8,...(r9?[ZIP9]:[]),...(r11?[ZIP11]:[]),...(r13?[ZIP13]:[])])for(const kind of ['added','merged']){
+        const map=get(batch,kind),expected=originalSets[city.id+':'+batch+':'+kind];if(batch===ZIP13)continue;
         if(expected||map.size){
           const h=createHash('sha256');for(const id of [...map.keys()].sort()){const r=map.get(id);h.update([id,r.source,r.index,JSON.stringify(stable(r.raw))].join('\0')+'\n');}
           assert.equal(h.digest('hex'),expected,city.id+' '+batch+' '+kind+' exact original set');
@@ -135,6 +138,9 @@ export async function recentIntakes(city) {
       }
       const types=maps=>{const sum=counts();for(const map of maps)for(const {type} of map.values())sum[type]++;return sum;};
       assert.deepEqual(types([z,t]),s8?.addedTypes??counts());assert.deepEqual(types([n]),s9?.typeCounts??counts());assert.deepEqual(types([latest]),s11?.typeCounts??counts());
+       assert.deepEqual(types([newest]),{hidden:s13?.verdicts.hidden??0,'time-machine':s13?.verdicts['time-machine']??0,unknown:(s13?.verdicts['unknown-mixed']??0)+(s13?.verdicts['pending-evidence']??0)});
+       const verdicts13={hidden:0,'time-machine':0,'unknown-mixed':0,'pending-evidence':0};for(const r of newest.values())verdicts13[r.receiptVerdict]++;
+       assert.deepEqual(verdicts13,s13?.verdicts??verdicts13);
       for(const spec of memberships.entries){
         const selected=[...get(spec.name===r8.txt.name?TXT8:ZIP8,'merged')].filter(([,r])=>r.source===spec.name).map(([id])=>id);
         assert.equal(selected.length,spec.byCity[city.id]??0);if(selected.length===spec.existingIds)assert.equal(idHash(selected),spec.sortedPanoidLfSha256);
@@ -142,10 +148,11 @@ export async function recentIntakes(city) {
       if(s9){assert.equal(idHash([...n].filter(([,r])=>r.type==='hidden').map(([id])=>id)),s9.addedHiddenIdsSha256);assert.equal(s9.before+s9.added,s9.after);}
       if(s11){
         for(const [type,k]of [['hidden','addedHiddenIdsSha256'],['time-machine','addedTimeMachineIdsSha256']])assert.equal(idHash([...latest].filter(([,r])=>r.type===type).map(([id])=>id)),s11[k]);
-        assert.equal(s11.before+s11.added,s11.after);assert.equal(s11.after,city.count);
+        assert.equal(s11.before+s11.added,s11.after);assert.equal(s11.after+(s13?.added??0),city.count);
       }
-      if(s8){assert.equal(s8.previousArchive+s8.added,s8.archive);assert.equal(s8.archive+(s9?.added??0)+(s11?.added??0),city.count);}
-      if(s9)assert.equal(s9.after+(s11?.added??0),city.count);
+      if(s8){assert.equal(s8.previousArchive+s8.added,s8.archive);assert.equal(s8.archive+(s9?.added??0)+(s11?.added??0)+(s13?.added??0),city.count);}
+      if(s9)assert.equal(s9.after+(s11?.added??0)+(s13?.added??0),city.count);
+       if(s13){assert.equal(s13.before+s13.added,s13.after);assert.equal(s13.after,city.count);}
       return added;
     }
   };

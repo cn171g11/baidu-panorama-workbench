@@ -16,7 +16,9 @@ test('Binzhou hidden audit records preserve sourceType, timeLine, verification a
  const catalog=JSON.parse(await readFile('data/catalog.json','utf8')), city=catalog.collections.find(c=>c.id==='371600');
  const {releases}=JSON.parse(await readFile('config/release-notes.json','utf8'));
  const expectedAdded=releases.find(r=>r.version==='1.10.0').cityAdditions.find(c=>c.id===city.id).added;
- const batches={1130:'baidu-crawler-20261130',1202:'baidu-crawler-20261202',1204:'baidu-crawler-20261204'};
+
+
+  const batches={1130:'baidu-crawler-20261130',1202:'baidu-crawler-20261202',1204:'baidu-crawler-20261204'};
  const expected={1130:releases.find(r=>r.version==='1.12.0').cityAdditions.find(c=>c.id===city.id),
                  1202:releases.find(r=>r.version==='1.13.0').cityAdditions.find(c=>c.id===city.id),
                  1204:releases.find(r=>r.version==='1.14.0').cityAdditions.find(c=>c.id===city.id)};
@@ -30,12 +32,12 @@ test('Binzhou hidden audit records preserve sourceType, timeLine, verification a
    assert.equal(m.sourceType,a.result==='confirmed'?'hidden':a.result==='time-machine'?'time-machine':'unknown');
    assert.equal(m.isHidden===true,a.result==='confirmed');};
  let old=0,added1125=0,hidden=0,timeMachine=0,audited=0,timeline=0,hasOldObservation=false,first;
- const added={1130:0,1202:0,1204:0},merged={1130:0,1202:0,1204:0};
+     const added={1130:0,1202:0,1204:0},merged={1130:0,1202:0,1204:0};
  const intake=await recentIntakes(city);
  for(const file of city.files)for await(const {row} of streamRows('data/'+file)){
    const {added:isNew,historicObservations}=intake.observe(row);if(isNew)continue;
    const m=row[9];
-   for(const observation of historicObservations)for(const k of [1130,1202,1204]){
+    for(const observation of historicObservations)for(const k of [1130,1202,1204]){
      if(observation.variant?.[9]?.extra?.sourceBatch===batches[k]){assert.equal(observation.variant[0],row[0]);check(observation.variant);merged[k]++;}
    }
    const own=[1130,1202,1204].find(k=>m?.extra?.sourceBatch===batches[k]);
