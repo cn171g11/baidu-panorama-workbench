@@ -150,16 +150,14 @@ test('a stale county link on a flat city never opens a citywide hidden list',asy
   assert(!mock.requests.some(r=>r.path.startsWith('baidu/')));
 });
 
-// Two actual hidden projections 3 px apart are enough to recreate the Alxa failure:
-// the neighbour's white stroke crosses the first point's centre. Probe pixels instead
-// of requiring any particular canvas operation order; shared blue/red coordinates
-// must retain both their coloured centre and their visible red outer ring.
-test('overlapping county street markers retain their red centres and share coordinates with blue without disappearing',async t=>{
+// Two hidden points 3 px apart overlap. Probe their centres, rims and the pixels
+// just outside the 2 px footprint with the blue layer off and on.
+test('hidden points keep their street marker size and white rims even when sharing a blue centre',async t=>{
   const {createMap,renderMap,projectForBasemap}=await import('../city-viewer/js/map.js');
   const street=[row('close-A','hidden'),row('close-B','hidden')];street[1][1]+=.0001;
   const blue=[['shared-blue',...street[0].slice(1,9),{blueDot:true}]];
   const left=projectForBasemap(...street[0].slice(1,3),'amap')[0],right=projectForBasemap(...street[1].slice(1,3),'amap')[0];
-  const probes=[{x:40,y:40},{x:36,y:40},{x:39.5,y:40},{x:46.8,y:40}];let circles=[];
+  const probes=[40,38.75,41.25,44.75,37.9,45.1].map(x=>({x,y:40}));let circles=[];
   const paint=(colour,inside)=>{for(const p of probes)if(circles.some(([x,y,r])=>inside(Math.hypot(x-p.x,y-p.y),r)))p.colour=colour;};
   const ctx={setTransform(){},clearRect(){probes.forEach(p=>{p.colour=null;});},beginPath(){circles=[];},moveTo(){},arc(x,y,r){circles.push([x,y,r]);},
     fill(){paint(this.fillStyle,(d,r)=>d<=r);},stroke(){paint(this.strokeStyle,(d,r)=>Math.abs(d-r)<=this.lineWidth/2);}};
@@ -170,10 +168,19 @@ test('overlapping county street markers retain their red centres and share coord
   globalThis.L={map:()=>map,DomUtil:{create:()=>({style:{},getContext:()=>ctx}),setPosition(){}},Layer,tileLayer:()=>({addTo(){}})};
   t.after(()=>{if(before.L)globalThis.L=before.L;else delete globalThis.L;if(before.frame)globalThis.requestAnimationFrame=before.frame;else delete globalThis.requestAnimationFrame;});
   const state=createMap({classList:{toggle(){}},dispatchEvent(){}});assert(state);
-  renderMap(state,street,'points');state.canvasLayer.draw();
-  assert.equal(probes[0].colour,'#FF1A1A','Dense white outlines must not cover the hidden centre');
-  assert.equal(probes[2].colour,'#fff','Each overlapping outlined point must retain its own white contour');
-  assert.equal(probes[3].colour,'#fff','Outlined points must retain a crisp visible outer white border');
-  renderMap(state,street,'points',[],blue);state.canvasLayer.draw();
-  assert.deepEqual(probes.slice(0,2).map(p=>p.colour),['#27A9FF','#FF1A1A'],'Coincident blue and hidden records must both be visible');
+  const sample=(rows,blueRows=[])=>{
+    renderMap(state,rows,'points',[],blueRows);state.canvasLayer.draw();
+    return probes.map(p=>p.colour);
+  };
+  const red='#FF1A1A',white='#fff',blueCentre='#27A9FF';
+  const hidden=[red,red,white,white,null,null];
+  assert.deepEqual(sample(street),hidden,'Red centres and individual white rims fit within 2 px');
+  for(const kind of ['regular','time-machine','unknown']){
+    const pair=street.map(([id,lng])=>[id,lng,...row(id,kind).slice(2)]);
+    assert.deepEqual(sample(pair).map(Boolean),hidden.map(Boolean),`Hidden and ${kind} markers must cover the same pixels`);
+  }
+  const distantBlue=blue[0].slice();distantBlue[1]+=.001;
+  assert.deepEqual(sample(street,[distantBlue]),hidden,'An unrelated blue dot must not enlarge hidden points');
+  assert.deepEqual(sample(street,blue),[blueCentre,red,white,white,null,null],'Both colours fit inside the same footprint');
+  assert.deepEqual(sample(street),hidden,'Filtering out blue dots restores the red centre');
 });

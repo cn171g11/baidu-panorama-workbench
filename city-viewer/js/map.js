@@ -3,6 +3,7 @@ import { categoryFor } from './classification.js';
 
 export const CANVAS_THRESHOLD = 1500;
 export const GRID_SIZE = 32;
+const STREET_POINT_RADIUS = 2;
 export const BASEMAP_MODES = Object.freeze(['amap-dark', 'amap', 'amap-satellite', 'osm', 'osm-dark', 'none']);
 export const POINT_COLORS = Object.freeze({regular:'#FFD400',hidden:'#FF1A1A','time-machine':'#B47AF0',unknown:'#00E5FF',blue:'#27A9FF'});
 const cache = new WeakMap();
@@ -45,12 +46,11 @@ function frameFor(state){
 }
 function pixelFor(point,frame){let x=(frame.useGcj?point.gcjWorldX:point.worldX)*frame.scale-frame.originX;x+=Math.round((frame.width/2-x)/frame.worldWidth)*frame.worldWidth;return {x,y:(frame.useGcj?point.gcjWorldY:point.worldY)*frame.scale-frame.originY,point};}
 function inside(pixel,frame){return pixel.x>=0&&pixel.x<=frame.width&&pixel.y>=0&&pixel.y<=frame.height;}
-function drawBatch(ctx,pixels,color,radius,outline=false){
+function drawBatch(ctx,pixels,color,radius,strokeWidth=0){
   if(!pixels.length)return;
-  if(outline){
-    // Draw each outlined point with stroke before fill so every dot keeps a crisp
-    // white contour while overlapping clusters never bury the coloured centre.
-    ctx.fillStyle=color;ctx.strokeStyle='#fff';ctx.lineWidth=2.2;
+  if(strokeWidth){
+    // Fill over the inner half of each stroke to keep the coloured centre clear.
+    ctx.fillStyle=color;ctx.strokeStyle='#fff';ctx.lineWidth=strokeWidth;
     for(const pixel of pixels){ctx.beginPath();ctx.arc(pixel.x,pixel.y,radius,0,Math.PI*2);ctx.stroke();ctx.fill();}
     return;
   }
@@ -81,9 +81,22 @@ export function createMap(container){
         for(const point of state.points){const p=pixelFor(point,frame);if(!inside(p,frame))continue;state.renderedCount++;if(state.mode==='density')addToGrid(state.grid,p,GRID_SIZE);if(!useGrid)groups[point.color].push(p);}
         for(const point of state.bluePoints){const p=pixelFor(point,frame);if(!inside(p,frame))continue;state.renderedCount++;if(useGrid)addToGrid(state.blueGrid,p,GRID_SIZE);else bluePixels.push(p);}
         if(!useGrid){
-          for(const key of ['regular','unknown','time-machine','hidden']){drawBatch(ctx,groups[key],POINT_COLORS[key],key==='hidden'?(bluePixels.length?5:3):2,key==='hidden');state.drawnSymbols+=groups[key].length;}drawBatch(ctx,groups.blue,POINT_COLORS.blue,3.5,true);state.drawnSymbols+=groups.blue.length;
-          // At a shared coordinate, the blue centre is drawn last inside the hidden point's larger red halo.
-          for(const p of bluePixels){ctx.beginPath();ctx.arc(p.x,p.y,2.5,0,Math.PI*2);ctx.fillStyle=POINT_COLORS.blue;ctx.fill();ctx.strokeStyle='#fff';ctx.lineWidth=1;ctx.stroke();}state.drawnSymbols+=bluePixels.length;
+          for(const key of ['regular','unknown','time-machine','hidden']){
+            const rim=key==='hidden'?0.5:0;
+            drawBatch(ctx,groups[key],POINT_COLORS[key],STREET_POINT_RADIUS-rim,rim*2);
+            state.drawnSymbols+=groups[key].length;
+          }
+          drawBatch(ctx,groups.blue,POINT_COLORS.blue,3.5,2.2);state.drawnSymbols+=groups.blue.length;
+          // Only a blue dot sharing a screen pixel needs to fit inside a red dot.
+          const pixelKey=p=>Math.round(p.y)*(frame.width+1)+Math.round(p.x);
+          const hiddenCenters=bluePixels.length&&groups.hidden.length?new Set():null;
+          if(hiddenCenters)for(const p of groups.hidden)hiddenCenters.add(pixelKey(p));
+          for(const p of bluePixels){
+            const shared=hiddenCenters?.has(pixelKey(p));
+            ctx.beginPath();ctx.arc(p.x,p.y,shared?1:2.5,0,Math.PI*2);ctx.fillStyle=POINT_COLORS.blue;ctx.fill();
+            if(!shared){ctx.strokeStyle='#fff';ctx.lineWidth=1;ctx.stroke();}
+          }
+          state.drawnSymbols+=bluePixels.length;
         }else{
           const blueStripWidth=8;
           let max=1;for(const cell of state.grid.values())max=Math.max(max,cell.count);const log=Math.log(max+1);

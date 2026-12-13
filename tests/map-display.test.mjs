@@ -83,7 +83,11 @@ test('blue dots aggregate independently and return to scatter at high zoom', t =
   assert.equal(state.actualMode, 'points');
   assert.equal(state.blueGrid.size, 0);
   assert.equal(state.drawnSymbols, 5);
-  assert.equal(arcs.filter(a => a[2] === 2.5).length, 3);
+  assert.deepEqual(arcs.slice(-3).map(a => a[2]), [1, 2.5, 2.5], 'Only the blue dot at the hidden centre is inset');
+
+  renderMap(state, [], 'points', [], blue);
+  state.canvasLayer.draw();
+  assert.deepEqual(arcs.map(a => a[2]), [2.5, 2.5, 2.5], 'Blue-only rendering restores every blue dot');
 });
 
 test('classification colors are consumed by map source without provider leakage', async () => {
