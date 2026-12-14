@@ -52,8 +52,8 @@ test('checked-in public counters reconcile; old release semantics are historical
     assert.deepEqual(s.uploads.bySource,currentInput.evidence.inputSourceTypes);
     assert.equal(currentInput.original,s.uploads.bySource.missing);
   }else assert.equal(s.uploads.bySource.hidden,currentInput.original);
-  assert.equal(s.uploads.byCategory.hidden,currentInput.evidence.inputVerdicts.hidden);
-  assert.equal(s.uploads.byCategory['time-machine'],currentInput.evidence.inputVerdicts['time-machine']);
-  assert.equal(s.uploads.byCategory.unknown,currentInput.evidence.inputVerdicts['unknown-mixed']+currentInput.evidence.pending);
+  assert.equal(s.uploads.byCategory.hidden??0,currentInput.evidence.inputVerdicts.hidden);
+  assert.equal(s.uploads.byCategory['time-machine']??0,currentInput.evidence.inputVerdicts['time-machine']);
+  assert.equal(s.uploads.byCategory.unknown??0,currentInput.evidence.inputVerdicts['unknown-mixed']+currentInput.evidence.pending);
   assert.equal(currentInput.original-currentInput.archived,currentInput.pendingCity);
 });

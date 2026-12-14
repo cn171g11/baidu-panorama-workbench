@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "policy": "sdata-four-field-2026-12-06",
   "state": "verified",
-  "generatedAt": "2026-12-13T23:23:37.058Z",
+  "generatedAt": "2026-12-14T15:46:37.000Z",
   "rule": "Same-panoid successful sdata response must have Roads=[] and Links=[] and HasTopo===0 and TimeLine.length===1; Provider must exist but its value is unconstrained.",
   "scope": "archived-rows",
   "auditedTargets": 3113522,
@@ -10,7 +10,7 @@
     "not-confirmed": 739531,
     "confirmed": 2368335,
     "time-machine": 5656,
-    "no-audit": 18701424
+    "no-audit": 18773967
   },
   "hiddenCount": 2368335,
   "idsSha256": "ce742a80f0ee6e23fb4c2209f8e96989213cd4e5c721caa6abfac917ab068ea2",
