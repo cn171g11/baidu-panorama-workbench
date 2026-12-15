@@ -4,6 +4,9 @@ import { categoryFor } from './classification.js';
 export const CANVAS_THRESHOLD = 1500;
 export const GRID_SIZE = 32;
 const STREET_POINT_RADIUS = 2;
+// Hidden street views are always drawn as the same larger white-rimmed red dot.
+export const HIDDEN_POINT_RADIUS = 5;
+const HIDDEN_POINT_RIM = 1;
 export const BASEMAP_MODES = Object.freeze(['amap-dark', 'amap', 'amap-satellite', 'osm', 'osm-dark', 'none']);
 export const POINT_COLORS = Object.freeze({regular:'#FFD400',hidden:'#FF1A1A','time-machine':'#B47AF0',unknown:'#00E5FF',blue:'#27A9FF'});
 const cache = new WeakMap();
@@ -58,6 +61,11 @@ function drawBatch(ctx,pixels,color,radius,strokeWidth=0){
   for(const pixel of pixels){ctx.moveTo(pixel.x+radius,pixel.y);ctx.arc(pixel.x,pixel.y,radius,0,Math.PI*2);if(++count%20000===0){ctx.fill();ctx.beginPath();}}
   ctx.fill();
 }
+function drawHiddenPoints(ctx,pixels){
+  if(!pixels.length)return;
+  // Scatter and density-grid modes share this exact marker size and draw order.
+  drawBatch(ctx,pixels,POINT_COLORS.hidden,HIDDEN_POINT_RADIUS-HIDDEN_POINT_RIM,HIDDEN_POINT_RIM*2);
+}
 export function createMap(container){
   if(!globalThis.L||!container)return null;
   const L=globalThis.L;
@@ -77,20 +85,22 @@ export function createMap(container){
         state.grid.clear();state.blueGrid.clear();state.renderedCount=0;state.drawnSymbols=0;state.actualMode=displayModeFor(state.mode,map.getZoom());
         const useGrid=state.actualMode==='density-grid';
         ctx.fillStyle='rgba(150,170,195,.28)';for(const point of state.background){const p=pixelFor(point,frame);if(inside(p,frame))ctx.fillRect(p.x-1,p.y-1,2,2);}
-        const groups={regular:[],hidden:[],'time-machine':[],unknown:[],blue:[]},bluePixels=[];
-        for(const point of state.points){const p=pixelFor(point,frame);if(!inside(p,frame))continue;state.renderedCount++;if(state.mode==='density')addToGrid(state.grid,p,GRID_SIZE);if(!useGrid)groups[point.color].push(p);}
+        const groups={regular:[],'time-machine':[],unknown:[]},hiddenPixels=[],bluePixels=[];
+        for(const point of state.points){
+          const p=pixelFor(point,frame);if(!inside(p,frame))continue;
+          state.renderedCount++;if(state.mode==='density')addToGrid(state.grid,p,GRID_SIZE);
+          // Hidden points keep the same per-point marker in both display modes.
+          if(point.color==='hidden')hiddenPixels.push(p);
+          else if(!useGrid)groups[point.color].push(p);
+        }
         for(const point of state.bluePoints){const p=pixelFor(point,frame);if(!inside(p,frame))continue;state.renderedCount++;if(useGrid)addToGrid(state.blueGrid,p,GRID_SIZE);else bluePixels.push(p);}
         if(!useGrid){
-          for(const key of ['regular','unknown','time-machine','hidden']){
-            const rim=key==='hidden'?0.5:0;
-            drawBatch(ctx,groups[key],POINT_COLORS[key],STREET_POINT_RADIUS-rim,rim*2);
-            state.drawnSymbols+=groups[key].length;
-          }
-          drawBatch(ctx,groups.blue,POINT_COLORS.blue,3.5,2.2);state.drawnSymbols+=groups.blue.length;
+          for(const key of ['regular','unknown','time-machine']){drawBatch(ctx,groups[key],POINT_COLORS[key],STREET_POINT_RADIUS);state.drawnSymbols+=groups[key].length;}
+          drawHiddenPoints(ctx,hiddenPixels);state.drawnSymbols+=hiddenPixels.length;
           // Only a blue dot sharing a screen pixel needs to fit inside a red dot.
           const pixelKey=p=>Math.round(p.y)*(frame.width+1)+Math.round(p.x);
-          const hiddenCenters=bluePixels.length&&groups.hidden.length?new Set():null;
-          if(hiddenCenters)for(const p of groups.hidden)hiddenCenters.add(pixelKey(p));
+          const hiddenCenters=bluePixels.length&&hiddenPixels.length?new Set():null;
+          if(hiddenCenters)for(const p of hiddenPixels)hiddenCenters.add(pixelKey(p));
           for(const p of bluePixels){
             const shared=hiddenCenters?.has(pixelKey(p));
             ctx.beginPath();ctx.arc(p.x,p.y,shared?1:2.5,0,Math.PI*2);ctx.fillStyle=POINT_COLORS.blue;ctx.fill();
@@ -105,8 +115,6 @@ export function createMap(container){
             // Split shared cells so the density colors and source marks remain distinguishable.
             const width=GRID_SIZE-2-(state.blueGrid.has(key)?blueStripWidth+1:0);
             ctx.fillRect(cell.left+1,cell.top+1,width,GRID_SIZE-2);
-            // Preserve visibility of rare source-marked hidden/history points in dense ordinary cells.
-            if(cell.hidden){ctx.strokeStyle='#fff';ctx.lineWidth=1;ctx.strokeRect(cell.left+1,cell.top+1,width,GRID_SIZE-2);ctx.fillStyle=POINT_COLORS.hidden;ctx.fillRect(cell.left+3,cell.top+3,6,6);}
             if(cell.timeMachine){ctx.fillStyle=POINT_COLORS['time-machine'];ctx.fillRect(cell.left+11,cell.top+3,6,6);}state.drawnSymbols++;
           }
           let blueMax=1;for(const cell of state.blueGrid.values())blueMax=Math.max(blueMax,cell.count);const blueLog=Math.log(blueMax+1);
@@ -116,6 +124,8 @@ export function createMap(container){
             const width=state.grid.has(key)?blueStripWidth:GRID_SIZE-2;
             ctx.fillRect(cell.left+GRID_SIZE-width-1,cell.top+1,width,GRID_SIZE-2);state.drawnSymbols++;
           }
+          // Hidden points use the same larger marker and per-point coordinates as scatter mode.
+          drawHiddenPoints(ctx,hiddenPixels);state.drawnSymbols+=hiddenPixels.length;
         }
         if(state.activeRow){const p=pixelFor(pointFor(state.activeRow,map),frame);ctx.beginPath();ctx.arc(p.x,p.y,9,0,Math.PI*2);ctx.strokeStyle='#fff';ctx.lineWidth=2;ctx.stroke();}
         state.container.dispatchEvent(new CustomEvent('baidu:maprendered'));

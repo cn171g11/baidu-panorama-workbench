@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
-import { buildPixelGrid, BASEMAP_MODES, CANVAS_THRESHOLD, GRID_SIZE, projectForBasemap, displayModeFor, createMap, renderMap } from '../city-viewer/js/map.js';
+import { buildPixelGrid, BASEMAP_MODES, CANVAS_THRESHOLD, GRID_SIZE, HIDDEN_POINT_RADIUS, projectForBasemap, displayModeFor, createMap, renderMap } from '../city-viewer/js/map.js';
 import { categoryFor } from '../city-viewer/js/classification.js';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -28,12 +28,16 @@ test('pixel density aggregation preserves all visible point counts', () => {
   assert.throws(() => buildPixelGrid([{ x: Number.NaN, y: 1 }]), /Invalid projected point/);
 });
 
-test('blue dots aggregate independently and return to scatter at high zoom', t => {
-  const rectangles = [], arcs = [];
+test('hidden red dots stay large and identical in density and scatter while blue dots aggregate independently', t => {
+  const rectangles = [], arcs = [], marks = [];
+  let pathArcs = [];
   const ctx = {
-    setTransform() {}, clearRect() { rectangles.length = arcs.length = 0; },
+    setTransform() {}, clearRect() { rectangles.length = arcs.length = marks.length = 0; },
     fillRect(x, y, width, height) { rectangles.push({ x, y, width, height, color: this.fillStyle }); },
-    strokeRect() {}, beginPath() {}, moveTo() {}, fill() {}, stroke() {}, arc(...args) { arcs.push(args); },
+    strokeRect() {}, beginPath() { pathArcs = []; }, moveTo() {},
+    arc(...args) { arcs.push(args); pathArcs.push(args); },
+    fill() { marks.push({ op: 'fill', color: this.fillStyle, lineWidth: this.lineWidth, arcs: pathArcs }); },
+    stroke() { marks.push({ op: 'stroke', color: this.strokeStyle, lineWidth: this.lineWidth, arcs: pathArcs }); },
   };
   const canvas = { style: {}, getContext: () => ctx };
   let zoom = 13;
@@ -63,10 +67,15 @@ test('blue dots aggregate independently and return to scatter at high zoom', t =
   state.canvasLayer.draw();
   assert.equal(state.actualMode, 'density-grid');
   assert.equal(state.renderedCount, 5);
-  assert.equal(state.drawnSymbols, 3);
+  assert.equal(state.drawnSymbols, 4, 'Density cells, blue cells and the per-point hidden marker are all counted');
   assert.deepEqual([...state.grid.values()].map(c => [c.count, c.hidden, c.timeMachine]), [[2, 1, 1]]);
   assert.deepEqual([...state.blueGrid.values()].map(c => c.count), [2, 1]);
-  assert.equal(arcs.length, 0);
+  const hiddenRadius = HIDDEN_POINT_RADIUS - 1;
+  const densityMark = op => marks.find(m => m.op === op && m.arcs.length === 1 && m.arcs[0][2] === hiddenRadius);
+  assert.deepEqual(arcs.map(a => a[2]), [hiddenRadius], 'Density mode draws the hidden point as a large circle, not a cell square');
+  assert.equal(densityMark('fill')?.color, '#FF1A1A');
+  assert.equal(densityMark('stroke')?.color, '#fff');
+  assert.equal(densityMark('stroke')?.lineWidth, 2);
   const bluePrefix = 'rgba(39,169,255,';
   const [shared, blueOnly] = rectangles.filter(r => r.color.startsWith(bluePrefix));
   assert.equal(shared.width, 8);
@@ -75,7 +84,7 @@ test('blue dots aggregate independently and return to scatter at high zoom', t =
   assert.ok(streetCell.x + streetCell.width < shared.x);
   const opacity = rectangle => Number(rectangle.color.slice(bluePrefix.length, -1));
   assert.ok(opacity(shared) > opacity(blueOnly));
-  assert.ok(rectangles.some(r => r.color === '#FF1A1A'));
+  assert.ok(!rectangles.some(r => r.color === '#FF1A1A'), 'Hidden dots are no longer reduced to small cell squares');
   assert.ok(rectangles.some(r => r.color === '#B47AF0'));
 
   zoom = 15;
@@ -83,6 +92,10 @@ test('blue dots aggregate independently and return to scatter at high zoom', t =
   assert.equal(state.actualMode, 'points');
   assert.equal(state.blueGrid.size, 0);
   assert.equal(state.drawnSymbols, 5);
+  const scatterMark = op => marks.find(m => m.op === op && m.arcs.length === 1 && m.arcs[0][2] === hiddenRadius);
+  assert.deepEqual(scatterMark('fill')?.color, densityMark('fill')?.color);
+  assert.deepEqual(scatterMark('stroke')?.color, densityMark('stroke')?.color);
+  assert.equal(scatterMark('stroke')?.lineWidth, densityMark('stroke')?.lineWidth);
   assert.deepEqual(arcs.slice(-3).map(a => a[2]), [1, 2.5, 2.5], 'Only the blue dot at the hidden centre is inset');
 
   renderMap(state, [], 'points', [], blue);
