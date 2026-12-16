@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
-import { buildPixelGrid, BASEMAP_MODES, CANVAS_THRESHOLD, GRID_SIZE, HIDDEN_POINT_RADIUS, projectForBasemap, displayModeFor, createMap, renderMap } from '../city-viewer/js/map.js';
+import { buildPixelGrid, BASEMAP_MODES, CANVAS_THRESHOLD, GRID_SIZE, POINT_MARKER, projectForBasemap, displayModeFor, createMap, renderMap } from '../city-viewer/js/map.js';
 import { categoryFor } from '../city-viewer/js/classification.js';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -28,7 +28,7 @@ test('pixel density aggregation preserves all visible point counts', () => {
   assert.throws(() => buildPixelGrid([{ x: Number.NaN, y: 1 }]), /Invalid projected point/);
 });
 
-test('hidden red dots stay large and identical in density and scatter while blue dots aggregate independently', t => {
+test('all point colors keep the same white-rimmed marker in density and scatter modes', t => {
   const rectangles = [], arcs = [], marks = [];
   let pathArcs = [];
   const ctx = {
@@ -63,19 +63,27 @@ test('hidden red dots stay large and identical in density and scatter while blue
   const row = (id, lng, extras) => [id, lng, 40, '', '', null, false, true, 'baidu', extras];
   const street = [row('hidden', 116.02, { isHidden: true }), row('history', 116.023, { sourceType: 'time-machine' })];
   const blue = [row('blue-1', 116.02, { blueDot: true }), row('blue-2', 116.021, { blueDot: true }), row('blue-3', 116.08, { blueDot: true })];
+  const styles = color => marks
+    .map((m, index) => ({ m, index }))
+    .filter(({ m }) => m.op === 'fill' && m.color === color && m.arcs.length === 1)
+    .map(({ m, index }) => ({ core: m.arcs[0][2], outer: marks[index - 1]?.arcs[0]?.[2], white: marks[index - 1]?.color }));
+  const styleSnapshot = () => Object.fromEntries(['#FF1A1A', '#B47AF0', '#27A9FF'].map(color => [color, styles(color)]));
+  const streetStyle = { core: POINT_MARKER.street.core, outer: POINT_MARKER.street.core + POINT_MARKER.street.rim, white: '#fff' };
+  const blueStyle = { core: POINT_MARKER.blue.core, outer: POINT_MARKER.blue.core + POINT_MARKER.blue.rim, white: '#fff' };
+  assert.deepEqual(POINT_MARKER, { street: { core: 4, rim: 2 }, blue: { core: 1.5, rim: 1.5 } });
+
   renderMap(state, street, 'density', [], blue);
   state.canvasLayer.draw();
   assert.equal(state.actualMode, 'density-grid');
   assert.equal(state.renderedCount, 5);
-  assert.equal(state.drawnSymbols, 4, 'Density cells, blue cells and the per-point hidden marker are all counted');
+  assert.equal(state.drawnSymbols, 8, 'Density cells plus every real point marker are counted');
   assert.deepEqual([...state.grid.values()].map(c => [c.count, c.hidden, c.timeMachine]), [[2, 1, 1]]);
   assert.deepEqual([...state.blueGrid.values()].map(c => c.count), [2, 1]);
-  const hiddenRadius = HIDDEN_POINT_RADIUS - 1;
-  const densityMark = op => marks.find(m => m.op === op && m.arcs.length === 1 && m.arcs[0][2] === hiddenRadius);
-  assert.deepEqual(arcs.map(a => a[2]), [hiddenRadius], 'Density mode draws the hidden point as a large circle, not a cell square');
-  assert.equal(densityMark('fill')?.color, '#FF1A1A');
-  assert.equal(densityMark('stroke')?.color, '#fff');
-  assert.equal(densityMark('stroke')?.lineWidth, 2);
+  assert.deepEqual(styles('#FF1A1A'), [streetStyle]);
+  assert.deepEqual(styles('#B47AF0'), [streetStyle]);
+  assert.deepEqual(styles('#27A9FF'), [blueStyle, blueStyle, blueStyle]);
+  assert.ok(marks.every(m => m.op === 'fill'), 'Point markers use filled white-rim circles only');
+  const densityStyles = styleSnapshot();
   const bluePrefix = 'rgba(39,169,255,';
   const [shared, blueOnly] = rectangles.filter(r => r.color.startsWith(bluePrefix));
   assert.equal(shared.width, 8);
@@ -84,23 +92,20 @@ test('hidden red dots stay large and identical in density and scatter while blue
   assert.ok(streetCell.x + streetCell.width < shared.x);
   const opacity = rectangle => Number(rectangle.color.slice(bluePrefix.length, -1));
   assert.ok(opacity(shared) > opacity(blueOnly));
-  assert.ok(!rectangles.some(r => r.color === '#FF1A1A'), 'Hidden dots are no longer reduced to small cell squares');
-  assert.ok(rectangles.some(r => r.color === '#B47AF0'));
+  assert.ok(rectangles.every(r => !r.color.startsWith('#')), 'No category is replaced by a cell square or stroke square');
 
   zoom = 15;
   state.canvasLayer.draw();
   assert.equal(state.actualMode, 'points');
   assert.equal(state.blueGrid.size, 0);
   assert.equal(state.drawnSymbols, 5);
-  const scatterMark = op => marks.find(m => m.op === op && m.arcs.length === 1 && m.arcs[0][2] === hiddenRadius);
-  assert.deepEqual(scatterMark('fill')?.color, densityMark('fill')?.color);
-  assert.deepEqual(scatterMark('stroke')?.color, densityMark('stroke')?.color);
-  assert.equal(scatterMark('stroke')?.lineWidth, densityMark('stroke')?.lineWidth);
-  assert.deepEqual(arcs.slice(-3).map(a => a[2]), [1, 2.5, 2.5], 'Only the blue dot at the hidden centre is inset');
+  assert.deepEqual(styleSnapshot(), densityStyles, 'Density and scatter modes draw identical marker geometry');
+  assert.deepEqual(arcs.filter(a => a[2] === POINT_MARKER.street.core + POINT_MARKER.street.rim).length, 2);
+  assert.deepEqual(arcs.filter(a => a[2] === POINT_MARKER.blue.core + POINT_MARKER.blue.rim).length, 3);
 
   renderMap(state, [], 'points', [], blue);
   state.canvasLayer.draw();
-  assert.deepEqual(arcs.map(a => a[2]), [2.5, 2.5, 2.5], 'Blue-only rendering restores every blue dot');
+  assert.deepEqual(arcs.map(a => a[2]), [3, 1.5, 3, 1.5, 3, 1.5], 'Blue-only rendering keeps the same blue marker geometry');
 });
 
 test('classification colors are consumed by map source without provider leakage', async () => {

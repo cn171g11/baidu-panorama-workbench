@@ -150,16 +150,17 @@ test('a stale county link on a flat city never opens a citywide hidden list',asy
   assert(!mock.requests.some(r=>r.path.startsWith('baidu/')));
 });
 
-// Two hidden points 3 px apart overlap. Probe their centres, wide white rims and
-// the pixels just outside the larger 5 px footprint with the blue layer off and on.
-test('hidden red dots keep one larger marker and white rims across blue layer changes',async t=>{
+// Two street points 3 px apart overlap. Probe their centres, thick white rims and
+// the pixels just outside the fixed 6 px footprint for every street colour; blue
+// dots keep their own fixed smaller white-rimmed marker without overlap conditionals.
+test('every street colour shares one white-rimmed marker and blue dots keep their fixed smaller marker',async t=>{
   const {createMap,renderMap,projectForBasemap}=await import('../city-viewer/js/map.js');
   const street=[row('close-A','hidden'),row('close-B','hidden')];street[1][1]+=.0001;
   const blue=[['shared-blue',...street[0].slice(1,9),{blueDot:true}]];
   const left=projectForBasemap(...street[0].slice(1,3),'amap')[0],right=projectForBasemap(...street[1].slice(1,3),'amap')[0];
-  const probes=[40,43,41.5,36.5,35.5,34.8,46.5,47.5,48.2].map(x=>({x,y:40}));let circles=[];
-  const paint=(colour,inside)=>{for(const p of probes)if(circles.some(([x,y,r])=>inside(Math.hypot(x-p.x,y-p.y),r)))p.colour=colour;};
-  const ctx={setTransform(){},clearRect(){probes.forEach(p=>{p.colour=null;});},beginPath(){circles=[];},moveTo(){},arc(x,y,r){circles.push([x,y,r]);},
+  let active=[40,43,41.5,36.5,35.5,33.8,46.5,47.5,49.2].map(x=>({x,y:40}));let circles=[];
+  const paint=(colour,inside)=>{for(const p of active)if(circles.some(([x,y,r])=>inside(Math.hypot(x-p.x,y-p.y),r)))p.colour=colour;};
+  const ctx={setTransform(){},clearRect(){active.forEach(p=>{p.colour=null;});},beginPath(){circles=[];},moveTo(){},arc(x,y,r){circles.push([x,y,r]);},
     fill(){paint(this.fillStyle,(d,r)=>d<=r);},stroke(){paint(this.strokeStyle,(d,r)=>Math.abs(d-r)<=this.lineWidth/2);}};
   const map={setView(){return this;},on(){},getPane:()=>({appendChild(){}}),getSize:()=>({x:100,y:80}),containerPointToLayerPoint:()=>({}),
     getPixelOrigin:()=>({add:()=>({x:0,y:0})}),getZoomScale:()=>1,getCenter:()=>({lng:117,lat:37}),getZoom:()=>15,fitBounds(){},project:([,lng])=>({x:40+3*(lng-left)/(right-left),y:40})};
@@ -168,22 +169,22 @@ test('hidden red dots keep one larger marker and white rims across blue layer ch
   globalThis.L={map:()=>map,DomUtil:{create:()=>({style:{},getContext:()=>ctx}),setPosition(){}},Layer,tileLayer:()=>({addTo(){}})};
   t.after(()=>{if(before.L)globalThis.L=before.L;else delete globalThis.L;if(before.frame)globalThis.requestAnimationFrame=before.frame;else delete globalThis.requestAnimationFrame;});
   const state=createMap({classList:{toggle(){}},dispatchEvent(){}});assert(state);
-  const sample=(rows,blueRows=[])=>{
-    renderMap(state,rows,'points',[],blueRows);state.canvasLayer.draw();
-    return probes.map(p=>p.colour);
+  const sample=(rows,blueRows=[],probeList=[40,43,41.5,36.5,35.5,33.8,46.5,47.5,49.2].map(x=>({x,y:40})))=>{
+    active=probeList;renderMap(state,rows,'points',[],blueRows);state.canvasLayer.draw();
+    return active.map(p=>p.colour);
   };
   const red='#FF1A1A',white='#fff',blueCentre='#27A9FF';
   const hidden=[red,red,red,red,white,null,red,white,null];
-  assert.deepEqual(sample(street),hidden,'Hidden points render as 5 px red dots with 1 px white rims');
-  for(const kind of ['regular','time-machine','unknown']){
+  assert.deepEqual(sample(street),hidden,'Street points render as 4 px cores inside 2 px white rims');
+  for(const [kind,colour] of [['regular','#FFD400'],['time-machine','#B47AF0'],['unknown','#00E5FF']]){
     const pair=street.map(([id,lng])=>[id,lng,...row(id,kind).slice(2)]);
-    const small=sample(pair);
-    assert.deepEqual(small.map(Boolean),[true,true,true,false,false,false,false,false,false],`${kind} markers must stay smaller than hidden markers`);
-    assert.equal(new Set(small.filter(Boolean)).size,1,`${kind} markers keep one colour`);
-    assert.notEqual(small[0],red,`${kind} markers keep their own colour`);
+    const expected=[colour,colour,colour,colour,white,null,colour,white,null];
+    assert.deepEqual(sample(pair),expected,`${kind} uses the exact same marker footprint as hidden`);
   }
   const distantBlue=blue[0].slice();distantBlue[1]+=.001;
-  assert.deepEqual(sample(street,[distantBlue]),hidden,'An unrelated blue dot must not change hidden red dots');
-  assert.deepEqual(sample(street,blue),[blueCentre,...hidden.slice(1)],'Both colours fit inside the same footprint');
-  assert.deepEqual(sample(street),hidden,'Filtering out blue dots restores the red centre');
+  assert.deepEqual(sample(street,[distantBlue]),hidden,'An unrelated blue dot must not change street markers');
+  const blueProbes=[40,39,37.5,36.5,35.5,33.8,43.5,47].map(x=>({x,y:40}));
+  assert.deepEqual(sample([street[0]],blue,blueProbes),[blueCentre,blueCentre,white,red,white,null,red,null],
+    'Coincident blue and hidden dots keep both fixed marker geometries visible without a special case');
+  assert.deepEqual(sample(street),hidden,'Filtering out blue dots leaves the same fixed street marker');
 });

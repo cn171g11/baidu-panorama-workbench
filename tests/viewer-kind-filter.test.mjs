@@ -295,7 +295,7 @@ test('the filtered blue layer still renders in density mode and never becomes a 
   assert.equal(state.bluePoints.length, 3);
   assert.equal([...state.blueGrid.values()].reduce((sum, cell) => sum + cell.count, 0), 3);
   assert.equal(state.grid.size, 0, '小蓝点-only view must not draw street density cells');
-  assert.equal(state.drawnSymbols, state.blueGrid.size);
+  assert.equal(state.drawnSymbols, state.blueGrid.size + state.bluePoints.length);
   const blueStrips = drawn.rectangles.filter(rect => rect.color.startsWith('rgba(39,169,255,'));
   assert.equal(blueStrips.length, state.blueGrid.size);
   assert.ok(blueStrips.every(rect => rect.width === GRID_SIZE - 2));
