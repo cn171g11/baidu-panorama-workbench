@@ -24,7 +24,7 @@ const pins = {
   parent: 'e22b599475b30038549e0ea032c9ab9ac9255f8d930463d1882448250bc63ed8',
   receipt: '27b244ff7eff07c0cca673519a10396ef6b0852a6a44067bac5a6265f07b0ac0',
   component: 'c13de21c6c8998d3a01e5c19239fce736e348eb87372df711db4f0d8c33e9c42',
-  hiddenIds: '690959b326b454abd14b84c08e85dc79b2ef62ff8d1e88a91e49aec05854bb64',
+  hiddenIds: '18c9b8a98dcd2302e7ab000f41f09845202a8734f6fd98e91522295f481fd2d3',
 };
 const tag = { mode: 'partial-native-component', receiptId: 'hk-r913110-component-11-v1', parentRelationId: '913110', componentIndex: 11 };
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
@@ -33,15 +33,19 @@ const idHash = ids => hash(ids.slice().sort().map(id => id + '\n').join(''));
 // A swap between two districts with identical counts must still fail.
 const expectedDistricts = [
   ['2558879', '中西區', 2, '431a4fe1d15e687c84a40e6f0c7e0914f83757a3cf1aa4df660b72e7d7d27654'],
+  ['2558883', '灣仔區', 1, '46dbaf32b0713848152aaed79a640cca32c68f5f3e70338505428eede6af6df4'],
   ['2670978', '油尖旺區', 1, '664dd272ed4350077b5a086b927eabf8e1aaa88d295bb57a7b3d74bf80e18323'],
   ['2800201', '九龍城區', 3, 'f7937056fa1f4535cb1a8f92406a7460f86957f992a1f460ca04c501a8cf7b58'],
   ['2800276', '觀塘區', 21, 'bb7939cc6992b88f10132a9e184210a752185ec3cf57c1750bf2ea3532ee23fa'],
   ['7351646', '葵青區', 1, 'e2b9380e243aa9b067a46dbf47f2ccdccc3ec88b53f42bccc416f50a01f3c42c'],
   ['8189562', '西貢區', 9, 'f3d59f2ed83d74974aca5a64939769a6dc63b3191cb9f0b4add925bb3cc6d947'],
-  ['8368100', '荃灣區', 1, '4b43ec563b7c8ce02a14d11962645a8e57529b252edf0b54241e6270ae640504'],
+  ['8191142', '離島區', 10, '1ce1237836d093b547a39e1aa9f7eb8c69c49d5ebf04d056b5c5b955602562cc'],
+  ['8368100', '荃灣區', 3, '4e17279a9fc9a92c54cb3b5585b953fd2512f62f9ea7186f0c280132e3f3dc4d'],
   ['8477820', '沙田區', 1, 'c4f924c30ffe567b4f8fd996cf3d7f7d8f8e85574b4c09bb371d422837cbf20c'],
-  ['8480823', '元朗區', 2, '6f03ff9f90b2fe4c30227b068c9c2e268824fa3be4ee11184667b588e45241ce'],
-  ['9159733', '北區', 1, 'd2629af0a7ffe087556dc36b668be1ff73503f1f77618a32593fe8f1d4493d40'],
+  ['8480494', '屯門區', 5, '109d035027db8b7a49b12b98883d7684bd26549a185c9af2141f3dd87f163ff9'],
+  ['8480823', '元朗區', 8, 'c75ef02f5d11252c0987d7f822a137e09e6f643a33748823b0dddaa895cfee68'],
+  ['9159733', '北區', 26, '62a40b8b954bfe89bbed1e99462bb521cdce4633f29c9236a3b5520ee7f3591f'],
+  ['9159737', '大埔區', 47, '9db0603947c6b8b7d35c96f2dd5410cf21633965c58080e32445116d5591a28a'],
 ];
 
 async function fixture(t, receipt = true) {
@@ -68,7 +72,7 @@ async function genuineCohort() {
   const bytes = await readFile(path.join(REPO, 'data/baidu/810000/points-001.json'));
   const rows = JSON.parse(bytes).filter(confirmed), ids = rows.map(row => row[0]);
   const receipt = JSON.parse(await readFile(path.join(REPO, 'config/reviews/hidden-four-field-audit.json')));
-  assert.deepEqual(receipt.cities[HK], { count: 42, idsSha256: pins.hiddenIds });
+  assert.deepEqual(receipt.cities[HK], { count: 138, idsSha256: pins.hiddenIds });
   assert.equal(verifyFourFieldCitySet(HK, ids, receipt), true);
   assert.equal(idHash(ids), pins.hiddenIds);
   return { bytes, rows };
@@ -113,7 +117,7 @@ async function readShards({ result, publicData }) {
   return rows;
 }
 
-test('one real HK publication: the 42 reviewed IDs reach exactly ten correct county gzip shards', async t => {
+test('one real HK publication: the 138 reviewed IDs reach exactly fourteen correct county gzip shards', async t => {
   const cfg = await inputs(await fixture(t)), fence = await loadVerifiedParentComponent(cfg);
   const original = JSON.parse(await readFile(path.join(cfg.root, files.parent)));
   assert.equal(cfg.boundaryInfo.parentUsable, false); assert.equal(original.properties.snapshotGeometryUsable, false);
@@ -129,11 +133,11 @@ test('one real HK publication: the 42 reviewed IDs reach exactly ten correct cou
   assert.deepEqual(cfg.boundaryInfo, JSON.parse(cfg.metadataBytes), 'New evidence may not alter the original failed metadata');
 
   const { bytes, rows: source } = await genuineCohort(), byId = new Map(source.map(row => [row[0], row]));
-  const publication = await publish(cfg, fence, bytes, 42, { rowFilter: confirmed });
+  const publication = await publish(cfg, fence, bytes, 138, { rowFilter: confirmed });
   const { result } = publication, groups = await readShards(publication);
   assert.equal(result.counties.filter(d => d.kind === 'county').length, 18);
-  assert.deepEqual(result.partitionSummary, { matched: 42, unmatched: 0, ambiguous: 0, nearest: 0, total: 42 });
-  assert.deepEqual(result.displayCounts, { regular: 0, hidden: 42, timeMachine: 0, unknown: 0, total: 42 });
+  assert.deepEqual(result.partitionSummary, { matched: 138, unmatched: 0, ambiguous: 0, nearest: 0, total: 138 });
+  assert.deepEqual(result.displayCounts, { regular: 0, hidden: 138, timeMachine: 0, unknown: 0, total: 138 });
   assert.deepEqual([...groups.keys()].sort(), expectedDistricts.map(([rel]) => `osm-r${rel}`).sort());
   for (const [relation, name, count, expectedHash] of expectedDistricts) {
     const id = `osm-r${relation}`, group = groups.get(id);
@@ -152,12 +156,12 @@ test('one real HK publication: the 42 reviewed IDs reach exactly ten correct cou
   }
 });
 
-test('without the HK receipt all 42 genuine records survive in the unmatched shard', async t => {
+test('without the HK receipt all 138 genuine records survive in the unmatched shard', async t => {
   const cfg = await inputs(await fixture(t, false)), fence = await loadVerifiedParentComponent(cfg);
   assert.equal(fence, null);
   const { bytes } = await genuineCohort();
-  const publication = await publish(cfg, fence, bytes, 42, { rowFilter: confirmed });
-  assert.deepEqual(publication.result.partitionSummary, { matched: 0, unmatched: 42, ambiguous: 0, nearest: 0, total: 42 });
+  const publication = await publish(cfg, fence, bytes, 138, { rowFilter: confirmed });
+  assert.deepEqual(publication.result.partitionSummary, { matched: 0, unmatched: 138, ambiguous: 0, nearest: 0, total: 138 });
   const groups = await readShards(publication); assert.deepEqual([...groups.keys()], ['unmatched']);
   const rows = groups.get('unmatched'); assert.equal(idHash(rows.map(row => row[0])), pins.hiddenIds);
   for (const row of rows) {

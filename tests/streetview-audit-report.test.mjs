@@ -46,9 +46,8 @@ test('checked-in public counters reconcile; old release semantics are historical
   const currentInput=JSON.parse(bytes);
   assert.equal(s.uploads.rows,currentInput.original);
   assert.equal(s.uploads.files,currentInput.members.length);
-  // Yunyou exports have no input classification. Do not mistake the verified result for a source label.
-  if(currentInput.batch==='baidu-yunyou-20261212'){
-    assert.deepEqual(currentInput.evidence.inputSourceTypes,{missing:1305});
+  // Custom-coordinate exports have no input classification. Do not mistake the verified result for a source label.
+  if(currentInput.evidence?.inputSourceTypes){
     assert.deepEqual(s.uploads.bySource,currentInput.evidence.inputSourceTypes);
     assert.equal(currentInput.original,s.uploads.bySource.missing);
   }else assert.equal(s.uploads.bySource.hidden,currentInput.original);

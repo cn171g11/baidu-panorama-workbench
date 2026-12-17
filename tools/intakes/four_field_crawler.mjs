@@ -113,7 +113,7 @@ function prepare(zipFile){
   const owners=readDb(cache+'/owners.sqlite');assert.equal(owners.prepare('SELECT value FROM metadata WHERE key=?').get('signature').value,baseSignature);const owner=owners.prepare('SELECT city FROM owners WHERE panoid=?');
   const oldPending=new Set(spec.oldPendingCodes.flatMap(k=>load(`data/imports/intake-${k}-pending.json`).records.map(r=>r.panoid)));let merged=0;
   const db=new DatabaseSync(run+'/input.sqlite');db.exec(`PRAGMA journal_mode=OFF;PRAGMA synchronous=OFF;PRAGMA cache_size=-4096;
-    CREATE TABLE input(id TEXT PRIMARY KEY,seq INTEGER UNIQUE,name TEXT,idx INTEGER,lng REAL,lat REAL,raw TEXT,owner TEXT,city TEXT,assignment TEXT,e TEXT,newrow TEXT) WITHOUT ROWID;`);
+    CREATE TABLE input(id TEXT PRIMARY KEY,seq INTEGER UNIQUE,name TEXT,idx INTEGER,lng REAL,lat REAL,raw TEXT,owner TEXT,city TEXT,assignment TEXT,e TEXT,newrow TEXT);`);
   const insert=db.prepare('INSERT INTO input(id,seq,name,idx,lng,lat,raw,owner) VALUES(?,?,?,?,?,?,?,?)');const members=[],ids=[];let seq=0,earliest=null,latest=null;
   for(const f of entries(zipFile)){db.exec('BEGIN');for(const [i,r]of f.records.entries()){
     assert.match(r.id,/^\d{25}[A-Za-z0-9]{2}$/);assert.equal(r.id,r.sid);assert.equal(r.id,r.panoId);assert.equal(r.source,'baidu');assert.equal(r.isHidden,true);assert.equal(r.sourceType,'hidden');
@@ -198,22 +198,22 @@ async function stage(r,reuseArg=null){
   let reuse=null;
   if(reuseArg){const prior=runPath(reuseArg);assert(spec.priorEvidence&&prior!==run&&!fs.existsSync(prior+'/applied.json'));const plan=load(prior+'/plan.json'),checked=load(prior+'/verified-stage.json');assert.equal(plan.baseCatalogSha256,catalogSha);assert.equal(checked.planSha256,(await fileFingerprint(prior+'/plan.json')).sha256);assert(checked.verified&&!checked.applied);const receipt=load(prior+'/stage/'+receiptRel),cat=load(prior+'/stage/catalog.json');assert.equal(receipt.evidence.decisionsSha256,spec.priorEvidence.decisionsSha);reuse={prior,receipt,cities:new Map(cat.collections.map(c=>[c.id,c])),files:plan.files.filter(f=>f.rel.startsWith('baidu/'))};}
   const {catalog,validation}=baseState(),baseCount=catalog.total,descs=new Map(validation.files.map(f=>[f.path,f])),byId=new Map(catalog.collections.map(c=>[c.id,c]));
-  const db=new DatabaseSync(run+'/input.sqlite');db.exec('PRAGMA cache_size=-8192');
+  const db=new DatabaseSync(run+'/input.sqlite');db.exec('PRAGMA journal_mode=OFF;PRAGMA synchronous=OFF;PRAGMA cache_size=-16384;PRAGMA temp_store=FILE');
   if(spec.historicalSchema&&!db.prepare('PRAGMA table_info(input)').all().some(c=>c.name==='owner'))db.exec('ALTER TABLE input ADD COLUMN owner TEXT');const audit=await bindEvidence(db);console.log('Evidence reverified',audit);
   const src=new Map(p.members.map(s=>[s.name,{...s,sourceHidden:s.inputRecords,sourceDiagnostics:newDiagnostics(),archived:0,pendingOwner:0,verdicts:counts(),archivedVerdicts:counts(),confirmed:[],archivedConfirmed:[]}]));
   const byCity={},pending=[],totals=counts(),archived=counts(),addedCounts=counts(),mergedCounts=counts(),pendingClass=counts(),files=[],pendingReasons={};
-  const addedHidden=[],addedTime=[],mergedCandidates=new Map(),mergedObservations=[],duplicates={exactDuplicates:0,differingDuplicates:0};const rowUpdate=db.prepare('UPDATE input SET newrow=? WHERE id=?');
-  db.exec('BEGIN');for(const t of db.prepare('SELECT * FROM input ORDER BY seq').iterate()){
+  const addedHidden=[],addedTime=[],mergedCandidates=new Map(),mergedObservations=[],duplicates={exactDuplicates:0,differingDuplicates:0};
+  for(const t of db.prepare('SELECT * FROM input ORDER BY seq').iterate()){
     const d=JSON.parse(t.e),s=src.get(t.name),key=keyFor(d);inspectSource(s.sourceDiagnostics,JSON.parse(t.raw));if(d.status==='pending')add(pendingReasons,d.reason);add(s.verdicts,key);add(totals,key);if(key==='hidden')s.confirmed.push(t.id);
     if(!t.city){s.pendingOwner++;add(pendingClass,key);pending.push({panoid:t.id,city:null,sourceFile:s.name,sourceSha256:s.sha256,sourceRecordIndex:t.idx,assignment:JSON.parse(t.assignment),originalRecord:JSON.parse(t.raw),sdata:{status:d.status,verdict:d.verdict,reason:d.reason??null,fields:d.counts,providerPresent:d.providerPresent,providerCode:d.provider,responseSha256:d.responseSha256,fetchedAt:d.fetchedAt??null}});continue;}
     assert(byId.has(t.city));const c=byCity[t.city]??={name:byId.get(t.city).name,added:0,merged:0,verdicts:counts(),typeCounts:types(),sources:new Set(),confirmed:[]};c.sources.add(s.name);add(archived,key);add(s.archivedVerdicts,key);s.archived++;
     if(!spec.historicalSchema){c.mergedVerdicts??=counts();c.mergedPrimaryBefore??=[];c.mergedPrimaryAfter??=[];c.timeMachine??=[];s.addedVerdicts??=counts();s.mergedVerdicts??=counts();}
     if(t.owner){assert.equal(t.city,t.owner);c.merged++;add(c.mergedVerdicts,key);add(s.mergedVerdicts,key);add(mergedCounts,key);}
     else{c.added++;add(c.verdicts,key);add(c.typeCounts,d.verdict??'unknown');add(addedCounts,key);if(s.addedVerdicts)add(s.addedVerdicts,key);if(key==='hidden'){c.confirmed.push(t.id);addedHidden.push(t.id);}else if(key==='time-machine'){c.timeMachine?.push(t.id);addedTime.push(t.id);}}
-    if(key==='hidden')s.archivedConfirmed.push(t.id);const variant=canonical(t,s,d);if(t.owner)mergedCandidates.set(t.id,{t,variant,sourceSha:s.sha256});rowUpdate.run(JSON.stringify(variant),t.id);
-  }db.exec('COMMIT');assert.equal(pending.length,p.mapping.pending);
+    if(key==='hidden')s.archivedConfirmed.push(t.id);if(t.owner){const variant=canonical(t,s,d);mergedCandidates.set(t.id,{t,variant,sourceSha:s.sha256});}
+  }assert.equal(pending.length,p.mapping.pending);
   // Keep full old parts byte-for-byte. Only stream the partially filled last part, and only in a touched city.
-  const rowsFor=db.prepare('SELECT newrow,lng,lat FROM input WHERE city=? AND owner IS NULL ORDER BY seq');db.exec('CREATE INDEX IF NOT EXISTS city_seq ON input(city,seq)');
+  const rowsFor=db.prepare('SELECT * FROM input WHERE city=? AND owner IS NULL ORDER BY seq');db.exec('CREATE INDEX IF NOT EXISTS city_seq ON input(city,seq)');
   for(const [id,ct]of Object.entries(byCity)){
     const c=byId.get(id),originalFiles=c.files.slice(),oldCount=c.count;
     const unchanged=reuse?.receipt.byCity[id];
@@ -226,11 +226,36 @@ async function stage(r,reuseArg=null){
     }
     let cap=c.shardMaxRows??maxRows;
     if(!c.shardMaxRows&&c.files.length===1&&c.count>=20000){cap=c.count;c.shardMaxRows=cap;}
-    const last=descs.get(c.files.at(-1));assert(last&&last.count<=cap);let index=last.count===cap?originalFiles.length:originalFiles.length-1;
-    let w,rel;function open(){rel=`baidu/${id}/points-${String(index+1).padStart(3,'0')}.json`;w=new ShardWriter(`${run}/stage/${rel}`);}
-    function seal(){if(!w)return;const q=w.finish(),before=descs.get(rel)?.sha256??null;if(before===null){assert(!fs.existsSync('data/'+rel));c.files.push(rel);}files.push({rel,before,after:q.sha256,bytes:q.bytes,count:q.count,bounds:q.bounds});index++;w=null;}
-    if(last.count<cap){open();assert.equal(rel,last.path);const hash=createHash('sha256');let oldN=0;for await(const {row,raw}of streamRows('data/'+rel,{onChunk:b=>hash.update(b)})){const candidate=mergedCandidates.get(row[0]);let text=raw;if(candidate){const {t,variant,sourceSha}=candidate;assert.equal(t.owner,id);const {newRaw,detail}=mergeObservation(row,raw,variant,t,sourceSha);validateRows([row]);text=newRaw;add(duplicates,detail.duplicateKind);const cstat=byCity[id];cstat.mergedPrimaryBefore.push({panoid:t.id,...detail.previous});cstat.mergedPrimaryAfter.push({panoid:t.id,...detail.current});mergedObservations.push(detail);mergedCandidates.delete(row[0]);}w.row(text,row[1],row[2]);oldN++;}assert.equal(hash.digest('hex'),last.sha256);assert.equal(oldN,last.count);}
-    for(const t of rowsFor.iterate(id)){if(!w)open();w.row(t.newrow,t.lng,t.lat);c.bounds=joinBox(c.bounds,pointBox(t.lng,t.lat));if(w.count===cap)seal();}seal();
+    const last=descs.get(c.files.at(-1));assert(last&&last.count<=cap);
+    const lastOpen=last.count<cap;
+    let w=null,rel=null,index=0;
+    function open(at){rel=at??`baidu/${id}/points-${String(index+1).padStart(3,'0')}.json`;w=new ShardWriter(`${run}/stage/${rel}`);}
+    function seal(advance=false){if(!w)return;const q=w.finish(),before=descs.get(rel)?.sha256??null;if(before===null){assert(!fs.existsSync('data/'+rel));c.files.push(rel);}files.push({rel,before,after:q.sha256,bytes:q.bytes,count:q.count,bounds:q.bounds});if(advance)index++;w=null;}
+    const inBounds=(b,lng,lat)=>Array.isArray(b)&&lng>=b[0]-0.05&&lng<=b[2]+0.05&&lat>=b[1]-0.05&&lat<=b[3]+0.05;
+    const pendingHere=()=>[...mergedCandidates.values()].filter(v=>v.t.city===id);
+    const mergeOne=(row,raw)=>{const candidate=mergedCandidates.get(row[0]);if(!candidate)return raw;const {t,variant,sourceSha}=candidate;assert.equal(t.owner,id);const {newRaw,detail}=mergeObservation(row,raw,variant,t,sourceSha);validateRows([row]);add(duplicates,detail.duplicateKind);const cstat=byCity[id];cstat.mergedPrimaryBefore.push({panoid:t.id,...detail.previous});cstat.mergedPrimaryAfter.push({panoid:t.id,...detail.current});mergedObservations.push(detail);mergedCandidates.delete(row[0]);return newRaw;};
+    let appended=false;
+    function appendNew(){assert(!appended);appended=true;for(const t of rowsFor.iterate(id)){if(!w)open();const rowText=JSON.stringify(canonical(t,src.get(t.name),JSON.parse(t.e)));w.row(rowText,t.lng,t.lat);c.bounds=joinBox(c.bounds,pointBox(t.lng,t.lat));if(w.count===cap)seal(true);}}
+    // A merge target may sit in any shard, not just the partially filled last one. Rewrite exactly
+    // the shards whose bounds hold a pending target, keeping every other shard byte-identical.
+    for(let i=0;i<originalFiles.length;i++){
+      const filePath=originalFiles[i],desc=descs.get(filePath),isLast=i===originalFiles.length-1;
+      if(isLast&&lastOpen)continue; // handled below with the append
+      if(!pendingHere().some(v=>inBounds(desc.bounds,v.t.lng,v.t.lat)))continue;
+      const beforePending=pendingHere().length;
+      open(filePath);const hash=createHash('sha256');let oldN=0;
+      for await(const {row,raw}of streamRows('data/'+filePath,{onChunk:b=>hash.update(b)})){w.row(mergeOne(row,raw),row[1],row[2]);oldN++;}
+      assert.equal(hash.digest('hex'),desc.sha256);assert.equal(oldN,desc.count);
+      if(pendingHere().length<beforePending)seal(false);
+      else{w.finish();fs.unlinkSync(`${run}/stage/${rel}`);w=null;}
+    }
+    if(lastOpen&&(ct.added>0||pendingHere().length>0)){
+      index=originalFiles.length-1;open(last.path);const hash=createHash('sha256');let oldN=0;
+      for await(const {row,raw}of streamRows('data/'+rel,{onChunk:b=>hash.update(b)})){w.row(mergeOne(row,raw),row[1],row[2]);oldN++;}
+      assert.equal(hash.digest('hex'),last.sha256);assert.equal(oldN,last.count);
+      appendNew();seal(true);
+    }
+    index=originalFiles.length;if(!appended&&ct.added>0){appendNew();seal(true);}
     c.count+=ct.added;assert.equal(c.files.length,Math.ceil(c.count/cap));c.sources=[...new Set([...(c.sources??[]),...ct.sources])];delete ct.sources;ct.before=oldCount;ct.after=c.count;ct.addedHiddenIdsSha256=idDigest(ct.confirmed);delete ct.confirmed;if(!spec.historicalSchema){ct.addedTimeMachineIdsSha256=idDigest(ct.timeMachine);delete ct.timeMachine;}
   }
   assert.equal(mergedCandidates.size,0,'Expected registered owner was not found in affected last shards; refusing to add a competing primary');assert.equal(mergedObservations.length,p.exactArchivePrimaryHits);
