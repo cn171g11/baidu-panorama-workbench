@@ -3,36 +3,36 @@
   "scope": "canonical-and-input-rows-separate",
   "policy": "sdata-four-field-2026-12-06",
   "catalog": {
-    "rows": 22279749,
+    "rows": 22320111,
     "byCategory": {
-      "hidden": 2641769,
-      "time-machine": 125871,
+      "hidden": 2657021,
+      "time-machine": 127241,
       "regular": 322599,
-      "unknown": 19189510
+      "unknown": 19213250
     },
     "byStatus": {
-      "source-isHidden-true": 2641769,
+      "source-isHidden-true": 2657021,
       "user-confirmed-hidden": 0,
-      "time-machine-manual-confirmed": 11036,
+      "time-machine-manual-confirmed": 12406,
       "time-machine-history-only": 114835,
       "regular-confirmed": 322599,
-      "unknown": 19189510,
+      "unknown": 19213250,
       "access-error": 0,
       "time-machine-roundtrip": 0,
       "time-machine-one-way": 0
     },
     "bySource": {
-      "hidden": 2641769,
-      "time-machine": 126096,
+      "hidden": 2657021,
+      "time-machine": 127466,
       "regular": 322366,
-      "unknown": 1047142,
+      "unknown": 1070882,
       "missing": 18142376,
       "other": 0
     },
     "byBasis": {
-      "sdata-four-field-confirmed": 2641769,
-      "sdata-four-field-time-machine": 11036,
-      "sdata-four-field-not-confirmed": 853607,
+      "sdata-four-field-confirmed": 2657021,
+      "sdata-four-field-time-machine": 12406,
+      "sdata-four-field-not-confirmed": 877347,
       "supp23-overlap-user-confirmed": 150995,
       "tumushuke-user-confirmed-source": 11796,
       "binzhou-user-confirmed-source": 0,
@@ -46,14 +46,14 @@
     },
     "sourceByStatus": {
       "unknown": {
-        "unknown": 1047134,
+        "unknown": 1070874,
         "time-machine-manual-confirmed": 8
       },
       "hidden": {
-        "source-isHidden-true": 2641769
+        "source-isHidden-true": 2657021
       },
       "time-machine": {
-        "time-machine-manual-confirmed": 11028,
+        "time-machine-manual-confirmed": 12398,
         "regular-confirmed": 233,
         "time-machine-history-only": 114835
       },
@@ -68,38 +68,41 @@
     "files": 674
   },
   "uploads": {
-    "rows": 203930,
-    "files": 1,
+    "rows": 40823,
+    "files": 14,
     "bySource": {
-      "missing": 203930
+      "hidden": 40823
     },
     "byCategory": {
-      "hidden": 199295,
-      "time-machine": 0,
-      "unknown": 4635
+      "hidden": 15680,
+      "time-machine": 1370,
+      "unknown": 23773
     },
     "byStatus": {
-      "source-isHidden-true": 199295,
-      "unknown": 4635
+      "source-isHidden-true": 15680,
+      "time-machine-manual-confirmed": 1370,
+      "unknown": 23773
     },
     "byBasis": {
-      "sdata-four-field-confirmed": 199295,
-      "sdata-four-field-not-confirmed": 4635
+      "sdata-four-field-confirmed": 15680,
+      "sdata-four-field-time-machine": 1370,
+      "sdata-four-field-not-confirmed": 23773
     },
     "sourceByStatus": {
-      "missing": {
-        "source-isHidden-true": 199295,
-        "unknown": 4635
+      "hidden": {
+        "source-isHidden-true": 15680,
+        "time-machine-manual-confirmed": 1370,
+        "unknown": 23773
       }
     },
     "timelineEmpty": 0,
-    "timelineSingle": 0,
-    "timelineMultiple": 0,
-    "timelineMissing": 203930,
-    "movementZero": 0,
-    "movementPositive": 0,
-    "movementMissing": 203930,
+    "timelineSingle": 16657,
+    "timelineMultiple": 24166,
+    "timelineMissing": 0,
+    "movementZero": 36350,
+    "movementPositive": 4473,
+    "movementMissing": 0,
     "movementInvalid": 0,
-    "metadataOnly": 0
+    "metadataOnly": 40823
   }
 }

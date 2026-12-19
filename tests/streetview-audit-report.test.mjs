@@ -47,8 +47,9 @@ test('checked-in public counters reconcile; old release semantics are historical
   assert.equal(s.uploads.rows,currentInput.original);
   assert.equal(s.uploads.files,currentInput.members.length);
   // Custom-coordinate exports have no input classification. Do not mistake the verified result for a source label.
-  if(currentInput.evidence?.inputSourceTypes){
-    assert.deepEqual(s.uploads.bySource,currentInput.evidence.inputSourceTypes);
+  if(currentInput.evidence?.inputSourceTypes||currentInput.source?.inputCoordinateSystem){
+    if(currentInput.evidence?.inputSourceTypes)assert.deepEqual(s.uploads.bySource,currentInput.evidence.inputSourceTypes);
+    else assert.deepEqual(s.uploads.bySource,{missing:currentInput.original});
     assert.equal(currentInput.original,s.uploads.bySource.missing);
   }else assert.equal(s.uploads.bySource.hidden,currentInput.original);
   assert.equal(s.uploads.byCategory.hidden??0,currentInput.evidence.inputVerdicts.hidden);

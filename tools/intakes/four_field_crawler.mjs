@@ -15,6 +15,8 @@ import { convertCoordinate } from '../../city-viewer/js/coordinates.js';
 import { panoidCaptured } from '../../city-viewer/js/panoid-time.js';
 import { mergeObservation,primaryState,sourceFingerprint } from './source_observation.mjs';
 import { categoryFor } from '../../city-viewer/js/classification.js';
+import { prepareCountyMatcher } from '../counties/geometry.mjs';
+import { loadVerifiedParentComponent } from '../counties/verified-parent-component.mjs';
 
 export async function runIntake(spec,args=process.argv.slice(2)) {
 const {batch,zipName,zipSha,idSha,catalogSha,baseSignature,code,inputCount,memberCount,memberPattern}=spec;
@@ -78,7 +80,7 @@ function contains(geo,p){
     const holes=rings.slice(1).map(r=>ringPosition(p,r));if(holes.includes(2)){edge=true;continue;}if(!holes.includes(1))return 1;
   }return edge?2:0;
 }
-function locate(db){
+async function locate(db){
   const manifest=load(geo+'/boundary-manifest.json',boundarySha),places=new Map(),allIds=new Set();
   const points=db.prepare('SELECT id,lng,lat,owner FROM input ORDER BY seq').all().map(t=>({id:t.id,owner:t.owner,bd09:[t.lng,t.lat],p:convertCoordinate(t.lng,t.lat,'BD-09','GCJ-02'),hits:[],edges:[]}));
   for(const src of manifest.sources.filter(s=>!s.use.startsWith('province roster'))){
@@ -93,22 +95,41 @@ function locate(db){
   // Only unresolved objects need a second, independent geometry source; do not use nearest or prefix.
   const unresolved=points.filter(t=>t.hits.length!==1||t.edges.length);for(const t of unresolved){t.wgs=convertCoordinate(...t.bd09,'BD-09','WGS84');t.osm=new Map();}
   const cityById=new Map(load('data/catalog.json',catalogSha).collections.map(c=>[c.id,c]));
+  // Hong Kong's DataV city polygon is incomplete. Respect the project's one reviewed
+  // native-parent component capability, then require a strict match to an individual
+  // OSM district. This reuses the already pinned, narrowly scoped receipt, not a guess.
+  let hkFence=null,hkMatcher=null;
+  if(unresolved.length){
+    const metadataBytes=fs.readFileSync('config/osm-counties/810000.json'),geometryBytes=fs.readFileSync('config/osm-counties/810000.geojson');
+    const boundaryInfo=JSON.parse(metadataBytes);hkFence=await loadVerifiedParentComponent({root:process.cwd(),cityId:'810000',boundaryInfo,geometryBytes,metadataBytes});
+    if(hkFence)hkMatcher=prepareCountyMatcher(JSON.parse(geometryBytes));
+  }
   if(unresolved.length)for(const name of fs.readdirSync('config/osm-counties').filter(n=>/^\d{6}\.json$/.test(n))){
     const side=load('config/osm-counties/'+name),id=side.cityId,city=cityById.get(id);if(!city||!side.parentUsable||!side.parentSha256)continue;
     assert.equal(side.coordinateSystem,'WGS84');const file=id+'.parent.geojson',g=load('config/osm-counties/'+file,side.parentSha256);
     const features=g.type==='FeatureCollection'?g.features:[g];const areas=features.flatMap(f=>polygon(f.geometry??f));
     for(const t of unresolved)if(contains(areas,t.wgs)===1)t.osm.set(id,{id,name:city.name,province:city.province,method:'inside-osm-parent',boundaryFile:file,boundarySha256:side.parentSha256});
   }
+  if(hkFence&&unresolved.length){
+    const side=load('config/osm-counties/810000.json'),file='810000.geojson',features=JSON.parse(fs.readFileSync('config/osm-counties/'+file));
+    for(const t of unresolved){
+      const candidate=hkMatcher.assign(...t.wgs).county?.id;
+      if(candidate&&hkFence.allows(t.wgs[0],t.wgs[1],candidate)){
+        const cf=features.features.find(f=>f.properties.id===candidate),city=cityById.get('810000');
+        if(cf)t.osm.set('810000',{id:'810000',name:city.name,province:city.province,method:'inside-hk-reviewed-component',boundaryFile:file,boundarySha256:side.sha256,boundaryDate:side.timestamp,countyId:candidate,countyName:cf.properties.name,hkRelationId:cf.properties.osmRelationId});
+      }
+    }
+  }
   const put=db.prepare('UPDATE input SET city=?,assignment=? WHERE id=?'),byCity={},methods={};const count=points.length;let pending=0;
   db.exec('BEGIN');for(const t of points){let a;
     if(t.hits.length===1&&!t.edges.length)a=places.get(t.hits[0]);
-    else if(t.osm?.size===1){const o=[...t.osm.values()][0],candidates=[...t.hits,...t.edges];if(!candidates.length||candidates.includes(o.id))a=o;}
+    else if(t.osm?.size===1){const o=[...t.osm.values()][0],candidates=[...t.hits,...t.edges];if(o.method==='inside-hk-reviewed-component'||!candidates.length||candidates.includes(o.id))a=o;}
     if(t.owner){const c=cityById.get(t.owner);assert(c);a={id:c.id,name:c.name,province:c.province,method:'existing-owner',geo:a??null,archiveSignature:baseSignature};}
     if(!a){a={id:null,method:'unassigned',datavInside:t.hits,datavBoundary:t.edges,osmInside:[...(t.osm?.keys()??[])]};pending++;}
     put.run(a.id,JSON.stringify(a),t.id);add(methods,a.method);if(a.id)add(byCity,a.id);
   }db.exec('COMMIT');return {count,methods,byCity,pending,datavAreas:allIds.size};
 }
-function prepare(zipFile){
+async function prepare(zipFile){
   const {cache}=baseState();fs.mkdirSync(work,{recursive:true});const run=fs.mkdtempSync(work+'/run-');console.log('Private run:',run);
   const owners=readDb(cache+'/owners.sqlite');assert.equal(owners.prepare('SELECT value FROM metadata WHERE key=?').get('signature').value,baseSignature);const owner=owners.prepare('SELECT city FROM owners WHERE panoid=?');
   const oldPending=new Set(spec.oldPendingCodes.flatMap(k=>load(`data/imports/intake-${k}-pending.json`).records.map(r=>r.panoid)));let merged=0;
@@ -121,7 +142,7 @@ function prepare(zipFile){
     assert.deepEqual(mcToBd09(r.x,r.y),[r.lng,r.lat],r.id);const old=owner.get(r.id)?.city??null;if(old)merged++;assert(!oldPending.has(r.id));
     insert.run(r.id,++seq,f.name,i+1,r.lng,r.lat,JSON.stringify(r),old);ids.push(r.id);
   }db.exec('COMMIT');members.push({name:f.name,bytes:f.bytes,sha256:f.sha256,inputRecords:f.records.length});}
-  owners.close();assert.equal(seq,inputCount);assert.equal(merged,spec.expectedMerges);assert.equal(idDigest(ids),idSha);const mapping=locate(db);db.close();
+  owners.close();assert.equal(seq,inputCount);assert.equal(merged,spec.expectedMerges);assert.equal(idDigest(ids),idSha);const mapping=await locate(db);db.close();
   save(run+'/prepared.json',{zip:{name:zipName,sha256:zipSha,bytes:spec.zipBytes},catalogSha,baseSignature,members,inputRecords:seq,sourceIdsSha256:idSha,insideZipDuplicates:0,exactArchivePrimaryHits:merged,sourceCoordinateExactMatches:seq,sourceCaptureExactMatches:seq,encodedRangeWithoutTimezone:[earliest,latest],boundaryManifestSha256:boundarySha,mapping});
   console.log(JSON.stringify({run,records:seq,primaryHits:merged,cities:Object.keys(mapping.byCity).length,methods:mapping.methods,earliest,latest}));
 }
@@ -173,7 +194,7 @@ async function bindEvidence(db){
 }
 function canonical(t,s,d){
   const raw=JSON.parse(t.raw),a=JSON.parse(t.assignment),verified=d.status==='verified',category=verified?d.verdict:'unknown';
-  const assignment=a.method==='existing-owner'?{id:a.id,adcode:a.id,name:a.name,province:a.province,method:a.method,distance:null,distanceUnit:'m',source:`archive-primary-key#${baseSignature}`,spatialCheck:a.geo}: {id:a.id,adcode:a.id,name:a.name,province:a.province,method:a.method,distance:0,distanceUnit:'m',source:`${a.boundaryFile}#${a.boundarySha256}; ${a.method==='inside-osm-parent'?'BD09->WGS84; OSM':'BD09->GCJ02; DataV'}`};
+  const assignment=a.method==='existing-owner'?{id:a.id,adcode:a.id,name:a.name,province:a.province,method:a.method,distance:null,distanceUnit:'m',source:`archive-primary-key#${baseSignature}`,spatialCheck:a.geo}: a.method==='inside-hk-reviewed-component'?{id:a.id,adcode:a.id,name:a.name,province:a.province,method:a.method,distance:0,distanceUnit:'m',source:`${a.boundaryFile}#${a.boundarySha256}; BD09->WGS84; reviewed HK component; OSM county ${a.countyId}`,administrativeArea:{source:'OpenStreetMap',match:'matched',level:'county',cityId:a.id,countyId:a.countyId,countyName:a.countyName,osmRelationId:a.hkRelationId,boundaryDate:a.boundaryDate,partialParent:{mode:'partial-native-component',receiptId:'hk-r913110-component-11-v1',parentRelationId:'913110',componentIndex:11}}}:{id:a.id,adcode:a.id,name:a.name,province:a.province,method:a.method,distance:0,distanceUnit:'m',source:`${a.boundaryFile}#${a.boundarySha256}; ${a.method==='inside-osm-parent'?'BD09->WGS84; OSM':'BD09->GCJ02; DataV'}`};
   const extra={originalRecord:raw,sourceBatch:batch,crawlerSource:s.name,sourceZipSha256:zipSha,sourceRecordIndex:t.idx,inputCoordinateSystem:'BD-09',vehicleId:'090-'+s.name.slice(15,17)};
   assert.match(s.name,memberPattern);assert.equal(extra.vehicleId,'090-'+memberPattern.exec(s.name)[1]);
   if(verified){extra.hiddenAudit={policy,result:category==='hidden'?'confirmed':category==='time-machine'?'time-machine':'not-confirmed',auditedAt:d.fetchedAt,fields:d.counts,providerPresent:d.providerPresent,providerCode:d.provider};extra.sdataResponseSha256=d.responseSha256;}

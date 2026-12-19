@@ -76,7 +76,7 @@ test('release notes are versioned, ordered, and shipped with the site', async ()
   assert.equal(intake13.evidence.pendingReasons['not-requested-after-stop:unclassified-business-error:400'],109360);
   const dec14=notes.releases.find(r=>r.version==='1.22.0');
   const intake14=JSON.parse(await readFile(path.join(root,'data/imports/intake-1214.json'),'utf8'));
-  assert.equal(notes.current.version,'1.24.0');
+  assert.equal(notes.current.version,'1.25.0');
   assert.equal(intake14.source.name,'12.14.zip');
   assert.equal(intake14.source.sha256,'610070aa1567972ce58445daf982740e0a7a4890ed3c4abd5011e7aa72e0a16d');
   assert.equal(intake14.original,72543);assert.equal(intake14.archived,72543);assert.equal(intake14.added,72543);
