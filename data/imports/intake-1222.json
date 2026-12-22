@@ -1,0 +1,3925 @@
+{
+  "schemaVersion": 1,
+  "batch": "baidu-crawler-20261222",
+  "source": {
+    "name": "baidu-090-0012-HD-crawler-results.zip",
+    "sha256": "a9a413619fa4ac42d85b924ed9f934c21a01ab44e526375341a13771f6826aed",
+    "bytes": 443167
+  },
+  "confirmedIndex": {
+    "encoding": "UTF-8 TSV: member, 1-based sourceRecordIndex, panoid, archive city or unassigned; ordered by member then index; LF, with header",
+    "records": 1433,
+    "sha256": "e21c42cef58fb3d7f560ad004b973819108818a3bfca79ecafe2487074ab8a33"
+  },
+  "members": [
+    {
+      "name": "baidu-090-0012-HD-crawler-results.json",
+      "bytes": 3509658,
+      "sha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "inputRecords": 7098,
+      "sourceHidden": 7098,
+      "sourceDiagnostics": {
+        "rows": 7098,
+        "metadataOnly": 7098,
+        "sourceHidden": 7098,
+        "timelineEmpty": 0,
+        "timelineSingle": 3826,
+        "timelineMultiple": 3272,
+        "timelineMissing": 0,
+        "movementZero": 3930,
+        "movementPositive": 3168,
+        "movementMissing": 0,
+        "movementInvalid": 0
+      },
+      "archived": 7098,
+      "pendingOwner": 0,
+      "verdicts": {
+        "hidden": 1433,
+        "time-machine": 264,
+        "unknown-mixed": 5401,
+        "pending-evidence": 0
+      },
+      "archivedVerdicts": {
+        "hidden": 1433,
+        "time-machine": 264,
+        "unknown-mixed": 5401,
+        "pending-evidence": 0
+      },
+      "addedVerdicts": {
+        "hidden": 1376,
+        "time-machine": 264,
+        "unknown-mixed": 5400,
+        "pending-evidence": 0
+      },
+      "mergedVerdicts": {
+        "hidden": 57,
+        "time-machine": 0,
+        "unknown-mixed": 1,
+        "pending-evidence": 0
+      },
+      "added": 7040,
+      "merged": 58,
+      "exactDuplicates": 0,
+      "differingDuplicates": 58,
+      "confirmedIdsSha256": "7c1b6b81985e7f2466333c1bbb611a0096245f1142e4360ccc677e1432658dd9",
+      "archivedConfirmedIdsSha256": "7c1b6b81985e7f2466333c1bbb611a0096245f1142e4360ccc677e1432658dd9"
+    }
+  ],
+  "original": 7098,
+  "archived": 7098,
+  "added": 7040,
+  "merged": 58,
+  "duplicateInInput": 0,
+  "pendingCity": 0,
+  "inputIdsSha256": "4d50fd168a529f137c84af6dc79aa3f906ed61bb3ea562ff0f71f17639c51175",
+  "evidence": {
+    "decisionsSha256": "541ed995f3a71a2c4eb369921d6d245a888482afd4f656b8d0168f2261599ba4",
+    "uniqueSourceIds": 7098,
+    "rawResponseFiles": 178,
+    "verified": 7098,
+    "pending": 0,
+    "policy": "sdata-four-field-2026-12-06",
+    "providerRule": "Provider field present; value unrestricted",
+    "pendingReasons": {},
+    "inputVerdicts": {
+      "hidden": 1433,
+      "time-machine": 264,
+      "unknown-mixed": 5401,
+      "pending-evidence": 0
+    },
+    "archivedVerdicts": {
+      "hidden": 1433,
+      "time-machine": 264,
+      "unknown-mixed": 5401,
+      "pending-evidence": 0
+    },
+    "outsideArchiveVerdicts": {
+      "hidden": 0,
+      "time-machine": 0,
+      "unknown-mixed": 0,
+      "pending-evidence": 0
+    },
+    "addedVerdicts": {
+      "hidden": 1376,
+      "time-machine": 264,
+      "unknown-mixed": 5400,
+      "pending-evidence": 0
+    },
+    "mergedVerdicts": {
+      "hidden": 57,
+      "time-machine": 0,
+      "unknown-mixed": 1,
+      "pending-evidence": 0
+    }
+  },
+  "confirmedInputIdsSha256": "7c1b6b81985e7f2466333c1bbb611a0096245f1142e4360ccc677e1432658dd9",
+  "addedHiddenIdsSha256": "34fa180138f78410a0806aed95f7a4786c1b13aeb74746fe08e2f0758efa3b63",
+  "hiddenRemoved": 0,
+  "geographicalEvidence": {
+    "datavManifestSha256": "dc7fc43bc831068cd309d1e850a9c0f5e35c94451ca70df718c30e6a2ccf4cac",
+    "methods": {
+      "inside-polygon-datav": 7040,
+      "existing-owner": 58
+    },
+    "strictInteriorOnly": true,
+    "prefixGuess": false
+  },
+  "archive": {
+    "before": 22573098,
+    "after": 22580138,
+    "collections": 396,
+    "shards": 678,
+    "writtenShards": [
+      "baidu/110000/points-003.json",
+      "baidu/120000/points-003.json",
+      "baidu/130100/points-002.json",
+      "baidu/130200/points-002.json",
+      "baidu/130300/points-002.json",
+      "baidu/130400/points-002.json",
+      "baidu/130800/points-002.json",
+      "baidu/131000/points-002.json",
+      "baidu/140100/points-002.json",
+      "baidu/220100/points-001.json",
+      "baidu/230100/points-002.json",
+      "baidu/320100/points-002.json",
+      "baidu/320400/points-002.json",
+      "baidu/320500/points-002.json",
+      "baidu/330100/points-002.json",
+      "baidu/330300/points-002.json",
+      "baidu/330600/points-002.json",
+      "baidu/350200/points-002.json",
+      "baidu/350500/points-002.json",
+      "baidu/350800/points-002.json",
+      "baidu/371400/points-002.json",
+      "baidu/371700/points-002.json",
+      "baidu/410100/points-004.json",
+      "baidu/440100/points-003.json",
+      "baidu/440300/points-002.json",
+      "baidu/441200/points-002.json",
+      "baidu/441300/points-003.json",
+      "baidu/441800/points-002.json",
+      "baidu/510100/points-004.json",
+      "baidu/510100/points-005.json",
+      "baidu/510500/points-002.json",
+      "baidu/510600/points-002.json",
+      "baidu/511500/points-002.json"
+    ]
+  },
+  "byCity": {
+    "110000": {
+      "name": "北京市",
+      "added": 1542,
+      "merged": 0,
+      "verdicts": {
+        "hidden": 229,
+        "time-machine": 258,
+        "unknown-mixed": 1055,
+        "pending-evidence": 0
+      },
+      "typeCounts": {
+        "hidden": 229,
+        "time-machine": 258,
+        "unknown": 1055
+      },
+      "mergedVerdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "mergedPrimaryBefore": [],
+      "mergedPrimaryAfter": [],
+      "before": 62201,
+      "after": 63743,
+      "addedHiddenIdsSha256": "ad76d44149c73604312e2004215b2301a3233d517ec358960eef8f90933f7163",
+      "addedTimeMachineIdsSha256": "1720269249ac3a8f7fd80a8090d72c975d6f7ec15221e5ee5d33ecc6db222070"
+    },
+    "120000": {
+      "name": "天津市",
+      "added": 555,
+      "merged": 0,
+      "verdicts": {
+        "hidden": 7,
+        "time-machine": 0,
+        "unknown-mixed": 548,
+        "pending-evidence": 0
+      },
+      "typeCounts": {
+        "hidden": 7,
+        "time-machine": 0,
+        "unknown": 548
+      },
+      "mergedVerdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "mergedPrimaryBefore": [],
+      "mergedPrimaryAfter": [],
+      "before": 52493,
+      "after": 53048,
+      "addedHiddenIdsSha256": "3ced9192b52af615e7e68db5b105b0d23fd3d5dc2ed9f924b2b6bf27a64ac919",
+      "addedTimeMachineIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "130100": {
+      "name": "石家庄市",
+      "added": 44,
+      "merged": 0,
+      "verdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 44,
+        "pending-evidence": 0
+      },
+      "typeCounts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown": 44
+      },
+      "mergedVerdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "mergedPrimaryBefore": [],
+      "mergedPrimaryAfter": [],
+      "before": 124222,
+      "after": 124266,
+      "addedHiddenIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "addedTimeMachineIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "130200": {
+      "name": "唐山市",
+      "added": 5,
+      "merged": 0,
+      "verdicts": {
+        "hidden": 1,
+        "time-machine": 0,
+        "unknown-mixed": 4,
+        "pending-evidence": 0
+      },
+      "typeCounts": {
+        "hidden": 1,
+        "time-machine": 0,
+        "unknown": 4
+      },
+      "mergedVerdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "mergedPrimaryBefore": [],
+      "mergedPrimaryAfter": [],
+      "before": 124851,
+      "after": 124856,
+      "addedHiddenIdsSha256": "b82055030a2b08f3740115f4d54aadae829255efa074676905a14302e8f7e6a7",
+      "addedTimeMachineIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "130300": {
+      "name": "秦皇岛市",
+      "added": 10,
+      "merged": 0,
+      "verdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 10,
+        "pending-evidence": 0
+      },
+      "typeCounts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown": 10
+      },
+      "mergedVerdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "mergedPrimaryBefore": [],
+      "mergedPrimaryAfter": [],
+      "before": 117089,
+      "after": 117099,
+      "addedHiddenIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "addedTimeMachineIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "130400": {
+      "name": "邯郸市",
+      "added": 3,
+      "merged": 0,
+      "verdicts": {
+        "hidden": 1,
+        "time-machine": 0,
+        "unknown-mixed": 2,
+        "pending-evidence": 0
+      },
+      "typeCounts": {
+        "hidden": 1,
+        "time-machine": 0,
+        "unknown": 2
+      },
+      "mergedVerdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "mergedPrimaryBefore": [],
+      "mergedPrimaryAfter": [],
+      "before": 105370,
+      "after": 105373,
+      "addedHiddenIdsSha256": "28d815546835df14757873cdd4fe34193f733903bf54c3c450fc73d5df0ce465",
+      "addedTimeMachineIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "130800": {
+      "name": "承德市",
+      "added": 2478,
+      "merged": 0,
+      "verdicts": {
+        "hidden": 401,
+        "time-machine": 0,
+        "unknown-mixed": 2077,
+        "pending-evidence": 0
+      },
+      "typeCounts": {
+        "hidden": 401,
+        "time-machine": 0,
+        "unknown": 2077
+      },
+      "mergedVerdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "mergedPrimaryBefore": [],
+      "mergedPrimaryAfter": [],
+      "before": 34058,
+      "after": 36536,
+      "addedHiddenIdsSha256": "4245435c9a97a691a7b17d61b41f9c329f837be88b1622dc26aeca5adb1fb84c",
+      "addedTimeMachineIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "131000": {
+      "name": "廊坊市",
+      "added": 589,
+      "merged": 0,
+      "verdicts": {
+        "hidden": 237,
+        "time-machine": 0,
+        "unknown-mixed": 352,
+        "pending-evidence": 0
+      },
+      "typeCounts": {
+        "hidden": 237,
+        "time-machine": 0,
+        "unknown": 352
+      },
+      "mergedVerdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "mergedPrimaryBefore": [],
+      "mergedPrimaryAfter": [],
+      "before": 115448,
+      "after": 116037,
+      "addedHiddenIdsSha256": "99202553ea52ed597fa35050f12be7ef8783c6b377cf562baac7e1fcfa306362",
+      "addedTimeMachineIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "140100": {
+      "name": "太原市",
+      "added": 7,
+      "merged": 0,
+      "verdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 7,
+        "pending-evidence": 0
+      },
+      "typeCounts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown": 7
+      },
+      "mergedVerdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "mergedPrimaryBefore": [],
+      "mergedPrimaryAfter": [],
+      "before": 124099,
+      "after": 124106,
+      "addedHiddenIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "addedTimeMachineIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "220100": {
+      "name": "长春市",
+      "added": 6,
+      "merged": 0,
+      "verdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 6,
+        "pending-evidence": 0
+      },
+      "typeCounts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown": 6
+      },
+      "mergedVerdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "mergedPrimaryBefore": [],
+      "mergedPrimaryAfter": [],
+      "before": 18345,
+      "after": 18351,
+      "addedHiddenIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "addedTimeMachineIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "230100": {
+      "name": "哈尔滨市",
+      "added": 257,
+      "merged": 0,
+      "verdicts": {
+        "hidden": 1,
+        "time-machine": 2,
+        "unknown-mixed": 254,
+        "pending-evidence": 0
+      },
+      "typeCounts": {
+        "hidden": 1,
+        "time-machine": 2,
+        "unknown": 254
+      },
+      "mergedVerdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "mergedPrimaryBefore": [],
+      "mergedPrimaryAfter": [],
+      "before": 38388,
+      "after": 38645,
+      "addedHiddenIdsSha256": "c5a8cf27e31148eed65f6b16f0f8dd8cb3c7047c263efa0e52ef75ba8269ded1",
+      "addedTimeMachineIdsSha256": "c71ea96b06fcd07d67ce71592ec03cd12233bfe351954283cece6ebd26f13241"
+    },
+    "320100": {
+      "name": "南京市",
+      "added": 36,
+      "merged": 0,
+      "verdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 36,
+        "pending-evidence": 0
+      },
+      "typeCounts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown": 36
+      },
+      "mergedVerdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "mergedPrimaryBefore": [],
+      "mergedPrimaryAfter": [],
+      "before": 123294,
+      "after": 123330,
+      "addedHiddenIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "addedTimeMachineIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "320400": {
+      "name": "常州市",
+      "added": 1,
+      "merged": 0,
+      "verdicts": {
+        "hidden": 1,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "typeCounts": {
+        "hidden": 1,
+        "time-machine": 0,
+        "unknown": 0
+      },
+      "mergedVerdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "mergedPrimaryBefore": [],
+      "mergedPrimaryAfter": [],
+      "before": 137022,
+      "after": 137023,
+      "addedHiddenIdsSha256": "91509d413dc9f05ac0d0adfb2cc85fd10e4489d25f54aba95fdec9803e73af46",
+      "addedTimeMachineIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "320500": {
+      "name": "苏州市",
+      "added": 5,
+      "merged": 0,
+      "verdicts": {
+        "hidden": 5,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "typeCounts": {
+        "hidden": 5,
+        "time-machine": 0,
+        "unknown": 0
+      },
+      "mergedVerdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "mergedPrimaryBefore": [],
+      "mergedPrimaryAfter": [],
+      "before": 127202,
+      "after": 127207,
+      "addedHiddenIdsSha256": "c485d1984803d3f13f3f82a2faa6577afa3b9cba7d8aaee002fafd7ecd1f2529",
+      "addedTimeMachineIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "330100": {
+      "name": "杭州市",
+      "added": 4,
+      "merged": 0,
+      "verdicts": {
+        "hidden": 4,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "typeCounts": {
+        "hidden": 4,
+        "time-machine": 0,
+        "unknown": 0
+      },
+      "mergedVerdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "mergedPrimaryBefore": [],
+      "mergedPrimaryAfter": [],
+      "before": 139345,
+      "after": 139349,
+      "addedHiddenIdsSha256": "8a5b685e9f4f31b5cc0f0ae7d527567990dca52f78b6a5a821c18b48303dc722",
+      "addedTimeMachineIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "330300": {
+      "name": "温州市",
+      "added": 259,
+      "merged": 0,
+      "verdicts": {
+        "hidden": 37,
+        "time-machine": 0,
+        "unknown-mixed": 222,
+        "pending-evidence": 0
+      },
+      "typeCounts": {
+        "hidden": 37,
+        "time-machine": 0,
+        "unknown": 222
+      },
+      "mergedVerdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "mergedPrimaryBefore": [],
+      "mergedPrimaryAfter": [],
+      "before": 121922,
+      "after": 122181,
+      "addedHiddenIdsSha256": "9cd828bf1d285726936c5a5e0d897e604cbecba96a525a7d901ea9d42812d06f",
+      "addedTimeMachineIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "330600": {
+      "name": "绍兴市",
+      "added": 40,
+      "merged": 0,
+      "verdicts": {
+        "hidden": 1,
+        "time-machine": 0,
+        "unknown-mixed": 39,
+        "pending-evidence": 0
+      },
+      "typeCounts": {
+        "hidden": 1,
+        "time-machine": 0,
+        "unknown": 39
+      },
+      "mergedVerdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "mergedPrimaryBefore": [],
+      "mergedPrimaryAfter": [],
+      "before": 112050,
+      "after": 112090,
+      "addedHiddenIdsSha256": "e978f5c9668ff551b9818dffc674fac614ffd70f035ab3cb87a1c41350d7754a",
+      "addedTimeMachineIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "350200": {
+      "name": "厦门市",
+      "added": 14,
+      "merged": 0,
+      "verdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 14,
+        "pending-evidence": 0
+      },
+      "typeCounts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown": 14
+      },
+      "mergedVerdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "mergedPrimaryBefore": [],
+      "mergedPrimaryAfter": [],
+      "before": 105175,
+      "after": 105189,
+      "addedHiddenIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "addedTimeMachineIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "350500": {
+      "name": "泉州市",
+      "added": 3,
+      "merged": 0,
+      "verdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 3,
+        "pending-evidence": 0
+      },
+      "typeCounts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown": 3
+      },
+      "mergedVerdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "mergedPrimaryBefore": [],
+      "mergedPrimaryAfter": [],
+      "before": 149198,
+      "after": 149201,
+      "addedHiddenIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "addedTimeMachineIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "350800": {
+      "name": "龙岩市",
+      "added": 1,
+      "merged": 0,
+      "verdicts": {
+        "hidden": 1,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "typeCounts": {
+        "hidden": 1,
+        "time-machine": 0,
+        "unknown": 0
+      },
+      "mergedVerdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "mergedPrimaryBefore": [],
+      "mergedPrimaryAfter": [],
+      "before": 55500,
+      "after": 55501,
+      "addedHiddenIdsSha256": "48515e0c0130a64008b8edc81c00a81056ca374127c3bffe526b8cc8a30bc97a",
+      "addedTimeMachineIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "371400": {
+      "name": "德州市",
+      "added": 1,
+      "merged": 0,
+      "verdicts": {
+        "hidden": 1,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "typeCounts": {
+        "hidden": 1,
+        "time-machine": 0,
+        "unknown": 0
+      },
+      "mergedVerdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "mergedPrimaryBefore": [],
+      "mergedPrimaryAfter": [],
+      "before": 108581,
+      "after": 108582,
+      "addedHiddenIdsSha256": "2d02ab709581b65729269b54f44c6809194eb9d12f723d31e0a9431b5ba8a127",
+      "addedTimeMachineIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "371700": {
+      "name": "菏泽市",
+      "added": 1,
+      "merged": 0,
+      "verdicts": {
+        "hidden": 1,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "typeCounts": {
+        "hidden": 1,
+        "time-machine": 0,
+        "unknown": 0
+      },
+      "mergedVerdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "mergedPrimaryBefore": [],
+      "mergedPrimaryAfter": [],
+      "before": 105473,
+      "after": 105474,
+      "addedHiddenIdsSha256": "b8b88f23c57ecda47c3e800716976d8e1cbd565a0f4e480f3e058be5e07a690f",
+      "addedTimeMachineIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "410100": {
+      "name": "郑州市",
+      "added": 490,
+      "merged": 0,
+      "verdicts": {
+        "hidden": 100,
+        "time-machine": 4,
+        "unknown-mixed": 386,
+        "pending-evidence": 0
+      },
+      "typeCounts": {
+        "hidden": 100,
+        "time-machine": 4,
+        "unknown": 386
+      },
+      "mergedVerdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "mergedPrimaryBefore": [],
+      "mergedPrimaryAfter": [],
+      "before": 73077,
+      "after": 73567,
+      "addedHiddenIdsSha256": "62f7bbaf91683d38b31f62067f880b604fe0a0d0b377ac60bf6f7f866307a24d",
+      "addedTimeMachineIdsSha256": "12bccccada6c9a5e52e5b477689ec223c54590868d89d12b0d6c992ac63d7e64"
+    },
+    "440100": {
+      "name": "广州市",
+      "added": 14,
+      "merged": 0,
+      "verdicts": {
+        "hidden": 5,
+        "time-machine": 0,
+        "unknown-mixed": 9,
+        "pending-evidence": 0
+      },
+      "typeCounts": {
+        "hidden": 5,
+        "time-machine": 0,
+        "unknown": 9
+      },
+      "mergedVerdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "mergedPrimaryBefore": [],
+      "mergedPrimaryAfter": [],
+      "before": 189649,
+      "after": 189663,
+      "addedHiddenIdsSha256": "18a2de0a0c517096ba846587b3ec1ff04975083e3fd027d2a530541a347ba290",
+      "addedTimeMachineIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "440300": {
+      "name": "深圳市",
+      "added": 33,
+      "merged": 0,
+      "verdicts": {
+        "hidden": 8,
+        "time-machine": 0,
+        "unknown-mixed": 25,
+        "pending-evidence": 0
+      },
+      "typeCounts": {
+        "hidden": 8,
+        "time-machine": 0,
+        "unknown": 25
+      },
+      "mergedVerdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "mergedPrimaryBefore": [],
+      "mergedPrimaryAfter": [],
+      "before": 119889,
+      "after": 119922,
+      "addedHiddenIdsSha256": "c0044c67b297c563ff371ccf25d8d1034f8570873b4804310dbcbf1d1a2c2084",
+      "addedTimeMachineIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "441200": {
+      "name": "肇庆市",
+      "added": 5,
+      "merged": 0,
+      "verdicts": {
+        "hidden": 5,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "typeCounts": {
+        "hidden": 5,
+        "time-machine": 0,
+        "unknown": 0
+      },
+      "mergedVerdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "mergedPrimaryBefore": [],
+      "mergedPrimaryAfter": [],
+      "before": 113827,
+      "after": 113832,
+      "addedHiddenIdsSha256": "3366f988cae6f9b66dbf32bf1f4f755c14f2ec8e768e094cccc070ab2fd90fda",
+      "addedTimeMachineIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "441300": {
+      "name": "惠州市",
+      "added": 15,
+      "merged": 0,
+      "verdicts": {
+        "hidden": 14,
+        "time-machine": 0,
+        "unknown-mixed": 1,
+        "pending-evidence": 0
+      },
+      "typeCounts": {
+        "hidden": 14,
+        "time-machine": 0,
+        "unknown": 1
+      },
+      "mergedVerdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "mergedPrimaryBefore": [],
+      "mergedPrimaryAfter": [],
+      "before": 163790,
+      "after": 163805,
+      "addedHiddenIdsSha256": "7e0fd5166f1cabbaa3a2022913a674722862d97e89984b9bbfefb139e6de96d3",
+      "addedTimeMachineIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "441800": {
+      "name": "清远市",
+      "added": 6,
+      "merged": 0,
+      "verdicts": {
+        "hidden": 3,
+        "time-machine": 0,
+        "unknown-mixed": 3,
+        "pending-evidence": 0
+      },
+      "typeCounts": {
+        "hidden": 3,
+        "time-machine": 0,
+        "unknown": 3
+      },
+      "mergedVerdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "mergedPrimaryBefore": [],
+      "mergedPrimaryAfter": [],
+      "before": 112838,
+      "after": 112844,
+      "addedHiddenIdsSha256": "a7ddcaae037fc7499d6fe9eeb837c7ad779d1e1a2bcbead6d23d2b63a4ab77a7",
+      "addedTimeMachineIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "510100": {
+      "name": "成都市",
+      "added": 219,
+      "merged": 2,
+      "verdicts": {
+        "hidden": 7,
+        "time-machine": 0,
+        "unknown-mixed": 212,
+        "pending-evidence": 0
+      },
+      "typeCounts": {
+        "hidden": 7,
+        "time-machine": 0,
+        "unknown": 212
+      },
+      "mergedVerdicts": {
+        "hidden": 1,
+        "time-machine": 0,
+        "unknown-mixed": 1,
+        "pending-evidence": 0
+      },
+      "mergedPrimaryBefore": [
+        {
+          "panoid": "0901920012230324110252695HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0901920012230325175240508HD",
+          "sourceType": "unknown",
+          "isHidden": false,
+          "hiddenAuditResult": "not-confirmed",
+          "category": "unknown",
+          "audited": true,
+          "receiptVerdict": "not-confirmed"
+        }
+      ],
+      "mergedPrimaryAfter": [
+        {
+          "panoid": "0901920012230324110252695HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0901920012230325175240508HD",
+          "sourceType": "unknown",
+          "isHidden": false,
+          "hiddenAuditResult": "not-confirmed",
+          "category": "unknown",
+          "audited": true,
+          "receiptVerdict": "not-confirmed"
+        }
+      ],
+      "before": 184864,
+      "after": 185083,
+      "addedHiddenIdsSha256": "63258d4f8192ac777ce1c31a93510e610a81ac6d8726296840a867a8470032d2",
+      "addedTimeMachineIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "510500": {
+      "name": "泸州市",
+      "added": 170,
+      "merged": 10,
+      "verdicts": {
+        "hidden": 148,
+        "time-machine": 0,
+        "unknown-mixed": 22,
+        "pending-evidence": 0
+      },
+      "typeCounts": {
+        "hidden": 148,
+        "time-machine": 0,
+        "unknown": 22
+      },
+      "mergedVerdicts": {
+        "hidden": 10,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "mergedPrimaryBefore": [
+        {
+          "panoid": "0902000012230302104424803HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902000012230302104406301HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902000012230302150545192HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902000012230302104346502HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902000012230302150826679HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902000012230302155005224HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902000012230302155025719HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902000012230302155350332HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902000012230302155332033HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902000012230302155105685HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        }
+      ],
+      "mergedPrimaryAfter": [
+        {
+          "panoid": "0902000012230302104424803HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902000012230302104406301HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902000012230302150545192HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902000012230302104346502HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902000012230302150826679HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902000012230302155005224HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902000012230302155025719HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902000012230302155350332HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902000012230302155332033HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902000012230302155105685HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        }
+      ],
+      "before": 70760,
+      "after": 70930,
+      "addedHiddenIdsSha256": "9004cc1fd03645b749ce2d9a579e7a97d77828aae955c5f5c5789f17316e535b",
+      "addedTimeMachineIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "510600": {
+      "name": "德阳市",
+      "added": 53,
+      "merged": 8,
+      "verdicts": {
+        "hidden": 38,
+        "time-machine": 0,
+        "unknown-mixed": 15,
+        "pending-evidence": 0
+      },
+      "typeCounts": {
+        "hidden": 38,
+        "time-machine": 0,
+        "unknown": 15
+      },
+      "mergedVerdicts": {
+        "hidden": 8,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "mergedPrimaryBefore": [
+        {
+          "panoid": "0901980012230228121740076HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0901980012230228121835229HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0901980012230228121920656HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0901980012230228154113351HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0901980012230228154852034HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0901980012230228154933597HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0901980012230301125030988HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0901980012230301124952252HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        }
+      ],
+      "mergedPrimaryAfter": [
+        {
+          "panoid": "0901980012230228121740076HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0901980012230228121835229HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0901980012230228121920656HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0901980012230228154113351HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0901980012230228154852034HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0901980012230228154933597HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0901980012230301125030988HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0901980012230301124952252HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        }
+      ],
+      "before": 114506,
+      "after": 114559,
+      "addedHiddenIdsSha256": "5a3f503454cddbe2c1c7845de849e35d01eeec7bae3bf98221bc381b95fdbb3b",
+      "addedTimeMachineIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "511500": {
+      "name": "宜宾市",
+      "added": 174,
+      "merged": 38,
+      "verdicts": {
+        "hidden": 120,
+        "time-machine": 0,
+        "unknown-mixed": 54,
+        "pending-evidence": 0
+      },
+      "typeCounts": {
+        "hidden": 120,
+        "time-machine": 0,
+        "unknown": 54
+      },
+      "mergedVerdicts": {
+        "hidden": 38,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "mergedPrimaryBefore": [
+        {
+          "panoid": "0902100012230318120000427HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318084334992HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318091056271HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318091636002HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318091355416HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318091515874HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318100844079HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318095616135HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318100944257HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318091416700HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318091615855HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318103505000HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318103521377HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318101725754HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318105641079HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318105922718HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318105540153HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318110240854HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318110641975HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318115200622HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318110400459HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318113843676HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318112640591HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318114601339HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318115441864HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318115540526HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318115801032HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318121800296HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318121820680HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318122940617HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318123020666HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318122840814HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318123001867HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318124600675HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318125100719HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318125221704HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318125420862HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318125742151HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        }
+      ],
+      "mergedPrimaryAfter": [
+        {
+          "panoid": "0902100012230318120000427HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318084334992HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318091056271HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318091636002HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318091355416HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318091515874HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318100844079HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318095616135HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318100944257HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318091416700HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318091615855HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318103505000HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318103521377HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318101725754HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318105641079HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318105922718HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318105540153HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318110240854HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318110641975HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318115200622HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318110400459HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318113843676HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318112640591HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318114601339HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318115441864HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318115540526HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318115801032HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318121800296HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318121820680HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318122940617HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318123020666HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318122840814HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318123001867HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318124600675HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318125100719HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318125221704HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318125420862HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        },
+        {
+          "panoid": "0902100012230318125742151HD",
+          "sourceType": "hidden",
+          "isHidden": true,
+          "hiddenAuditResult": "confirmed",
+          "category": "hidden",
+          "audited": true,
+          "receiptVerdict": "confirmed"
+        }
+      ],
+      "before": 78848,
+      "after": 79022,
+      "addedHiddenIdsSha256": "ea9e11e3d3316855a73addaf61949c73593d94a6445c2357d5b09a08eba2404b",
+      "addedTimeMachineIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "exactDuplicates": 0,
+  "differingDuplicates": 58,
+  "archivedConfirmedIdsSha256": "7c1b6b81985e7f2466333c1bbb611a0096245f1142e4360ccc677e1432658dd9",
+  "addedTimeMachineIdsSha256": "77fd8d632d210fcc3a3b347eaaef25949f3b1b4b4decb6d5268f570b98231740",
+  "mergedObservations": [
+    {
+      "panoid": "0901920012230324110252695HD",
+      "city": "510100",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 3280,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "4a23ca5fb4685be1b5a0ec429ff0f11a0569f17dbff300012f94da7cfd00a85e",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "70fc62265b3d50f570ff1011127fb145251639e70afca8ac67bfc1bd2f13d080",
+      "primaryPreviousRowSha256": "80cdecdc280ea012b6340d28f9ce1f9a9e2908487c64f868bf4707bea8a46b95",
+      "primaryCurrentRowSha256": "3f34ddb457dc131e34ca6e7a2aff280ea84fb7d0889c8420267a207368ffd748",
+      "primaryOriginalRecordSha256": "20a5efc0011e667ea4e53440330f9271611978351697cc1af62072c42b37663e"
+    },
+    {
+      "panoid": "0901920012230325175240508HD",
+      "city": "510100",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 5848,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "ac6f0eaaeb628c3b31b6adfcf09120aa41b422b5e2ed43b0f7db5bd439ef04e4",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "unknown",
+        "isHidden": false,
+        "hiddenAuditResult": "not-confirmed",
+        "category": "unknown",
+        "audited": true,
+        "receiptVerdict": "not-confirmed"
+      },
+      "current": {
+        "sourceType": "unknown",
+        "isHidden": false,
+        "hiddenAuditResult": "not-confirmed",
+        "category": "unknown",
+        "audited": true,
+        "receiptVerdict": "not-confirmed"
+      },
+      "sourceVerdict": "unknown",
+      "sourceResponseSha256": "65de3afe3b61b8d59ce08aa59f9c39274ec02d01f76933bd3acd24f9242c55e0",
+      "primaryPreviousRowSha256": "317c075eccc5c02c86eca446d41b35566f2db2b912721adb8c8723f869be8f54",
+      "primaryCurrentRowSha256": "212250b350330c151c362c9056ced7dd29eccc4f0a89e8f74a82a7d1f6964964",
+      "primaryOriginalRecordSha256": "b557ec5edd1b17334e79b5fcc827f7ce60a31db1b55fb1d2437b959bd626087a"
+    },
+    {
+      "panoid": "0902000012230302104424803HD",
+      "city": "510500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 3134,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "dcdb6bd549eadc7f2a293aac0354d258f92a4fe003722a7d58dd258f760662be",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "20bb5c22dc0d48d7c979eefac1c728ee7be750d7b659bb204934f5305276d397",
+      "primaryPreviousRowSha256": "aef150b6368720a3a9a6ae16fef033edec66dbb554d08bdcaafff783b01d3204",
+      "primaryCurrentRowSha256": "6afd364f1a5355b20b49dd04ab1944e6e61679a158bc15e8855cf616219dc130",
+      "primaryOriginalRecordSha256": "ca99644a9e95b6f25bf8010a948f419820305d0682fba22ba1c62c711c6a6d29"
+    },
+    {
+      "panoid": "0902000012230302104406301HD",
+      "city": "510500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 3135,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "4c6e0bfdcaba3a669f9a2e1198d3a5a1b0c9a977fb4491a03a22f5bbd8f3f5f0",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "20bb5c22dc0d48d7c979eefac1c728ee7be750d7b659bb204934f5305276d397",
+      "primaryPreviousRowSha256": "9670de3994fe62c961a9bec0d3161a3044384251742209387408670a22ef4f7b",
+      "primaryCurrentRowSha256": "41b9e5cfa5bb73edf8c166e9e4258a1c9bb1df103ec1820a727d992c922b73a1",
+      "primaryOriginalRecordSha256": "51d3d3591f234bffcbd6b64e2a480a7988faafdd23de7b211e11b1b04e308d83"
+    },
+    {
+      "panoid": "0902000012230302150545192HD",
+      "city": "510500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 6858,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "efc1d35f5a37f6c2f905c01a6ef4ed83eb05ea28ce9883f95fc98aea0b23fc9c",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "20bb5c22dc0d48d7c979eefac1c728ee7be750d7b659bb204934f5305276d397",
+      "primaryPreviousRowSha256": "35b0e59291ed07fae9a2dfcc8be88478dcc9a4ea4c31949b9e65e4253e558260",
+      "primaryCurrentRowSha256": "e9fc6ed8813630d2a7519aeea871ef61e72891dedfed9aab81a5556f57cfaa56",
+      "primaryOriginalRecordSha256": "51f84f50cd73528698066cb19716573639d66c44dce768d66fc34ccee7d94640"
+    },
+    {
+      "panoid": "0902000012230302104346502HD",
+      "city": "510500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 3137,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "6b136adf6cd30bb4459abf67e3c6f7ba8d4a10b95e51d3ce33dd7015436e0e67",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "20bb5c22dc0d48d7c979eefac1c728ee7be750d7b659bb204934f5305276d397",
+      "primaryPreviousRowSha256": "45b6dedf40e8923d64726a443647498463df597fc85e9b0dbac80518714e9a6e",
+      "primaryCurrentRowSha256": "51de2642c59cd8de1b0babe9dfa972bdd2ee5401c8268f4c3c39856ff6f6978d",
+      "primaryOriginalRecordSha256": "5eb6ceee33707d2c18cff1f29a5e62a51001ff35b25d3562ef224fb6c03e439f"
+    },
+    {
+      "panoid": "0902000012230302150826679HD",
+      "city": "510500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 6877,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "acca2ca05ef5487c29e11bfc788cb5d8d9c42d01e23cbcdd2edccf56ea09f362",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "20bb5c22dc0d48d7c979eefac1c728ee7be750d7b659bb204934f5305276d397",
+      "primaryPreviousRowSha256": "411c311254fb6f27fc0e38286b31f475a6d6e21e87bc2ef00ae9ec4640e8c4f9",
+      "primaryCurrentRowSha256": "d2611a8c312691e295a4263c66d46da9372efececa84bfa060c5d713c66268d0",
+      "primaryOriginalRecordSha256": "598f57ae7408077a991128e5dc00a21fcf8132b7ee2569931e632c5b4284fa93"
+    },
+    {
+      "panoid": "0902000012230302155005224HD",
+      "city": "510500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 6862,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "e7acd9e38b8e95aef32a9b657489957c2627adab647aa6b2477adc8e5b26a3e6",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "b7a1622827aa7ce33fe0d91c5182a3cc103c19ddc88d96472d1de4ca511faf87",
+      "primaryPreviousRowSha256": "742e3a6270991be9cbebc1dcabad29fafed9463ef9d90801d2fdf555168c39c6",
+      "primaryCurrentRowSha256": "115b7c7908c25da486299e81d7a6612fccdb3c5743f019a166c80226474edcbe",
+      "primaryOriginalRecordSha256": "c42e8071244b3f53a356d7307214a27c7cdf95303c66225e3785db506381e59a"
+    },
+    {
+      "panoid": "0902000012230302155025719HD",
+      "city": "510500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 6864,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "2a499dea1a485b00fea2d7b0298e911c6e2c61efaf526970fda171f200bd5a14",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "b7a1622827aa7ce33fe0d91c5182a3cc103c19ddc88d96472d1de4ca511faf87",
+      "primaryPreviousRowSha256": "2252a1e4c2755550da84ffc3a90f87393c3d75ee73f2f4857db887739f66c54f",
+      "primaryCurrentRowSha256": "6341abf4fc8a0f12dea700ef1a6df831da2fa8a62165b9ac1f8220e9ba806da2",
+      "primaryOriginalRecordSha256": "3c50d3843e26d20bd90b9a2a2d6e1218885f25fab4f85f4c613deaf775054933"
+    },
+    {
+      "panoid": "0902000012230302155350332HD",
+      "city": "510500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 6880,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "42f79041221b14e959cdc0bc87dd52a730e180e83ec1e4afe28393ef57381611",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "b7a1622827aa7ce33fe0d91c5182a3cc103c19ddc88d96472d1de4ca511faf87",
+      "primaryPreviousRowSha256": "10ef5d5ea6b1754e9fc25bed5f8f0e32265bb2b06bc4896fed533ee4f4eb693e",
+      "primaryCurrentRowSha256": "24d111344ff04099c28f232a4adb47017d9e952df4c16654dcf71abea449da50",
+      "primaryOriginalRecordSha256": "1cd8817f793a06a1a9e65540564b10f27a0d367375ec02214bd0dd8ba18977bb"
+    },
+    {
+      "panoid": "0902000012230302155332033HD",
+      "city": "510500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 6884,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "9d57a6c726719af414d38db5697a4a7d034570200538c58c916c495e74f16751",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "b7a1622827aa7ce33fe0d91c5182a3cc103c19ddc88d96472d1de4ca511faf87",
+      "primaryPreviousRowSha256": "c41b4ba3ca1d012440495d16f190195d102a33c0c3712fd63841abc5d7caa5e0",
+      "primaryCurrentRowSha256": "cf70038dc46c22eee4c9fea99c68c0190a7b09547ee6b6837043e45b68bf3508",
+      "primaryOriginalRecordSha256": "33f0d044cb5d948ad54e8e0b75bc8b1eb0c207c5c01ab5367865e7d80f18852f"
+    },
+    {
+      "panoid": "0902000012230302155105685HD",
+      "city": "510500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 6866,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "71e979461edc00732a025c8a3bc6411471798c9abfafe99bf4a285fe6c9b8344",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "b7a1622827aa7ce33fe0d91c5182a3cc103c19ddc88d96472d1de4ca511faf87",
+      "primaryPreviousRowSha256": "7701e24f662e6ad5b364b1d1be52306a48370007e1e1afe7612309479157dc4d",
+      "primaryCurrentRowSha256": "0b53253cdf80dc70d5aa5230d54129c2d41b4bed6abab0ae152b2746af1a6de9",
+      "primaryOriginalRecordSha256": "2e69727a79db64c672a807e18fa51a18961bfc47c1c0582ec87ef561b1e5e59d"
+    },
+    {
+      "panoid": "0901980012230228121740076HD",
+      "city": "510600",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 3106,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "3ea361c9974ddb1e25fab9674f6872197b613247e825828b96eb234dc16a25a0",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "f63f8b0fb5a350b4c7f1c604940ca9de0aafd4e362d01decf45f2cfc6d1402ff",
+      "primaryPreviousRowSha256": "3274d2aee920df30fee88176104fc8ded9dd5615dc6a003f0c87697e1d3c0427",
+      "primaryCurrentRowSha256": "539dc8c9874106f249e5df8343a1bebd60f6be13bc4ab24b1e9668db1165149b",
+      "primaryOriginalRecordSha256": "77060ece74b9667812bffdaf693797bcf6167a6e02d5b2bff6dcbee8ae83b5c0"
+    },
+    {
+      "panoid": "0901980012230228121835229HD",
+      "city": "510600",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 3102,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "179a14289da37f57549eae1a1fc941c14e519f5e28b517fa6b8531b7b370ddb2",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "f63f8b0fb5a350b4c7f1c604940ca9de0aafd4e362d01decf45f2cfc6d1402ff",
+      "primaryPreviousRowSha256": "9c28b9a1c8891663f13fa1bd3571a82c3a7871960018c543ac746ce6e03531ee",
+      "primaryCurrentRowSha256": "1ef787986beacfa2074d2141fd1a49f05de13935a7d3d1fb0f6b496aeb882689",
+      "primaryOriginalRecordSha256": "14333833a5cdbc1f43c1bdfb15819b2a57413ee781819e275104883b7e7b916d"
+    },
+    {
+      "panoid": "0901980012230228121920656HD",
+      "city": "510600",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 6826,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "404c73ec3109a6d5a7d31e0359f8793734f083bd8d54ba80425a414348aa536e",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "f63f8b0fb5a350b4c7f1c604940ca9de0aafd4e362d01decf45f2cfc6d1402ff",
+      "primaryPreviousRowSha256": "6297fabfe89203cae5b857cb10b1b6de01395a645fe0c683e26a18ddd9f7fc87",
+      "primaryCurrentRowSha256": "a7b2733699931d76ee0255494786d5bf093d5712952d0a4ee6bb48222a68b43f",
+      "primaryOriginalRecordSha256": "7a75e5c296296bb2f4ca08c7f0a8a3c467e526cb835102a749da7212e0091e3a"
+    },
+    {
+      "panoid": "0901980012230228154113351HD",
+      "city": "510600",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 3113,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "a6834d3359c85bf8d4a01801ee190a5dff2a6ce3b26d1161b2a4f5c61c179249",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "f63f8b0fb5a350b4c7f1c604940ca9de0aafd4e362d01decf45f2cfc6d1402ff",
+      "primaryPreviousRowSha256": "f57cc0e1a4114e0c80a74d333b7d78ba7a2cc7b9f465d9636456886339984e62",
+      "primaryCurrentRowSha256": "a548ec2ea707242f36033bf5083919c87a40b8e085d718ad7b897e0c899edf03",
+      "primaryOriginalRecordSha256": "faea122c48fcf74202550e7101e8f2e44a10f694315721225296ba61cf4aef52"
+    },
+    {
+      "panoid": "0901980012230228154852034HD",
+      "city": "510600",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 3121,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "e270349397b9f4cf75db7aedee0d310c39afdd086b5e0e6f10c3c74bb86f47cb",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "20bb5c22dc0d48d7c979eefac1c728ee7be750d7b659bb204934f5305276d397",
+      "primaryPreviousRowSha256": "a8410d7a0ba027a5aae2e2bcba44cd3a185ae4407195d7bd395938ea62ca61e7",
+      "primaryCurrentRowSha256": "31b11c06a10c39abe55b93b2d6b6dc014343d2adbb5e9e3c0a0fb6286e57f4f0",
+      "primaryOriginalRecordSha256": "2d876f06e5af9d1b309e5065c107274b491dd4810d29c8518fab55f9041e6779"
+    },
+    {
+      "panoid": "0901980012230228154933597HD",
+      "city": "510600",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 3115,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "7a3a00dc8a5f5cd2dfeef91c84e0898555dcd34225d11eee757b9bc902f7dca5",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "20bb5c22dc0d48d7c979eefac1c728ee7be750d7b659bb204934f5305276d397",
+      "primaryPreviousRowSha256": "2d092bdc73bdfccaf7120ca79d0615070abcd823ace4687ab8b1b0ae63dab16d",
+      "primaryCurrentRowSha256": "dd16ed9e342e5cfdabb6450565c91abb4a4a22ade61224bc37adb64ae005fa4d",
+      "primaryOriginalRecordSha256": "541fb8760a575651ba30d681661ca6a21d325069087f87009626bf5499ac0a9b"
+    },
+    {
+      "panoid": "0901980012230301125030988HD",
+      "city": "510600",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 3124,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "9518291716da20e79ba3bc2d17e166e975f9092b640a9fe9fffb88ad565010f5",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "20bb5c22dc0d48d7c979eefac1c728ee7be750d7b659bb204934f5305276d397",
+      "primaryPreviousRowSha256": "c90b8ec119f05e910020758e9f8b691b9e0b0580fc8811ea3a496983f73eb25d",
+      "primaryCurrentRowSha256": "8e9b5cabffc26202b26f331f2c1e8a8eba17a4b1152cd99c886d1b8f2258a781",
+      "primaryOriginalRecordSha256": "b1dd810f8b6cf913ca792a1d8200602c5596036b9b677d7f962ce279b4777e7d"
+    },
+    {
+      "panoid": "0901980012230301124952252HD",
+      "city": "510600",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 3125,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "b6227c0368819be57cf65d02cea37649c2b2f88397e5b905360c052cde38d0d3",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "20bb5c22dc0d48d7c979eefac1c728ee7be750d7b659bb204934f5305276d397",
+      "primaryPreviousRowSha256": "79a5d99183d4701e6ae03c79da5d5b2e349878a15ad70d5ed1e034e05a38c322",
+      "primaryCurrentRowSha256": "ec1699e21a46c37860c84f217a52c9031930aa2460f71e2f2b6c8dea9127a0a5",
+      "primaryOriginalRecordSha256": "af8b58f553a6e00846a3983b4f7b037cbfad41d1cf727eea7385dc149831022a"
+    },
+    {
+      "panoid": "0902100012230318120000427HD",
+      "city": "511500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 6921,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "8d60d959d07fbd38375c443aff800712e9f9981e5237bb1c81c46714a6944796",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "03373dbc6547a8cac5d461cc312add8e9c0fe4242e91314db8888c6444a0f749",
+      "primaryPreviousRowSha256": "b426fbae4b31bf282eec72c47619d22b3483071281c177d7d979aafa61a453d6",
+      "primaryCurrentRowSha256": "02eb9edff9562a809a67f3ea9f1f6ef820468f2545be27b9946d106d629a6111",
+      "primaryOriginalRecordSha256": "32be32381a63e74e848e203eefc545ebefe4c3985d435e146005597af97902dd"
+    },
+    {
+      "panoid": "0902100012230318084334992HD",
+      "city": "511500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 3149,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "ce6193dc1f9d1de5d1b968aa8a09d0edd64b4b0a92db9a2a4f0f6f15cfc97cde",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "19aa5c9fb5a77534ef3b2386e72261b06e66b592837e20f5890ac486e7d1a6ee",
+      "primaryPreviousRowSha256": "5ba9184b1e50d68d6c428a68552c16de758821cb9274637c23e9973cb2a3160b",
+      "primaryCurrentRowSha256": "45406d1a71933803e85050dc7da78fe283e6c6a6793f7e2297ead46fb1082412",
+      "primaryOriginalRecordSha256": "4c5fe7d5c8b0589f457436e424aa86e39ede3bd6be3c10fad2782886974dbb1e"
+    },
+    {
+      "panoid": "0902100012230318091056271HD",
+      "city": "511500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 6889,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "7ce5284d7056fca99450410d365c208d1cdc7bc3a6ed5449c54484827e84d941",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "19aa5c9fb5a77534ef3b2386e72261b06e66b592837e20f5890ac486e7d1a6ee",
+      "primaryPreviousRowSha256": "ee7efe86f8b5dded9f5314babd5f383b8551c1f4731426399fdaa3a5ce5260b2",
+      "primaryCurrentRowSha256": "7ebdc1c50fd73df18c62ae689b9d4faeab6be2c3660b6e6d8b12cdd1dab9813b",
+      "primaryOriginalRecordSha256": "76befc6d05b1c2eeebac77ea9c811bd2ac54b0f9fd403834d1e9701aa41a733e"
+    },
+    {
+      "panoid": "0902100012230318091636002HD",
+      "city": "511500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 3157,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "95bf6d7d0e9636a70527802dd0f0ee9ab3256dd4795cea13736c6c056aa1e2fc",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "0e35b599a2c5acc95254bae2063bb601cae9ba59f74a687e6fef24c418ea5f56",
+      "primaryPreviousRowSha256": "ef8fc9c68ef0c83039b3906161e344c33531e0446b82d4598ebfa01e471e1560",
+      "primaryCurrentRowSha256": "d34fb4de4a915687525041c7ae7bfb334e32bd636d4247259ceb4e7454651f3d",
+      "primaryOriginalRecordSha256": "6c9a6be79f4a1de686ed3a6d8fdabf3284e7b19f347841d178be871bad7c9835"
+    },
+    {
+      "panoid": "0902100012230318091355416HD",
+      "city": "511500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 6888,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "e18ac59ead433e6d1e08bc625eb2676c2941efd0b6d9dd4711acd4b53a7381b3",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "19aa5c9fb5a77534ef3b2386e72261b06e66b592837e20f5890ac486e7d1a6ee",
+      "primaryPreviousRowSha256": "d41835c833b5636f28320abb46171fe615359c4eec87b6e84f46eb23fa47a350",
+      "primaryCurrentRowSha256": "c3140bb029c0a57b3c06fc6d4e4cb6d41202876dde7dac2f9b77f7339671dd80",
+      "primaryOriginalRecordSha256": "b080d1783586b476e94e07a8ec2a2e8482699ec3ac9c8bf394580b5f83fadfdd"
+    },
+    {
+      "panoid": "0902100012230318091515874HD",
+      "city": "511500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 3153,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "bafa03f8e89881359586320d9f13a1fdf48fbb50c632a2bec38e45c4ab2fb2d1",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "0e35b599a2c5acc95254bae2063bb601cae9ba59f74a687e6fef24c418ea5f56",
+      "primaryPreviousRowSha256": "fabe1fada7cfa0f95cd07da00506bafaa167bceb16a63d6a5a53f3d2891a0b1c",
+      "primaryCurrentRowSha256": "95f25194e2677822ec658eb89b0a96ac743f6d685466ef7740399be0988a6155",
+      "primaryOriginalRecordSha256": "b1c65dbc482b2b47f99099548b5ef3378c528f4ceb7cb0c0cced86d0c5f8b3dd"
+    },
+    {
+      "panoid": "0902100012230318100844079HD",
+      "city": "511500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 3167,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "1197e5b9242cb6f6459ef94d1d2b115ba3002dba47015702ebb4cd35d2c68539",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "0e35b599a2c5acc95254bae2063bb601cae9ba59f74a687e6fef24c418ea5f56",
+      "primaryPreviousRowSha256": "b6c8e6079af7296037449f1417cf7dfc7094ccaf0775b4a019339d07f72b7344",
+      "primaryCurrentRowSha256": "28d2e8863e003a1dcd456f1ee20b750fcb0a5b4eabc9414c214b529362263726",
+      "primaryOriginalRecordSha256": "02b03d14a193722f3171ef5632c53ccade045b71bb0815a1467ff9367dc20295"
+    },
+    {
+      "panoid": "0902100012230318095616135HD",
+      "city": "511500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 3159,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "a90d9d5a7dbf9a9c472d75082e93f21c8e1f1f98920a5e082b489d15b936ddcd",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "0e35b599a2c5acc95254bae2063bb601cae9ba59f74a687e6fef24c418ea5f56",
+      "primaryPreviousRowSha256": "216af97263780980b3a086b02ba004d41a54f9b6254e0b27d4f743b27d0870a9",
+      "primaryCurrentRowSha256": "5d757fcbfb53d82d645bd8c23456ee32d30b050c8146d47b4aaecd3e9210e6c4",
+      "primaryOriginalRecordSha256": "d907719fcff37d81172988314e729c10d14b4b89ad9e8ac2ff18dd9346305d02"
+    },
+    {
+      "panoid": "0902100012230318100944257HD",
+      "city": "511500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 3168,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "a80637cf100e66c15fe96ac7f592767e5b1ffd235dc6fe9e4b72003fe1c1b20d",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "0e35b599a2c5acc95254bae2063bb601cae9ba59f74a687e6fef24c418ea5f56",
+      "primaryPreviousRowSha256": "f51062b53a091b299f0c40b1438dd5802ed721ad3c49bad355d8acd16f2f9376",
+      "primaryCurrentRowSha256": "6cd47514fad63fd551dd2e66cd396b8161409f9a8a29c3fb153044c60b9f5507",
+      "primaryOriginalRecordSha256": "88875ad3702723d3100826cec69987df58552b03fe684b1986afa7d7824ccb04"
+    },
+    {
+      "panoid": "0902100012230318091416700HD",
+      "city": "511500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 3151,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "d217dc2237ca2fdd47ecd49704ec7581d6e8ed1407dbe83ad301bba23bad30f9",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "0e35b599a2c5acc95254bae2063bb601cae9ba59f74a687e6fef24c418ea5f56",
+      "primaryPreviousRowSha256": "e02348987d4d61de8c6837fc1583385c0a3b7326e9a550b3dc4b94ff49a93367",
+      "primaryCurrentRowSha256": "ad927b9e55b5fc0207e00f7967bc2a9783b0d50df8e85694873569ac7848e899",
+      "primaryOriginalRecordSha256": "9922d89d40faa9e2a207a68796050c2ff253bc4164cc0fdd9c4932e080685f7b"
+    },
+    {
+      "panoid": "0902100012230318091615855HD",
+      "city": "511500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 3156,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "c7a20bbd3ff6e663550aaeff82e063cc2007c541f5656120a12bf2480d1d856f",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "0e35b599a2c5acc95254bae2063bb601cae9ba59f74a687e6fef24c418ea5f56",
+      "primaryPreviousRowSha256": "68e34e03e3e4ca8bd0f91c87f4c273b2a1a34e1105ba7fb15d8c3825b869f0a3",
+      "primaryCurrentRowSha256": "9f1fa5daabac5bc99852dede38c3fb0ffcbf502fac663ee1bcfdb71c4b05c876",
+      "primaryOriginalRecordSha256": "5d8297bac86b9dd0094e27b9cfcd272592320b18b744ca2e23dc3868a984da59"
+    },
+    {
+      "panoid": "0902100012230318103505000HD",
+      "city": "511500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 3166,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "c5224b559b46ebb328322e503ba7e7e69b4ecee0ececcb97e300141c0589ba02",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "0e35b599a2c5acc95254bae2063bb601cae9ba59f74a687e6fef24c418ea5f56",
+      "primaryPreviousRowSha256": "36f5bc9c606c9093a914bc1098c94a6252974af9bfe4159fe95b8b3efcc8bd13",
+      "primaryCurrentRowSha256": "c2c45c73dfdd63397d27d48f1f8fb873d306634f76f401e95b8d1fd9fcd8e8c5",
+      "primaryOriginalRecordSha256": "1152937cce8634c02f3aa4af766926d3ccef0befa47a82d1c5046b783999f6f8"
+    },
+    {
+      "panoid": "0902100012230318103521377HD",
+      "city": "511500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 3185,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "2c1850f3ef134bf7139f2b43c25803cddc2a0074fb785725021475939bbdea8b",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "0e35b599a2c5acc95254bae2063bb601cae9ba59f74a687e6fef24c418ea5f56",
+      "primaryPreviousRowSha256": "bc0644864a78ff625085a1f641f551bb245d8b1fb764e386da7d28fd2ac3847e",
+      "primaryCurrentRowSha256": "e03307e21719efad95aae9f590f83f6734e5cec9d1e17303f04ce357d116b5b1",
+      "primaryOriginalRecordSha256": "bc2db5ab5cc1fe91eaa4eb6542a0e15642f71bf239540a9e6d5b3e777d2035c7"
+    },
+    {
+      "panoid": "0902100012230318101725754HD",
+      "city": "511500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 3182,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "465b325c055f356b034558806a49a784f0e35891a6fb44265c1bac41c1938e9a",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "0e35b599a2c5acc95254bae2063bb601cae9ba59f74a687e6fef24c418ea5f56",
+      "primaryPreviousRowSha256": "367d0ce2f72198cd38bb6d5b7db68b7eada0986e27872340a5f785e156000f1f",
+      "primaryCurrentRowSha256": "05bbf92dc0c6659a6235d154026f20bb68de4f4177934ecff51d17c8cbf37462",
+      "primaryOriginalRecordSha256": "1e53b3a783657453a3d8427945a1b30696d9e38c7e9fc1119a0d6cf33612775e"
+    },
+    {
+      "panoid": "0902100012230318105641079HD",
+      "city": "511500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 6926,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "c8252538ee1c18f75ca182552f360dcbe1add48eedf61c739b068e008090920e",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "677610dc830d317e8a579a65d349d9dd6c8a858dc490e8bcaaaa8b8f6b54ebaa",
+      "primaryPreviousRowSha256": "dc6b9426422ac8aa1434e6cf5670018016ad97a99296335484b6ee4f83ba9d35",
+      "primaryCurrentRowSha256": "0490437414903f8e3aa4ada472df7d9a5e37bb7682b8a6a77dee832f136ef95c",
+      "primaryOriginalRecordSha256": "1e71f32fd1168ce1a326292c9b02f8e6f5a4c18d02103b8a5d5b0a27c25ec050"
+    },
+    {
+      "panoid": "0902100012230318105922718HD",
+      "city": "511500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 6978,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "52b517956da9fed252dc34737605422491958efd0a246bdadc6933005dc66574",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "677610dc830d317e8a579a65d349d9dd6c8a858dc490e8bcaaaa8b8f6b54ebaa",
+      "primaryPreviousRowSha256": "f0c417957402571a0117bb3f3209031481083d95c664a6ecd9f4b6463b26213b",
+      "primaryCurrentRowSha256": "27302078362c6cfe7f55e66fd328bb979ef31eb6bb2656a62efeeec5c832b454",
+      "primaryOriginalRecordSha256": "0079b45af031fbd7025277e4c128380cdc5b9e7fa9e301f625f76c20e6196cec"
+    },
+    {
+      "panoid": "0902100012230318105540153HD",
+      "city": "511500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 3189,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "f2b373be68b66502899851908648b25c764ced1ab04415debbed041df3c07144",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "677610dc830d317e8a579a65d349d9dd6c8a858dc490e8bcaaaa8b8f6b54ebaa",
+      "primaryPreviousRowSha256": "d49abd495be36ee6cc69e0ccea7513815fe60c736e04839ed0c359f1dd5d4662",
+      "primaryCurrentRowSha256": "23f285a74c7e36eaa9789928f1e1dfc7a0d5d6343ac3b690bb7e05e88e944fd5",
+      "primaryOriginalRecordSha256": "0a23ae16bf0b4a976d62d1f988d7880372951d9043ff90b7cd39ab4ef878e482"
+    },
+    {
+      "panoid": "0902100012230318110240854HD",
+      "city": "511500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 6930,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "b6b63cdb200c2228af284118d58c92fdc839d98ac25d90749a700cea584fbe44",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "677610dc830d317e8a579a65d349d9dd6c8a858dc490e8bcaaaa8b8f6b54ebaa",
+      "primaryPreviousRowSha256": "7867b0c18d2c047083a26321fdbecee6e9144d2715fccb93c434f9896d79f227",
+      "primaryCurrentRowSha256": "9f36446c7f3d3b5fe71daecd7ea886f68463a6b19dad062580299d0b3462d7a0",
+      "primaryOriginalRecordSha256": "74c121af5d2e75867f8a3db526bc94114cadc21b52337c287539d7d77ec5945e"
+    },
+    {
+      "panoid": "0902100012230318110641975HD",
+      "city": "511500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 6966,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "f802469273b65346ec153b579f854b5354c7b6575f9f818c7e50362667115aca",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "677610dc830d317e8a579a65d349d9dd6c8a858dc490e8bcaaaa8b8f6b54ebaa",
+      "primaryPreviousRowSha256": "fff9435decfac744aa12dbad3551d8508987f6001a97d3b838a549056770f528",
+      "primaryCurrentRowSha256": "7f13c08f6e5d0ac7f4e4c63e0b0abd2c1fe2ac449afde8bfaf20cda93852ec64",
+      "primaryOriginalRecordSha256": "ab4267005e7e3f14262d631f9989cb07bcb8c2b37a3e7870114bdc4f2858d760"
+    },
+    {
+      "panoid": "0902100012230318115200622HD",
+      "city": "511500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 6916,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "30438e97e1282f5348525155868deddf9bbe60bbe0847f7bd2ddad4518461fa9",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "d3952cb49c4d23860390ea2caad4667d1505d840f48c4e85de741095ae078984",
+      "primaryPreviousRowSha256": "0bd50bdd1a1902d0179b375bfb93d61d05f80b0bb3e98406b172a08d8e0418aa",
+      "primaryCurrentRowSha256": "1e29827f73bff6e8a8d24641e9e052b93e606841bcf07b50414c2ebc8b56d70a",
+      "primaryOriginalRecordSha256": "f2ccc2e74a20cbe5edb901227154102292db765980cf813e5a995fa02352a10a"
+    },
+    {
+      "panoid": "0902100012230318110400459HD",
+      "city": "511500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 6915,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "0ceb1078204d4659d1e879e0f00ac89044cf3686920837d5444f3de2ec8e457f",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "677610dc830d317e8a579a65d349d9dd6c8a858dc490e8bcaaaa8b8f6b54ebaa",
+      "primaryPreviousRowSha256": "c57277fd2d92f47adea205dc9982418a7aa4a2e0b6cc102a30329b5f47a87fc8",
+      "primaryCurrentRowSha256": "b4124b2c98e34c397eafc25d3748b8907df3afcf8f0bc0deef5539963d1e9c5d",
+      "primaryOriginalRecordSha256": "79a556ea29ced1f57f60768c54a8274a4cc7abe39d0bacf627af1975a73cd885"
+    },
+    {
+      "panoid": "0902100012230318113843676HD",
+      "city": "511500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 6989,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "6fcecc57aed84301cc3addb35fd91e8d07a31e75200507020702fa3ef820453d",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "d3952cb49c4d23860390ea2caad4667d1505d840f48c4e85de741095ae078984",
+      "primaryPreviousRowSha256": "80dded8a56b1dd4c64c3bdf33cc4598b3eacc80984af4bd40f2170722a6d37ab",
+      "primaryCurrentRowSha256": "3a61753a16ee6407b3fb3713b0210374ca0d3db3a53c11c9a7dd6419e9a8c776",
+      "primaryOriginalRecordSha256": "2a5ad0757aa68967cc5f325a23c638a1ae848b52d1355c08c158147c29f25468"
+    },
+    {
+      "panoid": "0902100012230318112640591HD",
+      "city": "511500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 6927,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "b4436b411e1677092c4a03b58a1d43cef71d8ad5ce6bfec987a1cf92ae992bba",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "677610dc830d317e8a579a65d349d9dd6c8a858dc490e8bcaaaa8b8f6b54ebaa",
+      "primaryPreviousRowSha256": "8f4691327df385edf8a76f91bc725f91e433d2b9011d8d5b0c0b90b9d29a7204",
+      "primaryCurrentRowSha256": "edf2be1450ef614ed0f9615e820a5d1d34846a3901e4fbbf402aad97ab042e56",
+      "primaryOriginalRecordSha256": "d7f9c566a4615f5461d4a82b4bb1d235f0ae98000e86198db7a29b8eb7b17d4b"
+    },
+    {
+      "panoid": "0902100012230318114601339HD",
+      "city": "511500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 6958,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "dacf5da03e52677d2eb201c82975fc552732126c3a1565b2b8e5b626e40a46d9",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "d3952cb49c4d23860390ea2caad4667d1505d840f48c4e85de741095ae078984",
+      "primaryPreviousRowSha256": "1f580e8d5bcaae8472d0afbd61f997ada81c21c56df71ccbd25f5b2154d9d3e6",
+      "primaryCurrentRowSha256": "4aa70476fb0af119dc3b4177976870435fc09ebe6c63bf39f48e69afa2295140",
+      "primaryOriginalRecordSha256": "544ef451bee5b60a004c05ccaa4641836af9bc86ee25c51f8dd66b4e3c6d1990"
+    },
+    {
+      "panoid": "0902100012230318115441864HD",
+      "city": "511500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 6959,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "b54f89852d8fcfe1948b3121b9685d14ba281e8db492a76de8447edfbc76e507",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "d3952cb49c4d23860390ea2caad4667d1505d840f48c4e85de741095ae078984",
+      "primaryPreviousRowSha256": "96e487d8da9f8d3b4ad880e6a1b0c1bf53c723fa0d4aebc87c391f3fd863de5a",
+      "primaryCurrentRowSha256": "6cdafbaaa3c40d8b8e5897e29cb0ddb1e71f61a2b816080387eeba35faa611fb",
+      "primaryOriginalRecordSha256": "0ec350f4c198521bd992bc5db887d718c389569ad5dd580993ce2b079a44b370"
+    },
+    {
+      "panoid": "0902100012230318115540526HD",
+      "city": "511500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 6905,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "c866fdbea278e4c83c5f138df8ac322b1d8902288b0ff2fc6f2eba671b6b943c",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "d3952cb49c4d23860390ea2caad4667d1505d840f48c4e85de741095ae078984",
+      "primaryPreviousRowSha256": "963569b377c24db57573a6ff9d1e99625d02b5052b1c119b167e73082dedda48",
+      "primaryCurrentRowSha256": "bef3844336ee488503cdbabf21c580d453073bed11caf53e978ff0ff4b0d2a83",
+      "primaryOriginalRecordSha256": "df3884353b1d7e993706c7063b2b16e0a8f2393487f36039134bcfdb9c328b59"
+    },
+    {
+      "panoid": "0902100012230318115801032HD",
+      "city": "511500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 6942,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "c05be3c68d436ff0a58946511fad1aaffd5aa902d4f4c65144351578e8b8afae",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "d3952cb49c4d23860390ea2caad4667d1505d840f48c4e85de741095ae078984",
+      "primaryPreviousRowSha256": "85314f266a039ae637813dbec3ee26680af58fbf50c7daf582428b09d343d311",
+      "primaryCurrentRowSha256": "d1fa72094457d45ee25a78300a2df6c2c84bd75aad4e46b64dd8c0fc8c5f3392",
+      "primaryOriginalRecordSha256": "d532fdcb705ebb99c3eb02afc3293d629c57c327d3dd7f986caf49676f1c71bc"
+    },
+    {
+      "panoid": "0902100012230318121800296HD",
+      "city": "511500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 6961,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "4be554b4fc2db7f7047a473b2a4e9382c7c0e2505052b3ea9161108326c275f7",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "03373dbc6547a8cac5d461cc312add8e9c0fe4242e91314db8888c6444a0f749",
+      "primaryPreviousRowSha256": "5164fe5441f3ce4d302054031fd41f622496de57148e1192ef870dab2919dceb",
+      "primaryCurrentRowSha256": "e21a20d50e952956fec1e08c0d45416e7be86e0546b2862efcbea6ca9e439510",
+      "primaryOriginalRecordSha256": "b65d7a93ef8019872e71bad83582a0735ff4428f14a520e59571f3ae5f56c0d5"
+    },
+    {
+      "panoid": "0902100012230318121820680HD",
+      "city": "511500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 6970,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "99924d84ec2219c37ee877479710d2af9cd0811a522f1a982efbfee56c091a94",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "03373dbc6547a8cac5d461cc312add8e9c0fe4242e91314db8888c6444a0f749",
+      "primaryPreviousRowSha256": "5679586165f983b6e168f3e81f75fe0f952a6ea8fa66800b073a76e23d6b53aa",
+      "primaryCurrentRowSha256": "75ae1fb506d6e9cd1d8937939bc0219aad5773e5ac90d18a275facd9a5aa3286",
+      "primaryOriginalRecordSha256": "fe12408c71828186bb519bb94575342aa4845018be68218a39d929622df1635e"
+    },
+    {
+      "panoid": "0902100012230318122940617HD",
+      "city": "511500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 3210,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "91a8363972d4581eb3425150e3b33e03c2146215e9b837ce45e9aab20c460fa1",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "03373dbc6547a8cac5d461cc312add8e9c0fe4242e91314db8888c6444a0f749",
+      "primaryPreviousRowSha256": "061f6701d904031c62534b112d94974ca18ae586092071cdbad00369d31e79fa",
+      "primaryCurrentRowSha256": "d83a006dc81535a0e030fcf39903068bc0adfb9b2211f7625a4e112dcd79e8e4",
+      "primaryOriginalRecordSha256": "6b18b7d46b8f97c3e106b41bcce9e2a8a59352d14877d486b0683948309ee7e2"
+    },
+    {
+      "panoid": "0902100012230318123020666HD",
+      "city": "511500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 3216,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "074390929a146c5de5c7a27670aefa3c0026be5e2a87b94f331d79053d0f6d29",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "03373dbc6547a8cac5d461cc312add8e9c0fe4242e91314db8888c6444a0f749",
+      "primaryPreviousRowSha256": "b2442035573c0348a1220f29468c17539c547e129eec8994b639d9e01882956c",
+      "primaryCurrentRowSha256": "b042402f5ad5fe2e66b4d6bd0c43388d24972029e3d3b67e7486364b24be7441",
+      "primaryOriginalRecordSha256": "28266436b73134c1a0dc553d120e118c9a36ec1d9ec4af55e448e9db69e0aee8"
+    },
+    {
+      "panoid": "0902100012230318122840814HD",
+      "city": "511500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 3218,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "66f901052a097e278d565b2646f9168b457611c60b1c1528e604da58c07da8b6",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "03373dbc6547a8cac5d461cc312add8e9c0fe4242e91314db8888c6444a0f749",
+      "primaryPreviousRowSha256": "224b107f24b57be1ff1d3d17bfb56f6abb775e082d0d4a1980bb58cd01081624",
+      "primaryCurrentRowSha256": "8645a5eeb4eff4d2d7cbef9dac0beb83fee5ce54c22c29cf69888262ed7fb721",
+      "primaryOriginalRecordSha256": "e9b101747cdc04ea112c39001ac55181fbf53c869598688913b6b1729819bbe3"
+    },
+    {
+      "panoid": "0902100012230318123001867HD",
+      "city": "511500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 3247,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "287d1cf752c78222a8e9ec836d2b04af5037e42598c9262965f64a4b44d68ae1",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "03373dbc6547a8cac5d461cc312add8e9c0fe4242e91314db8888c6444a0f749",
+      "primaryPreviousRowSha256": "f7345a9066c66d0fe4e1ebb386a8f2e18a7ee049523f32dd8dfb2951dbf524d7",
+      "primaryCurrentRowSha256": "93af4a561d395b1d21415e9759d9b8010099c9dd8bf4df657f0ee27c3a3ad1b6",
+      "primaryOriginalRecordSha256": "f53ebfcdc157be256829d38754d33ee9f8043aa5ee12a5c796353596bdbc2e2e"
+    },
+    {
+      "panoid": "0902100012230318124600675HD",
+      "city": "511500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 3217,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "0ee873aba3c9bf54316c26576698650bc24d36024536213ea7fb2fa840af7869",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "806f3c0a298d24586483876c761e698037e0ebd21717f86e8597001c1bd3e994",
+      "primaryPreviousRowSha256": "c5d0548969e49f77af0021c1cee5218d4db6c1d0f1daadbad4da92bdd162600d",
+      "primaryCurrentRowSha256": "759eeee4a59b72b4a2dba5e4fe17cb454dffdab499e8bd024fcbc7e1a5c9ea5b",
+      "primaryOriginalRecordSha256": "6a154051fe65ed25718979325aeebc6acefe0bb793cd90f173965d55ee565211"
+    },
+    {
+      "panoid": "0902100012230318125100719HD",
+      "city": "511500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 3215,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "7aae99a7eb59427f46b3145449ffb1d3a5cf02d726a4feaa1d98e9a938e7ca12",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "806f3c0a298d24586483876c761e698037e0ebd21717f86e8597001c1bd3e994",
+      "primaryPreviousRowSha256": "382d460933f81ff5e4aa91726fb3e0c48b4570dd72e26351efa3e79a3cdec332",
+      "primaryCurrentRowSha256": "fed8d4163064ac5c452be63183b153042db91de96e15845d09dd51cb739a303c",
+      "primaryOriginalRecordSha256": "0ceede99c09ed4520e3f3e2c192333ae958607c92dbbc43ee62edac55ac301e0"
+    },
+    {
+      "panoid": "0902100012230318125221704HD",
+      "city": "511500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 3248,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "2a96efa33ea73cccb17644b55bff39c0f42b71c26092512df6e11c33923df18b",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "806f3c0a298d24586483876c761e698037e0ebd21717f86e8597001c1bd3e994",
+      "primaryPreviousRowSha256": "eff033cf0f8e67f1c95edf9a103a184dc0930cd14c33bafb8ed28f9a44f2a969",
+      "primaryCurrentRowSha256": "d0b0e55d351fdbce4afc676ffa5e18174824a97e03aedc89f2e9a6ce1f1a8927",
+      "primaryOriginalRecordSha256": "8f91b2fe52fcec9869c6d706625d94f83e72370c6fc3925f5e4662c956a0bd46"
+    },
+    {
+      "panoid": "0902100012230318125420862HD",
+      "city": "511500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 3197,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "c1255ca1f4c79c6f7a70ce1c040851fe42cfbc3bb1077f9b60db901149f1c8c7",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "31cb136e2c1ec5fb67ba379edd810de5a37ef7697c1b08c8ac27f542a3bf5550",
+      "primaryPreviousRowSha256": "19e27217e059b2af56d1c2679c89119843c78211c21982a0593fab026dea15de",
+      "primaryCurrentRowSha256": "94538b4a16227c552c33557f6f0cc2c980cd6f4d9792123297ceb0ca135d1bef",
+      "primaryOriginalRecordSha256": "086a7804b586c07d8aa323a3fa5e629bbd2733d967496f51e84fa0e1868f6036"
+    },
+    {
+      "panoid": "0902100012230318125742151HD",
+      "city": "511500",
+      "sourceFile": "baidu-090-0012-HD-crawler-results.json",
+      "sourceRecordIndex": 3251,
+      "sourceSha256": "60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "sourceId": "baidu-090-0012-HD-crawler-results.json@60913b0f71efa928c3bb8e9c86caa2aaee740260b5658a03427f2f0cecff7d80",
+      "rawSha256": "b9476fa5d4dc042c993f46b7da2f0de54022392137e80deeff5128c479da051c",
+      "duplicateKind": "differingDuplicates",
+      "previous": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "current": {
+        "sourceType": "hidden",
+        "isHidden": true,
+        "hiddenAuditResult": "confirmed",
+        "category": "hidden",
+        "audited": true,
+        "receiptVerdict": "confirmed"
+      },
+      "sourceVerdict": "hidden",
+      "sourceResponseSha256": "31cb136e2c1ec5fb67ba379edd810de5a37ef7697c1b08c8ac27f542a3bf5550",
+      "primaryPreviousRowSha256": "53d59cf3e77d27ea80b4bd9b04997a2c0767162a7d1d1c1fad256eba38204c38",
+      "primaryCurrentRowSha256": "47abde469150b76592f82315d4614ae6f3d78890d0086277351db20f8752239c",
+      "primaryOriginalRecordSha256": "97d3d73cce945a5194b24160267d90fddaddb0b01be651540406b788418f02d9"
+    }
+  ],
+  "mergedExistingIdsSha256": "8de77f11b8d38e7819f761eef9e32339ecb62e4f7047aa51cf6df1921cc11c26",
+  "existingPrimaryHiddenGained": 0,
+  "existingPrimaryTimeMachineGained": 0
+}

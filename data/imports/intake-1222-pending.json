@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "sourceZip": "baidu-090-0012-HD-crawler-results.zip",
+  "sourceZipSha256": "a9a413619fa4ac42d85b924ed9f934c21a01ab44e526375341a13771f6826aed",
+  "reason": "No unique strict city polygon or exact archive key. Not included in any collection.",
+  "datavBoundaryManifestSha256": "dc7fc43bc831068cd309d1e850a9c0f5e35c94451ca70df718c30e6a2ccf4cac",
+  "records": []
+}
