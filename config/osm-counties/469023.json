@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "469023",
+  "cityName": "澄迈县",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:22:36Z",
+  "parentTimestamp": "2026-12-21T16:22:36Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "b1ab264ad86184c11e117ae36a5134ea235845d463faa88b8b6030c5d90428ce",
+  "parentRawSha256": "d930853c60ef0a1283de142988e45e6073ce6636e33f0afcd86ebc0ee0614e72",
+  "sha256": "31b7910295eac58d19fcbe500a0d6cdbab034fa4a6b8ddfe415690622131bd92",
+  "bytes": 13965,
+  "parentBytes": 13923,
+  "parentSha256": "9995f00c24ff2e4d0cb477a223bf0384b5dccb38f174a630b1c854dc6ab62237",
+  "countyRelations": [
+    {
+      "id": "469023",
+      "name": "澄迈县",
+      "osmRelationId": "2784609",
+      "adcode": "469023"
+    }
+  ],
+  "parentRelationId": "2784609",
+  "parentAdminLevel": 6,
+  "parentDivisionCode": "469023",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "469023",
+      "osmRelationId": "2784609",
+      "name": "澄迈县",
+      "status": "associated",
+      "basis": "parent-relation-self",
+      "adminCentreRefs": [
+        "3919137783"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

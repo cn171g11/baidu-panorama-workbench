@@ -1,0 +1,313 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "441700",
+  "cityName": "阳江市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:49:04Z",
+  "parentTimestamp": "2026-12-21T16:49:04Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "1655acf3f5ec0bcd05ff5c983ef1021dcd6ba3887055fb60fe90ef3af627f8dc",
+  "parentRawSha256": "92dfdaa0073f709c3481be632ca76cf27711497bfa2afa01899382ebd4cb7ed1",
+  "sha256": "abf20aba0c60dbb40d1bbe224c29435bec0079d421f0a2cf9e15c278f1ac11c2",
+  "bytes": 98752,
+  "parentBytes": 75265,
+  "parentSha256": "faeac3cf95587a372697c25b160ffc75c7128042d4a52cdb05131197f33b5d83",
+  "countyRelations": [
+    {
+      "id": "osm-r3032033",
+      "name": "江城区",
+      "osmRelationId": "3032033",
+      "adcode": null
+    },
+    {
+      "id": "441781",
+      "name": "阳春市",
+      "osmRelationId": "3032034",
+      "adcode": "441781"
+    },
+    {
+      "id": "osm-r3032035",
+      "name": "阳东区",
+      "osmRelationId": "3032035",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3032036",
+      "name": "阳西县",
+      "osmRelationId": "3032036",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3032037",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [
+    {
+      "id": "osm-r3484449",
+      "osmRelationId": "3484449",
+      "name": "徐闻县",
+      "status": "excluded",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6899630488"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "OSM admin_centre outside native parent geometry",
+      "outsideAdminCentres": [
+        {
+          "ref": "6899630488",
+          "coordinates": [
+            110.1716047,
+            20.328666
+          ]
+        }
+      ]
+    },
+    {
+      "id": "osm-r3484516",
+      "osmRelationId": "3484516",
+      "name": "雷州市",
+      "status": "excluded",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244085017"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "OSM admin_centre outside native parent geometry",
+      "outsideAdminCentres": [
+        {
+          "ref": "244085017",
+          "coordinates": [
+            110.0917772,
+            20.9166877
+          ]
+        }
+      ]
+    },
+    {
+      "id": "osm-r4582214",
+      "osmRelationId": "4582214",
+      "name": "吴川市",
+      "status": "excluded",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "767962695"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "OSM admin_centre outside native parent geometry",
+      "outsideAdminCentres": [
+        {
+          "ref": "767962695",
+          "coordinates": [
+            110.7736067,
+            21.4442748
+          ]
+        }
+      ]
+    },
+    {
+      "id": "osm-r4582405",
+      "osmRelationId": "4582405",
+      "name": "坡头区",
+      "status": "excluded",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740042"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "OSM admin_centre outside native parent geometry",
+      "outsideAdminCentres": [
+        {
+          "ref": "6416740042",
+          "coordinates": [
+            110.4509156,
+            21.2472475
+          ]
+        }
+      ]
+    },
+    {
+      "id": "osm-r4583581",
+      "osmRelationId": "4583581",
+      "name": "麻章区",
+      "status": "excluded",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740044"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "OSM admin_centre outside native parent geometry",
+      "outsideAdminCentres": [
+        {
+          "ref": "6416740044",
+          "coordinates": [
+            110.3291701,
+            21.2665003
+          ]
+        }
+      ]
+    }
+  ],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3032033",
+      "osmRelationId": "3032033",
+      "name": "江城区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740037"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "441781",
+      "osmRelationId": "3032034",
+      "name": "阳春市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082478"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3032035",
+      "osmRelationId": "3032035",
+      "name": "阳东区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740038"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3032036",
+      "osmRelationId": "3032036",
+      "name": "阳西县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084684"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3484449",
+      "osmRelationId": "3484449",
+      "name": "徐闻县",
+      "status": "excluded",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6899630488"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "OSM admin_centre outside native parent geometry",
+      "outsideAdminCentres": [
+        {
+          "ref": "6899630488",
+          "coordinates": [
+            110.1716047,
+            20.328666
+          ]
+        }
+      ]
+    },
+    {
+      "id": "osm-r3484516",
+      "osmRelationId": "3484516",
+      "name": "雷州市",
+      "status": "excluded",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244085017"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "OSM admin_centre outside native parent geometry",
+      "outsideAdminCentres": [
+        {
+          "ref": "244085017",
+          "coordinates": [
+            110.0917772,
+            20.9166877
+          ]
+        }
+      ]
+    },
+    {
+      "id": "osm-r4582214",
+      "osmRelationId": "4582214",
+      "name": "吴川市",
+      "status": "excluded",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "767962695"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "OSM admin_centre outside native parent geometry",
+      "outsideAdminCentres": [
+        {
+          "ref": "767962695",
+          "coordinates": [
+            110.7736067,
+            21.4442748
+          ]
+        }
+      ]
+    },
+    {
+      "id": "osm-r4582405",
+      "osmRelationId": "4582405",
+      "name": "坡头区",
+      "status": "excluded",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740042"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "OSM admin_centre outside native parent geometry",
+      "outsideAdminCentres": [
+        {
+          "ref": "6416740042",
+          "coordinates": [
+            110.4509156,
+            21.2472475
+          ]
+        }
+      ]
+    },
+    {
+      "id": "osm-r4583581",
+      "osmRelationId": "4583581",
+      "name": "麻章区",
+      "status": "excluded",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740044"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "OSM admin_centre outside native parent geometry",
+      "outsideAdminCentres": [
+        {
+          "ref": "6416740044",
+          "coordinates": [
+            110.3291701,
+            21.2665003
+          ]
+        }
+      ]
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

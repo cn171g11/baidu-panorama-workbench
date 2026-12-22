@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "210600",
+  "cityName": "丹东市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:26:43Z",
+  "parentTimestamp": "2026-12-21T16:26:43Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "08e34906bacf4160eefbab4f7c9f5a20402b74c1063f06e624234733c28be531",
+  "parentRawSha256": "243564d8281ee5a5ecb22a980789a1303c1510be02a5ae14e200672fbac8c11c",
+  "sha256": "b73e97da53ef8dfb7b6b2584209ba45e87d6ffe4b1b67e36bb0f5ebd831da633",
+  "bytes": 206599,
+  "parentBytes": 72189,
+  "parentSha256": "374b4942697847796a4b6a20d8809d50b1256e8e3c08a4a88c7a9e92affc4165",
+  "countyRelations": [
+    {
+      "id": "osm-r2764858",
+      "name": "东港市",
+      "osmRelationId": "2764858",
+      "adcode": null
+    },
+    {
+      "id": "210682",
+      "name": "凤城市",
+      "osmRelationId": "2764859",
+      "adcode": "210682"
+    },
+    {
+      "id": "210624",
+      "name": "宽甸满族自治县",
+      "osmRelationId": "2764860",
+      "adcode": "210624"
+    },
+    {
+      "id": "210602",
+      "name": "元宝区",
+      "osmRelationId": "5677166",
+      "adcode": "210602"
+    },
+    {
+      "id": "210604",
+      "name": "振安区",
+      "osmRelationId": "5677167",
+      "adcode": "210604"
+    },
+    {
+      "id": "210603",
+      "name": "振兴区",
+      "osmRelationId": "5677168",
+      "adcode": "210603"
+    }
+  ],
+  "parentRelationId": "9638643",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r2764858",
+      "osmRelationId": "2764858",
+      "name": "东港市",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "210682",
+      "osmRelationId": "2764859",
+      "name": "凤城市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244078884"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "210624",
+      "osmRelationId": "2764860",
+      "name": "宽甸满族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1592559565"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "210602",
+      "osmRelationId": "5677166",
+      "name": "元宝区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739764"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "210604",
+      "osmRelationId": "5677167",
+      "name": "振安区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739766"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "210603",
+      "osmRelationId": "5677168",
+      "name": "振兴区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

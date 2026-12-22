@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "411400",
+  "cityName": "商丘市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:19:34Z",
+  "parentTimestamp": "2026-12-21T16:19:34Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "b8effe372a1ba24f8bfaacb3822ca0c1a8ab5bbcbb00d595921c22d72ca822c9",
+  "parentRawSha256": "99c9e98060d66e79d7f1eb6bce8812980784490a07741b5183f02d4e9daf5942",
+  "sha256": "94aef42db0952a1b103546b97f470e67014bd5c74fa1a0591c3c1c6a2b084e92",
+  "bytes": 448437,
+  "parentBytes": 179199,
+  "parentSha256": "99a48f7d62f036225e118d71d91dbfc50c54d5614410f04edeebd7d12a7902d7",
+  "countyRelations": [
+    {
+      "id": "411402",
+      "name": "梁园区",
+      "osmRelationId": "3218277",
+      "adcode": "411402"
+    },
+    {
+      "id": "411421",
+      "name": "民权县",
+      "osmRelationId": "3218278",
+      "adcode": "411421"
+    },
+    {
+      "id": "411422",
+      "name": "睢县",
+      "osmRelationId": "3218279",
+      "adcode": "411422"
+    },
+    {
+      "id": "411403",
+      "name": "睢阳区",
+      "osmRelationId": "3218280",
+      "adcode": "411403"
+    },
+    {
+      "id": "osm-r3218281",
+      "name": "夏邑县",
+      "osmRelationId": "3218281",
+      "adcode": null
+    },
+    {
+      "id": "411481",
+      "name": "永城市",
+      "osmRelationId": "3218282",
+      "adcode": "411481"
+    },
+    {
+      "id": "411425",
+      "name": "虞城县",
+      "osmRelationId": "3218283",
+      "adcode": "411425"
+    },
+    {
+      "id": "411424",
+      "name": "柘城县",
+      "osmRelationId": "3218284",
+      "adcode": "411424"
+    },
+    {
+      "id": "411423",
+      "name": "宁陵县",
+      "osmRelationId": "4435292",
+      "adcode": "411423"
+    }
+  ],
+  "parentRelationId": "3218285",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "411400",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "411402",
+      "osmRelationId": "3218277",
+      "name": "梁园区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084880"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411421",
+      "osmRelationId": "3218278",
+      "name": "民权县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3858230678"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411422",
+      "osmRelationId": "3218279",
+      "name": "睢县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2406712276"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411403",
+      "osmRelationId": "3218280",
+      "name": "睢阳区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6811521142"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3218281",
+      "osmRelationId": "3218281",
+      "name": "夏邑县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082107"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411481",
+      "osmRelationId": "3218282",
+      "name": "永城市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082326"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411425",
+      "osmRelationId": "3218283",
+      "name": "虞城县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082346"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411424",
+      "osmRelationId": "3218284",
+      "name": "柘城县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2495860173"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411423",
+      "osmRelationId": "4435292",
+      "name": "宁陵县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081316"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

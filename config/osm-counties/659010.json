@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "659010",
+  "cityName": "胡杨河市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:38:02Z",
+  "parentTimestamp": "2026-12-21T16:38:02Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "86c63f4ef44761af5d7c6112014db44c526bc79fa859c7204b6efb3de6c7d6b0",
+  "parentRawSha256": "50d0630377fa2ee0cfdb6f73df7e360a9d0a92b230c61130f9825b44866bd990",
+  "sha256": "1e92c7ba660f3c8e086e942d08931e9c0b510258f80b0e367ddcd6204475a511",
+  "bytes": 74361,
+  "parentBytes": 74319,
+  "parentSha256": "e41b908d505254e782b2d949bc3f73f1851abe5aaf1bd110418a9aedb208b558",
+  "countyRelations": [
+    {
+      "id": "osm-r11033793",
+      "name": "胡杨河市",
+      "osmRelationId": "11033793",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "11033793",
+  "parentAdminLevel": 6,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r11033793",
+      "osmRelationId": "11033793",
+      "name": "胡杨河市",
+      "status": "associated",
+      "basis": "parent-relation-self",
+      "adminCentreRefs": [
+        "5007236680"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "520600",
+  "cityName": "铜仁市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:56:18Z",
+  "parentTimestamp": "2026-12-21T16:56:18Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "6fd0d25d7c024a3f9a2781917f7d50a8da3ff69eac155875433724102bf1adc1",
+  "parentRawSha256": "ab39f7558a4242254969d8cfd4562e4242d2232fb418fe552c1b9b860d7246db",
+  "sha256": "b1172536385ba0e36e518662f8da496e20f471c7d6a7f7afade05216ed70e93f",
+  "bytes": 219177,
+  "parentBytes": 65955,
+  "parentSha256": "7b62f122ec89ca7090f477d17daa4f26a9e7bdb4696553a416bbcaf2696cca00",
+  "countyRelations": [
+    {
+      "id": "520602",
+      "name": "碧江区",
+      "osmRelationId": "2778213",
+      "adcode": "520602"
+    },
+    {
+      "id": "522227",
+      "name": "德江县",
+      "osmRelationId": "2778214",
+      "adcode": "522227"
+    },
+    {
+      "id": "520621",
+      "name": "江口县",
+      "osmRelationId": "2778215",
+      "adcode": "520621"
+    },
+    {
+      "id": "522224",
+      "name": "石阡县",
+      "osmRelationId": "2778216",
+      "adcode": "522224"
+    },
+    {
+      "id": "522225",
+      "name": "思南县",
+      "osmRelationId": "2778217",
+      "adcode": "522225"
+    },
+    {
+      "id": "520628",
+      "name": "松桃苗族自治县",
+      "osmRelationId": "2778218",
+      "adcode": "520628"
+    },
+    {
+      "id": "osm-r2778219",
+      "name": "万山区",
+      "osmRelationId": "2778219",
+      "adcode": null
+    },
+    {
+      "id": "522228",
+      "name": "沿河土家族自治县",
+      "osmRelationId": "2778220",
+      "adcode": "522228"
+    },
+    {
+      "id": "520625",
+      "name": "印江土家族苗族自治县",
+      "osmRelationId": "2778221",
+      "adcode": "520625"
+    },
+    {
+      "id": "520622",
+      "name": "玉屏侗族自治县",
+      "osmRelationId": "2778222",
+      "adcode": "520622"
+    }
+  ],
+  "parentRelationId": "2778223",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "520600",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "520602",
+      "osmRelationId": "2778213",
+      "name": "碧江区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5510362367"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "522227",
+      "osmRelationId": "2778214",
+      "name": "德江县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244078551"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "520621",
+      "osmRelationId": "2778215",
+      "name": "江口县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "699655522"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "522224",
+      "osmRelationId": "2778216",
+      "name": "石阡县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081887"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "522225",
+      "osmRelationId": "2778217",
+      "name": "思南县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "686939695"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "520628",
+      "osmRelationId": "2778218",
+      "name": "松桃苗族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081869"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2778219",
+      "osmRelationId": "2778219",
+      "name": "万山区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081983"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "522228",
+      "osmRelationId": "2778220",
+      "name": "沿河土家族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5063167178"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "520625",
+      "osmRelationId": "2778221",
+      "name": "印江土家族苗族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082291"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "520622",
+      "osmRelationId": "2778222",
+      "name": "玉屏侗族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5514225580"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

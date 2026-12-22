@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "220200",
+  "cityName": "吉林市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:28:50Z",
+  "parentTimestamp": "2026-12-21T16:28:50Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "3cee5c0582294ea2d12dd2c338fe05a3de36b1f4f338905a10f81bbfd4c88c4b",
+  "parentRawSha256": "a9ba8ee4a7fada799b89ecaff745b42b571e004e72f631dccc1afb1300186eb2",
+  "sha256": "9f4eb6b7d881a9019b326764752ce86c334ee73afaed51c9b1732be19cb6711d",
+  "bytes": 473759,
+  "parentBytes": 95635,
+  "parentSha256": "1dd7e2ebc623e908808be6e52e7303d1fea6fca47b9109b74104ef576507afc9",
+  "countyRelations": [
+    {
+      "id": "220202",
+      "name": "昌邑区",
+      "osmRelationId": "2764046",
+      "adcode": "220202"
+    },
+    {
+      "id": "220204",
+      "name": "船营区",
+      "osmRelationId": "2764047",
+      "adcode": "220204"
+    },
+    {
+      "id": "220211",
+      "name": "丰满区",
+      "osmRelationId": "2764048",
+      "adcode": "220211"
+    },
+    {
+      "id": "220282",
+      "name": "桦甸市",
+      "osmRelationId": "2764049",
+      "adcode": "220282"
+    },
+    {
+      "id": "220281",
+      "name": "蛟河市",
+      "osmRelationId": "2764050",
+      "adcode": "220281"
+    },
+    {
+      "id": "osm-r2764051",
+      "name": "龙潭区",
+      "osmRelationId": "2764051",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2764052",
+      "name": "磐石市",
+      "osmRelationId": "2764052",
+      "adcode": null
+    },
+    {
+      "id": "220283",
+      "name": "舒兰市",
+      "osmRelationId": "2764053",
+      "adcode": "220283"
+    },
+    {
+      "id": "220221",
+      "name": "永吉县",
+      "osmRelationId": "2764054",
+      "adcode": "220221"
+    }
+  ],
+  "parentRelationId": "2764055",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "220200",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "220202",
+      "osmRelationId": "2764046",
+      "name": "昌邑区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740344"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "220204",
+      "osmRelationId": "2764047",
+      "name": "船营区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740343"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "220211",
+      "osmRelationId": "2764048",
+      "name": "丰满区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "220282",
+      "osmRelationId": "2764049",
+      "name": "桦甸市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6418792219"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "220281",
+      "osmRelationId": "2764050",
+      "name": "蛟河市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080721"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2764051",
+      "osmRelationId": "2764051",
+      "name": "龙潭区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740345"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2764052",
+      "osmRelationId": "2764052",
+      "name": "磐石市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081371"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "220283",
+      "osmRelationId": "2764053",
+      "name": "舒兰市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081843"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "220221",
+      "osmRelationId": "2764054",
+      "name": "永吉县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

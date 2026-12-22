@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "621200",
+  "cityName": "陇南市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T17:02:23Z",
+  "parentTimestamp": "2026-12-21T17:02:23Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "403855f283e5d1d5e9fd1fb489be112143f714ea123765c1f8639dd2749d0639",
+  "parentRawSha256": "361f5f9f65c52270685179bb6b72b125fc96015bcf866eebfd9d10c7eb8c22f5",
+  "sha256": "431ddaa72496163dad5cdd5fc0a9119b04614156e2ef5a2dc428744e2f2d0384",
+  "bytes": 3572253,
+  "parentBytes": 1120363,
+  "parentSha256": "59030f93dcbc7fc4e12c38657b62429eb16e22a743f3d5d499367f9b7c3889a8",
+  "countyRelations": [
+    {
+      "id": "osm-r2697235",
+      "name": "成县",
+      "osmRelationId": "2697235",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2697236",
+      "name": "宕昌县",
+      "osmRelationId": "2697236",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2697237",
+      "name": "徽县",
+      "osmRelationId": "2697237",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2697238",
+      "name": "康县",
+      "osmRelationId": "2697238",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2697239",
+      "name": "礼县",
+      "osmRelationId": "2697239",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2697240",
+      "name": "两当县",
+      "osmRelationId": "2697240",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2697241",
+      "name": "文县",
+      "osmRelationId": "2697241",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2697242",
+      "name": "武都区",
+      "osmRelationId": "2697242",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2697243",
+      "name": "西和县",
+      "osmRelationId": "2697243",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "2697126",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r2697235",
+      "osmRelationId": "2697235",
+      "name": "成县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "978890473"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2697236",
+      "osmRelationId": "2697236",
+      "name": "宕昌县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1707188739"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2697237",
+      "osmRelationId": "2697237",
+      "name": "徽县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2373216515"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2697238",
+      "osmRelationId": "2697238",
+      "name": "康县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3417142018"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2697239",
+      "osmRelationId": "2697239",
+      "name": "礼县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3409841529"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2697240",
+      "osmRelationId": "2697240",
+      "name": "两当县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3216948828"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2697241",
+      "osmRelationId": "2697241",
+      "name": "文县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2154427954"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2697242",
+      "osmRelationId": "2697242",
+      "name": "武都区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "8121568351"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2697243",
+      "osmRelationId": "2697243",
+      "name": "西和县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3409841528"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

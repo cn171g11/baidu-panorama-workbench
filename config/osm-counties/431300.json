@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "431300",
+  "cityName": "娄底市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:47:05Z",
+  "parentTimestamp": "2026-12-21T16:47:05Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "704fa47d628f7d02d11d626afa3c47cf866a11b32ac31be1f59eac6f418cdec4",
+  "parentRawSha256": "cd54a8adc1ad3db560dacd5e9b44f48bc59af969300f2b6d1d961a4131a6498e",
+  "sha256": "14ba0d69952e76036b290536dc9d3b91c03e9d271bf72ce47034529e0da8d39e",
+  "bytes": 1052050,
+  "parentBytes": 428280,
+  "parentSha256": "a4acf74799d89903b93bebc1aa49ff6bec86272a18ebc7c4fbd618d000449f3c",
+  "countyRelations": [
+    {
+      "id": "431381",
+      "name": "冷水江市",
+      "osmRelationId": "3070605",
+      "adcode": "431381"
+    },
+    {
+      "id": "431382",
+      "name": "涟源市",
+      "osmRelationId": "3070606",
+      "adcode": "431382"
+    },
+    {
+      "id": "431302",
+      "name": "娄星区",
+      "osmRelationId": "3070607",
+      "adcode": "431302"
+    },
+    {
+      "id": "431321",
+      "name": "双峰县",
+      "osmRelationId": "3070608",
+      "adcode": "431321"
+    },
+    {
+      "id": "431322",
+      "name": "新化县",
+      "osmRelationId": "3070609",
+      "adcode": "431322"
+    }
+  ],
+  "parentRelationId": "3070610",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "431300",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "431381",
+      "osmRelationId": "3070605",
+      "name": "冷水江市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080997"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "431382",
+      "osmRelationId": "3070606",
+      "name": "涟源市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081107"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "431302",
+      "osmRelationId": "3070607",
+      "name": "娄星区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083755"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "431321",
+      "osmRelationId": "3070608",
+      "name": "双峰县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081903"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "431322",
+      "osmRelationId": "3070609",
+      "name": "新化县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4887009354"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

@@ -1,0 +1,222 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "431100",
+  "cityName": "永州市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:47:05Z",
+  "parentTimestamp": "2026-12-21T16:47:05Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "2bac52e61e911de79a742692549d4e150441c6936ef1b754f9f4a669d7d17414",
+  "parentRawSha256": "1c349f969da7b9a59bb324ed21c293deb95ef28b5fb7185ca9b57128b7cb2d1f",
+  "sha256": "6e1967897d99376463ce4746bfc46f97a81ac6e35b5cf446c0d17fc5bf76fcaf",
+  "bytes": 233376,
+  "parentBytes": 78063,
+  "parentSha256": "f6da102d5b10ee4aef1bdc2f3c97c6b040b2ac81e5d4640cedf54bb3173dcc1a",
+  "countyRelations": [
+    {
+      "id": "431125",
+      "name": "江永县",
+      "osmRelationId": "2098642",
+      "adcode": "431125"
+    },
+    {
+      "id": "431123",
+      "name": "双牌县",
+      "osmRelationId": "3124523",
+      "adcode": "431123"
+    },
+    {
+      "id": "431124",
+      "name": "道县",
+      "osmRelationId": "3149850",
+      "adcode": "431124"
+    },
+    {
+      "id": "431122",
+      "name": "东安县",
+      "osmRelationId": "3149851",
+      "adcode": "431122"
+    },
+    {
+      "id": "431129",
+      "name": "江华瑶族自治县",
+      "osmRelationId": "3149852",
+      "adcode": "431129"
+    },
+    {
+      "id": "431127",
+      "name": "蓝山县",
+      "osmRelationId": "3149853",
+      "adcode": "431127"
+    },
+    {
+      "id": "431103",
+      "name": "冷水滩区",
+      "osmRelationId": "3149854",
+      "adcode": "431103"
+    },
+    {
+      "id": "431102",
+      "name": "零陵区",
+      "osmRelationId": "3149855",
+      "adcode": "431102"
+    },
+    {
+      "id": "431126",
+      "name": "宁远县",
+      "osmRelationId": "3149856",
+      "adcode": "431126"
+    },
+    {
+      "id": "431121",
+      "name": "祁阳市",
+      "osmRelationId": "3149857",
+      "adcode": "431121"
+    },
+    {
+      "id": "431128",
+      "name": "新田县",
+      "osmRelationId": "3149858",
+      "adcode": "431128"
+    }
+  ],
+  "parentRelationId": "3149752",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "431100",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "431125",
+      "osmRelationId": "2098642",
+      "name": "江永县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3575789755"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "431123",
+      "osmRelationId": "3124523",
+      "name": "双牌县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081899"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "431124",
+      "osmRelationId": "3149850",
+      "name": "道县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5132267207"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "431122",
+      "osmRelationId": "3149851",
+      "name": "东安县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244078600"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "431129",
+      "osmRelationId": "3149852",
+      "name": "江华瑶族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5132033793"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "431127",
+      "osmRelationId": "3149853",
+      "name": "蓝山县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2487474545"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "431103",
+      "osmRelationId": "3149854",
+      "name": "冷水滩区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081000"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "431102",
+      "osmRelationId": "3149855",
+      "name": "零陵区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "8599326195",
+        "1573727426"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "431126",
+      "osmRelationId": "3149856",
+      "name": "宁远县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5127115500"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "431121",
+      "osmRelationId": "3149857",
+      "name": "祁阳市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2635000286"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "431128",
+      "osmRelationId": "3149858",
+      "name": "新田县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5138587562"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

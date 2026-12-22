@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "659001",
+  "cityName": "石河子市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:24:36Z",
+  "parentTimestamp": "2026-12-21T16:24:36Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "41847baf3bfe90218c95778dbd2f97527d053375f18fa7dba4762700e05e6679",
+  "parentRawSha256": "803206308243852f48ee3dec6d0175435f64c706572e049ee27c6e079d92c6ed",
+  "sha256": "d699660391d593a100de0c5d94bfde7172c9749fa9a31c761967f6ecd8d9f472",
+  "bytes": 8915,
+  "parentBytes": 8873,
+  "parentSha256": "a43e91a29872632f69845b575952a187afb58ec3e4d7450c1443b88c64354b0d",
+  "countyRelations": [
+    {
+      "id": "659001",
+      "name": "石河子市",
+      "osmRelationId": "3431881",
+      "adcode": "659001"
+    }
+  ],
+  "parentRelationId": "3431881",
+  "parentAdminLevel": 6,
+  "parentDivisionCode": "659001",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "659001",
+      "osmRelationId": "3431881",
+      "name": "石河子市",
+      "status": "associated",
+      "basis": "parent-relation-self",
+      "adminCentreRefs": [
+        "244081874"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

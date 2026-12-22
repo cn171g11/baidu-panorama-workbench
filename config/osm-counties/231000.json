@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "231000",
+  "cityName": "牡丹江市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:40:02Z",
+  "parentTimestamp": "2026-12-21T16:40:02Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "82f850d6581649e6fab2c948938e5f7c4754354268f46532537a6e6fe0b9d5b8",
+  "parentRawSha256": "e9e11ebbf143a2e4641ebc992de04c9540b66c3e383f71077def48628bfc467b",
+  "sha256": "8aa85f9af94220cd6b839f64be52622531efd68a0100d069fa146cbcd65cfd16",
+  "bytes": 223353,
+  "parentBytes": 115343,
+  "parentSha256": "cd028e922322e428126f7d5cf36df74bd41ff196d672a9a1d5d395b3596d2be4",
+  "countyRelations": [
+    {
+      "id": "231025",
+      "name": "林口县",
+      "osmRelationId": "2756893",
+      "adcode": "231025"
+    },
+    {
+      "id": "231086",
+      "name": "东宁市",
+      "osmRelationId": "2756928",
+      "adcode": "231086"
+    },
+    {
+      "id": "231083",
+      "name": "海林市",
+      "osmRelationId": "2756929",
+      "adcode": "231083"
+    },
+    {
+      "id": "231085",
+      "name": "穆棱市",
+      "osmRelationId": "2756930",
+      "adcode": "231085"
+    },
+    {
+      "id": "osm-r2756931",
+      "name": "宁安市",
+      "osmRelationId": "2756931",
+      "adcode": null
+    },
+    {
+      "id": "231081",
+      "name": "绥芬河市",
+      "osmRelationId": "2756932",
+      "adcode": "231081"
+    },
+    {
+      "id": "231004",
+      "name": "爱民区",
+      "osmRelationId": "5651904",
+      "adcode": "231004"
+    },
+    {
+      "id": "231002",
+      "name": "东安区",
+      "osmRelationId": "5651905",
+      "adcode": "231002"
+    },
+    {
+      "id": "231005",
+      "name": "西安区",
+      "osmRelationId": "5651906",
+      "adcode": "231005"
+    },
+    {
+      "id": "231003",
+      "name": "阳明区",
+      "osmRelationId": "5651907",
+      "adcode": "231003"
+    }
+  ],
+  "parentRelationId": "2755604",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "231025",
+      "osmRelationId": "2756893",
+      "name": "林口县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2329802059"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "231086",
+      "osmRelationId": "2756928",
+      "name": "东宁市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2346909918"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "231083",
+      "osmRelationId": "2756929",
+      "name": "海林市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080521"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "231085",
+      "osmRelationId": "2756930",
+      "name": "穆棱市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081443"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2756931",
+      "osmRelationId": "2756931",
+      "name": "宁安市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "471001030"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "231081",
+      "osmRelationId": "2756932",
+      "name": "绥芬河市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081816"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "231004",
+      "osmRelationId": "5651904",
+      "name": "爱民区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "11070415564"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "231002",
+      "osmRelationId": "5651905",
+      "name": "东安区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "11070415561"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "231005",
+      "osmRelationId": "5651906",
+      "name": "西安区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "11070415562"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "231003",
+      "osmRelationId": "5651907",
+      "name": "阳明区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "11070415563"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

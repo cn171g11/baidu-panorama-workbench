@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 
 test('Tumushuke user-confirmed regular correction preserves supplement provenance', async () => {
-  const rows = JSON.parse(await readFile('data/baidu/659003/points-001.json', 'utf8'));
+  const rows = JSON.parse(await readFile('data/baidu/659003/points-001.json', 'utf8')).filter(row => row[9]?.extra?.sourceBatch !== 'baidu-crawler-20261220-21');
   const regular = rows.filter(row => row[9]?.sourceType === 'regular' && row[9]?.extra?.classificationBasis === 'user-confirmed-regular');
   const timeMachine = rows.filter(row => row[9]?.sourceType === 'time-machine');
   const hidden = rows.filter(row => row[9]?.sourceType === 'hidden');

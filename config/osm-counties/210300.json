@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "210300",
+  "cityName": "鞍山市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:25:38Z",
+  "parentTimestamp": "2026-12-21T16:26:43Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "b34f1f8197de57e0fb18a8b34216d9b30873b3c2ed0dacc0e12608b0689254e6",
+  "parentRawSha256": "4c984a05e9b7e0db74d92177f36c0bd336f1c34501285f6b32cffce4389ec0d6",
+  "sha256": "cee3966b8b4dca85cf3888be3c9d1f8edabb4bd2afcb5ec1feaf7d02de63e2b6",
+  "bytes": 114354,
+  "parentBytes": 76540,
+  "parentSha256": "99656586bcd319fe8ea557a6753d03d705006bcab8b6b8c6f02e9977108f86fd",
+  "countyRelations": [
+    {
+      "id": "210381",
+      "name": "海城市",
+      "osmRelationId": "2769679",
+      "adcode": "210381"
+    },
+    {
+      "id": "210311",
+      "name": "千山区",
+      "osmRelationId": "2769680",
+      "adcode": "210311"
+    },
+    {
+      "id": "210321",
+      "name": "台安县",
+      "osmRelationId": "2769681",
+      "adcode": "210321"
+    },
+    {
+      "id": "210323",
+      "name": "岫岩满族自治县",
+      "osmRelationId": "2769682",
+      "adcode": "210323"
+    },
+    {
+      "id": "210304",
+      "name": "立山区",
+      "osmRelationId": "5684538",
+      "adcode": "210304"
+    },
+    {
+      "id": "210302",
+      "name": "铁东区",
+      "osmRelationId": "5684539",
+      "adcode": "210302"
+    },
+    {
+      "id": "210303",
+      "name": "铁西区",
+      "osmRelationId": "5684540",
+      "adcode": "210303"
+    }
+  ],
+  "parentRelationId": "2769683",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "210381",
+      "osmRelationId": "2769679",
+      "name": "海城市",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "210311",
+      "osmRelationId": "2769680",
+      "name": "千山区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084842"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "210321",
+      "osmRelationId": "2769681",
+      "name": "台安县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081840"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "210323",
+      "osmRelationId": "2769682",
+      "name": "岫岩满族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2703828449"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "210304",
+      "osmRelationId": "5684538",
+      "name": "立山区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084870"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "210302",
+      "osmRelationId": "5684539",
+      "name": "铁东区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "210303",
+      "osmRelationId": "5684540",
+      "name": "铁西区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6512533601"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

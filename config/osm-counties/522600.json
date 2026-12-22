@@ -1,0 +1,348 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "522600",
+  "cityName": "黔东南苗族侗族自治州",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:57:21Z",
+  "parentTimestamp": "2026-12-21T16:57:21Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "a9d7d30cd23f9d36ca1e2ee024a602f5458d83ac84d11f168e5b6595f84f2689",
+  "parentRawSha256": "7c3af892554abd243cb275e60b80bf0d919da506d04ea9d729119ea06a4e1447",
+  "sha256": "5f2c0cd7b571f4cefc20931076025682436ae85f79602cc8bc8543194a5c9c8b",
+  "bytes": 402789,
+  "parentBytes": 93427,
+  "parentSha256": "52f2799df1fe68ec7bbf1bcfe109d6738c1b6b63533a5359c7b6d367ea13c131",
+  "countyRelations": [
+    {
+      "id": "522635",
+      "name": "麻江县",
+      "osmRelationId": "2099452",
+      "adcode": "522635"
+    },
+    {
+      "id": "522626",
+      "name": "岑巩县",
+      "osmRelationId": "2777832",
+      "adcode": "522626"
+    },
+    {
+      "id": "522633",
+      "name": "从江县",
+      "osmRelationId": "2777833",
+      "adcode": "522633"
+    },
+    {
+      "id": "osm-r2777834",
+      "name": "丹寨县",
+      "osmRelationId": "2777834",
+      "adcode": null
+    },
+    {
+      "id": "522622",
+      "name": "黄平县",
+      "osmRelationId": "2777835",
+      "adcode": "522622"
+    },
+    {
+      "id": "522629",
+      "name": "剑河县",
+      "osmRelationId": "2777836",
+      "adcode": "522629"
+    },
+    {
+      "id": "osm-r2777837",
+      "name": "锦屏县",
+      "osmRelationId": "2777837",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2777838",
+      "name": "凯里市",
+      "osmRelationId": "2777838",
+      "adcode": null
+    },
+    {
+      "id": "522634",
+      "name": "雷山县",
+      "osmRelationId": "2777839",
+      "adcode": "522634"
+    },
+    {
+      "id": "osm-r2777840",
+      "name": "黎平县",
+      "osmRelationId": "2777840",
+      "adcode": null
+    },
+    {
+      "id": "522632",
+      "name": "榕江县",
+      "osmRelationId": "2777841",
+      "adcode": "522632"
+    },
+    {
+      "id": "522624",
+      "name": "三穗县",
+      "osmRelationId": "2777842",
+      "adcode": "522624"
+    },
+    {
+      "id": "522623",
+      "name": "施秉县",
+      "osmRelationId": "2777843",
+      "adcode": "522623"
+    },
+    {
+      "id": "522630",
+      "name": "台江县",
+      "osmRelationId": "2777844",
+      "adcode": "522630"
+    },
+    {
+      "id": "osm-r2777845",
+      "name": "天柱县",
+      "osmRelationId": "2777845",
+      "adcode": null
+    },
+    {
+      "id": "522625",
+      "name": "镇远县",
+      "osmRelationId": "2777846",
+      "adcode": "522625"
+    }
+  ],
+  "parentRelationId": "2777847",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "522600",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [
+    {
+      "id": "osm-r2778864",
+      "osmRelationId": "2778864",
+      "name": "余庆县",
+      "status": "excluded",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739705"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "OSM admin_centre outside native parent geometry",
+      "outsideAdminCentres": [
+        {
+          "ref": "6416739705",
+          "coordinates": [
+            107.9007404,
+            27.2198535
+          ]
+        }
+      ]
+    }
+  ],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "522635",
+      "osmRelationId": "2099452",
+      "name": "麻江县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740057"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "522626",
+      "osmRelationId": "2777832",
+      "name": "岑巩县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5514858142"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "522633",
+      "osmRelationId": "2777833",
+      "name": "从江县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4809146093"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2777834",
+      "osmRelationId": "2777834",
+      "name": "丹寨县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4570366033"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "522622",
+      "osmRelationId": "2777835",
+      "name": "黄平县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739706"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "522629",
+      "osmRelationId": "2777836",
+      "name": "剑河县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5576139279"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2777837",
+      "osmRelationId": "2777837",
+      "name": "锦屏县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r2777838",
+      "osmRelationId": "2777838",
+      "name": "凯里市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080908"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "522634",
+      "osmRelationId": "2777839",
+      "name": "雷山县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080996"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2777840",
+      "osmRelationId": "2777840",
+      "name": "黎平县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3257805953"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "522632",
+      "osmRelationId": "2777841",
+      "name": "榕江县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3995605100"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "522624",
+      "osmRelationId": "2777842",
+      "name": "三穗县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081649"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "522623",
+      "osmRelationId": "2777843",
+      "name": "施秉县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081878"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "522630",
+      "osmRelationId": "2777844",
+      "name": "台江县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081748"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2777845",
+      "osmRelationId": "2777845",
+      "name": "天柱县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082070"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "522625",
+      "osmRelationId": "2777846",
+      "name": "镇远县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4362656855"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2778864",
+      "osmRelationId": "2778864",
+      "name": "余庆县",
+      "status": "excluded",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739705"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "OSM admin_centre outside native parent geometry",
+      "outsideAdminCentres": [
+        {
+          "ref": "6416739705",
+          "coordinates": [
+            107.9007404,
+            27.2198535
+          ]
+        }
+      ]
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

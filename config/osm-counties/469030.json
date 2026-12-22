@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "469030",
+  "cityName": "琼中黎族苗族自治县",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:23:36Z",
+  "parentTimestamp": "2026-12-21T16:23:36Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "7d2439f104c34d99b1a5ff0239f101f3522018e56568824e37bfe9daddf64de9",
+  "parentRawSha256": "974413fe7a3251c4f27d884181a3c2e1be13a8456be6b66a8717236517d765e7",
+  "sha256": "5b5a63c1017187023d86b8937b5127c583a4c9f6372e9e84bd80b6501d9a5a12",
+  "bytes": 12414,
+  "parentBytes": 12372,
+  "parentSha256": "c1feaeff649c1cc7cc412f881cb77373d0c729cc18012e548e32778b83986c2b",
+  "countyRelations": [
+    {
+      "id": "469030",
+      "name": "琼中黎族苗族自治县",
+      "osmRelationId": "2784618",
+      "adcode": "469030"
+    }
+  ],
+  "parentRelationId": "2784618",
+  "parentAdminLevel": 6,
+  "parentDivisionCode": "469030",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "469030",
+      "osmRelationId": "2784618",
+      "name": "琼中黎族苗族自治县",
+      "status": "associated",
+      "basis": "parent-relation-self",
+      "adminCentreRefs": [
+        "4531921671"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

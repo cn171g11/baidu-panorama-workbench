@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "520200",
+  "cityName": "六盘水市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:56:18Z",
+  "parentTimestamp": "2026-12-21T16:56:18Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "5b55a8e0204cc82aff7fca32b7440b697dab29e22d1cfdd7f6299d08f6581c10",
+  "parentRawSha256": "06a1350a6eec7b06d5165e04b8457c35a4bbe95f6df9988e2e389983f5349020",
+  "sha256": "f09722f06965287a666373d3daa9b64115c1800b398e575ab87ebeaa674317d5",
+  "bytes": 278138,
+  "parentBytes": 66903,
+  "parentSha256": "dc29fc7f2f51eb13ee66b3888f6824ffb8413fb4ef917c4e81f2689bbc189dda",
+  "countyRelations": [
+    {
+      "id": "520203",
+      "name": "六枝特区",
+      "osmRelationId": "2780187",
+      "adcode": "520203"
+    },
+    {
+      "id": "520222",
+      "name": "盘州市",
+      "osmRelationId": "2780188",
+      "adcode": "520222"
+    },
+    {
+      "id": "520221",
+      "name": "水城区",
+      "osmRelationId": "2780189",
+      "adcode": "520221"
+    },
+    {
+      "id": "520201",
+      "name": "钟山区",
+      "osmRelationId": "2780190",
+      "adcode": "520201"
+    }
+  ],
+  "parentRelationId": "2780191",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "520200",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "520203",
+      "osmRelationId": "2780187",
+      "name": "六枝特区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5548205250"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "520222",
+      "osmRelationId": "2780188",
+      "name": "盘州市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5116275849"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "520221",
+      "osmRelationId": "2780189",
+      "name": "水城区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4029352107"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "520201",
+      "osmRelationId": "2780190",
+      "name": "钟山区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

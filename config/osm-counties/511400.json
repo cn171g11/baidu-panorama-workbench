@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "511400",
+  "cityName": "眉山市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:54:07Z",
+  "parentTimestamp": "2026-12-21T16:54:07Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "94b48de2fd24548339ba813ca9124cc21a7098944f3e1cee7876a0554b1895dc",
+  "parentRawSha256": "d495908380fa85623abd4f44977506031d39a474fb903c31bda54b8eb83b459e",
+  "sha256": "f6f5e1a083a7c5b197ad577982001c12b4693bccbbe49b0be0cb416ffe61ef1a",
+  "bytes": 258852,
+  "parentBytes": 171040,
+  "parentSha256": "b6324eaee4e048470cd6f141960d586b1224834c8888597581bad3d02bcf5d14",
+  "countyRelations": [
+    {
+      "id": "511424",
+      "name": "丹棱县",
+      "osmRelationId": "2789920",
+      "adcode": "511424"
+    },
+    {
+      "id": "511402",
+      "name": "东坡区",
+      "osmRelationId": "2789921",
+      "adcode": "511402"
+    },
+    {
+      "id": "511423",
+      "name": "洪雅县",
+      "osmRelationId": "2789922",
+      "adcode": "511423"
+    },
+    {
+      "id": "osm-r2789923",
+      "name": "彭山区",
+      "osmRelationId": "2789923",
+      "adcode": null
+    },
+    {
+      "id": "511425",
+      "name": "青神县",
+      "osmRelationId": "2789924",
+      "adcode": "511425"
+    },
+    {
+      "id": "511421",
+      "name": "仁寿县",
+      "osmRelationId": "2789925",
+      "adcode": "511421"
+    }
+  ],
+  "parentRelationId": "2789926",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "511400",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "511424",
+      "osmRelationId": "2789920",
+      "name": "丹棱县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740067"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511402",
+      "osmRelationId": "2789921",
+      "name": "东坡区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740066"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511423",
+      "osmRelationId": "2789922",
+      "name": "洪雅县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3009741691"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2789923",
+      "osmRelationId": "2789923",
+      "name": "彭山区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "650040461"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511425",
+      "osmRelationId": "2789924",
+      "name": "青神县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081493"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511421",
+      "osmRelationId": "2789925",
+      "name": "仁寿县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4774187338"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

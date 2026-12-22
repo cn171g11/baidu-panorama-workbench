@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "520400",
+  "cityName": "安顺市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:56:18Z",
+  "parentTimestamp": "2026-12-21T16:56:18Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "347c600ca7c7f2b6562f46e5a9201a8df8cde78f765a89a4596aede32dca661a",
+  "parentRawSha256": "8ddc6c9d55f1c503838fe67882ed75ce116ac8d5a2715a5d8d94834325bdfec5",
+  "sha256": "15383fcd8508e00808c8bd437327dcb167453a0f3452679f29d015b274edbafc",
+  "bytes": 71321,
+  "parentBytes": 38571,
+  "parentSha256": "73ee868d38ee3110177c813f7540d940952e2a5c68ce4927c5ecaaa6d4952397",
+  "countyRelations": [
+    {
+      "id": "520403",
+      "name": "平坝区",
+      "osmRelationId": "2782247",
+      "adcode": "520403"
+    },
+    {
+      "id": "520402",
+      "name": "西秀区",
+      "osmRelationId": "2782248",
+      "adcode": "520402"
+    },
+    {
+      "id": "520424",
+      "name": "关岭布依族苗族自治县",
+      "osmRelationId": "2782274",
+      "adcode": "520424"
+    },
+    {
+      "id": "520203",
+      "name": "普定县",
+      "osmRelationId": "2782275",
+      "adcode": "520203"
+    },
+    {
+      "id": "520423",
+      "name": "镇宁布依族苗族自治县",
+      "osmRelationId": "2782276",
+      "adcode": "520423"
+    },
+    {
+      "id": "520425",
+      "name": "紫云苗族布依族自治县",
+      "osmRelationId": "2782277",
+      "adcode": "520425"
+    }
+  ],
+  "parentRelationId": "2782250",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "520400",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "520403",
+      "osmRelationId": "2782247",
+      "name": "平坝区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081355"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "520402",
+      "osmRelationId": "2782248",
+      "name": "西秀区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "520424",
+      "osmRelationId": "2782274",
+      "name": "关岭布依族苗族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080454"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "520203",
+      "osmRelationId": "2782275",
+      "name": "普定县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4498770829"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "520423",
+      "osmRelationId": "2782276",
+      "name": "镇宁布依族苗族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3789375585"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "520425",
+      "osmRelationId": "2782277",
+      "name": "紫云苗族布依族自治县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "430300",
+  "cityName": "湘潭市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:45:02Z",
+  "parentTimestamp": "2026-12-21T16:45:02Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "bece16b2848f452c52f2050b6d3cd56e8a4c0ecf6019348ebb7cb01fb8347bea",
+  "parentRawSha256": "ddbebc692cad37654d95d0138dc662b1545df8e0481df91ad4c5e63f73bcd09d",
+  "sha256": "5c5822502ade35c2902410ed9b0dbd96537cdb2d8f688dabf46397384a1761b8",
+  "bytes": 351667,
+  "parentBytes": 215712,
+  "parentSha256": "a4d5243da24b7bc30fe47c3f9f128e0a642bc0abcf1f822bbbc4a183c34f11bf",
+  "countyRelations": [
+    {
+      "id": "430382",
+      "name": "韶山市",
+      "osmRelationId": "3202619",
+      "adcode": "430382"
+    },
+    {
+      "id": "430321",
+      "name": "湘潭县",
+      "osmRelationId": "3202620",
+      "adcode": "430321"
+    },
+    {
+      "id": "430381",
+      "name": "湘乡市",
+      "osmRelationId": "3202621",
+      "adcode": "430381"
+    },
+    {
+      "id": "430304",
+      "name": "岳塘区",
+      "osmRelationId": "3202622",
+      "adcode": "430304"
+    },
+    {
+      "id": "430302",
+      "name": "雨湖区",
+      "osmRelationId": "3202623",
+      "adcode": "430302"
+    }
+  ],
+  "parentRelationId": "3202624",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "430382",
+      "osmRelationId": "3202619",
+      "name": "韶山市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5795016501"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "430321",
+      "osmRelationId": "3202620",
+      "name": "湘潭县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082152"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "430381",
+      "osmRelationId": "3202621",
+      "name": "湘乡市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082151"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "430304",
+      "osmRelationId": "3202622",
+      "name": "岳塘区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082741"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "430302",
+      "osmRelationId": "3202623",
+      "name": "雨湖区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082740"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

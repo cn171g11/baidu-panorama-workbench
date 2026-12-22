@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "460200",
+  "cityName": "三亚市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:20:35Z",
+  "parentTimestamp": "2026-12-21T16:20:35Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "cb6f0d194126ed426715a3e3b63c6edabe0aba52571fe71e02856b6a238533b8",
+  "parentRawSha256": "9de4b2b9931614ec5b7c6791b39948e78adc139da576f9689af3e934bd2abd5a",
+  "sha256": "9369801ff68dd305c206b0e00a6b473f3ff096de2432c5a4aaf29b13a0c55031",
+  "bytes": 45687,
+  "parentBytes": 14022,
+  "parentSha256": "bcb3b8d087e536faf94661d9530325fee8eea38fea4094d1cf773a0661eb5c83",
+  "countyRelations": [
+    {
+      "id": "osm-r5401262",
+      "name": "海棠区",
+      "osmRelationId": "5401262",
+      "adcode": null
+    },
+    {
+      "id": "osm-r5401287",
+      "name": "吉阳区",
+      "osmRelationId": "5401287",
+      "adcode": null
+    },
+    {
+      "id": "osm-r5401297",
+      "name": "天涯区",
+      "osmRelationId": "5401297",
+      "adcode": null
+    },
+    {
+      "id": "osm-r5401301",
+      "name": "崖州区",
+      "osmRelationId": "5401301",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "2128284",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r5401262",
+      "osmRelationId": "5401262",
+      "name": "海棠区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3672884829"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r5401287",
+      "osmRelationId": "5401287",
+      "name": "吉阳区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3672902956"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r5401297",
+      "osmRelationId": "5401297",
+      "name": "天涯区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3672908631"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r5401301",
+      "osmRelationId": "5401301",
+      "name": "崖州区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3672909292"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

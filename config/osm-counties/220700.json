@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "220700",
+  "cityName": "松原市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:16:24Z",
+  "parentTimestamp": "2026-12-21T16:16:24Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "1105711b04456747a48d5ec4e13e88e76452e4b6dfe18bfc4ec99411ff3d6c3a",
+  "parentRawSha256": "70e74821e43766d28c5658c553ec020fde55312b22620627f7dfc8965c7d7c36",
+  "sha256": "8a85b31f1e65df149744ead6a74fca218a5897cc2d2a371a90563d35cb50ac30",
+  "bytes": 78710,
+  "parentBytes": 44963,
+  "parentSha256": "979bbc33d85c8bdd4404bb18f8b1968d6c6f2f3c57c926ec4dbb57aab25787a3",
+  "countyRelations": [
+    {
+      "id": "osm-r2763770",
+      "name": "长岭县",
+      "osmRelationId": "2763770",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2763771",
+      "name": "扶余市",
+      "osmRelationId": "2763771",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2763772",
+      "name": "宁江区",
+      "osmRelationId": "2763772",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2763773",
+      "name": "前郭尔罗斯蒙古族自治县",
+      "osmRelationId": "2763773",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2763774",
+      "name": "乾安县",
+      "osmRelationId": "2763774",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "2763775",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r2763770",
+      "osmRelationId": "2763770",
+      "name": "长岭县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739054"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2763771",
+      "osmRelationId": "2763771",
+      "name": "扶余市",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r2763772",
+      "osmRelationId": "2763772",
+      "name": "宁江区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740355"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2763773",
+      "osmRelationId": "2763773",
+      "name": "前郭尔罗斯蒙古族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081584"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2763774",
+      "osmRelationId": "2763774",
+      "name": "乾安县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5061252181"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

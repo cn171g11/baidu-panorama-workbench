@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "420900",
+  "cityName": "孝感市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:32:51Z",
+  "parentTimestamp": "2026-12-21T16:32:51Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "25d26abe6a87ad3d5dec67a88858c489cd17536d5ad42283920c3446971ab3ca",
+  "parentRawSha256": "62f2d4b9f2070f2e226010cba911b076f1a3d79d62ff7bbb77a87ae0c1769215",
+  "sha256": "047ccf2333222a9d8f5432b36b0579ff14ec87433491a35b9031dae1eee18aec",
+  "bytes": 133444,
+  "parentBytes": 74440,
+  "parentSha256": "3426dba17f2e2855b21207cf4ff08821152652e659fe297ca682816025f01435",
+  "countyRelations": [
+    {
+      "id": "420982",
+      "name": "安陆市",
+      "osmRelationId": "3216399",
+      "adcode": "420982"
+    },
+    {
+      "id": "420922",
+      "name": "大悟县",
+      "osmRelationId": "3216400",
+      "adcode": "420922"
+    },
+    {
+      "id": "420984",
+      "name": "汉川市",
+      "osmRelationId": "3216401",
+      "adcode": "420984"
+    },
+    {
+      "id": "420921",
+      "name": "孝昌县",
+      "osmRelationId": "3216402",
+      "adcode": "420921"
+    },
+    {
+      "id": "420902",
+      "name": "孝南区",
+      "osmRelationId": "3216403",
+      "adcode": "420902"
+    },
+    {
+      "id": "420981",
+      "name": "应城市",
+      "osmRelationId": "3216404",
+      "adcode": "420981"
+    },
+    {
+      "id": "420923",
+      "name": "云梦县",
+      "osmRelationId": "3216405",
+      "adcode": "420923"
+    }
+  ],
+  "parentRelationId": "3216406",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "420900",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "420982",
+      "osmRelationId": "3216399",
+      "name": "安陆市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244075861"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "420922",
+      "osmRelationId": "3216400",
+      "name": "大悟县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5575298132"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "420984",
+      "osmRelationId": "3216401",
+      "name": "汉川市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080537"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "420921",
+      "osmRelationId": "3216402",
+      "name": "孝昌县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5575295847"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "420902",
+      "osmRelationId": "3216403",
+      "name": "孝南区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5575295848"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "420981",
+      "osmRelationId": "3216404",
+      "name": "应城市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082295"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "420923",
+      "osmRelationId": "3216405",
+      "name": "云梦县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5575309842"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

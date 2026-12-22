@@ -1,0 +1,304 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "230200",
+  "cityName": "齐齐哈尔市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:17:29Z",
+  "parentTimestamp": "2026-12-21T16:17:29Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "c2c853e893eafe1a7737838915ee8d104f147899b1221e03af6b479e74e34fb8",
+  "parentRawSha256": "336afca2f330aacdcf68b443627d506beb9d8c166b4b51f6900d679b4923036f",
+  "sha256": "a6800266f89884231877b6786913feb07c00c567c00cfa207386f484a4ad899a",
+  "bytes": 269498,
+  "parentBytes": 145831,
+  "parentSha256": "fc8c2f7fe0c2711d5184770d98adb7ff0369f2ac4956a35bc1884cdaba3fb0ea",
+  "countyRelations": [
+    {
+      "id": "230205",
+      "name": "昂昂溪区",
+      "osmRelationId": "2755121",
+      "adcode": "230205"
+    },
+    {
+      "id": "230231",
+      "name": "拜泉县",
+      "osmRelationId": "2755122",
+      "adcode": "230231"
+    },
+    {
+      "id": "230206",
+      "name": "富拉尔基区",
+      "osmRelationId": "2755123",
+      "adcode": "230206"
+    },
+    {
+      "id": "230227",
+      "name": "富裕县",
+      "osmRelationId": "2755124",
+      "adcode": "230227"
+    },
+    {
+      "id": "230225",
+      "name": "甘南县",
+      "osmRelationId": "2755125",
+      "adcode": "230225"
+    },
+    {
+      "id": "230203",
+      "name": "建华区",
+      "osmRelationId": "2755126",
+      "adcode": "230203"
+    },
+    {
+      "id": "230230",
+      "name": "克东县",
+      "osmRelationId": "2755127",
+      "adcode": "230230"
+    },
+    {
+      "id": "osm-r2755128",
+      "name": "克山县",
+      "osmRelationId": "2755128",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2755129",
+      "name": "龙江县",
+      "osmRelationId": "2755129",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2755130",
+      "name": "龙沙区",
+      "osmRelationId": "2755130",
+      "adcode": null
+    },
+    {
+      "id": "230208",
+      "name": "梅里斯达斡尔族区",
+      "osmRelationId": "2755131",
+      "adcode": "230208"
+    },
+    {
+      "id": "osm-r2755132",
+      "name": "讷河市",
+      "osmRelationId": "2755132",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2755133",
+      "name": "碾子山区",
+      "osmRelationId": "2755133",
+      "adcode": null
+    },
+    {
+      "id": "230224",
+      "name": "泰来县",
+      "osmRelationId": "2755134",
+      "adcode": "230224"
+    },
+    {
+      "id": "osm-r2755135",
+      "name": "铁锋区",
+      "osmRelationId": "2755135",
+      "adcode": null
+    },
+    {
+      "id": "230223",
+      "name": "依安县",
+      "osmRelationId": "2755136",
+      "adcode": "230223"
+    }
+  ],
+  "parentRelationId": "2755137",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "230205",
+      "osmRelationId": "2755121",
+      "name": "昂昂溪区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084014"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "230231",
+      "osmRelationId": "2755122",
+      "name": "拜泉县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244076302"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "230206",
+      "osmRelationId": "2755123",
+      "name": "富拉尔基区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084019"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "230227",
+      "osmRelationId": "2755124",
+      "name": "富裕县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "968938940"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "230225",
+      "osmRelationId": "2755125",
+      "name": "甘南县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "230203",
+      "osmRelationId": "2755126",
+      "name": "建华区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084015"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "230230",
+      "osmRelationId": "2755127",
+      "name": "克东县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081034"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2755128",
+      "osmRelationId": "2755128",
+      "name": "克山县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081039"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2755129",
+      "osmRelationId": "2755129",
+      "name": "龙江县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1595854621"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2755130",
+      "osmRelationId": "2755130",
+      "name": "龙沙区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740365"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "230208",
+      "osmRelationId": "2755131",
+      "name": "梅里斯达斡尔族区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084017"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2755132",
+      "osmRelationId": "2755132",
+      "name": "讷河市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1593383674"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2755133",
+      "osmRelationId": "2755133",
+      "name": "碾子山区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "230224",
+      "osmRelationId": "2755134",
+      "name": "泰来县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2343318812"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2755135",
+      "osmRelationId": "2755135",
+      "name": "铁锋区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "10992185618"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "230223",
+      "osmRelationId": "2755136",
+      "name": "依安县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "502318083"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

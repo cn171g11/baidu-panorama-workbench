@@ -1,0 +1,203 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "411600",
+  "cityName": "周口市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:44:01Z",
+  "parentTimestamp": "2026-12-21T16:44:01Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "3ed84d86ff0a117968f5b1d1209983c6312a51fb112d4228247a8aa1a1db2554",
+  "parentRawSha256": "2a8a833bc3a7c813c3c8ec1611a07fcbd4b17be78aa82e89a3957671aea04df8",
+  "sha256": "31561cbb31dcd8f50291d6eff786786690259be303f93b3443f95578d5d74c65",
+  "bytes": 425741,
+  "parentBytes": 186611,
+  "parentSha256": "fa3cdbd73632f9a37be7687a27624a55bf78e95ac5d1ecaaea7cbe5e1f07126a",
+  "countyRelations": [
+    {
+      "id": "411623",
+      "name": "商水县",
+      "osmRelationId": "3291493",
+      "adcode": "411623"
+    },
+    {
+      "id": "411681",
+      "name": "项城市",
+      "osmRelationId": "3291494",
+      "adcode": "411681"
+    },
+    {
+      "id": "osm-r4435234",
+      "name": "郸城县",
+      "osmRelationId": "4435234",
+      "adcode": null
+    },
+    {
+      "id": "411628",
+      "name": "鹿邑县",
+      "osmRelationId": "4435235",
+      "adcode": "411628"
+    },
+    {
+      "id": "411624",
+      "name": "沈丘县",
+      "osmRelationId": "4435236",
+      "adcode": "411624"
+    },
+    {
+      "id": "411627",
+      "name": "太康县",
+      "osmRelationId": "4568148",
+      "adcode": "411627"
+    },
+    {
+      "id": "411621",
+      "name": "扶沟县",
+      "osmRelationId": "4568165",
+      "adcode": "411621"
+    },
+    {
+      "id": "411622",
+      "name": "西华县",
+      "osmRelationId": "4568193",
+      "adcode": "411622"
+    },
+    {
+      "id": "osm-r4568200",
+      "name": "川汇区",
+      "osmRelationId": "4568200",
+      "adcode": null
+    },
+    {
+      "id": "osm-r14371762",
+      "name": "淮阳区",
+      "osmRelationId": "14371762",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3284144",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "411600",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "411623",
+      "osmRelationId": "3291493",
+      "name": "商水县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081658"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411681",
+      "osmRelationId": "3291494",
+      "name": "项城市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082137"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r4435234",
+      "osmRelationId": "4435234",
+      "name": "郸城县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2495845190"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411628",
+      "osmRelationId": "4435235",
+      "name": "鹿邑县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081285"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411624",
+      "osmRelationId": "4435236",
+      "name": "沈丘县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081638"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411627",
+      "osmRelationId": "4568148",
+      "name": "太康县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416757599"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411621",
+      "osmRelationId": "4568165",
+      "name": "扶沟县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244079262"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411622",
+      "osmRelationId": "4568193",
+      "name": "西华县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082118"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r4568200",
+      "osmRelationId": "4568200",
+      "name": "川汇区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084725"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r14371762",
+      "osmRelationId": "14371762",
+      "name": "淮阳区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

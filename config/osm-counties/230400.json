@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "230400",
+  "cityName": "鹤岗市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:39:02Z",
+  "parentTimestamp": "2026-12-21T16:39:02Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "ec422e3c7b1446e3652e5c04385b9456a149ede101f84070818bcc28b374887c",
+  "parentRawSha256": "fc03f73903e3019ff5b6ce8a392a706c3bec973b8b493f7fa7f077008c67422e",
+  "sha256": "dc84c11102fcd0d7e63afeb831101776b05f71b29d7c03b24f07fadaba2d920e",
+  "bytes": 81427,
+  "parentBytes": 40966,
+  "parentSha256": "f0f40f39e2d6110ce9df542fa8022a27ba2aa2931627b1026ba75e604e981196",
+  "countyRelations": [
+    {
+      "id": "230421",
+      "name": "萝北县",
+      "osmRelationId": "2759953",
+      "adcode": "230421"
+    },
+    {
+      "id": "osm-r2759954",
+      "name": "绥滨县",
+      "osmRelationId": "2759954",
+      "adcode": null
+    },
+    {
+      "id": "230406",
+      "name": "东山区",
+      "osmRelationId": "5648508",
+      "adcode": "230406"
+    },
+    {
+      "id": "230403",
+      "name": "工农区",
+      "osmRelationId": "5648510",
+      "adcode": "230403"
+    },
+    {
+      "id": "230404",
+      "name": "南山区",
+      "osmRelationId": "5648511",
+      "adcode": "230404"
+    },
+    {
+      "id": "230402",
+      "name": "向阳区",
+      "osmRelationId": "5648512",
+      "adcode": "230402"
+    },
+    {
+      "id": "230405",
+      "name": "兴安区",
+      "osmRelationId": "5648513",
+      "adcode": "230405"
+    },
+    {
+      "id": "230407",
+      "name": "兴山区",
+      "osmRelationId": "5648514",
+      "adcode": "230407"
+    }
+  ],
+  "parentRelationId": "199170",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "230400",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "230421",
+      "osmRelationId": "2759953",
+      "name": "萝北县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "502841105"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2759954",
+      "osmRelationId": "2759954",
+      "name": "绥滨县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "502266415"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "230406",
+      "osmRelationId": "5648508",
+      "name": "东山区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "230403",
+      "osmRelationId": "5648510",
+      "name": "工农区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "230404",
+      "osmRelationId": "5648511",
+      "name": "南山区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "230402",
+      "osmRelationId": "5648512",
+      "name": "向阳区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "230405",
+      "osmRelationId": "5648513",
+      "name": "兴安区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "230407",
+      "osmRelationId": "5648514",
+      "name": "兴山区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

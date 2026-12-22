@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "445200",
+  "cityName": "揭阳市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:50:06Z",
+  "parentTimestamp": "2026-12-21T16:50:06Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "1cb324b9da43e1b0bc187a3fafd5b6406a0494a36d3ccde4f955a5c216c6ad99",
+  "parentRawSha256": "741fdb398eefe9fb32c40eb41ee53e31ce8f149eebfbccb5622d376e74afc1e3",
+  "sha256": "46e64cb73b8e22c230a45b412b231cca5969b3d2f5c0cca1428e39e68c09e88e",
+  "bytes": 106337,
+  "parentBytes": 69777,
+  "parentSha256": "ba249a25d7aa480fda39c90cc05516a2ddea6ef582a815f03665dcded0eed610",
+  "countyRelations": [
+    {
+      "id": "osm-r3283322",
+      "name": "惠来县",
+      "osmRelationId": "3283322",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3283323",
+      "name": "揭东区",
+      "osmRelationId": "3283323",
+      "adcode": null
+    },
+    {
+      "id": "445222",
+      "name": "揭西县",
+      "osmRelationId": "3283324",
+      "adcode": "445222"
+    },
+    {
+      "id": "445281",
+      "name": "普宁市",
+      "osmRelationId": "3283325",
+      "adcode": "445281"
+    },
+    {
+      "id": "osm-r3283326",
+      "name": "榕城区",
+      "osmRelationId": "3283326",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3282749",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3283322",
+      "osmRelationId": "3283322",
+      "name": "惠来县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739720"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3283323",
+      "osmRelationId": "3283323",
+      "name": "揭东区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "445222",
+      "osmRelationId": "3283324",
+      "name": "揭西县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "445281",
+      "osmRelationId": "3283325",
+      "name": "普宁市",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3283326",
+      "osmRelationId": "3283326",
+      "name": "榕城区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

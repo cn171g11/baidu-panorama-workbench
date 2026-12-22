@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "630100",
+  "cityName": "西宁市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:35:59Z",
+  "parentTimestamp": "2026-12-21T16:35:59Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "0fd05d48a928011a8a97a10322b11ab2a082e9761a96bf95e70f507d52781c06",
+  "parentRawSha256": "520af749a2d210ed87594331202e8dae031d6be0132bc53b517df987ea1813eb",
+  "sha256": "7e98ed8cfcc8a2af80b343f788aaedc408fcc3e4359ee1774813f1d52fb18faf",
+  "bytes": 114151,
+  "parentBytes": 19718,
+  "parentSha256": "10bef97e496de04ab363cfc3198cd1d3033ce6de52665eda36d14849208420b3",
+  "countyRelations": [
+    {
+      "id": "630121",
+      "name": "大通回族土族自治县",
+      "osmRelationId": "2707808",
+      "adcode": "630121"
+    },
+    {
+      "id": "630123",
+      "name": "湟源县",
+      "osmRelationId": "4480258",
+      "adcode": "630123"
+    },
+    {
+      "id": "630122",
+      "name": "湟中区",
+      "osmRelationId": "4480259",
+      "adcode": "630122"
+    },
+    {
+      "id": "630105",
+      "name": "城北区",
+      "osmRelationId": "5684035",
+      "adcode": "630105"
+    },
+    {
+      "id": "630102",
+      "name": "城东区",
+      "osmRelationId": "5684036",
+      "adcode": "630102"
+    },
+    {
+      "id": "630104",
+      "name": "城西区",
+      "osmRelationId": "5684037",
+      "adcode": "630104"
+    },
+    {
+      "id": "630103",
+      "name": "城中区",
+      "osmRelationId": "5684038",
+      "adcode": "630103"
+    }
+  ],
+  "parentRelationId": "2707990",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "630100",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "630121",
+      "osmRelationId": "2707808",
+      "name": "大通回族土族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4370895582"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "630123",
+      "osmRelationId": "4480258",
+      "name": "湟源县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2449222571"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "630122",
+      "osmRelationId": "4480259",
+      "name": "湟中区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1193831099"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "630105",
+      "osmRelationId": "5684035",
+      "name": "城北区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "630102",
+      "osmRelationId": "5684036",
+      "name": "城东区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740073"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "630104",
+      "osmRelationId": "5684037",
+      "name": "城西区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "630103",
+      "osmRelationId": "5684038",
+      "name": "城中区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

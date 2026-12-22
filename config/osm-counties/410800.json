@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "410800",
+  "cityName": "焦作市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:30:50Z",
+  "parentTimestamp": "2026-12-21T16:30:50Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "1103fa22045a17a42aebd8ca2a09fd8e3092e9c0fbb393a7b92a57035c5ba4fa",
+  "parentRawSha256": "e4742d74402069a9b11f019b2f96caf13a8cbf175da6ac74e591755db554e815",
+  "sha256": "c9b41f729aaf414bb6561eb2d2f2f0d839cf32003ada2fefa9a63842b97a8f23",
+  "bytes": 159736,
+  "parentBytes": 47475,
+  "parentSha256": "68f1aa5a841335c5e4eca95a9aadf0ba56eb58667471c7db699a0e2359cda038",
+  "countyRelations": [
+    {
+      "id": "410822",
+      "name": "博爱县",
+      "osmRelationId": "3237557",
+      "adcode": "410822"
+    },
+    {
+      "id": "410883",
+      "name": "孟州市",
+      "osmRelationId": "3237558",
+      "adcode": "410883"
+    },
+    {
+      "id": "410882",
+      "name": "沁阳市",
+      "osmRelationId": "3237559",
+      "adcode": "410882"
+    },
+    {
+      "id": "410825",
+      "name": "温县",
+      "osmRelationId": "3237560",
+      "adcode": "410825"
+    },
+    {
+      "id": "410823",
+      "name": "武陟县",
+      "osmRelationId": "3237561",
+      "adcode": "410823"
+    },
+    {
+      "id": "410821",
+      "name": "修武县",
+      "osmRelationId": "3237562",
+      "adcode": "410821"
+    },
+    {
+      "id": "410803",
+      "name": "中站区",
+      "osmRelationId": "3237723",
+      "adcode": "410803"
+    },
+    {
+      "id": "410802",
+      "name": "解放区",
+      "osmRelationId": "5656463",
+      "adcode": "410802"
+    },
+    {
+      "id": "410804",
+      "name": "马村区",
+      "osmRelationId": "5656464",
+      "adcode": "410804"
+    },
+    {
+      "id": "410811",
+      "name": "山阳区",
+      "osmRelationId": "5656465",
+      "adcode": "410811"
+    }
+  ],
+  "parentRelationId": "3237564",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "410800",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "410822",
+      "osmRelationId": "3237557",
+      "name": "博爱县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244076947"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410883",
+      "osmRelationId": "3237558",
+      "name": "孟州市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081198"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410882",
+      "osmRelationId": "3237559",
+      "name": "沁阳市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081540"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410825",
+      "osmRelationId": "3237560",
+      "name": "温县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081912"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410823",
+      "osmRelationId": "3237561",
+      "name": "武陟县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082154"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410821",
+      "osmRelationId": "3237562",
+      "name": "修武县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082461"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410803",
+      "osmRelationId": "3237723",
+      "name": "中站区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6744496167"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410802",
+      "osmRelationId": "5656463",
+      "name": "解放区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084732"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410804",
+      "osmRelationId": "5656464",
+      "name": "马村区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084746"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410811",
+      "osmRelationId": "5656465",
+      "name": "山阳区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084727"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

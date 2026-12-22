@@ -1,0 +1,369 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "510100",
+  "cityName": "成都市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:53:06Z",
+  "parentTimestamp": "2026-12-21T16:53:06Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "58d3144ba87c9a7060f8a59b687227cf2dba67fa7697526464c2f29c362b592a",
+  "parentRawSha256": "b715bd935dc2bd42118b08397fd5a7e2e9ad955c5fb83f81675a61d3ad64dfaa",
+  "sha256": "cd26f85c4d58ee6c38fbafe1609d9be1d3ec330b8e9b2d37a30f5620b17854e7",
+  "bytes": 947407,
+  "parentBytes": 173632,
+  "parentSha256": "e7787366caf663c040425823631e51ddfd24894d5f7e9a18fb3ae82f48b47153",
+  "countyRelations": [
+    {
+      "id": "510181",
+      "name": "都江堰市",
+      "osmRelationId": "2110257",
+      "adcode": "510181"
+    },
+    {
+      "id": "510131",
+      "name": "蒲江县",
+      "osmRelationId": "2110259",
+      "adcode": "510131"
+    },
+    {
+      "id": "510185",
+      "name": "简阳市",
+      "osmRelationId": "2788721",
+      "adcode": "510185"
+    },
+    {
+      "id": "510184",
+      "name": "崇州市",
+      "osmRelationId": "2791680",
+      "adcode": "510184"
+    },
+    {
+      "id": "510129",
+      "name": "大邑县",
+      "osmRelationId": "2791681",
+      "adcode": "510129"
+    },
+    {
+      "id": "510121",
+      "name": "金堂县",
+      "osmRelationId": "2791682",
+      "adcode": "510121"
+    },
+    {
+      "id": "510182",
+      "name": "彭州市",
+      "osmRelationId": "2791685",
+      "adcode": "510182"
+    },
+    {
+      "id": "510183",
+      "name": "邛崃市",
+      "osmRelationId": "2791689",
+      "adcode": "510183"
+    },
+    {
+      "id": "510116",
+      "name": "双流区",
+      "osmRelationId": "2791690",
+      "adcode": "510116"
+    },
+    {
+      "id": "510132",
+      "name": "新津区",
+      "osmRelationId": "2791692",
+      "adcode": "510132"
+    },
+    {
+      "id": "510112",
+      "name": "龙泉驿区",
+      "osmRelationId": "2791742",
+      "adcode": "510112"
+    },
+    {
+      "id": "osm-r3579975",
+      "name": "金牛区",
+      "osmRelationId": "3579975",
+      "adcode": null
+    },
+    {
+      "id": "510115",
+      "name": "温江区",
+      "osmRelationId": "3581602",
+      "adcode": "510115"
+    },
+    {
+      "id": "510124",
+      "name": "郫都区",
+      "osmRelationId": "3581605",
+      "adcode": "510124"
+    },
+    {
+      "id": "510114",
+      "name": "新都区",
+      "osmRelationId": "3581618",
+      "adcode": "510114"
+    },
+    {
+      "id": "510113",
+      "name": "青白江区",
+      "osmRelationId": "3581622",
+      "adcode": "510113"
+    },
+    {
+      "id": "osm-r4734707",
+      "name": "青羊区",
+      "osmRelationId": "4734707",
+      "adcode": null
+    },
+    {
+      "id": "osm-r4734743",
+      "name": "武侯区",
+      "osmRelationId": "4734743",
+      "adcode": null
+    },
+    {
+      "id": "osm-r4734760",
+      "name": "锦江区",
+      "osmRelationId": "4734760",
+      "adcode": null
+    },
+    {
+      "id": "osm-r4734807",
+      "name": "成华区",
+      "osmRelationId": "4734807",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "2110264",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "510100",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "510181",
+      "osmRelationId": "2110257",
+      "name": "都江堰市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080455"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "510131",
+      "osmRelationId": "2110259",
+      "name": "蒲江县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5427973520"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "510185",
+      "osmRelationId": "2788721",
+      "name": "简阳市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080718"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "510184",
+      "osmRelationId": "2791680",
+      "name": "崇州市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244077910"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "510129",
+      "osmRelationId": "2791681",
+      "name": "大邑县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244078539"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "510121",
+      "osmRelationId": "2791682",
+      "name": "金堂县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4793209056"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "510182",
+      "osmRelationId": "2791685",
+      "name": "彭州市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3424558254"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "510183",
+      "osmRelationId": "2791689",
+      "name": "邛崃市",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "510116",
+      "osmRelationId": "2791690",
+      "name": "双流区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5853211224"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "510132",
+      "osmRelationId": "2791692",
+      "name": "新津区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082390"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "510112",
+      "osmRelationId": "2791742",
+      "name": "龙泉驿区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083652"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3579975",
+      "osmRelationId": "3579975",
+      "name": "金牛区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "510115",
+      "osmRelationId": "3581602",
+      "name": "温江区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081917"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "510124",
+      "osmRelationId": "3581605",
+      "name": "郫都区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4758254658"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "510114",
+      "osmRelationId": "3581618",
+      "name": "新都区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4793209055"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "510113",
+      "osmRelationId": "3581622",
+      "name": "青白江区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083625"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r4734707",
+      "osmRelationId": "4734707",
+      "name": "青羊区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r4734743",
+      "osmRelationId": "4734743",
+      "name": "武侯区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r4734760",
+      "osmRelationId": "4734760",
+      "name": "锦江区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r4734807",
+      "osmRelationId": "4734807",
+      "name": "成华区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083651"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

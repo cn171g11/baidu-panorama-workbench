@@ -1,0 +1,192 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "520100",
+  "cityName": "贵阳市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:56:18Z",
+  "parentTimestamp": "2026-12-21T16:56:18Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "94df941db5cb925669992e98e6757a2c8f623673f3d3dbfd412284587094a513",
+  "parentRawSha256": "7e6f9420e376e8ca991c1d442f3df38dffe211b45ced97e83d13e337dc15af94",
+  "sha256": "2de2cfff6895819aa652ad8ad844df422e570a61ea8a22735e048d1b40bf3151",
+  "bytes": 221217,
+  "parentBytes": 49261,
+  "parentSha256": "6add02c4217daa8977e261c46841579e6704fdace096d1ee1510c8d18795b7e6",
+  "countyRelations": [
+    {
+      "id": "osm-r2783466",
+      "name": "白云区",
+      "osmRelationId": "2783466",
+      "adcode": null
+    },
+    {
+      "id": "520115",
+      "name": "观山湖区",
+      "osmRelationId": "2783467",
+      "adcode": "520115"
+    },
+    {
+      "id": "osm-r2783468",
+      "name": "花溪区",
+      "osmRelationId": "2783468",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2783469",
+      "name": "开阳县",
+      "osmRelationId": "2783469",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2783470",
+      "name": "南明区",
+      "osmRelationId": "2783470",
+      "adcode": null
+    },
+    {
+      "id": "520181",
+      "name": "清镇市",
+      "osmRelationId": "2783471",
+      "adcode": "520181"
+    },
+    {
+      "id": "osm-r2783472",
+      "name": "乌当区",
+      "osmRelationId": "2783472",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2783473",
+      "name": "息烽县",
+      "osmRelationId": "2783473",
+      "adcode": null
+    },
+    {
+      "id": "520123",
+      "name": "修文县",
+      "osmRelationId": "2783474",
+      "adcode": "520123"
+    }
+  ],
+  "parentRelationId": "2782246",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "520100",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [
+    {
+      "scope": "county",
+      "osmRelationId": "2783475",
+      "name": "云岩区",
+      "reason": "Invalid OSM county relation: inner ring 0 has no strictly containing outer"
+    }
+  ],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r2783466",
+      "osmRelationId": "2783466",
+      "name": "白云区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740061"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "520115",
+      "osmRelationId": "2783467",
+      "name": "观山湖区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r2783468",
+      "osmRelationId": "2783468",
+      "name": "花溪区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5617715907"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2783469",
+      "osmRelationId": "2783469",
+      "name": "开阳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2627440316"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2783470",
+      "osmRelationId": "2783470",
+      "name": "南明区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "520181",
+      "osmRelationId": "2783471",
+      "name": "清镇市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081541"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2783472",
+      "osmRelationId": "2783472",
+      "name": "乌当区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740059"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2783473",
+      "osmRelationId": "2783473",
+      "name": "息烽县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4775385027"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "520123",
+      "osmRelationId": "2783474",
+      "name": "修文县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2417733639"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

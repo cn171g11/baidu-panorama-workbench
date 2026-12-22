@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "620900",
+  "cityName": "酒泉市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:35:59Z",
+  "parentTimestamp": "2026-12-21T16:35:59Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "68d6ab2f76c578972b06e3a7f896b7c771469032d34d3fb89c0a9ec1d0a7a4fa",
+  "parentRawSha256": "9a2b587abc561f61895ccf7de021ec2a55fa22725bd01f749a331b65112d181f",
+  "sha256": "decb14d41fc3760510c9995a961ee7b689f69e64521106c1bb1c63371733c3d5",
+  "bytes": 1227865,
+  "parentBytes": 423968,
+  "parentSha256": "59f4a9b5648dffa7eb22e24cdb12fae6600f383acd7163cbed1bc05b34648c1a",
+  "countyRelations": [
+    {
+      "id": "osm-r2707419",
+      "name": "阿克塞哈萨克族自治县",
+      "osmRelationId": "2707419",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2707420",
+      "name": "敦煌市",
+      "osmRelationId": "2707420",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2707421",
+      "name": "瓜州县",
+      "osmRelationId": "2707421",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2707422",
+      "name": "金塔县",
+      "osmRelationId": "2707422",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2707423",
+      "name": "肃北蒙古族自治县",
+      "osmRelationId": "2707423",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2707424",
+      "name": "肃州区",
+      "osmRelationId": "2707424",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2707425",
+      "name": "玉门市",
+      "osmRelationId": "2707425",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "165655",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r2707419",
+      "osmRelationId": "2707419",
+      "name": "阿克塞哈萨克族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2115334362"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2707420",
+      "osmRelationId": "2707420",
+      "name": "敦煌市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "306088791"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2707421",
+      "osmRelationId": "2707421",
+      "name": "瓜州县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "779207268"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2707422",
+      "osmRelationId": "2707422",
+      "name": "金塔县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "979284846"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2707423",
+      "osmRelationId": "2707423",
+      "name": "肃北蒙古族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "9883551106"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2707424",
+      "osmRelationId": "2707424",
+      "name": "肃州区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1601621644"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2707425",
+      "osmRelationId": "2707425",
+      "name": "玉门市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082766"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

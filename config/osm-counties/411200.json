@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "411200",
+  "cityName": "三门峡市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:43:00Z",
+  "parentTimestamp": "2026-12-21T16:43:00Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "a92751629d7fb06ecf5a21da84d79f17cecc857f16a182297066d71817b4faf4",
+  "parentRawSha256": "639bcdd69efba92d849b5e70df09749108d164679acaa6b2b1a5322c468db12c",
+  "sha256": "45572b8a5a07af937b30732e5e96f486b9c6c5f2734c71a2760b0add4f31ef86",
+  "bytes": 459810,
+  "parentBytes": 229491,
+  "parentSha256": "76b7a7b91fc0b376f6e65d59ac148a5d1ed3de998946226c90469b9dfbf493d3",
+  "countyRelations": [
+    {
+      "id": "411224",
+      "name": "卢氏县",
+      "osmRelationId": "2992178",
+      "adcode": "411224"
+    },
+    {
+      "id": "411202",
+      "name": "湖滨区",
+      "osmRelationId": "2992279",
+      "adcode": "411202"
+    },
+    {
+      "id": "411282",
+      "name": "灵宝市",
+      "osmRelationId": "2992280",
+      "adcode": "411282"
+    },
+    {
+      "id": "411221",
+      "name": "渑池县",
+      "osmRelationId": "2992281",
+      "adcode": "411221"
+    },
+    {
+      "id": "411203",
+      "name": "陕州区",
+      "osmRelationId": "2992282",
+      "adcode": "411203"
+    },
+    {
+      "id": "411281",
+      "name": "义马市",
+      "osmRelationId": "2992283",
+      "adcode": "411281"
+    }
+  ],
+  "parentRelationId": "2992284",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "411200",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "411224",
+      "osmRelationId": "2992178",
+      "name": "卢氏县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3098556928"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411202",
+      "osmRelationId": "2992279",
+      "name": "湖滨区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084755"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411282",
+      "osmRelationId": "2992280",
+      "name": "灵宝市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081148"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411221",
+      "osmRelationId": "2992281",
+      "name": "渑池县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3006156367"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411203",
+      "osmRelationId": "2992282",
+      "name": "陕州区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6762157131"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411281",
+      "osmRelationId": "2992283",
+      "name": "义马市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082306"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

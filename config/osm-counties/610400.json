@@ -1,0 +1,271 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "610400",
+  "cityName": "咸阳市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:24:36Z",
+  "parentTimestamp": "2026-12-21T16:24:36Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "9489ffffc8d78ce1a91eb5917567077dae6d240b197d23e6a606b1d07f6872e9",
+  "parentRawSha256": "e6125ed77daeb1be9530fc14931b8231d660c35521c6d905a8784cf4c5faf82c",
+  "sha256": "71e9abe6c98287c24abe99221bf3834f215dca6fdd702d66a1d927671627817d",
+  "bytes": 1599603,
+  "parentBytes": 515304,
+  "parentSha256": "57608c9491aa41c277f8ebf5f387bae9dba27572a03cde31b2e77ff82c556c2e",
+  "countyRelations": [
+    {
+      "id": "610427",
+      "name": "彬州市",
+      "osmRelationId": "3221006",
+      "adcode": "610427"
+    },
+    {
+      "id": "osm-r3221007",
+      "name": "长武县",
+      "osmRelationId": "3221007",
+      "adcode": null
+    },
+    {
+      "id": "610430",
+      "name": "淳化县",
+      "osmRelationId": "3221008",
+      "adcode": "610430"
+    },
+    {
+      "id": "osm-r3221009",
+      "name": "泾阳县",
+      "osmRelationId": "3221009",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3221010",
+      "name": "礼泉县",
+      "osmRelationId": "3221010",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3221011",
+      "name": "乾县",
+      "osmRelationId": "3221011",
+      "adcode": null
+    },
+    {
+      "id": "610402",
+      "name": "秦都区",
+      "osmRelationId": "3221012",
+      "adcode": "610402"
+    },
+    {
+      "id": "osm-r3221013",
+      "name": "三原县",
+      "osmRelationId": "3221013",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3221014",
+      "name": "渭城区",
+      "osmRelationId": "3221014",
+      "adcode": null
+    },
+    {
+      "id": "610431",
+      "name": "武功县",
+      "osmRelationId": "3221015",
+      "adcode": "610431"
+    },
+    {
+      "id": "osm-r3221016",
+      "name": "兴平市",
+      "osmRelationId": "3221016",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3221017",
+      "name": "旬邑县",
+      "osmRelationId": "3221017",
+      "adcode": null
+    },
+    {
+      "id": "610403",
+      "name": "杨陵区",
+      "osmRelationId": "3221018",
+      "adcode": "610403"
+    },
+    {
+      "id": "610426",
+      "name": "永寿县",
+      "osmRelationId": "3221019",
+      "adcode": "610426"
+    }
+  ],
+  "parentRelationId": "3221020",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "610400",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "610427",
+      "osmRelationId": "3221006",
+      "name": "彬州市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244076935"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3221007",
+      "osmRelationId": "3221007",
+      "name": "长武县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "8806908157"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "610430",
+      "osmRelationId": "3221008",
+      "name": "淳化县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2327039488"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3221009",
+      "osmRelationId": "3221009",
+      "name": "泾阳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3011789813"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3221010",
+      "osmRelationId": "3221010",
+      "name": "礼泉县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3003962113"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3221011",
+      "osmRelationId": "3221011",
+      "name": "乾县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081590"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "610402",
+      "osmRelationId": "3221012",
+      "name": "秦都区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3221013",
+      "osmRelationId": "3221013",
+      "name": "三原县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081652"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3221014",
+      "osmRelationId": "3221014",
+      "name": "渭城区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3014434407"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "610431",
+      "osmRelationId": "3221015",
+      "name": "武功县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3011789814"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3221016",
+      "osmRelationId": "3221016",
+      "name": "兴平市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082401"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3221017",
+      "osmRelationId": "3221017",
+      "name": "旬邑县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "13277400705"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "610403",
+      "osmRelationId": "3221018",
+      "name": "杨陵区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5370789848"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "610426",
+      "osmRelationId": "3221019",
+      "name": "永寿县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3003965650"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

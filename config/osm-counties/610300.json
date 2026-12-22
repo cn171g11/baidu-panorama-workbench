@@ -1,0 +1,235 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "610300",
+  "cityName": "宝鸡市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:33:55Z",
+  "parentTimestamp": "2026-12-21T16:34:56Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "0e798a89bbcb52dedef5bb6d86aa0d0e7709f7a4c452d197e49f3d12f2af0f11",
+  "parentRawSha256": "d0b5ebea56e41d61a488300c7239bfdceee47d2e50fddb555a49214b93bbc860",
+  "sha256": "0fee4e713e6bcd3a2f8b7b481713f9af422365e88650545fc7368b9bcbb60774",
+  "bytes": 2047460,
+  "parentBytes": 624230,
+  "parentSha256": "5cb8e930aa519a7a470ef3cab81b912c04e51aa4b860e1718aee0a60a6603eb8",
+  "countyRelations": [
+    {
+      "id": "osm-r3048835",
+      "name": "眉县",
+      "osmRelationId": "3048835",
+      "adcode": null
+    },
+    {
+      "id": "610304",
+      "name": "陈仓区",
+      "osmRelationId": "3048908",
+      "adcode": "610304"
+    },
+    {
+      "id": "721700",
+      "name": "凤县",
+      "osmRelationId": "3048909",
+      "adcode": "721700"
+    },
+    {
+      "id": "610322",
+      "name": "凤翔区",
+      "osmRelationId": "3048910",
+      "adcode": "610322"
+    },
+    {
+      "id": "osm-r3048911",
+      "name": "扶风县",
+      "osmRelationId": "3048911",
+      "adcode": null
+    },
+    {
+      "id": "610303",
+      "name": "金台区",
+      "osmRelationId": "3048912",
+      "adcode": "610303"
+    },
+    {
+      "id": "osm-r3048913",
+      "name": "麟游县",
+      "osmRelationId": "3048913",
+      "adcode": null
+    },
+    {
+      "id": "610327",
+      "name": "陇县",
+      "osmRelationId": "3048914",
+      "adcode": "610327"
+    },
+    {
+      "id": "osm-r3048915",
+      "name": "千阳县",
+      "osmRelationId": "3048915",
+      "adcode": null
+    },
+    {
+      "id": "610323",
+      "name": "岐山县",
+      "osmRelationId": "3048916",
+      "adcode": "610323"
+    },
+    {
+      "id": "osm-r3048917",
+      "name": "太白县",
+      "osmRelationId": "3048917",
+      "adcode": null
+    },
+    {
+      "id": "610302",
+      "name": "渭滨区",
+      "osmRelationId": "3048918",
+      "adcode": "610302"
+    }
+  ],
+  "parentRelationId": "3048442",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "610300",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3048835",
+      "osmRelationId": "3048835",
+      "name": "眉县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3011789816"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "610304",
+      "osmRelationId": "3048908",
+      "name": "陈仓区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "721700",
+      "osmRelationId": "3048909",
+      "name": "凤县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1956029179"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "610322",
+      "osmRelationId": "3048910",
+      "name": "凤翔区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2326215823"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3048911",
+      "osmRelationId": "3048911",
+      "name": "扶风县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244079236"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "610303",
+      "osmRelationId": "3048912",
+      "name": "金台区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3048913",
+      "osmRelationId": "3048913",
+      "name": "麟游县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3063101321"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "610327",
+      "osmRelationId": "3048914",
+      "name": "陇县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3013727352"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3048915",
+      "osmRelationId": "3048915",
+      "name": "千阳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5370358205"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "610323",
+      "osmRelationId": "3048916",
+      "name": "岐山县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3301946663"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3048917",
+      "osmRelationId": "3048917",
+      "name": "太白县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2368678505"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "610302",
+      "osmRelationId": "3048918",
+      "name": "渭滨区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

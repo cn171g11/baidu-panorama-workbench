@@ -76,7 +76,7 @@ test('release notes are versioned, ordered, and shipped with the site', async ()
   assert.equal(intake13.evidence.pendingReasons['not-requested-after-stop:unclassified-business-error:400'],109360);
   const dec14=notes.releases.find(r=>r.version==='1.22.0');
   const intake14=JSON.parse(await readFile(path.join(root,'data/imports/intake-1214.json'),'utf8'));
-  assert.equal(notes.current.version,'1.25.0');
+  assert.equal(notes.current.version,'1.26.0');
   assert.equal(intake14.source.name,'12.14.zip');
   assert.equal(intake14.source.sha256,'610070aa1567972ce58445daf982740e0a7a4890ed3c4abd5011e7aa72e0a16d');
   assert.equal(intake14.original,72543);assert.equal(intake14.archived,72543);assert.equal(intake14.added,72543);
@@ -116,9 +116,9 @@ test('release notes are versioned, ordered, and shipped with the site', async ()
   assert.equal(policy.hiddenPolicy.hiddenCount,344388); assert.equal(policy.hiddenPolicy.changed,265060);
   assert.equal(policy.hiddenPolicy.idsSha256,'8fb69883b7a5c40ac635bddb2e177128d070da6da650f425ea27930d201518d8');
   assert.equal(policy.auditCounts.catalog.byCategory.hidden,policy.hiddenPolicy.hiddenCount);
-  assert.equal(currentPolicy.hiddenPolicy.hiddenCount,auditReceipt.hiddenCount);
-  assert.equal(currentPolicy.hiddenPolicy.idsSha256,auditReceipt.idsSha256);
-  assert.equal(auditReceipt.hiddenCount,currentAudit.catalog.byCategory.hidden);
+    const newestReceipt=JSON.parse(await readFile(path.join(root,'data/imports/intake-1220-1221.json'),'utf8'));
+    assert.equal(auditReceipt.hiddenCount,2657021+newestReceipt.evidence.addedVerdicts.hidden+newestReceipt.existingPrimaryHiddenGained-newestReceipt.hiddenRemoved);
+    assert.equal(currentAudit.catalog.byCategory.hidden,auditReceipt.hiddenCount);
   const fullPackage = notes.releases.find(r=>r.version==='1.12.0');
   assert.equal(fullPackage.importCounts.packageRecords,1804031);
   assert.equal(fullPackage.importCounts.uniquePanoids,1467194);

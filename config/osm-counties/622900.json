@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "622900",
+  "cityName": "临夏回族自治州",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T17:02:23Z",
+  "parentTimestamp": "2026-12-21T17:02:23Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "cc06c15a3949428f593fea9723eb9742c7fe6ff1ddb6b40ec821f3c9184a3b7e",
+  "parentRawSha256": "81cc2db5056fc92d1107b85b0790c5a75899cc5e94d9fb6497650c4c04c43c5d",
+  "sha256": "768dd9ea03be5cb1934a0c6f09487081841bd3bc975bb4853ce7fb1d383752f3",
+  "bytes": 1118441,
+  "parentBytes": 369992,
+  "parentSha256": "4dbd083301586bde8381c87f62b10e6647b0d756163014a60a86f8d368936a13",
+  "countyRelations": [
+    {
+      "id": "osm-r2697554",
+      "name": "积石山保安族东乡族撒拉族自治县",
+      "osmRelationId": "2697554",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2700756",
+      "name": "东乡族自治县",
+      "osmRelationId": "2700756",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2700757",
+      "name": "广河县",
+      "osmRelationId": "2700757",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2700758",
+      "name": "和政县",
+      "osmRelationId": "2700758",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2700759",
+      "name": "康乐县",
+      "osmRelationId": "2700759",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2700760",
+      "name": "临夏县",
+      "osmRelationId": "2700760",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2700761",
+      "name": "永靖县",
+      "osmRelationId": "2700761",
+      "adcode": null
+    },
+    {
+      "id": "osm-r5910317",
+      "name": "临夏市",
+      "osmRelationId": "5910317",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "2697555",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r2697554",
+      "osmRelationId": "2697554",
+      "name": "积石山保安族东乡族撒拉族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3409830337"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2700756",
+      "osmRelationId": "2700756",
+      "name": "东乡族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244078640"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2700757",
+      "osmRelationId": "2700757",
+      "name": "广河县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4849096569"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2700758",
+      "osmRelationId": "2700758",
+      "name": "和政县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2109383492"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2700759",
+      "osmRelationId": "2700759",
+      "name": "康乐县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5045046774"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2700760",
+      "osmRelationId": "2700760",
+      "name": "临夏县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3409830338"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2700761",
+      "osmRelationId": "2700761",
+      "name": "永靖县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4585434961"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r5910317",
+      "osmRelationId": "5910317",
+      "name": "临夏市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "8085788770"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

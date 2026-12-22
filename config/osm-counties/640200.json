@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "640200",
+  "cityName": "石嘴山市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:37:02Z",
+  "parentTimestamp": "2026-12-21T16:37:02Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "00edf2b807c2e45ac244bbc4b6020b94d4c4416e55caf3309898ddd235a553bc",
+  "parentRawSha256": "074e2d3b8e903155241bb74c2e670b89f7a40f356520cf84c07248c81dbe1665",
+  "sha256": "481eb2735c69ab8920c7a41fa3cd558f604a88ef268e2b5f591d2e54a4f8bb55",
+  "bytes": 29010,
+  "parentBytes": 7961,
+  "parentSha256": "7dd04bd561000dfae272ea1cfe348212902959821017e6b954a75959064ec79d",
+  "countyRelations": [
+    {
+      "id": "640202",
+      "name": "大武口区",
+      "osmRelationId": "3307095",
+      "adcode": "640202"
+    },
+    {
+      "id": "640205",
+      "name": "惠农区",
+      "osmRelationId": "3307096",
+      "adcode": "640205"
+    },
+    {
+      "id": "640221",
+      "name": "平罗县",
+      "osmRelationId": "3307097",
+      "adcode": "640221"
+    }
+  ],
+  "parentRelationId": "3307098",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "640202",
+      "osmRelationId": "3307095",
+      "name": "大武口区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "640205",
+      "osmRelationId": "3307096",
+      "name": "惠农区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3237399057"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "640221",
+      "osmRelationId": "3307097",
+      "name": "平罗县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3191041249"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

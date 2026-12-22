@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "440600",
+  "cityName": "佛山市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:20:35Z",
+  "parentTimestamp": "2026-12-21T16:20:35Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "c200da751e2128dad41d4dd08b6997bac4e1f1eb4d917cc7edc1380d89163f83",
+  "parentRawSha256": "61981acf47824791c6558bff8d66e2a4e45df08d52fcbf50554ef209161ec465",
+  "sha256": "4b9acf523032b33ce18e392081b683505be62bc6ce52beb65bea2c20d6b994e3",
+  "bytes": 188814,
+  "parentBytes": 131855,
+  "parentSha256": "f2b2bd1123548ba9a7858f67c68f765181daa39515b8f2f1c00f96f1c5b566ba",
+  "countyRelations": [
+    {
+      "id": "osm-r3464714",
+      "name": "禅城区",
+      "osmRelationId": "3464714",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3464715",
+      "name": "高明区",
+      "osmRelationId": "3464715",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3464716",
+      "name": "南海区",
+      "osmRelationId": "3464716",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3464717",
+      "name": "三水区",
+      "osmRelationId": "3464717",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3464718",
+      "name": "顺德区",
+      "osmRelationId": "3464718",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3464719",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3464714",
+      "osmRelationId": "3464714",
+      "name": "禅城区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3464715",
+      "osmRelationId": "3464715",
+      "name": "高明区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3464716",
+      "osmRelationId": "3464716",
+      "name": "南海区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3464717",
+      "osmRelationId": "3464717",
+      "name": "三水区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3464718",
+      "osmRelationId": "3464718",
+      "name": "顺德区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "371100",
+  "cityName": "日照市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:30:50Z",
+  "parentTimestamp": "2026-12-21T16:30:50Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "777598481ee7bc514daf42501bc22dbe655557961f8ac0f2bb67d48e005f30ae",
+  "parentRawSha256": "e23b3461d03765866e0e8e89c54e954510bfa3719ad5f14b84e31b59e118d431",
+  "sha256": "f17513f2e12fbe2bbc609de6c612ec8c56b61b675f90b156bc7055a7a606710c",
+  "bytes": 109109,
+  "parentBytes": 40773,
+  "parentSha256": "366e59c7fee498a247e24d0cf21576ded075cb72d023aced273241fa84bb36ad",
+  "countyRelations": [
+    {
+      "id": "371122",
+      "name": "莒县",
+      "osmRelationId": "5656034",
+      "adcode": "371122"
+    },
+    {
+      "id": "371121",
+      "name": "五莲县",
+      "osmRelationId": "5656045",
+      "adcode": "371121"
+    },
+    {
+      "id": "osm-r5656078",
+      "name": "东港区",
+      "osmRelationId": "5656078",
+      "adcode": null
+    },
+    {
+      "id": "osm-r5656079",
+      "name": "岚山区",
+      "osmRelationId": "5656079",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3485666",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "371100",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "371122",
+      "osmRelationId": "5656034",
+      "name": "莒县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "371121",
+      "osmRelationId": "5656045",
+      "name": "五莲县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r5656078",
+      "osmRelationId": "5656078",
+      "name": "东港区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r5656079",
+      "osmRelationId": "5656079",
+      "name": "岚山区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

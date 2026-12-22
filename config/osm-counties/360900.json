@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "360900",
+  "cityName": "宜春市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:17:29Z",
+  "parentTimestamp": "2026-12-21T16:17:29Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "ac436340a5fc828961a636a4b2de518b19c0e9de41252b077d1c73e9581b8fd5",
+  "parentRawSha256": "16311e328ab620f85feeb0e7f1e73da14b9750ecd9fa8c0486c4ecf8efc5765b",
+  "sha256": "127ee5ccc64eed4318ada5a6898ce84b52d20a58d63d37444a482fa93fa51694",
+  "bytes": 910513,
+  "parentBytes": 0,
+  "parentSha256": null,
+  "countyRelations": [
+    {
+      "id": "360921",
+      "name": "奉新县",
+      "osmRelationId": "3182914",
+      "adcode": "360921"
+    },
+    {
+      "id": "360983",
+      "name": "高安市",
+      "osmRelationId": "3182915",
+      "adcode": "360983"
+    },
+    {
+      "id": "360925",
+      "name": "靖安县",
+      "osmRelationId": "3182916",
+      "adcode": "360925"
+    },
+    {
+      "id": "360923",
+      "name": "上高县",
+      "osmRelationId": "3182917",
+      "adcode": "360923"
+    },
+    {
+      "id": "360926",
+      "name": "铜鼓县",
+      "osmRelationId": "3182918",
+      "adcode": "360926"
+    },
+    {
+      "id": "osm-r3182919",
+      "name": "万载县",
+      "osmRelationId": "3182919",
+      "adcode": null
+    },
+    {
+      "id": "360924",
+      "name": "宜丰县",
+      "osmRelationId": "3182920",
+      "adcode": "360924"
+    },
+    {
+      "id": "360902",
+      "name": "袁州区",
+      "osmRelationId": "3182921",
+      "adcode": "360902"
+    },
+    {
+      "id": "osm-r3182922",
+      "name": "樟树市",
+      "osmRelationId": "3182922",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3182923",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "360900",
+  "parentUsable": false,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [
+    {
+      "scope": "parent",
+      "osmRelationId": "3182923",
+      "name": "宜春市",
+      "reason": "Invalid OSM county relation: inner ring 0 has no strictly containing outer"
+    },
+    {
+      "scope": "county",
+      "osmRelationId": "3182913",
+      "name": "丰城市",
+      "reason": "Invalid OSM county relation: inner ring 0 has no strictly containing outer"
+    }
+  ],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "unusable-parent-no-spatial-association",
+  "associations": [
+    {
+      "id": "360921",
+      "osmRelationId": "3182914",
+      "name": "奉新县",
+      "status": "candidate",
+      "basis": "unusable-parent-no-spatial-association",
+      "adminCentreRefs": [
+        "3014451720"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "No usable native parent geometry; candidate metadata only, publication must remain unmatched"
+    },
+    {
+      "id": "360983",
+      "osmRelationId": "3182915",
+      "name": "高安市",
+      "status": "candidate",
+      "basis": "unusable-parent-no-spatial-association",
+      "adminCentreRefs": [
+        "3016105216"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "No usable native parent geometry; candidate metadata only, publication must remain unmatched"
+    },
+    {
+      "id": "360925",
+      "osmRelationId": "3182916",
+      "name": "靖安县",
+      "status": "candidate",
+      "basis": "unusable-parent-no-spatial-association",
+      "adminCentreRefs": [
+        "3014447006"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "No usable native parent geometry; candidate metadata only, publication must remain unmatched"
+    },
+    {
+      "id": "360923",
+      "osmRelationId": "3182917",
+      "name": "上高县",
+      "status": "candidate",
+      "basis": "unusable-parent-no-spatial-association",
+      "adminCentreRefs": [
+        "3016104612"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "No usable native parent geometry; candidate metadata only, publication must remain unmatched"
+    },
+    {
+      "id": "360926",
+      "osmRelationId": "3182918",
+      "name": "铜鼓县",
+      "status": "candidate",
+      "basis": "unusable-parent-no-spatial-association",
+      "adminCentreRefs": [
+        "3016121533"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "No usable native parent geometry; candidate metadata only, publication must remain unmatched"
+    },
+    {
+      "id": "osm-r3182919",
+      "osmRelationId": "3182919",
+      "name": "万载县",
+      "status": "candidate",
+      "basis": "unusable-parent-no-spatial-association",
+      "adminCentreRefs": [
+        "3016108790"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "No usable native parent geometry; candidate metadata only, publication must remain unmatched"
+    },
+    {
+      "id": "360924",
+      "osmRelationId": "3182920",
+      "name": "宜丰县",
+      "status": "candidate",
+      "basis": "unusable-parent-no-spatial-association",
+      "adminCentreRefs": [
+        "3016108428"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "No usable native parent geometry; candidate metadata only, publication must remain unmatched"
+    },
+    {
+      "id": "360902",
+      "osmRelationId": "3182921",
+      "name": "袁州区",
+      "status": "candidate",
+      "basis": "unusable-parent-no-spatial-association",
+      "adminCentreRefs": [
+        "244084370"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "No usable native parent geometry; candidate metadata only, publication must remain unmatched"
+    },
+    {
+      "id": "osm-r3182922",
+      "osmRelationId": "3182922",
+      "name": "樟树市",
+      "status": "candidate",
+      "basis": "unusable-parent-no-spatial-association",
+      "adminCentreRefs": [
+        "3004980920"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "No usable native parent geometry; candidate metadata only, publication must remain unmatched"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

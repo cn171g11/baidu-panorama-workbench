@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "441400",
+  "cityName": "梅州市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:48:03Z",
+  "parentTimestamp": "2026-12-21T16:48:03Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "83b17ae72650717b80e16e07e8e81fc1177619672ab2c4b4c35177eea05bd7b5",
+  "parentRawSha256": "c5bd0114665023cfa725751b23e3e2e19a18956946fdb86695c5dad1f625012b",
+  "sha256": "ee44b8658d330f0061b0cae31d953c611f7afa1f86fced3ebb2b3a1f7ae0fef2",
+  "bytes": 267731,
+  "parentBytes": 110077,
+  "parentSha256": "60b1e9440a351e04aa9b682f378418c3f1dd273f60804aa584637ff9511796fa",
+  "countyRelations": [
+    {
+      "id": "441422",
+      "name": "大埔县",
+      "osmRelationId": "3233736",
+      "adcode": "441422"
+    },
+    {
+      "id": "osm-r3233737",
+      "name": "丰顺县",
+      "osmRelationId": "3233737",
+      "adcode": null
+    },
+    {
+      "id": "441427",
+      "name": "蕉岭县",
+      "osmRelationId": "3233738",
+      "adcode": "441427"
+    },
+    {
+      "id": "osm-r3233739",
+      "name": "梅县区",
+      "osmRelationId": "3233739",
+      "adcode": null
+    },
+    {
+      "id": "441426",
+      "name": "平远县",
+      "osmRelationId": "3233740",
+      "adcode": "441426"
+    },
+    {
+      "id": "441424",
+      "name": "五华县",
+      "osmRelationId": "3233741",
+      "adcode": "441424"
+    },
+    {
+      "id": "441481",
+      "name": "兴宁市",
+      "osmRelationId": "3233742",
+      "adcode": "441481"
+    },
+    {
+      "id": "osm-r3241974",
+      "name": "梅江区",
+      "osmRelationId": "3241974",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3233743",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "441422",
+      "osmRelationId": "3233736",
+      "name": "大埔县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3233737",
+      "osmRelationId": "3233737",
+      "name": "丰顺县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "7672951165"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "441427",
+      "osmRelationId": "3233738",
+      "name": "蕉岭县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1597177082"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3233739",
+      "osmRelationId": "3233739",
+      "name": "梅县区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081190"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "441426",
+      "osmRelationId": "3233740",
+      "name": "平远县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4718133669"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "441424",
+      "osmRelationId": "3233741",
+      "name": "五华县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082215"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "441481",
+      "osmRelationId": "3233742",
+      "name": "兴宁市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082400"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3241974",
+      "osmRelationId": "3241974",
+      "name": "梅江区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244085028"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

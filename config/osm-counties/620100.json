@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "620100",
+  "cityName": "兰州市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:34:56Z",
+  "parentTimestamp": "2026-12-21T16:34:56Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "38f61d8f3ff843e764be78595ea1100587f498bd395d5f4b064f6ac407629fd7",
+  "parentRawSha256": "b5d58a24a0c8e5ad34606940cd91ffbc7ffd9afe05ef64899890fd93e24cfccc",
+  "sha256": "24e640762dc15a325c7337a86818a2bfe54ad1122780e4a55f18f00ea7eef761",
+  "bytes": 1694576,
+  "parentBytes": 841167,
+  "parentSha256": "39f520925ef315dbf0d5d6e5fbf38c0b13afe0cbbf4ad84df37f7feb936a2e00",
+  "countyRelations": [
+    {
+      "id": "osm-r2701702",
+      "name": "皋兰县",
+      "osmRelationId": "2701702",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2701972",
+      "name": "城关区",
+      "osmRelationId": "2701972",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2701973",
+      "name": "榆中县",
+      "osmRelationId": "2701973",
+      "adcode": null
+    },
+    {
+      "id": "620105",
+      "name": "安宁区",
+      "osmRelationId": "2702679",
+      "adcode": "620105"
+    },
+    {
+      "id": "osm-r2702680",
+      "name": "红古区",
+      "osmRelationId": "2702680",
+      "adcode": null
+    },
+    {
+      "id": "620103",
+      "name": "七里河区",
+      "osmRelationId": "2702681",
+      "adcode": "620103"
+    },
+    {
+      "id": "620104",
+      "name": "西固区",
+      "osmRelationId": "2702682",
+      "adcode": "620104"
+    },
+    {
+      "id": "osm-r2702683",
+      "name": "永登县",
+      "osmRelationId": "2702683",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "2701949",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r2701702",
+      "osmRelationId": "2701702",
+      "name": "皋兰县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3682172459"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2701972",
+      "osmRelationId": "2701972",
+      "name": "城关区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r2701973",
+      "osmRelationId": "2701973",
+      "name": "榆中县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3216945239"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "620105",
+      "osmRelationId": "2702679",
+      "name": "安宁区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083753"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2702680",
+      "osmRelationId": "2702680",
+      "name": "红古区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083664"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "620103",
+      "osmRelationId": "2702681",
+      "name": "七里河区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083752"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "620104",
+      "osmRelationId": "2702682",
+      "name": "西固区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083754"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2702683",
+      "osmRelationId": "2702683",
+      "name": "永登县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082322"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

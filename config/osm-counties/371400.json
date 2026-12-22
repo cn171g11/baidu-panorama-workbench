@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "371400",
+  "cityName": "德州市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:30:50Z",
+  "parentTimestamp": "2026-12-21T16:30:50Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "0cb1dae94e5e90a57fca484fa37c87f8899bc1ff63cdeb82f506cb7abfdcc369",
+  "parentRawSha256": "9489d58d2dfa7506079c6f105685aace37265860388814c8a61b87ecd1986c83",
+  "sha256": "0c7126ba9891d40f098f5efa2602654d698704ce8686e0c7fa3cca6d3aeaf7de",
+  "bytes": 519253,
+  "parentBytes": 160353,
+  "parentSha256": "3a36d6f4ad6882fdac7020a36f0452c3fda614fd6d26ef3d4e7b19c1a504c92f",
+  "countyRelations": [
+    {
+      "id": "371481",
+      "name": "乐陵市",
+      "osmRelationId": "3513344",
+      "adcode": "371481"
+    },
+    {
+      "id": "371423",
+      "name": "庆云县",
+      "osmRelationId": "3513345",
+      "adcode": "371423"
+    },
+    {
+      "id": "371402",
+      "name": "德城区",
+      "osmRelationId": "5679926",
+      "adcode": "371402"
+    },
+    {
+      "id": "371403",
+      "name": "陵城区",
+      "osmRelationId": "5679927",
+      "adcode": "371403"
+    },
+    {
+      "id": "371424",
+      "name": "临邑县",
+      "osmRelationId": "5679928",
+      "adcode": "371424"
+    },
+    {
+      "id": "371422",
+      "name": "宁津县",
+      "osmRelationId": "5679929",
+      "adcode": "371422"
+    },
+    {
+      "id": "371426",
+      "name": "平原县",
+      "osmRelationId": "5679930",
+      "adcode": "371426"
+    },
+    {
+      "id": "371425",
+      "name": "齐河县",
+      "osmRelationId": "5679931",
+      "adcode": "371425"
+    },
+    {
+      "id": "371428",
+      "name": "武城县",
+      "osmRelationId": "5679932",
+      "adcode": "371428"
+    },
+    {
+      "id": "371427",
+      "name": "夏津县",
+      "osmRelationId": "5679933",
+      "adcode": "371427"
+    },
+    {
+      "id": "371482",
+      "name": "禹城市",
+      "osmRelationId": "5679934",
+      "adcode": "371482"
+    }
+  ],
+  "parentRelationId": "3485982",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "371481",
+      "osmRelationId": "3513344",
+      "name": "乐陵市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080998"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "371423",
+      "osmRelationId": "3513345",
+      "name": "庆云县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081542"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "371402",
+      "osmRelationId": "5679926",
+      "name": "德城区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "371403",
+      "osmRelationId": "5679927",
+      "name": "陵城区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5612032258"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "371424",
+      "osmRelationId": "5679928",
+      "name": "临邑县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "371422",
+      "osmRelationId": "5679929",
+      "name": "宁津县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4619359115"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "371426",
+      "osmRelationId": "5679930",
+      "name": "平原县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081556"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "371425",
+      "osmRelationId": "5679931",
+      "name": "齐河县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081497"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "371428",
+      "osmRelationId": "5679932",
+      "name": "武城县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082231"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "371427",
+      "osmRelationId": "5679933",
+      "name": "夏津县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082164"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "371482",
+      "osmRelationId": "5679934",
+      "name": "禹城市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082347"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

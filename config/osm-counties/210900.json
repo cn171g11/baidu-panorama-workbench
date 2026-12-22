@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "210900",
+  "cityName": "阜新市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:26:43Z",
+  "parentTimestamp": "2026-12-21T16:26:43Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "feaa7975834823057e06392cb65f486ce459955a69f815e20f427fca1b719d1f",
+  "parentRawSha256": "6c288989ccb0937011e3bbc59049ea7edcf91cf5e2b8e1cb3d472e169684f02c",
+  "sha256": "3f11446d904a41ae7733aaefff56750e18850507cb5d95f5ca90fe66841e4101",
+  "bytes": 213277,
+  "parentBytes": 92793,
+  "parentSha256": "2270b7ad29f69931fab1f779ef7bc2c564ec14c7716d873c69230e78c0489bc1",
+  "countyRelations": [
+    {
+      "id": "210921",
+      "name": "阜新蒙古族自治县",
+      "osmRelationId": "2769801",
+      "adcode": "210921"
+    },
+    {
+      "id": "210922",
+      "name": "彰武县",
+      "osmRelationId": "2769802",
+      "adcode": "210922"
+    },
+    {
+      "id": "210902",
+      "name": "海州区",
+      "osmRelationId": "5645095",
+      "adcode": "210902"
+    },
+    {
+      "id": "210905",
+      "name": "清河门区",
+      "osmRelationId": "5645096",
+      "adcode": "210905"
+    },
+    {
+      "id": "210904",
+      "name": "太平区",
+      "osmRelationId": "5645097",
+      "adcode": "210904"
+    },
+    {
+      "id": "210911",
+      "name": "细河区",
+      "osmRelationId": "5645098",
+      "adcode": "210911"
+    },
+    {
+      "id": "210903",
+      "name": "新邱区",
+      "osmRelationId": "5645099",
+      "adcode": "210903"
+    }
+  ],
+  "parentRelationId": "2769803",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "210900",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "210921",
+      "osmRelationId": "2769801",
+      "name": "阜新蒙古族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2861322046"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "210922",
+      "osmRelationId": "2769802",
+      "name": "彰武县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3071219883"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "210902",
+      "osmRelationId": "5645095",
+      "name": "海州区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "11016058197"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "210905",
+      "osmRelationId": "5645096",
+      "name": "清河门区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739042"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "210904",
+      "osmRelationId": "5645097",
+      "name": "太平区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "11016058202"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "210911",
+      "osmRelationId": "5645098",
+      "name": "细河区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "11016058200"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "210903",
+      "osmRelationId": "5645099",
+      "name": "新邱区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "11016058204"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

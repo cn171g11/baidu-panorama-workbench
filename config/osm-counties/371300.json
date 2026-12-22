@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "371300",
+  "cityName": "临沂市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:42:02Z",
+  "parentTimestamp": "2026-12-21T16:42:02Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "7fd7a0e8d1e9e636f9a7e943f95b7c61b1275754e993c69c32818afffe56b765",
+  "parentRawSha256": "01d1a77445ac1719e089ee5c6c9ee34f473c097cab43bec32373eb0b4f1d1417",
+  "sha256": "9c4ceb5b658cacabf3e2c92cc3d1e6ce93b05b41036dddc1ff20b25e8c0e0ce2",
+  "bytes": 598863,
+  "parentBytes": 186970,
+  "parentSha256": "57a1fa67aca84f07394a0acd1d4e7617040170ada4ad8f6b490e773469d1b738",
+  "countyRelations": [
+    {
+      "id": "osm-r2812928",
+      "name": "兰山区",
+      "osmRelationId": "2812928",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2812973",
+      "name": "河东区",
+      "osmRelationId": "2812973",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2813096",
+      "name": "罗庄区",
+      "osmRelationId": "2813096",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2813154",
+      "name": "郯城县",
+      "osmRelationId": "2813154",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2813428",
+      "name": "莒南县",
+      "osmRelationId": "2813428",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2813438",
+      "name": "临沭县",
+      "osmRelationId": "2813438",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2813535",
+      "name": "沂水县",
+      "osmRelationId": "2813535",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2813540",
+      "name": "沂南县",
+      "osmRelationId": "2813540",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2813628",
+      "name": "蒙阴县",
+      "osmRelationId": "2813628",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2813629",
+      "name": "平邑县",
+      "osmRelationId": "2813629",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2813657",
+      "name": "兰陵县",
+      "osmRelationId": "2813657",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2813696",
+      "name": "费县",
+      "osmRelationId": "2813696",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "2801712",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r2812928",
+      "osmRelationId": "2812928",
+      "name": "兰山区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244085050"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2812973",
+      "osmRelationId": "2812973",
+      "name": "河东区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244085056"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2813096",
+      "osmRelationId": "2813096",
+      "name": "罗庄区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r2813154",
+      "osmRelationId": "2813154",
+      "name": "郯城县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739076"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2813428",
+      "osmRelationId": "2813428",
+      "name": "莒南县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739077"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2813438",
+      "osmRelationId": "2813438",
+      "name": "临沭县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739078"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2813535",
+      "osmRelationId": "2813535",
+      "name": "沂水县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082279"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2813540",
+      "osmRelationId": "2813540",
+      "name": "沂南县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739058"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2813628",
+      "osmRelationId": "2813628",
+      "name": "蒙阴县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081199"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2813629",
+      "osmRelationId": "2813629",
+      "name": "平邑县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739063"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2813657",
+      "osmRelationId": "2813657",
+      "name": "兰陵县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2135624299"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2813696",
+      "osmRelationId": "2813696",
+      "name": "费县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244078946"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

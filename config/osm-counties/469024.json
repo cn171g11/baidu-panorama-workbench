@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "469024",
+  "cityName": "临高县",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:22:36Z",
+  "parentTimestamp": "2026-12-21T16:22:36Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "6b5adee7886b57e96fc80eec81d4d284b48ff8bb653a8b3e88c20f7c003d6645",
+  "parentRawSha256": "dc77a285936fd623c6724349a2ab2fa492aa59047f5db140339886b035d91eaf",
+  "sha256": "b5549abb44538d513a97f608ca769722ac9a8b79fdbd30866c63494a3cdc755c",
+  "bytes": 7304,
+  "parentBytes": 7262,
+  "parentSha256": "849a8e0f1c3f396b400beae027a9271b4f5f9d4582f6093820f22bc61fabab15",
+  "countyRelations": [
+    {
+      "id": "osm-r2784615",
+      "name": "临高县",
+      "osmRelationId": "2784615",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "2784615",
+  "parentAdminLevel": 6,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r2784615",
+      "osmRelationId": "2784615",
+      "name": "临高县",
+      "status": "associated",
+      "basis": "parent-relation-self",
+      "adminCentreRefs": [
+        "4531946570"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

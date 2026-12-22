@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "222400",
+  "cityName": "延边朝鲜族自治州",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:28:50Z",
+  "parentTimestamp": "2026-12-21T16:28:50Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "48b95608b03f0df33c6bf122223958269e264bff190a088497e1e918ae58bbe9",
+  "parentRawSha256": "a0866baec965d0e6477eada9fc1e4d4b03d241d70438cec56abb0b7dd0b59a93",
+  "sha256": "d8c572d009f42e9ff87b78ad25a387b6477de299f08079b738f376dee0eb1adc",
+  "bytes": 606397,
+  "parentBytes": 333276,
+  "parentSha256": "732e3c1a0f4de6e81d6d8082572d3c6e0cd9573cf2ccbaf9ac4bdd3f63f3aa9a",
+  "countyRelations": [
+    {
+      "id": "osm-r2761933",
+      "name": "安图县",
+      "osmRelationId": "2761933",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2761934",
+      "name": "敦化市",
+      "osmRelationId": "2761934",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2761935",
+      "name": "和龙市",
+      "osmRelationId": "2761935",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2761936",
+      "name": "珲春市",
+      "osmRelationId": "2761936",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2761937",
+      "name": "龙井市",
+      "osmRelationId": "2761937",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2761938",
+      "name": "图们市",
+      "osmRelationId": "2761938",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2761939",
+      "name": "汪清县",
+      "osmRelationId": "2761939",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2761940",
+      "name": "延吉市",
+      "osmRelationId": "2761940",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "2761941",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r2761933",
+      "osmRelationId": "2761933",
+      "name": "安图县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1590460666"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2761934",
+      "osmRelationId": "2761934",
+      "name": "敦化市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244078642"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2761935",
+      "osmRelationId": "2761935",
+      "name": "和龙市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080488"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2761936",
+      "osmRelationId": "2761936",
+      "name": "珲春市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080667"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2761937",
+      "osmRelationId": "2761937",
+      "name": "龙井市",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r2761938",
+      "osmRelationId": "2761938",
+      "name": "图们市",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r2761939",
+      "osmRelationId": "2761939",
+      "name": "汪清县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081996"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2761940",
+      "osmRelationId": "2761940",
+      "name": "延吉市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082273"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

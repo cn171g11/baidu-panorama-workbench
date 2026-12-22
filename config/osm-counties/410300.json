@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "410300",
+  "cityName": "洛阳市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:17:29Z",
+  "parentTimestamp": "2026-12-21T16:17:29Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "b404b7a15689e9cc130663a044839d4888d204a69a6d37b1bd5477b0f988e239",
+  "parentRawSha256": "f06294c81ca490f8265cc9694fec09afe7bd47b389bca1683fc83cdbd5b99d2c",
+  "sha256": "132171fe85e2c78e4e83c300bf03158d0ccb57ce75110d015e96984551fd7493",
+  "bytes": 574461,
+  "parentBytes": 195051,
+  "parentSha256": "624e0c1be1ff9bd530f83207c20ff9e88f61d015d6596fa257eaedf54c991709",
+  "countyRelations": [
+    {
+      "id": "410300",
+      "name": "洛宁县",
+      "osmRelationId": "3246483",
+      "adcode": "410300"
+    },
+    {
+      "id": "410324",
+      "name": "栾川县",
+      "osmRelationId": "2992168",
+      "adcode": "410324"
+    },
+    {
+      "id": "410323",
+      "name": "新安县",
+      "osmRelationId": "2993026",
+      "adcode": "410323"
+    },
+    {
+      "id": "410304",
+      "name": "瀍河回族区",
+      "osmRelationId": "3246478",
+      "adcode": "410304"
+    },
+    {
+      "id": "410305",
+      "name": "涧西区",
+      "osmRelationId": "3246479",
+      "adcode": "410305"
+    },
+    {
+      "id": "410302",
+      "name": "老城区",
+      "osmRelationId": "3246481",
+      "adcode": "410302"
+    },
+    {
+      "id": "410311",
+      "name": "洛龙区",
+      "osmRelationId": "3246482",
+      "adcode": "410311"
+    },
+    {
+      "id": "osm-r3246484",
+      "name": "孟津区",
+      "osmRelationId": "3246484",
+      "adcode": null
+    },
+    {
+      "id": "410326",
+      "name": "汝阳县",
+      "osmRelationId": "3246485",
+      "adcode": "410326"
+    },
+    {
+      "id": "410325",
+      "name": "嵩县",
+      "osmRelationId": "3246486",
+      "adcode": "410325"
+    },
+    {
+      "id": "410303",
+      "name": "西工区",
+      "osmRelationId": "3246487",
+      "adcode": "410303"
+    },
+    {
+      "id": "410381",
+      "name": "偃师区",
+      "osmRelationId": "3246488",
+      "adcode": "410381"
+    },
+    {
+      "id": "410329",
+      "name": "伊川县",
+      "osmRelationId": "3246489",
+      "adcode": "410329"
+    },
+    {
+      "id": "410327",
+      "name": "宜阳县",
+      "osmRelationId": "3246490",
+      "adcode": "410327"
+    }
+  ],
+  "parentRelationId": "3246491",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "410300",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "410300",
+      "osmRelationId": "3246483",
+      "name": "洛宁县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081265"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410324",
+      "osmRelationId": "2992168",
+      "name": "栾川县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3617056000"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410323",
+      "osmRelationId": "2993026",
+      "name": "新安县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3026308619"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410304",
+      "osmRelationId": "3246478",
+      "name": "瀍河回族区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084879"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410305",
+      "osmRelationId": "3246479",
+      "name": "涧西区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2993388483"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410302",
+      "osmRelationId": "3246481",
+      "name": "老城区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084738"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410311",
+      "osmRelationId": "3246482",
+      "name": "洛龙区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6752739275"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3246484",
+      "osmRelationId": "3246484",
+      "name": "孟津区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3046782218"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410326",
+      "osmRelationId": "3246485",
+      "name": "汝阳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1577895119"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410325",
+      "osmRelationId": "3246486",
+      "name": "嵩县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081870"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410303",
+      "osmRelationId": "3246487",
+      "name": "西工区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084730"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410381",
+      "osmRelationId": "3246488",
+      "name": "偃师区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082261"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410329",
+      "osmRelationId": "3246489",
+      "name": "伊川县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1580775898"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410327",
+      "osmRelationId": "3246490",
+      "name": "宜阳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3233052462"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

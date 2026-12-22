@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "532800",
+  "cityName": "西双版纳傣族自治州",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:59:21Z",
+  "parentTimestamp": "2026-12-21T16:59:21Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "c5f0630d70b0f656b628320d62e3498d267e8c61ed8cb878c9d9ee14b5245971",
+  "parentRawSha256": "4b4d35344b4c9f462f08fdcb8429a5daec0aa73046a120938c8fc888c7722fec",
+  "sha256": "6109ed137f2adfd95931be6d8ba0ae621bfd95bf7079f3ee4e078436ff5e242c",
+  "bytes": 253687,
+  "parentBytes": 158134,
+  "parentSha256": "ab1fc10346af2684dc4775f4021ed3d3ba096a5ac50c4cc910f3efd1d27115f3",
+  "countyRelations": [
+    {
+      "id": "532822",
+      "name": "勐海县",
+      "osmRelationId": "2715427",
+      "adcode": "532822"
+    },
+    {
+      "id": "532823",
+      "name": "勐腊县",
+      "osmRelationId": "2715428",
+      "adcode": "532823"
+    },
+    {
+      "id": "532801",
+      "name": "景洪市",
+      "osmRelationId": "5339226",
+      "adcode": "532801"
+    }
+  ],
+  "parentRelationId": "2715398",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "532800",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "532822",
+      "osmRelationId": "2715427",
+      "name": "勐海县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "469626042"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "532823",
+      "osmRelationId": "2715428",
+      "name": "勐腊县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "469626059"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "532801",
+      "osmRelationId": "5339226",
+      "name": "景洪市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "469623440"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

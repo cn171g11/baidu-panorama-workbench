@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "659006",
+  "cityName": "铁门关市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:38:02Z",
+  "parentTimestamp": "2026-12-21T16:38:02Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "b6e4471cc6e52e00ed262f7d9cec17eed1db02fa2a46df61bf9e0734dc45f24f",
+  "parentRawSha256": "8afd01f121eea4b9ab47cac148b03cf9a7778bc01fe4ed648bcf3f54df4760ad",
+  "sha256": "98376a8f329cad37ba7542ba0f00b3d8e174ef87041f23e9a00052ba86921dca",
+  "bytes": 53513,
+  "parentBytes": 53471,
+  "parentSha256": "031bc770bf5850503647aa4820b45f13a2092a13f43b76867f2d8cb3cc2f02cf",
+  "countyRelations": [
+    {
+      "id": "osm-r7002046",
+      "name": "铁门关市",
+      "osmRelationId": "7002046",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "7002046",
+  "parentAdminLevel": 6,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r7002046",
+      "osmRelationId": "7002046",
+      "name": "铁门关市",
+      "status": "associated",
+      "basis": "parent-relation-self",
+      "adminCentreRefs": [
+        "3248854396"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

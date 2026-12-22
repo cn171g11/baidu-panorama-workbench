@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "632300",
+  "cityName": "黄南藏族自治州",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T17:03:20Z",
+  "parentTimestamp": "2026-12-21T17:03:20Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "e25c7428c207c041b634cee4ff70d13c3a55c1ce6bfb2659eeb7e0b1037900a0",
+  "parentRawSha256": "6747d8c55d60a45c2ab1f360c14b2a6a23219002c60cc8482571906fec83e4d3",
+  "sha256": "6a9a1a243ced20a7ad60d5ed12424b94a4e294d8252c5b822e8806c1a005a373",
+  "bytes": 261484,
+  "parentBytes": 198198,
+  "parentSha256": "ab6bb493358c713f8ec6d7eb01c70405e062aa0fcde8db913871e946e6e3d7f2",
+  "countyRelations": [
+    {
+      "id": "632324",
+      "name": "河南蒙古族自治县",
+      "osmRelationId": "4467007",
+      "adcode": "632324"
+    },
+    {
+      "id": "632322",
+      "name": "尖扎县",
+      "osmRelationId": "4467008",
+      "adcode": "632322"
+    },
+    {
+      "id": "632301",
+      "name": "同仁市",
+      "osmRelationId": "4467009",
+      "adcode": "632301"
+    },
+    {
+      "id": "632323",
+      "name": "泽库县",
+      "osmRelationId": "4467010",
+      "adcode": "632323"
+    }
+  ],
+  "parentRelationId": "2707864",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "632324",
+      "osmRelationId": "4467007",
+      "name": "河南蒙古族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "9210269933"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "632322",
+      "osmRelationId": "4467008",
+      "name": "尖扎县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "632301",
+      "osmRelationId": "4467009",
+      "name": "同仁市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4923622905"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "632323",
+      "osmRelationId": "4467010",
+      "name": "泽库县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4923623440"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

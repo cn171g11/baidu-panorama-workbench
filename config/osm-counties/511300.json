@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "511300",
+  "cityName": "南充市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T17:04:27Z",
+  "parentTimestamp": "2026-12-21T17:04:27Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "154863b1d3fac4b43a7fbd35bd4c76048e8ad77fa0ea2a24264ba7b6a124c4c1",
+  "parentRawSha256": "e7678889272924d90be467e8adcb6c182a81b945333b8f0a28cb22df8530ba47",
+  "sha256": "b20c90370d0a5f7d5e75c9799bc7ef693d9af03ed68599cbac1f727a5cfda797",
+  "bytes": 329991,
+  "parentBytes": 87446,
+  "parentSha256": "a16965ed1c5bfd7963622840c18d5a84a89dc8fc0dd2b9e6101d31c29ae6f962",
+  "countyRelations": [
+    {
+      "id": "511303",
+      "name": "高坪区",
+      "osmRelationId": "2787928",
+      "adcode": "511303"
+    },
+    {
+      "id": "osm-r2787929",
+      "name": "嘉陵区",
+      "osmRelationId": "2787929",
+      "adcode": null
+    },
+    {
+      "id": "511381",
+      "name": "阆中市",
+      "osmRelationId": "2787930",
+      "adcode": "511381"
+    },
+    {
+      "id": "511321",
+      "name": "南部县",
+      "osmRelationId": "2787931",
+      "adcode": "511321"
+    },
+    {
+      "id": "511323",
+      "name": "蓬安县",
+      "osmRelationId": "2787932",
+      "adcode": "511323"
+    },
+    {
+      "id": "511302",
+      "name": "顺庆区",
+      "osmRelationId": "2787933",
+      "adcode": "511302"
+    },
+    {
+      "id": "511325",
+      "name": "西充县",
+      "osmRelationId": "2787934",
+      "adcode": "511325"
+    },
+    {
+      "id": "511324",
+      "name": "仪陇县",
+      "osmRelationId": "2787935",
+      "adcode": "511324"
+    },
+    {
+      "id": "511322",
+      "name": "营山县",
+      "osmRelationId": "2787936",
+      "adcode": "511322"
+    }
+  ],
+  "parentRelationId": "2787937",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "511300",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "511303",
+      "osmRelationId": "2787928",
+      "name": "高坪区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "7179502075"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2787929",
+      "osmRelationId": "2787929",
+      "name": "嘉陵区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "7177214606"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511381",
+      "osmRelationId": "2787930",
+      "name": "阆中市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081009"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511321",
+      "osmRelationId": "2787931",
+      "name": "南部县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3489134123"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511323",
+      "osmRelationId": "2787932",
+      "name": "蓬安县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5319718634"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511302",
+      "osmRelationId": "2787933",
+      "name": "顺庆区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "7197501117"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511325",
+      "osmRelationId": "2787934",
+      "name": "西充县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082108"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511324",
+      "osmRelationId": "2787935",
+      "name": "仪陇县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3164000792"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511322",
+      "osmRelationId": "2787936",
+      "name": "营山县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082289"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

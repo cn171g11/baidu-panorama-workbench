@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "450800",
+  "cityName": "贵港市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:51:06Z",
+  "parentTimestamp": "2026-12-21T16:51:06Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "31407d84842009a903446ca13807fb57d4faafb973af86c9a3a3ed2a523a7f00",
+  "parentRawSha256": "cc3c3bb8513c3958ae279eabf9008decb757546bb8316b102697547b3ff1b65b",
+  "sha256": "b6a1919a1be652e663da82fc6958a749f5c6bab6dd2a62624440d9c6391abbf6",
+  "bytes": 487378,
+  "parentBytes": 322772,
+  "parentSha256": "b56152e1794df3f89dbc9e07a4c7982a9e05c85847dabe2e0a1d6c7dbf2c69c2",
+  "countyRelations": [
+    {
+      "id": "450802",
+      "name": "港北区",
+      "osmRelationId": "2776270",
+      "adcode": "450802"
+    },
+    {
+      "id": "450803",
+      "name": "港南区",
+      "osmRelationId": "2776271",
+      "adcode": "450803"
+    },
+    {
+      "id": "450881",
+      "name": "桂平市",
+      "osmRelationId": "2776272",
+      "adcode": "450881"
+    },
+    {
+      "id": "450821",
+      "name": "平南县",
+      "osmRelationId": "2776273",
+      "adcode": "450821"
+    },
+    {
+      "id": "450804",
+      "name": "覃塘区",
+      "osmRelationId": "2776274",
+      "adcode": "450804"
+    }
+  ],
+  "parentRelationId": "2776275",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "450800",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "450802",
+      "osmRelationId": "2776270",
+      "name": "港北区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5154652173"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "450803",
+      "osmRelationId": "2776271",
+      "name": "港南区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739752"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "450881",
+      "osmRelationId": "2776272",
+      "name": "桂平市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080400"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "450821",
+      "osmRelationId": "2776273",
+      "name": "平南县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081572"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "450804",
+      "osmRelationId": "2776274",
+      "name": "覃塘区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

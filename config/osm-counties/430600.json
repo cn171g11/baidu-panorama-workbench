@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "430600",
+  "cityName": "岳阳市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:45:02Z",
+  "parentTimestamp": "2026-12-21T16:45:02Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "e91547b0e719dfc41123894e8b025b7466f377ae3b39a4aa3f181865e08db756",
+  "parentRawSha256": "65479ec8cb0f50623ecb385b6d932ef659acacb596d34e20181377168dd85daf",
+  "sha256": "f780891d73d265f33f1aba2969aa7c9c2e78a94e87e2ae1774be7c76f2c340cd",
+  "bytes": 542105,
+  "parentBytes": 115811,
+  "parentSha256": "30164402a4540a3ba553797611a6b13a3bf87e2c42f1f6782c5d74aba8f126ec",
+  "countyRelations": [
+    {
+      "id": "430681",
+      "name": "汨罗市",
+      "osmRelationId": "3202464",
+      "adcode": "430681"
+    },
+    {
+      "id": "430626",
+      "name": "平江县",
+      "osmRelationId": "3202465",
+      "adcode": "430626"
+    },
+    {
+      "id": "430624",
+      "name": "湘阴县",
+      "osmRelationId": "3202466",
+      "adcode": "430624"
+    },
+    {
+      "id": "430623",
+      "name": "华容县",
+      "osmRelationId": "4483937",
+      "adcode": "430623"
+    },
+    {
+      "id": "430611",
+      "name": "君山区",
+      "osmRelationId": "4483938",
+      "adcode": "430611"
+    },
+    {
+      "id": "430682",
+      "name": "临湘市",
+      "osmRelationId": "4483939",
+      "adcode": "430682"
+    },
+    {
+      "id": "osm-r4483940",
+      "name": "岳阳县",
+      "osmRelationId": "4483940",
+      "adcode": null
+    },
+    {
+      "id": "osm-r4483941",
+      "name": "岳阳楼区",
+      "osmRelationId": "4483941",
+      "adcode": null
+    },
+    {
+      "id": "430603",
+      "name": "云溪区",
+      "osmRelationId": "4483942",
+      "adcode": "430603"
+    }
+  ],
+  "parentRelationId": "3202467",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "430600",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "430681",
+      "osmRelationId": "3202464",
+      "name": "汨罗市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081203"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "430626",
+      "osmRelationId": "3202465",
+      "name": "平江县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5116275847"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "430624",
+      "osmRelationId": "3202466",
+      "name": "湘阴县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082122"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "430623",
+      "osmRelationId": "4483937",
+      "name": "华容县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4780761288"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "430611",
+      "osmRelationId": "4483938",
+      "name": "君山区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082751"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "430682",
+      "osmRelationId": "4483939",
+      "name": "临湘市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081056"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r4483940",
+      "osmRelationId": "4483940",
+      "name": "岳阳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4428771522"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r4483941",
+      "osmRelationId": "4483941",
+      "name": "岳阳楼区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082750"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "430603",
+      "osmRelationId": "4483942",
+      "name": "云溪区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4583070223"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

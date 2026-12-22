@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "440200",
+  "cityName": "韶关市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:47:05Z",
+  "parentTimestamp": "2026-12-21T16:47:05Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "f5fcdbae666ed585bce7d7134059bbac1b58a48206d58e15539c3566f5bba888",
+  "parentRawSha256": "951d3b3f34c0ba6e9af8cafdbefbc501ceb20a5b061413116dad0c7d8855f091",
+  "sha256": "6223a2ed0fea5e67eb98868f9d96ab44c963746f5f4f99b6a3a039a000f97012",
+  "bytes": 953553,
+  "parentBytes": 440701,
+  "parentSha256": "cc8d028c4d377c87b826b026ff15ab55751fb9b91102c9d25671b0143626b4c2",
+  "countyRelations": [
+    {
+      "id": "osm-r3124098",
+      "name": "乐昌市",
+      "osmRelationId": "3124098",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3124099",
+      "name": "乳源瑶族自治县",
+      "osmRelationId": "3124099",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3203986",
+      "name": "南雄市",
+      "osmRelationId": "3203986",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3203987",
+      "name": "曲江区",
+      "osmRelationId": "3203987",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3203988",
+      "name": "仁化县",
+      "osmRelationId": "3203988",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3203989",
+      "name": "始兴县",
+      "osmRelationId": "3203989",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3203990",
+      "name": "翁源县",
+      "osmRelationId": "3203990",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3203991",
+      "name": "武江区",
+      "osmRelationId": "3203991",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3203992",
+      "name": "新丰县",
+      "osmRelationId": "3203992",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3203993",
+      "name": "浈江区",
+      "osmRelationId": "3203993",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3203994",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3124098",
+      "osmRelationId": "3124098",
+      "name": "乐昌市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081008"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3124099",
+      "osmRelationId": "3124099",
+      "name": "乳源瑶族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081707"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3203986",
+      "osmRelationId": "3203986",
+      "name": "南雄市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081468"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3203987",
+      "osmRelationId": "3203987",
+      "name": "曲江区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081717"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3203988",
+      "osmRelationId": "3203988",
+      "name": "仁化县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5072664528"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3203989",
+      "osmRelationId": "3203989",
+      "name": "始兴县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081883"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3203990",
+      "osmRelationId": "3203990",
+      "name": "翁源县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5042068299"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3203991",
+      "osmRelationId": "3203991",
+      "name": "武江区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739711"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3203992",
+      "osmRelationId": "3203992",
+      "name": "新丰县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5354838044"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3203993",
+      "osmRelationId": "3203993",
+      "name": "浈江区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244085024"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

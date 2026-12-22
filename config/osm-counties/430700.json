@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "430700",
+  "cityName": "常德市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:45:02Z",
+  "parentTimestamp": "2026-12-21T16:46:04Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "07594dec93b6095f940716b603eb2f3dacdc1ffef655b19cc447edc80c6c7ec9",
+  "parentRawSha256": "1510b37354b1fac5493cb80cbe84d45df460c15f3403c2327f8b69e72c398e96",
+  "sha256": "f5d457f4ccd1437fb4722977d80a29c975f162999616b1f5ed16a819e9a2efd3",
+  "bytes": 275713,
+  "parentBytes": 88053,
+  "parentSha256": "9935238ae1f9d321a44f8f38fd1f8115910814b0db8d1a9ae1c3a8df25ee7e37",
+  "countyRelations": [
+    {
+      "id": "430725",
+      "name": "桃源县",
+      "osmRelationId": "3152417",
+      "adcode": "430725"
+    },
+    {
+      "id": "430726",
+      "name": "石门县",
+      "osmRelationId": "3152925",
+      "adcode": "430726"
+    },
+    {
+      "id": "430721",
+      "name": "安乡县",
+      "osmRelationId": "3161350",
+      "adcode": "430721"
+    },
+    {
+      "id": "430703",
+      "name": "鼎城区",
+      "osmRelationId": "3161351",
+      "adcode": "430703"
+    },
+    {
+      "id": "430722",
+      "name": "汉寿县",
+      "osmRelationId": "3161352",
+      "adcode": "430722"
+    },
+    {
+      "id": "430781",
+      "name": "津市市",
+      "osmRelationId": "3161356",
+      "adcode": "430781"
+    },
+    {
+      "id": "430723",
+      "name": "澧县",
+      "osmRelationId": "3161357",
+      "adcode": "430723"
+    },
+    {
+      "id": "430724",
+      "name": "临澧县",
+      "osmRelationId": "3161358",
+      "adcode": "430724"
+    },
+    {
+      "id": "430702",
+      "name": "武陵区",
+      "osmRelationId": "3161359",
+      "adcode": "430702"
+    }
+  ],
+  "parentRelationId": "3161246",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "430700",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "430725",
+      "osmRelationId": "3152417",
+      "name": "桃源县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081807"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "430726",
+      "osmRelationId": "3152925",
+      "name": "石门县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081886"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "430721",
+      "osmRelationId": "3161350",
+      "name": "安乡县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244075977"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "430703",
+      "osmRelationId": "3161351",
+      "name": "鼎城区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082748"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "430722",
+      "osmRelationId": "3161352",
+      "name": "汉寿县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1613124732"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "430781",
+      "osmRelationId": "3161356",
+      "name": "津市市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080800"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "430723",
+      "osmRelationId": "3161357",
+      "name": "澧县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4879726090"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "430724",
+      "osmRelationId": "3161358",
+      "name": "临澧县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1612906143"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "430702",
+      "osmRelationId": "3161359",
+      "name": "武陵区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082694"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "511100",
+  "cityName": "乐山市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T17:03:20Z",
+  "parentTimestamp": "2026-12-21T17:03:20Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "98b09c1d4cdadc6c042d2a90b81cc5f14289daf0abc3a599fa7d6950fb1c0594",
+  "parentRawSha256": "4113535fcb39471eb24731ff358b70cd6f5034857209f51ceb948955a236c7fa",
+  "sha256": "2fbad97dfbcdfa1fe6d245eb6e3d1fe8a147f7bbcf1b9315fbdc576edd329055",
+  "bytes": 200680,
+  "parentBytes": 98023,
+  "parentSha256": "2a2b2001562a3950176bbea94af445a061c3bc6f89f8232b50f44907cda4f5f7",
+  "countyRelations": [
+    {
+      "id": "511132",
+      "name": "峨边彝族自治县",
+      "osmRelationId": "2789881",
+      "adcode": "511132"
+    },
+    {
+      "id": "511181",
+      "name": "峨眉山市",
+      "osmRelationId": "2789882",
+      "adcode": "511181"
+    },
+    {
+      "id": "osm-r2789883",
+      "name": "夹江县",
+      "osmRelationId": "2789883",
+      "adcode": null
+    },
+    {
+      "id": "511124",
+      "name": "井研县",
+      "osmRelationId": "2789884",
+      "adcode": "511124"
+    },
+    {
+      "id": "511113",
+      "name": "金口河区",
+      "osmRelationId": "2789885",
+      "adcode": "511113"
+    },
+    {
+      "id": "511133",
+      "name": "马边彝族自治县",
+      "osmRelationId": "2789886",
+      "adcode": "511133"
+    },
+    {
+      "id": "osm-r2789887",
+      "name": "沐川县",
+      "osmRelationId": "2789887",
+      "adcode": null
+    },
+    {
+      "id": "511123",
+      "name": "犍为县",
+      "osmRelationId": "2789888",
+      "adcode": "511123"
+    },
+    {
+      "id": "511111",
+      "name": "沙湾区",
+      "osmRelationId": "2789889",
+      "adcode": "511111"
+    },
+    {
+      "id": "511102",
+      "name": "市中区",
+      "osmRelationId": "2789890",
+      "adcode": "511102"
+    },
+    {
+      "id": "511112",
+      "name": "五通桥区",
+      "osmRelationId": "2789891",
+      "adcode": "511112"
+    }
+  ],
+  "parentRelationId": "2789892",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "511100",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "511132",
+      "osmRelationId": "2789881",
+      "name": "峨边彝族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1588514346"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511181",
+      "osmRelationId": "2789882",
+      "name": "峨眉山市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2703828458"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2789883",
+      "osmRelationId": "2789883",
+      "name": "夹江县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080760"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511124",
+      "osmRelationId": "2789884",
+      "name": "井研县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1494925103"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511113",
+      "osmRelationId": "2789885",
+      "name": "金口河区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4518550913"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511133",
+      "osmRelationId": "2789886",
+      "name": "马边彝族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4362865456"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2789887",
+      "osmRelationId": "2789887",
+      "name": "沐川县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2371597441"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511123",
+      "osmRelationId": "2789888",
+      "name": "犍为县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081589"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511111",
+      "osmRelationId": "2789889",
+      "name": "沙湾区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1588514489"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511102",
+      "osmRelationId": "2789890",
+      "name": "市中区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740068"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511112",
+      "osmRelationId": "2789891",
+      "name": "五通桥区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083741"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

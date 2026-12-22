@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "433100",
+  "cityName": "湘西土家族苗族自治州",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:19:34Z",
+  "parentTimestamp": "2026-12-21T16:19:34Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "0141ea706691eaf2d2a6a311f638e57fb39d50b1e62ee3a91c2612ed47424f70",
+  "parentRawSha256": "e3c5d87f2a11bc50a09128acb96e2a6e21e82c91fca048e63c593892067aaeee",
+  "sha256": "1fbe523c70aa05c8d174503d9f200051259957bd7d1f7f21c0a671f571da9256",
+  "bytes": 150612,
+  "parentBytes": 92006,
+  "parentSha256": "bed8c50f806bbdb85b112224c0be24f251b73d3facba3ab5ab6b9591806f5cb3",
+  "countyRelations": [
+    {
+      "id": "433125",
+      "name": "保靖县",
+      "osmRelationId": "2972160",
+      "adcode": "433125"
+    },
+    {
+      "id": "433123",
+      "name": "凤凰县",
+      "osmRelationId": "2972161",
+      "adcode": "433123"
+    },
+    {
+      "id": "osm-r2972162",
+      "name": "古丈县",
+      "osmRelationId": "2972162",
+      "adcode": null
+    },
+    {
+      "id": "433124",
+      "name": "花垣县",
+      "osmRelationId": "2972163",
+      "adcode": "433124"
+    },
+    {
+      "id": "433101",
+      "name": "吉首市",
+      "osmRelationId": "2972164",
+      "adcode": "433101"
+    },
+    {
+      "id": "433130",
+      "name": "龙山县",
+      "osmRelationId": "2972165",
+      "adcode": "433130"
+    },
+    {
+      "id": "osm-r2972166",
+      "name": "泸溪县",
+      "osmRelationId": "2972166",
+      "adcode": null
+    },
+    {
+      "id": "433127",
+      "name": "永顺县",
+      "osmRelationId": "2972167",
+      "adcode": "433127"
+    }
+  ],
+  "parentRelationId": "2972168",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "433100",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "433125",
+      "osmRelationId": "2972160",
+      "name": "保靖县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244076570"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "433123",
+      "osmRelationId": "2972161",
+      "name": "凤凰县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "341697811"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2972162",
+      "osmRelationId": "2972162",
+      "name": "古丈县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4472293180"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "433124",
+      "osmRelationId": "2972163",
+      "name": "花垣县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080709"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "433101",
+      "osmRelationId": "2972164",
+      "name": "吉首市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080939"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "433130",
+      "osmRelationId": "2972165",
+      "name": "龙山县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081097"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2972166",
+      "osmRelationId": "2972166",
+      "name": "泸溪县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5168561795"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "433127",
+      "osmRelationId": "2972167",
+      "name": "永顺县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082369"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

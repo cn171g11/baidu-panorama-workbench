@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "450700",
+  "cityName": "钦州市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:51:06Z",
+  "parentTimestamp": "2026-12-21T16:51:06Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "76c976c4ec9f2adf18161f7fd9c5febc6f64b403f2731c5a5b66e37207964750",
+  "parentRawSha256": "6dd1815425f7fade215fc0435a7274a5b454aee27fcd396f97689822ccfa75b6",
+  "sha256": "5ff0a4459a3873284f1e53fea72431f213a02217ce667fa9294fe31aa99f7fa1",
+  "bytes": 399138,
+  "parentBytes": 149421,
+  "parentSha256": "1bf1a9ab84eeec23ac8aef08eb54cbf241000cdb82cb9372e95845cb0a341d3b",
+  "countyRelations": [
+    {
+      "id": "450721",
+      "name": "灵山县",
+      "osmRelationId": "2776293",
+      "adcode": "450721"
+    },
+    {
+      "id": "450722",
+      "name": "浦北县",
+      "osmRelationId": "2776294",
+      "adcode": "450722"
+    },
+    {
+      "id": "450703",
+      "name": "钦北区",
+      "osmRelationId": "2776295",
+      "adcode": "450703"
+    },
+    {
+      "id": "450702",
+      "name": "钦南区",
+      "osmRelationId": "2776296",
+      "adcode": "450702"
+    }
+  ],
+  "parentRelationId": "2776297",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "450700",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "450721",
+      "osmRelationId": "2776293",
+      "name": "灵山县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081150"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "450722",
+      "osmRelationId": "2776294",
+      "name": "浦北县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4237577154"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "450703",
+      "osmRelationId": "2776295",
+      "name": "钦北区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740050"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "450702",
+      "osmRelationId": "2776296",
+      "name": "钦南区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740049"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

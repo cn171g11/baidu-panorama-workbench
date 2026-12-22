@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "410100",
+  "cityName": "郑州市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:17:29Z",
+  "parentTimestamp": "2026-12-21T16:17:29Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "c1ea5fe1939737f56fb7321b64921b699544b6faa3d06a72dd42c2581324a8bc",
+  "parentRawSha256": "55faf272ee84d5b8d04c22b1c1e031bd7ec91e5ef6d6dcea801c9588c45836ae",
+  "sha256": "f3641d40404d529ce15fcc1af34d6d2ffd0ce38fc52dd7e99018bc5f571aa5f4",
+  "bytes": 394737,
+  "parentBytes": 134236,
+  "parentSha256": "06f5fe160dd2889dd7f13108b96334a5cf2e94e9c2e0cbf14d90f2de03201d9a",
+  "countyRelations": [
+    {
+      "id": "410185",
+      "name": "登封市",
+      "osmRelationId": "3283763",
+      "adcode": "410185"
+    },
+    {
+      "id": "410181",
+      "name": "巩义市",
+      "osmRelationId": "4566214",
+      "adcode": "410181"
+    },
+    {
+      "id": "osm-r4566223",
+      "name": "新密市",
+      "osmRelationId": "4566223",
+      "adcode": null
+    },
+    {
+      "id": "410184",
+      "name": "新郑市",
+      "osmRelationId": "4566225",
+      "adcode": "410184"
+    },
+    {
+      "id": "410122",
+      "name": "中牟县",
+      "osmRelationId": "4566253",
+      "adcode": "410122"
+    },
+    {
+      "id": "410104",
+      "name": "管城回族区",
+      "osmRelationId": "4566254",
+      "adcode": "410104"
+    },
+    {
+      "id": "410103",
+      "name": "二七区",
+      "osmRelationId": "4566386",
+      "adcode": "410103"
+    },
+    {
+      "id": "410102",
+      "name": "中原区",
+      "osmRelationId": "4566388",
+      "adcode": "410102"
+    },
+    {
+      "id": "410106",
+      "name": "上街区",
+      "osmRelationId": "4566389",
+      "adcode": "410106"
+    },
+    {
+      "id": "410182",
+      "name": "荥阳市",
+      "osmRelationId": "4566390",
+      "adcode": "410182"
+    },
+    {
+      "id": "410108",
+      "name": "惠济区",
+      "osmRelationId": "4566399",
+      "adcode": "410108"
+    },
+    {
+      "id": "osm-r4566400",
+      "name": "金水区",
+      "osmRelationId": "4566400",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3283765",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "410100",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "410185",
+      "osmRelationId": "3283763",
+      "name": "登封市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244078483"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410181",
+      "osmRelationId": "4566214",
+      "name": "巩义市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4934739879"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r4566223",
+      "osmRelationId": "4566223",
+      "name": "新密市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081222"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410184",
+      "osmRelationId": "4566225",
+      "name": "新郑市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082407"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410122",
+      "osmRelationId": "4566253",
+      "name": "中牟县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083137"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410104",
+      "osmRelationId": "4566254",
+      "name": "管城回族区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084747"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410103",
+      "osmRelationId": "4566386",
+      "name": "二七区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740014"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410102",
+      "osmRelationId": "4566388",
+      "name": "中原区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740013"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410106",
+      "osmRelationId": "4566389",
+      "name": "上街区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740015"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410182",
+      "osmRelationId": "4566390",
+      "name": "荥阳市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082377"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410108",
+      "osmRelationId": "4566399",
+      "name": "惠济区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084741"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r4566400",
+      "osmRelationId": "4566400",
+      "name": "金水区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

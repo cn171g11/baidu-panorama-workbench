@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "150200",
+  "cityName": "包头市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:38:02Z",
+  "parentTimestamp": "2026-12-21T16:38:02Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "09bdbf80d2fe5c7c187d7d4d102e616b99fc27e67307d525afa09312578fca8f",
+  "parentRawSha256": "91548f477913cc7ae1433ee83e57b4c3d9b2172a839007877541e18e66099f7f",
+  "sha256": "0047e71c0749be9dbc9b0bd83fceff5753c1e37c3a5a0da0630b0da1cdbeec98",
+  "bytes": 81900,
+  "parentBytes": 33570,
+  "parentSha256": "9e1fcb702936593fafe27fa07af0b4c5f421669ae5db63a54b05b56047c0dd9b",
+  "countyRelations": [
+    {
+      "id": "150206",
+      "name": "白云鄂博矿区",
+      "osmRelationId": "2752950",
+      "adcode": "150206"
+    },
+    {
+      "id": "150223",
+      "name": "达尔罕茂明安联合旗",
+      "osmRelationId": "2752951",
+      "adcode": "150223"
+    },
+    {
+      "id": "150222",
+      "name": "固阳县",
+      "osmRelationId": "2752952",
+      "adcode": "150222"
+    },
+    {
+      "id": "150221",
+      "name": "土默特右旗",
+      "osmRelationId": "2752953",
+      "adcode": "150221"
+    },
+    {
+      "id": "150202",
+      "name": "东河区",
+      "osmRelationId": "5660535",
+      "adcode": "150202"
+    },
+    {
+      "id": "150203",
+      "name": "昆都仑区",
+      "osmRelationId": "5660536",
+      "adcode": "150203"
+    },
+    {
+      "id": "150207",
+      "name": "九原区",
+      "osmRelationId": "5660537",
+      "adcode": "150207"
+    },
+    {
+      "id": "150204",
+      "name": "青山区",
+      "osmRelationId": "5660538",
+      "adcode": "150204"
+    },
+    {
+      "id": "150205",
+      "name": "石拐区",
+      "osmRelationId": "5660539",
+      "adcode": "150205"
+    }
+  ],
+  "parentRelationId": "2752954",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "150200",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "150206",
+      "osmRelationId": "2752950",
+      "name": "白云鄂博矿区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083433"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150223",
+      "osmRelationId": "2752951",
+      "name": "达尔罕茂明安联合旗",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5110371381"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150222",
+      "osmRelationId": "2752952",
+      "name": "固阳县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "150221",
+      "osmRelationId": "2752953",
+      "name": "土默特右旗",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "150202",
+      "osmRelationId": "5660535",
+      "name": "东河区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "150203",
+      "osmRelationId": "5660536",
+      "name": "昆都仑区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "150207",
+      "osmRelationId": "5660537",
+      "name": "九原区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083465"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "150204",
+      "osmRelationId": "5660538",
+      "name": "青山区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "150205",
+      "osmRelationId": "5660539",
+      "name": "石拐区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

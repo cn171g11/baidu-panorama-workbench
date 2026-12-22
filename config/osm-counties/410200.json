@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "410200",
+  "cityName": "开封市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:17:29Z",
+  "parentTimestamp": "2026-12-21T16:17:29Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "db90c5ba1cd867e61a8bc53d6084e9974aa691f50eadfefacce8badcaa4f9c80",
+  "parentRawSha256": "f9d09e356c57c3365db300149ade2f0389a4759813d74bc6f317f6106e5523d4",
+  "sha256": "d833ee5d86429ace7bdf4326e2b5441bd2223c2aefcde4ab0275e35ca8eaf0d0",
+  "bytes": 328468,
+  "parentBytes": 148892,
+  "parentSha256": "d39d3b6194b12e2373d405af9f472bcb10dee29f7f5ea53c1182ea2c8c0f50a7",
+  "countyRelations": [
+    {
+      "id": "410225",
+      "name": "兰考县",
+      "osmRelationId": "3283912",
+      "adcode": "410225"
+    },
+    {
+      "id": "410223",
+      "name": "尉氏县",
+      "osmRelationId": "4568279",
+      "adcode": "410223"
+    },
+    {
+      "id": "410222",
+      "name": "通许县",
+      "osmRelationId": "4568292",
+      "adcode": "410222"
+    },
+    {
+      "id": "410221",
+      "name": "杞县",
+      "osmRelationId": "4568305",
+      "adcode": "410221"
+    },
+    {
+      "id": "410212",
+      "name": "祥符区",
+      "osmRelationId": "4568336",
+      "adcode": "410212"
+    },
+    {
+      "id": "410202",
+      "name": "龙亭区",
+      "osmRelationId": "4568453",
+      "adcode": "410202"
+    },
+    {
+      "id": "410204",
+      "name": "鼓楼区",
+      "osmRelationId": "4568527",
+      "adcode": "410204"
+    },
+    {
+      "id": "410203",
+      "name": "顺河回族区",
+      "osmRelationId": "4568528",
+      "adcode": "410203"
+    },
+    {
+      "id": "410205",
+      "name": "禹王台区",
+      "osmRelationId": "4568529",
+      "adcode": "410205"
+    }
+  ],
+  "parentRelationId": "3283913",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "410200",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "410225",
+      "osmRelationId": "3283912",
+      "name": "兰考县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3858239544"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410223",
+      "osmRelationId": "4568279",
+      "name": "尉氏县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416757597"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410222",
+      "osmRelationId": "4568292",
+      "name": "通许县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082020"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410221",
+      "osmRelationId": "4568305",
+      "name": "杞县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081522"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410212",
+      "osmRelationId": "4568336",
+      "name": "祥符区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6696578299"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410202",
+      "osmRelationId": "4568453",
+      "name": "龙亭区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084754"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410204",
+      "osmRelationId": "4568527",
+      "name": "鼓楼区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6720456439"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410203",
+      "osmRelationId": "4568528",
+      "name": "顺河回族区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084743"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410205",
+      "osmRelationId": "4568529",
+      "name": "禹王台区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6720456437"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

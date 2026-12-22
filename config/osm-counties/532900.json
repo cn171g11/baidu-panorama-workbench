@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "532900",
+  "cityName": "大理白族自治州",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T17:00:18Z",
+  "parentTimestamp": "2026-12-21T17:00:18Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "aefad0d8aadbf259a6c3622db960cbc68879082c2d590d7e6849ba8cfe8b1672",
+  "parentRawSha256": "209ea7a351a6de4811688b263949428e36fb817e0a8a753c26a798b5eb5b87a4",
+  "sha256": "a0d68ca427cbd3c4c1503337b499fa13691f5015bd20543fb76cde9523aab5fb",
+  "bytes": 504951,
+  "parentBytes": 138300,
+  "parentSha256": "0f8c26e059c306078d08eb8f8fa013fd1fe3909aa3a39a4fc8c808f76576af09",
+  "countyRelations": [
+    {
+      "id": "532924",
+      "name": "宾川县",
+      "osmRelationId": "2727733",
+      "adcode": "532924"
+    },
+    {
+      "id": "532901",
+      "name": "大理市",
+      "osmRelationId": "2727734",
+      "adcode": "532901"
+    },
+    {
+      "id": "532930",
+      "name": "洱源县",
+      "osmRelationId": "2727735",
+      "adcode": "532930"
+    },
+    {
+      "id": "osm-r2727736",
+      "name": "鹤庆县",
+      "osmRelationId": "2727736",
+      "adcode": null
+    },
+    {
+      "id": "532931",
+      "name": "剑川县",
+      "osmRelationId": "2727737",
+      "adcode": "532931"
+    },
+    {
+      "id": "osm-r2727738",
+      "name": "弥渡县",
+      "osmRelationId": "2727738",
+      "adcode": null
+    },
+    {
+      "id": "532926",
+      "name": "南涧彝族自治县",
+      "osmRelationId": "2727739",
+      "adcode": "532926"
+    },
+    {
+      "id": "532927",
+      "name": "巍山彝族回族自治县",
+      "osmRelationId": "2727740",
+      "adcode": "532927"
+    },
+    {
+      "id": "532923",
+      "name": "祥云县",
+      "osmRelationId": "2727741",
+      "adcode": "532923"
+    },
+    {
+      "id": "532922",
+      "name": "漾濞彝族自治县",
+      "osmRelationId": "2727742",
+      "adcode": "532922"
+    },
+    {
+      "id": "osm-r2727743",
+      "name": "永平县",
+      "osmRelationId": "2727743",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2727744",
+      "name": "云龙县",
+      "osmRelationId": "2727744",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "2727745",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "532900",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "532924",
+      "osmRelationId": "2727733",
+      "name": "宾川县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "469622266"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "532901",
+      "osmRelationId": "2727734",
+      "name": "大理市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "11170026640"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "532930",
+      "osmRelationId": "2727735",
+      "name": "洱源县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4607771802"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2727736",
+      "osmRelationId": "2727736",
+      "name": "鹤庆县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "469623138"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "532931",
+      "osmRelationId": "2727737",
+      "name": "剑川县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "469623256"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2727738",
+      "osmRelationId": "2727738",
+      "name": "弥渡县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "469623965"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "532926",
+      "osmRelationId": "2727739",
+      "name": "南涧彝族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081383"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "532927",
+      "osmRelationId": "2727740",
+      "name": "巍山彝族回族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "469624766"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "532923",
+      "osmRelationId": "2727741",
+      "name": "祥云县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082120"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "532922",
+      "osmRelationId": "2727742",
+      "name": "漾濞彝族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "469625157"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2727743",
+      "osmRelationId": "2727743",
+      "name": "永平县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "469625554"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2727744",
+      "osmRelationId": "2727744",
+      "name": "云龙县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082775"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "210500",
+  "cityName": "本溪市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:26:43Z",
+  "parentTimestamp": "2026-12-21T16:26:43Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "cd0b61c09bd7610a8afaec587759f07b85203623f1c79b03339fe769867505df",
+  "parentRawSha256": "791e0b226c1d3553dd9966ee66bbd370c824fe2d798c49201a2e8924886e9de2",
+  "sha256": "6d141398eb2f87a45b7f97c9dae1ca216f513b2558727221ceb9da992dcfcb99",
+  "bytes": 168658,
+  "parentBytes": 71359,
+  "parentSha256": "548616c0d0a1fca7661cdac5b616408aa7dce08831d396219c3b88b719aaa911",
+  "countyRelations": [
+    {
+      "id": "210521",
+      "name": "本溪满族自治县",
+      "osmRelationId": "2766187",
+      "adcode": "210521"
+    },
+    {
+      "id": "210522",
+      "name": "桓仁满族自治县",
+      "osmRelationId": "2766188",
+      "adcode": "210522"
+    },
+    {
+      "id": "210504",
+      "name": "明山区",
+      "osmRelationId": "2766189",
+      "adcode": "210504"
+    },
+    {
+      "id": "210505",
+      "name": "南芬区",
+      "osmRelationId": "2766190",
+      "adcode": "210505"
+    },
+    {
+      "id": "osm-r2766191",
+      "name": "平山区",
+      "osmRelationId": "2766191",
+      "adcode": null
+    },
+    {
+      "id": "210503",
+      "name": "溪湖区",
+      "osmRelationId": "2766192",
+      "adcode": "210503"
+    }
+  ],
+  "parentRelationId": "2766193",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "210500",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "210521",
+      "osmRelationId": "2766187",
+      "name": "本溪满族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244076894"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "210522",
+      "osmRelationId": "2766188",
+      "name": "桓仁满族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080714"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "210504",
+      "osmRelationId": "2766189",
+      "name": "明山区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740326"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "210505",
+      "osmRelationId": "2766190",
+      "name": "南芬区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084425"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2766191",
+      "osmRelationId": "2766191",
+      "name": "平山区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6497417085"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "210503",
+      "osmRelationId": "2766192",
+      "name": "溪湖区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740327"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

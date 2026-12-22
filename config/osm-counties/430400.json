@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "430400",
+  "cityName": "衡阳市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:45:02Z",
+  "parentTimestamp": "2026-12-21T16:45:02Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "4d6f64499a1408bc769641b7d4a67fd79d948a63278b436bba4e7fb383e7b3d9",
+  "parentRawSha256": "08dff892ae316b56df300e72d6833148d4a98c93162a2d7e91d9306a0852ffb8",
+  "sha256": "6ef6c1ad4e4cc590eb4d10a4ce3e5afdaed83ece240b1792f5385c617782882d",
+  "bytes": 322837,
+  "parentBytes": 121721,
+  "parentSha256": "15a51d0d57074658090c589a28451426c0d0868b9933942639319384054c44ef",
+  "countyRelations": [
+    {
+      "id": "430481",
+      "name": "耒阳市",
+      "osmRelationId": "2096017",
+      "adcode": "430481"
+    },
+    {
+      "id": "430482",
+      "name": "常宁市",
+      "osmRelationId": "3156143",
+      "adcode": "430482"
+    },
+    {
+      "id": "430424",
+      "name": "衡东县",
+      "osmRelationId": "3156144",
+      "adcode": "430424"
+    },
+    {
+      "id": "430422",
+      "name": "衡南县",
+      "osmRelationId": "3156145",
+      "adcode": "430422"
+    },
+    {
+      "id": "430423",
+      "name": "衡山县",
+      "osmRelationId": "3156146",
+      "adcode": "430423"
+    },
+    {
+      "id": "430421",
+      "name": "衡阳县",
+      "osmRelationId": "3156147",
+      "adcode": "430421"
+    },
+    {
+      "id": "430412",
+      "name": "南岳区",
+      "osmRelationId": "3156149",
+      "adcode": "430412"
+    },
+    {
+      "id": "osm-r3156150",
+      "name": "祁东县",
+      "osmRelationId": "3156150",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3156151",
+      "name": "石鼓区",
+      "osmRelationId": "3156151",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3156152",
+      "name": "珠晖区",
+      "osmRelationId": "3156152",
+      "adcode": null
+    },
+    {
+      "id": "430406",
+      "name": "雁峰区",
+      "osmRelationId": "3156544",
+      "adcode": "430406"
+    },
+    {
+      "id": "430408",
+      "name": "蒸湘区",
+      "osmRelationId": "3156545",
+      "adcode": "430408"
+    }
+  ],
+  "parentRelationId": "3156043",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "430400",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "430481",
+      "osmRelationId": "2096017",
+      "name": "耒阳市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080995"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "430482",
+      "osmRelationId": "3156143",
+      "name": "常宁市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "7573754871"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "430424",
+      "osmRelationId": "3156144",
+      "name": "衡东县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080485"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "430422",
+      "osmRelationId": "3156145",
+      "name": "衡南县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5109034549"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "430423",
+      "osmRelationId": "3156146",
+      "name": "衡山县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5365559335"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "430421",
+      "osmRelationId": "3156147",
+      "name": "衡阳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5142263291"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "430412",
+      "osmRelationId": "3156149",
+      "name": "南岳区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5365551537"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3156150",
+      "osmRelationId": "3156150",
+      "name": "祁东县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5141989586"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3156151",
+      "osmRelationId": "3156151",
+      "name": "石鼓区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3156152",
+      "osmRelationId": "3156152",
+      "name": "珠晖区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5365551540"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "430406",
+      "osmRelationId": "3156544",
+      "name": "雁峰区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5365551539"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "430408",
+      "osmRelationId": "3156545",
+      "name": "蒸湘区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5365551541"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

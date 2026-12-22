@@ -1,0 +1,338 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "540200",
+  "cityName": "日喀则市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:23:36Z",
+  "parentTimestamp": "2026-12-21T16:23:36Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "58716867e3c4b8bc56e829ef8a0115a828b39d0b229f6c9a67a17b7f3cb425ba",
+  "parentRawSha256": "93bd777318ee04c0bac90dff0aeb7f71f48d941bb5c59e89cc528d7c30111ae6",
+  "sha256": "d4581f1187b349451e16d74751871d1e5959733b7998305bf8cd284ae247a309",
+  "bytes": 621273,
+  "parentBytes": 360454,
+  "parentSha256": "b2b100f880abf1ae7df6d5dcf3a29b4a93f99db682f1f838034da14e6ad48b65",
+  "countyRelations": [
+    {
+      "id": "540221",
+      "name": "南木林县",
+      "osmRelationId": "2744619",
+      "adcode": "540221"
+    },
+    {
+      "id": "540226",
+      "name": "昂仁县",
+      "osmRelationId": "2744620",
+      "adcode": "540226"
+    },
+    {
+      "id": "540229",
+      "name": "仁布县",
+      "osmRelationId": "2744621",
+      "adcode": "540229"
+    },
+    {
+      "id": "540227",
+      "name": "谢通门县",
+      "osmRelationId": "2744622",
+      "adcode": "540227"
+    },
+    {
+      "id": "540228",
+      "name": "白朗县",
+      "osmRelationId": "2744876",
+      "adcode": "540228"
+    },
+    {
+      "id": "540231",
+      "name": "定结县",
+      "osmRelationId": "2744877",
+      "adcode": "540231"
+    },
+    {
+      "id": "540237",
+      "name": "岗巴县",
+      "osmRelationId": "2744878",
+      "adcode": "540237"
+    },
+    {
+      "id": "540222",
+      "name": "江孜县",
+      "osmRelationId": "2744879",
+      "adcode": "540222"
+    },
+    {
+      "id": "osm-r2744880",
+      "name": "吉隆县",
+      "osmRelationId": "2744880",
+      "adcode": null
+    },
+    {
+      "id": "540230",
+      "name": "康马县",
+      "osmRelationId": "2744881",
+      "adcode": "540230"
+    },
+    {
+      "id": "540225",
+      "name": "拉孜县",
+      "osmRelationId": "2744882",
+      "adcode": "540225"
+    },
+    {
+      "id": "540235",
+      "name": "聂拉木县",
+      "osmRelationId": "2744883",
+      "adcode": "540235"
+    },
+    {
+      "id": "540224",
+      "name": "萨迦县",
+      "osmRelationId": "2744884",
+      "adcode": "540224"
+    },
+    {
+      "id": "540236",
+      "name": "萨嘎县",
+      "osmRelationId": "2744885",
+      "adcode": "540236"
+    },
+    {
+      "id": "540202",
+      "name": "桑珠孜区",
+      "osmRelationId": "2744886",
+      "adcode": "540202"
+    },
+    {
+      "id": "540223",
+      "name": "定日县",
+      "osmRelationId": "2744887",
+      "adcode": "540223"
+    },
+    {
+      "id": "540233",
+      "name": "亚东县",
+      "osmRelationId": "2744888",
+      "adcode": "540233"
+    },
+    {
+      "id": "osm-r2744889",
+      "name": "仲巴县",
+      "osmRelationId": "2744889",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "2744623",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "540200",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "540221",
+      "osmRelationId": "2744619",
+      "name": "南木林县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081446"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "540226",
+      "osmRelationId": "2744620",
+      "name": "昂仁县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081453"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "540229",
+      "osmRelationId": "2744621",
+      "name": "仁布县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081729"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "540227",
+      "osmRelationId": "2744622",
+      "name": "谢通门县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082168"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "540228",
+      "osmRelationId": "2744876",
+      "name": "白朗县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244076172"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "540231",
+      "osmRelationId": "2744877",
+      "name": "定结县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244078577"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "540237",
+      "osmRelationId": "2744878",
+      "name": "岗巴县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "540222",
+      "osmRelationId": "2744879",
+      "name": "江孜县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080419"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2744880",
+      "osmRelationId": "2744880",
+      "name": "吉隆县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "540230",
+      "osmRelationId": "2744881",
+      "name": "康马县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080895"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "540225",
+      "osmRelationId": "2744882",
+      "name": "拉孜县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080991"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "540235",
+      "osmRelationId": "2744883",
+      "name": "聂拉木县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5058547881"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "540224",
+      "osmRelationId": "2744884",
+      "name": "萨迦县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081705"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "540236",
+      "osmRelationId": "2744885",
+      "name": "萨嘎县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081706"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "540202",
+      "osmRelationId": "2744886",
+      "name": "桑珠孜区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5061940598"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "540223",
+      "osmRelationId": "2744887",
+      "name": "定日县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082063"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "540233",
+      "osmRelationId": "2744888",
+      "name": "亚东县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5033447571"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2744889",
+      "osmRelationId": "2744889",
+      "name": "仲巴县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083134"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "451000",
+  "cityName": "百色市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:52:06Z",
+  "parentTimestamp": "2026-12-21T16:52:06Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "478d2bc5e7c9e58ac5b3995b5cad405e7e566c3df68e58a99c07325c68514438",
+  "parentRawSha256": "d797969486fc0f1d74f2b397b15fd04b7879330561272fd826658aba7888f62f",
+  "sha256": "ac4b366d3723bae1087b1c4009eb07e7535da97ac2265858249611f02a1f246d",
+  "bytes": 911921,
+  "parentBytes": 352645,
+  "parentSha256": "00fdabf7d3b99afe13d23bf30f60753290e400f9d09e48123c2b53d789f156d3",
+  "countyRelations": [
+    {
+      "id": "451026",
+      "name": "那坡县",
+      "osmRelationId": "2722419",
+      "adcode": "451026"
+    },
+    {
+      "id": "451024",
+      "name": "德保县",
+      "osmRelationId": "2773975",
+      "adcode": "451024"
+    },
+    {
+      "id": "451081",
+      "name": "靖西市",
+      "osmRelationId": "2773976",
+      "adcode": "451081"
+    },
+    {
+      "id": "451028",
+      "name": "乐业县",
+      "osmRelationId": "2773977",
+      "adcode": "451028"
+    },
+    {
+      "id": "451027",
+      "name": "凌云县",
+      "osmRelationId": "2773978",
+      "adcode": "451027"
+    },
+    {
+      "id": "451031",
+      "name": "隆林各族自治县",
+      "osmRelationId": "2773979",
+      "adcode": "451031"
+    },
+    {
+      "id": "451023",
+      "name": "平果市",
+      "osmRelationId": "2773980",
+      "adcode": "451023"
+    },
+    {
+      "id": "451022",
+      "name": "田东县",
+      "osmRelationId": "2773981",
+      "adcode": "451022"
+    },
+    {
+      "id": "451029",
+      "name": "田林县",
+      "osmRelationId": "2773982",
+      "adcode": "451029"
+    },
+    {
+      "id": "451021",
+      "name": "田阳区",
+      "osmRelationId": "2773983",
+      "adcode": "451021"
+    },
+    {
+      "id": "451030",
+      "name": "西林县",
+      "osmRelationId": "2773984",
+      "adcode": "451030"
+    },
+    {
+      "id": "451002",
+      "name": "右江区",
+      "osmRelationId": "2773985",
+      "adcode": "451002"
+    }
+  ],
+  "parentRelationId": "2773986",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "451000",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "451026",
+      "osmRelationId": "2722419",
+      "name": "那坡县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081457"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "451024",
+      "osmRelationId": "2773975",
+      "name": "德保县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244078545"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "451081",
+      "osmRelationId": "2773976",
+      "name": "靖西市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4565466967"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "451028",
+      "osmRelationId": "2773977",
+      "name": "乐业县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080987"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "451027",
+      "osmRelationId": "2773978",
+      "name": "凌云县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081163"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "451031",
+      "osmRelationId": "2773979",
+      "name": "隆林各族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4912706597"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "451023",
+      "osmRelationId": "2773980",
+      "name": "平果市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081345"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "451022",
+      "osmRelationId": "2773981",
+      "name": "田东县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5481894880"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "451029",
+      "osmRelationId": "2773982",
+      "name": "田林县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082075"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "451021",
+      "osmRelationId": "2773983",
+      "name": "田阳区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082072"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "451030",
+      "osmRelationId": "2773984",
+      "name": "西林县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082092"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "451002",
+      "osmRelationId": "2773985",
+      "name": "右江区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "7677254930"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

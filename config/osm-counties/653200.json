@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "653200",
+  "cityName": "和田地区",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:37:02Z",
+  "parentTimestamp": "2026-12-21T16:37:02Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "4cb6f9b26d512c74d9799686ecc1074c211a607873428cca10c468567632aa3a",
+  "parentRawSha256": "597dd1210c8bae6c8310e13612f8cf3ece085b7f8313fbc5498bdd3b534145d2",
+  "sha256": "0d0eca44f1c8ba6adbb28077160e3b69ea936a7a343e1eb09f5f8cf4d3c10fd0",
+  "bytes": 539425,
+  "parentBytes": 0,
+  "parentSha256": null,
+  "countyRelations": [
+    {
+      "id": "653201",
+      "name": "和田市",
+      "osmRelationId": "2748331",
+      "adcode": "653201"
+    },
+    {
+      "id": "653221",
+      "name": "和田县",
+      "osmRelationId": "2748332",
+      "adcode": "653221"
+    },
+    {
+      "id": "653222",
+      "name": "墨玉县",
+      "osmRelationId": "2748333",
+      "adcode": "653222"
+    },
+    {
+      "id": "osm-r2748334",
+      "name": "于田县",
+      "osmRelationId": "2748334",
+      "adcode": null
+    },
+    {
+      "id": "653224",
+      "name": "洛浦县",
+      "osmRelationId": "2748335",
+      "adcode": "653224"
+    },
+    {
+      "id": "653227",
+      "name": "民丰县",
+      "osmRelationId": "2748336",
+      "adcode": "653227"
+    },
+    {
+      "id": "653223",
+      "name": "皮山县",
+      "osmRelationId": "2748337",
+      "adcode": "653223"
+    },
+    {
+      "id": "osm-r18470226",
+      "name": "和安县",
+      "osmRelationId": "18470226",
+      "adcode": null
+    },
+    {
+      "id": "osm-r18472100",
+      "name": "和康县",
+      "osmRelationId": "18472100",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "2748339",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "653200",
+  "parentUsable": false,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [
+    {
+      "scope": "parent",
+      "osmRelationId": "2748339",
+      "name": "和田地区",
+      "reason": "Invalid OSM county relation: relation 2748339 geometry validation failed: Invalid county GeoJSON: 653200 polygon 6 holes 31 and 42 overlap, touch, or nest"
+    },
+    {
+      "scope": "county",
+      "osmRelationId": "2748338",
+      "name": "策勒县",
+      "reason": "Invalid OSM county relation: relation 2748338 geometry validation failed: Invalid county GeoJSON: 653225 polygon 3 holes 19 and 27 overlap, touch, or nest"
+    }
+  ],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "unusable-parent-no-spatial-association",
+  "associations": [
+    {
+      "id": "653201",
+      "osmRelationId": "2748331",
+      "name": "和田市",
+      "status": "candidate",
+      "basis": "unusable-parent-no-spatial-association",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "No usable native parent geometry; candidate metadata only, publication must remain unmatched"
+    },
+    {
+      "id": "653221",
+      "osmRelationId": "2748332",
+      "name": "和田县",
+      "status": "candidate",
+      "basis": "unusable-parent-no-spatial-association",
+      "adminCentreRefs": [
+        "11346470622"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "No usable native parent geometry; candidate metadata only, publication must remain unmatched"
+    },
+    {
+      "id": "653222",
+      "osmRelationId": "2748333",
+      "name": "墨玉县",
+      "status": "candidate",
+      "basis": "unusable-parent-no-spatial-association",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "No usable native parent geometry; candidate metadata only, publication must remain unmatched"
+    },
+    {
+      "id": "osm-r2748334",
+      "osmRelationId": "2748334",
+      "name": "于田县",
+      "status": "candidate",
+      "basis": "unusable-parent-no-spatial-association",
+      "adminCentreRefs": [
+        "4549050983"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "No usable native parent geometry; candidate metadata only, publication must remain unmatched"
+    },
+    {
+      "id": "653224",
+      "osmRelationId": "2748335",
+      "name": "洛浦县",
+      "status": "candidate",
+      "basis": "unusable-parent-no-spatial-association",
+      "adminCentreRefs": [
+        "452725955"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "No usable native parent geometry; candidate metadata only, publication must remain unmatched"
+    },
+    {
+      "id": "653227",
+      "osmRelationId": "2748336",
+      "name": "民丰县",
+      "status": "candidate",
+      "basis": "unusable-parent-no-spatial-association",
+      "adminCentreRefs": [
+        "272614525"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "No usable native parent geometry; candidate metadata only, publication must remain unmatched"
+    },
+    {
+      "id": "653223",
+      "osmRelationId": "2748337",
+      "name": "皮山县",
+      "status": "candidate",
+      "basis": "unusable-parent-no-spatial-association",
+      "adminCentreRefs": [
+        "244081554"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "No usable native parent geometry; candidate metadata only, publication must remain unmatched"
+    },
+    {
+      "id": "osm-r18470226",
+      "osmRelationId": "18470226",
+      "name": "和安县",
+      "status": "candidate",
+      "basis": "unusable-parent-no-spatial-association",
+      "adminCentreRefs": [
+        "12458407888"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "No usable native parent geometry; candidate metadata only, publication must remain unmatched"
+    },
+    {
+      "id": "osm-r18472100",
+      "osmRelationId": "18472100",
+      "name": "和康县",
+      "status": "candidate",
+      "basis": "unusable-parent-no-spatial-association",
+      "adminCentreRefs": [
+        "12458453090"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "No usable native parent geometry; candidate metadata only, publication must remain unmatched"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

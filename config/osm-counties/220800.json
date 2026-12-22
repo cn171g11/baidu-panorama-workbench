@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "220800",
+  "cityName": "白城市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:16:24Z",
+  "parentTimestamp": "2026-12-21T16:16:24Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "2a9d1971c2669d7eaf024363c2d6a7f9ac91d129cedc7e65fe1165d636af4991",
+  "parentRawSha256": "dac09099e11bff09117cee3277c3a17fbc97006e2dec2013353fc2224acb73bc",
+  "sha256": "37e423d190ec851a6a23ffd9081dc6dda8ed0078b998def77590200e28e70f8f",
+  "bytes": 120321,
+  "parentBytes": 54180,
+  "parentSha256": "9500b2f97e3a974eeb7d83d4d9e87a61762599c44e02944aceb877694f51aecd",
+  "countyRelations": [
+    {
+      "id": "220882",
+      "name": "大安市",
+      "osmRelationId": "2763758",
+      "adcode": "220882"
+    },
+    {
+      "id": "220802",
+      "name": "洮北区",
+      "osmRelationId": "2763759",
+      "adcode": "220802"
+    },
+    {
+      "id": "220881",
+      "name": "洮南市",
+      "osmRelationId": "2763760",
+      "adcode": "220881"
+    },
+    {
+      "id": "220822",
+      "name": "通榆县",
+      "osmRelationId": "2763761",
+      "adcode": "220822"
+    },
+    {
+      "id": "220821",
+      "name": "镇赉县",
+      "osmRelationId": "2763762",
+      "adcode": "220821"
+    }
+  ],
+  "parentRelationId": "2763763",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "220882",
+      "osmRelationId": "2763758",
+      "name": "大安市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740356"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "220802",
+      "osmRelationId": "2763759",
+      "name": "洮北区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6448310671"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "220881",
+      "osmRelationId": "2763760",
+      "name": "洮南市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081801"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "220822",
+      "osmRelationId": "2763761",
+      "name": "通榆县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5061573403"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "220821",
+      "osmRelationId": "2763762",
+      "name": "镇赉县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1273228599"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

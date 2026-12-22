@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "421100",
+  "cityName": "黄冈市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:32:51Z",
+  "parentTimestamp": "2026-12-21T16:32:51Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "b6bcf10b310d43a14cb819e6a48c9e277fa5c4b5fefbd1ae56c836be24681b8f",
+  "parentRawSha256": "85e0c488aa75e4d79e3ee18e763fe47f63da6ac4c201b6b0fbc724f4b4ba3f6f",
+  "sha256": "423491dbfeb1f1d6e3ca640cbbfc242ec093a7f0781a6bae816f6b61ced543f7",
+  "bytes": 258015,
+  "parentBytes": 125924,
+  "parentSha256": "ba80e3aa8738d1dc2c47392c6e94ac1e13f114869a7e56cdc8eaab2c70a1309e",
+  "countyRelations": [
+    {
+      "id": "osm-r3011687",
+      "name": "蕲春县",
+      "osmRelationId": "3011687",
+      "adcode": null
+    },
+    {
+      "id": "421123",
+      "name": "罗田县",
+      "osmRelationId": "3143811",
+      "adcode": "421123"
+    },
+    {
+      "id": "421124",
+      "name": "英山县",
+      "osmRelationId": "3143812",
+      "adcode": "421124"
+    },
+    {
+      "id": "421122",
+      "name": "红安县",
+      "osmRelationId": "3144163",
+      "adcode": "421122"
+    },
+    {
+      "id": "421127",
+      "name": "黄梅县",
+      "osmRelationId": "3144164",
+      "adcode": "421127"
+    },
+    {
+      "id": "osm-r3144165",
+      "name": "黄州区",
+      "osmRelationId": "3144165",
+      "adcode": null
+    },
+    {
+      "id": "421181",
+      "name": "麻城市",
+      "osmRelationId": "3144166",
+      "adcode": "421181"
+    },
+    {
+      "id": "osm-r3144167",
+      "name": "团风县",
+      "osmRelationId": "3144167",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3144168",
+      "name": "武穴市",
+      "osmRelationId": "3144168",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3217293",
+      "name": "浠水县",
+      "osmRelationId": "3217293",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3144169",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "421100",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3011687",
+      "osmRelationId": "3011687",
+      "name": "蕲春县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4789380323"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "421123",
+      "osmRelationId": "3143811",
+      "name": "罗田县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5575344921"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "421124",
+      "osmRelationId": "3143812",
+      "name": "英山县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2367334488"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "421122",
+      "osmRelationId": "3144163",
+      "name": "红安县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4960881735"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "421127",
+      "osmRelationId": "3144164",
+      "name": "黄梅县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080683"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3144165",
+      "osmRelationId": "3144165",
+      "name": "黄州区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082606"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "421181",
+      "osmRelationId": "3144166",
+      "name": "麻城市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081287"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3144167",
+      "osmRelationId": "3144167",
+      "name": "团风县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082636"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3144168",
+      "osmRelationId": "3144168",
+      "name": "武穴市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082644"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3217293",
+      "osmRelationId": "3217293",
+      "name": "浠水县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5575352462"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

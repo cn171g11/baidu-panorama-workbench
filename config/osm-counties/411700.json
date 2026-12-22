@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "411700",
+  "cityName": "驻马店市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:44:01Z",
+  "parentTimestamp": "2026-12-21T16:44:01Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "50d2ad6dfd6dc96911bd6dcd39ab4290fd7cde22b85a5e95501f40b555b08a36",
+  "parentRawSha256": "09f714e7992f1475a7c2268393caadd6f70c3f2490438529752779536242bfbb",
+  "sha256": "e894f2e89929ad2f1901f4eb2bb1c13776a8c6ca66745ce491b6c1afae9497d1",
+  "bytes": 550163,
+  "parentBytes": 236957,
+  "parentSha256": "a99ea49079f1e646110507e3011d1dd5517b99144462e9847052565f1dc58989",
+  "countyRelations": [
+    {
+      "id": "411726",
+      "name": "泌阳县",
+      "osmRelationId": "3259356",
+      "adcode": "411726"
+    },
+    {
+      "id": "411723",
+      "name": "平舆县",
+      "osmRelationId": "3259357",
+      "adcode": "411723"
+    },
+    {
+      "id": "411725",
+      "name": "确山县",
+      "osmRelationId": "3259358",
+      "adcode": "411725"
+    },
+    {
+      "id": "411727",
+      "name": "汝南县",
+      "osmRelationId": "3259359",
+      "adcode": "411727"
+    },
+    {
+      "id": "411722",
+      "name": "上蔡县",
+      "osmRelationId": "3259360",
+      "adcode": "411722"
+    },
+    {
+      "id": "411728",
+      "name": "遂平县",
+      "osmRelationId": "3259361",
+      "adcode": "411728"
+    },
+    {
+      "id": "411729",
+      "name": "新蔡县",
+      "osmRelationId": "3259362",
+      "adcode": "411729"
+    },
+    {
+      "id": "411721",
+      "name": "西平县",
+      "osmRelationId": "3259363",
+      "adcode": "411721"
+    },
+    {
+      "id": "411702",
+      "name": "驿城区",
+      "osmRelationId": "3259364",
+      "adcode": "411702"
+    },
+    {
+      "id": "osm-r3259365",
+      "name": "正阳县",
+      "osmRelationId": "3259365",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3259366",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "411700",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "411726",
+      "osmRelationId": "3259356",
+      "name": "泌阳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244076948"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411723",
+      "osmRelationId": "3259357",
+      "name": "平舆县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3294098261"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411725",
+      "osmRelationId": "3259358",
+      "name": "确山县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3856003755"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411727",
+      "osmRelationId": "3259359",
+      "name": "汝南县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081674"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411722",
+      "osmRelationId": "3259360",
+      "name": "上蔡县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081644"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411728",
+      "osmRelationId": "3259361",
+      "name": "遂平县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081824"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411729",
+      "osmRelationId": "3259362",
+      "name": "新蔡县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3856000531"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411721",
+      "osmRelationId": "3259363",
+      "name": "西平县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4666001779"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411702",
+      "osmRelationId": "3259364",
+      "name": "驿城区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084908"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3259365",
+      "osmRelationId": "3259365",
+      "name": "正阳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3305830642"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

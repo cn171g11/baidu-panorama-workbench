@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "420600",
+  "cityName": "襄阳市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:44:01Z",
+  "parentTimestamp": "2026-12-21T16:44:01Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "58630e51f74a0adcdf418a027524215a582622f546792562470d74dafa075bb9",
+  "parentRawSha256": "3058e6d219f6272f0179bb1cf9700abb65508ea358266e69ec3a0bcb3baf97fb",
+  "sha256": "088933d93aa38c0148d8b50e00dfc60008e6dd5683e34780090777a6a77ccba9",
+  "bytes": 120092,
+  "parentBytes": 53645,
+  "parentSha256": "7f12167f5bbb1abc2d6982aa4a8e2e0aa0f77848b66be7271354eb5c088bfe48",
+  "countyRelations": [
+    {
+      "id": "osm-r3216581",
+      "name": "保康县",
+      "osmRelationId": "3216581",
+      "adcode": null
+    },
+    {
+      "id": "420606",
+      "name": "樊城区",
+      "osmRelationId": "3216582",
+      "adcode": "420606"
+    },
+    {
+      "id": "osm-r3216583",
+      "name": "谷城县",
+      "osmRelationId": "3216583",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3216584",
+      "name": "老河口市",
+      "osmRelationId": "3216584",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3216585",
+      "name": "南漳县",
+      "osmRelationId": "3216585",
+      "adcode": null
+    },
+    {
+      "id": "420602",
+      "name": "襄城区",
+      "osmRelationId": "3216586",
+      "adcode": "420602"
+    },
+    {
+      "id": "420607",
+      "name": "襄州区",
+      "osmRelationId": "3216587",
+      "adcode": "420607"
+    },
+    {
+      "id": "osm-r3216588",
+      "name": "宜城市",
+      "osmRelationId": "3216588",
+      "adcode": null
+    },
+    {
+      "id": "420683",
+      "name": "枣阳市",
+      "osmRelationId": "3216589",
+      "adcode": "420683"
+    }
+  ],
+  "parentRelationId": "3216590",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "420600",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3216581",
+      "osmRelationId": "3216581",
+      "name": "保康县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3617051045"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "420606",
+      "osmRelationId": "3216582",
+      "name": "樊城区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082625"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3216583",
+      "osmRelationId": "3216583",
+      "name": "谷城县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3617051044"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3216584",
+      "osmRelationId": "3216584",
+      "name": "老河口市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081003"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3216585",
+      "osmRelationId": "3216585",
+      "name": "南漳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1676875827"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "420602",
+      "osmRelationId": "3216586",
+      "name": "襄城区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082622"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "420607",
+      "osmRelationId": "3216587",
+      "name": "襄州区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5575271459"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3216588",
+      "osmRelationId": "3216588",
+      "name": "宜城市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082246"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "420683",
+      "osmRelationId": "3216589",
+      "name": "枣阳市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082842"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

@@ -1,0 +1,330 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "230100",
+  "cityName": "哈尔滨市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:28:50Z",
+  "parentTimestamp": "2026-12-21T16:28:50Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "e6df56bc398916a146568b9162b2dffb471dc69c3391a8341fab656904d81d99",
+  "parentRawSha256": "64ad7d51ea2a685961fd973cdd9e87d97665f974155cf0d6b2ca3e92651828a6",
+  "sha256": "0fb96e20fec3442688d3803684d6dfd23b6e3c91896bae0668221a4353347569",
+  "bytes": 459518,
+  "parentBytes": 109128,
+  "parentSha256": "8b9c0eb5cb534a9f031fd58ec12211e5b26e656a13c84f9b55ee80971981058f",
+  "countyRelations": [
+    {
+      "id": "230183",
+      "name": "尚志市",
+      "osmRelationId": "2755606",
+      "adcode": "230183"
+    },
+    {
+      "id": "230128",
+      "name": "通河县",
+      "osmRelationId": "2755607",
+      "adcode": "230128"
+    },
+    {
+      "id": "230112",
+      "name": "阿城区",
+      "osmRelationId": "2755756",
+      "adcode": "230112"
+    },
+    {
+      "id": "230126",
+      "name": "巴彦县",
+      "osmRelationId": "2755757",
+      "adcode": "230126"
+    },
+    {
+      "id": "230125",
+      "name": "宾县",
+      "osmRelationId": "2755758",
+      "adcode": "230125"
+    },
+    {
+      "id": "230124",
+      "name": "方正县",
+      "osmRelationId": "2755759",
+      "adcode": "230124"
+    },
+    {
+      "id": "230111",
+      "name": "呼兰区",
+      "osmRelationId": "2755760",
+      "adcode": "230111"
+    },
+    {
+      "id": "230127",
+      "name": "木兰县",
+      "osmRelationId": "2755761",
+      "adcode": "230127"
+    },
+    {
+      "id": "230113",
+      "name": "双城区",
+      "osmRelationId": "2755762",
+      "adcode": "230113"
+    },
+    {
+      "id": "230184",
+      "name": "五常市",
+      "osmRelationId": "2755763",
+      "adcode": "230184"
+    },
+    {
+      "id": "230129",
+      "name": "延寿县",
+      "osmRelationId": "2755764",
+      "adcode": "230129"
+    },
+    {
+      "id": "230123",
+      "name": "依兰县",
+      "osmRelationId": "2755765",
+      "adcode": "230123"
+    },
+    {
+      "id": "230102",
+      "name": "道里区",
+      "osmRelationId": "5650561",
+      "adcode": "230102"
+    },
+    {
+      "id": "230104",
+      "name": "道外区",
+      "osmRelationId": "5650562",
+      "adcode": "230104"
+    },
+    {
+      "id": "230103",
+      "name": "南岗区",
+      "osmRelationId": "5650563",
+      "adcode": "230103"
+    },
+    {
+      "id": "230109",
+      "name": "松北区",
+      "osmRelationId": "5650564",
+      "adcode": "230109"
+    },
+    {
+      "id": "230108",
+      "name": "平房区",
+      "osmRelationId": "5650912",
+      "adcode": "230108"
+    },
+    {
+      "id": "230110",
+      "name": "香坊区",
+      "osmRelationId": "5650913",
+      "adcode": "230110"
+    }
+  ],
+  "parentRelationId": "2755608",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "230100",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "230183",
+      "osmRelationId": "2755606",
+      "name": "尚志市",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "230128",
+      "osmRelationId": "2755607",
+      "name": "通河县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "728806210"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "230112",
+      "osmRelationId": "2755756",
+      "name": "阿城区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "230126",
+      "osmRelationId": "2755757",
+      "name": "巴彦县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "728773790"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "230125",
+      "osmRelationId": "2755758",
+      "name": "宾县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244076933"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "230124",
+      "osmRelationId": "2755759",
+      "name": "方正县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "230111",
+      "osmRelationId": "2755760",
+      "name": "呼兰区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "230127",
+      "osmRelationId": "2755761",
+      "name": "木兰县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "728778477"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "230113",
+      "osmRelationId": "2755762",
+      "name": "双城区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "230184",
+      "osmRelationId": "2755763",
+      "name": "五常市",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "230129",
+      "osmRelationId": "2755764",
+      "name": "延寿县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "230123",
+      "osmRelationId": "2755765",
+      "name": "依兰县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082302"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "230102",
+      "osmRelationId": "5650561",
+      "name": "道里区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "230104",
+      "osmRelationId": "5650562",
+      "name": "道外区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740362"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "230103",
+      "osmRelationId": "5650563",
+      "name": "南岗区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740360"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "230109",
+      "osmRelationId": "5650564",
+      "name": "松北区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740361"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "230108",
+      "osmRelationId": "5650912",
+      "name": "平房区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "230110",
+      "osmRelationId": "5650913",
+      "name": "香坊区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

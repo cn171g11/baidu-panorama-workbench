@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "469027",
+  "cityName": "乐东黎族自治县",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:22:36Z",
+  "parentTimestamp": "2026-12-21T16:22:36Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "b6820fa479b39438dfa2bd349f888249fc1a1f95d6dd9ef47cd447921e056a0e",
+  "parentRawSha256": "a05af218848ccfa7d10c224c68b739610c3b83357bc560c20ecd33b6ba8c1f9a",
+  "sha256": "1c7ee7af72e7e9bb8b2ae713738301dcb205c1fe687902a00e877fa97e52df20",
+  "bytes": 9856,
+  "parentBytes": 9814,
+  "parentSha256": "6d4d74a9eaf42b6f9e847963b410df099d0b685a0c25738b6223b1ae557bb499",
+  "countyRelations": [
+    {
+      "id": "osm-r2784614",
+      "name": "乐东黎族自治县",
+      "osmRelationId": "2784614",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "2784614",
+  "parentAdminLevel": 6,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r2784614",
+      "osmRelationId": "2784614",
+      "name": "乐东黎族自治县",
+      "status": "associated",
+      "basis": "parent-relation-self",
+      "adminCentreRefs": [
+        "4531929310"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

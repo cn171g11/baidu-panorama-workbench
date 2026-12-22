@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "411100",
+  "cityName": "漯河市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:43:00Z",
+  "parentTimestamp": "2026-12-21T16:43:00Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "640a20b08ae9f9d945c0142c86915cd944f2bf272b4c2897bd177f07fffb56d1",
+  "parentRawSha256": "bc020bf34d58d59465eedaf56e3d95a24a32c5025d7449c65248248541e1fc82",
+  "sha256": "e20a141567d227155086527bef9118b173f1319c49cdb9a85bf3bd6d5cd212a7",
+  "bytes": 133960,
+  "parentBytes": 86193,
+  "parentSha256": "0b988ac0a4dfe0eb02ae2e2ad9e613c9b1f1ec1be43ecfb7192f6abc69e8b780",
+  "countyRelations": [
+    {
+      "id": "411121",
+      "name": "舞阳县",
+      "osmRelationId": "4434404",
+      "adcode": "411121"
+    },
+    {
+      "id": "411122",
+      "name": "临颍县",
+      "osmRelationId": "4567430",
+      "adcode": "411122"
+    },
+    {
+      "id": "411104",
+      "name": "召陵区",
+      "osmRelationId": "4567448",
+      "adcode": "411104"
+    },
+    {
+      "id": "411103",
+      "name": "郾城区",
+      "osmRelationId": "4567449",
+      "adcode": "411103"
+    },
+    {
+      "id": "411102",
+      "name": "源汇区",
+      "osmRelationId": "4567450",
+      "adcode": "411102"
+    }
+  ],
+  "parentRelationId": "3284027",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "411100",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "411121",
+      "osmRelationId": "4434404",
+      "name": "舞阳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082204"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411122",
+      "osmRelationId": "4567430",
+      "name": "临颍县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081046"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411104",
+      "osmRelationId": "4567448",
+      "name": "召陵区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6802062754"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411103",
+      "osmRelationId": "4567449",
+      "name": "郾城区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082503"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411102",
+      "osmRelationId": "4567450",
+      "name": "源汇区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084926"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

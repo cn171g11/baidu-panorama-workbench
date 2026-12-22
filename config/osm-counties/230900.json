@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "230900",
+  "cityName": "七台河市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T17:03:20Z",
+  "parentTimestamp": "2026-12-21T17:03:20Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "d9e027112fa6c5b7a7e29aeb26650f4d4a8aebdb09446b89ddc0b17b3148d846",
+  "parentRawSha256": "e58a8ea0b8d768746525610d1a4d88dc01ac69f931d074ac8a3258d2f8d42cc8",
+  "sha256": "42d0862b32574bbc90a967cc7b5c7ed57f1541d10fed29ddbffdb33f07fb6838",
+  "bytes": 73655,
+  "parentBytes": 41894,
+  "parentSha256": "1c365840a45a2d9e0cf5211ee3a1f19f3026248e80d3f399048a127f967235c3",
+  "countyRelations": [
+    {
+      "id": "osm-r2757079",
+      "name": "勃利县",
+      "osmRelationId": "2757079",
+      "adcode": "230921"
+    },
+    {
+      "id": "230904",
+      "name": "茄子河区",
+      "osmRelationId": "2757080",
+      "adcode": "230904"
+    },
+    {
+      "id": "osm-r9470601",
+      "name": "桃山区",
+      "osmRelationId": "9470601",
+      "adcode": "230921"
+    },
+    {
+      "id": "osm-r9470602",
+      "name": "新兴区",
+      "osmRelationId": "9470602",
+      "adcode": "230921"
+    }
+  ],
+  "parentRelationId": "199174",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [
+    {
+      "adcode": "230921",
+      "osmRelationId": "2757079",
+      "name": "勃利县",
+      "id": "osm-r2757079"
+    },
+    {
+      "adcode": "230921",
+      "osmRelationId": "9470601",
+      "name": "桃山区",
+      "id": "osm-r9470601"
+    },
+    {
+      "adcode": "230921",
+      "osmRelationId": "9470602",
+      "name": "新兴区",
+      "id": "osm-r9470602"
+    }
+  ],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r2757079",
+      "osmRelationId": "2757079",
+      "name": "勃利县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244076959"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "230904",
+      "osmRelationId": "2757080",
+      "name": "茄子河区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6394620736"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r9470601",
+      "osmRelationId": "9470601",
+      "name": "桃山区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6393839447"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r9470602",
+      "osmRelationId": "9470602",
+      "name": "新兴区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4374017592"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

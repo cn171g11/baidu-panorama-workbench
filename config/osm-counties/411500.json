@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "411500",
+  "cityName": "信阳市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:44:01Z",
+  "parentTimestamp": "2026-12-21T16:44:01Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "bf7e1ce39cfba60c9c57e6113c9f5ecf61da5d3535afd31bb9ec508e143b68e6",
+  "parentRawSha256": "674241c24b0bc4a8b39021f8060cfe6a9110c0686ebcdbafa43d0df8fa216d70",
+  "sha256": "e6ed299123326f5ad02ee55be89521ef985286c755a493eb1274f2285b1eb3e6",
+  "bytes": 601827,
+  "parentBytes": 195750,
+  "parentSha256": "d9a97fffb73e6d0fe71d649f8b3844b256e9e1205be46d1968d63e1c1e0f760f",
+  "countyRelations": [
+    {
+      "id": "osm-r2418140",
+      "name": "固始县",
+      "osmRelationId": "2418140",
+      "adcode": null
+    },
+    {
+      "id": "411523",
+      "name": "新县",
+      "osmRelationId": "3058651",
+      "adcode": "411523"
+    },
+    {
+      "id": "411522",
+      "name": "光山县",
+      "osmRelationId": "3218096",
+      "adcode": "411522"
+    },
+    {
+      "id": "411527",
+      "name": "淮滨县",
+      "osmRelationId": "3218097",
+      "adcode": "411527"
+    },
+    {
+      "id": "411526",
+      "name": "潢川县",
+      "osmRelationId": "3218098",
+      "adcode": "411526"
+    },
+    {
+      "id": "411521",
+      "name": "罗山县",
+      "osmRelationId": "3218099",
+      "adcode": "411521"
+    },
+    {
+      "id": "411503",
+      "name": "平桥区",
+      "osmRelationId": "3218100",
+      "adcode": "411503"
+    },
+    {
+      "id": "411524",
+      "name": "商城县",
+      "osmRelationId": "3218101",
+      "adcode": "411524"
+    },
+    {
+      "id": "411502",
+      "name": "浉河区",
+      "osmRelationId": "3218102",
+      "adcode": "411502"
+    },
+    {
+      "id": "411528",
+      "name": "息县",
+      "osmRelationId": "3218103",
+      "adcode": "411528"
+    }
+  ],
+  "parentRelationId": "3218104",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "411500",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r2418140",
+      "osmRelationId": "2418140",
+      "name": "固始县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3856004396"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411523",
+      "osmRelationId": "3058651",
+      "name": "新县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082434"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411522",
+      "osmRelationId": "3218096",
+      "name": "光山县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080447"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411527",
+      "osmRelationId": "3218097",
+      "name": "淮滨县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080570"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411526",
+      "osmRelationId": "3218098",
+      "name": "潢川县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739687"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411521",
+      "osmRelationId": "3218099",
+      "name": "罗山县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081268"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411503",
+      "osmRelationId": "3218100",
+      "name": "平桥区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084874"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411524",
+      "osmRelationId": "3218101",
+      "name": "商城县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081645"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411502",
+      "osmRelationId": "3218102",
+      "name": "浉河区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084877"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411528",
+      "osmRelationId": "3218103",
+      "name": "息县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082455"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

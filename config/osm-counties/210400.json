@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "210400",
+  "cityName": "抚顺市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:16:24Z",
+  "parentTimestamp": "2026-12-21T16:16:24Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "ea2b3e1f97f7602b3c5d71e9dd7df85137ee936b4e1365138a27dc12269abdb7",
+  "parentRawSha256": "1d7d499df8c844a8d98969bdae65c1187ee2d4278387fcb13e2be5e2c7a2fdc2",
+  "sha256": "3c9a940dc38073192d1388c8ccd54b7db1f4a8b701a8df1067ca9dcec15cd02b",
+  "bytes": 99319,
+  "parentBytes": 52289,
+  "parentSha256": "cf12c766733f3686489d8b5122338505ba991d4493f7b5bedb6ec6c43fe447bf",
+  "countyRelations": [
+    {
+      "id": "210421",
+      "name": "抚顺县",
+      "osmRelationId": "2766523",
+      "adcode": "210421"
+    },
+    {
+      "id": "210423",
+      "name": "清原满族自治县",
+      "osmRelationId": "2766524",
+      "adcode": "210423"
+    },
+    {
+      "id": "210422",
+      "name": "新宾满族自治县",
+      "osmRelationId": "2766525",
+      "adcode": "210422"
+    },
+    {
+      "id": "210403",
+      "name": "东洲区",
+      "osmRelationId": "5658299",
+      "adcode": "210403"
+    },
+    {
+      "id": "210411",
+      "name": "顺城区",
+      "osmRelationId": "5658300",
+      "adcode": "210411"
+    },
+    {
+      "id": "210404",
+      "name": "望花区",
+      "osmRelationId": "5658301",
+      "adcode": "210404"
+    },
+    {
+      "id": "210402",
+      "name": "新抚区",
+      "osmRelationId": "5658302",
+      "adcode": "210402"
+    }
+  ],
+  "parentRelationId": "2766526",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "210400",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "210421",
+      "osmRelationId": "2766523",
+      "name": "抚顺县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "210423",
+      "osmRelationId": "2766524",
+      "name": "清原满族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3069805470"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "210422",
+      "osmRelationId": "2766525",
+      "name": "新宾满族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2284241927"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "210403",
+      "osmRelationId": "5658299",
+      "name": "东洲区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740328"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "210411",
+      "osmRelationId": "5658300",
+      "name": "顺城区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6522627965"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "210404",
+      "osmRelationId": "5658301",
+      "name": "望花区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740331"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "210402",
+      "osmRelationId": "5658302",
+      "name": "新抚区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740329"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "469006",
+  "cityName": "万宁市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:21:36Z",
+  "parentTimestamp": "2026-12-21T16:21:36Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "ba4c292d355e9d1ce366502444b739b294cb61e186bd2ed6a9f19832ba750f68",
+  "parentRawSha256": "59deb4ebe0da9841aaeb6e79c26745612cf6394570a57700ea4422a54c334292",
+  "sha256": "3336bec78abcef398212ae4c2dffe346de1a6b1616e253ea7682428067669320",
+  "bytes": 5743,
+  "parentBytes": 5701,
+  "parentSha256": "2f117f08f822179d73985993008a2090359a13c07fc8c2836d98240db0b153d0",
+  "countyRelations": [
+    {
+      "id": "469006",
+      "name": "万宁市",
+      "osmRelationId": "2784620",
+      "adcode": "469006"
+    }
+  ],
+  "parentRelationId": "2784620",
+  "parentAdminLevel": 6,
+  "parentDivisionCode": "469006",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "469006",
+      "osmRelationId": "2784620",
+      "name": "万宁市",
+      "status": "associated",
+      "basis": "parent-relation-self",
+      "adminCentreRefs": [
+        "244081986"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

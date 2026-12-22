@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "533400",
+  "cityName": "迪庆藏族自治州",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T17:00:18Z",
+  "parentTimestamp": "2026-12-21T17:00:18Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "74eeddcbf4542493977c1a73e6a5de3c47152249d59837c67debad6c7675c878",
+  "parentRawSha256": "b38717a39c99193d51a4a410ed4e6a31152038dea5d978a3bce83f448cd2eb3f",
+  "sha256": "bddcffe77b2882ff4b86d3e580fc087cdf3bab4a48b2e184f9b28527b54eb49a",
+  "bytes": 141056,
+  "parentBytes": 108655,
+  "parentSha256": "67e9b7140b890c53b2dfb58e99d5da39e89b805e55d3f8d1172d47e1cdd5f9f5",
+  "countyRelations": [
+    {
+      "id": "533422",
+      "name": "德钦县",
+      "osmRelationId": "2729692",
+      "adcode": "533422"
+    },
+    {
+      "id": "533421",
+      "name": "香格里拉市",
+      "osmRelationId": "2729693",
+      "adcode": "533421"
+    },
+    {
+      "id": "533423",
+      "name": "维西傈僳族自治县",
+      "osmRelationId": "2729694",
+      "adcode": "533423"
+    }
+  ],
+  "parentRelationId": "2729695",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "533400",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "533422",
+      "osmRelationId": "2729692",
+      "name": "德钦县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "533421",
+      "osmRelationId": "2729693",
+      "name": "香格里拉市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5116102858"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "533423",
+      "osmRelationId": "2729694",
+      "name": "维西傈僳族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "469624789"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

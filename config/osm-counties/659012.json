@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "659012",
+  "cityName": "白杨市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:25:38Z",
+  "parentTimestamp": "2026-12-21T16:25:38Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "b89d45d0b518d0a98dc0c29c574e8dc4f469cebdabbbed3d5179c9fd9ae088b9",
+  "parentRawSha256": "f7bf426231106205d9b7de507888649eb238549a49c3cb0826ffad28c4fd1f45",
+  "sha256": "12f13527ea6619c22c419b4e963edc7284aad553a9eea8cf003226bc0f84b838",
+  "bytes": 192055,
+  "parentBytes": 192013,
+  "parentSha256": "83501ed912258eceaab2ea029a07a7f4c5ec336c966bd0cd3017ab53e22a7c14",
+  "countyRelations": [
+    {
+      "id": "659012",
+      "name": "白杨市",
+      "osmRelationId": "15340171",
+      "adcode": "659012"
+    }
+  ],
+  "parentRelationId": "15340171",
+  "parentAdminLevel": 6,
+  "parentDivisionCode": "659012",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "659012",
+      "osmRelationId": "15340171",
+      "name": "白杨市",
+      "status": "associated",
+      "basis": "parent-relation-self",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "441300",
+  "cityName": "惠州市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:20:35Z",
+  "parentTimestamp": "2026-12-21T16:20:35Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "16573c15c20eba2f3a5b538c6fd92df6eafd1f4c05b72a1670e27d10ce90779f",
+  "parentRawSha256": "18f6c9b3209ef83b87e268ba69c90510bcd587a367d0b533bb5ae226ef2f7040",
+  "sha256": "608a0f80d20717914cd138cf312cbce7745d7572b72d1cb7e0a69f431ded8653",
+  "bytes": 297020,
+  "parentBytes": 157791,
+  "parentSha256": "3a138880ed9cb12c2605d8db8d31d67337daaa9f11723d70fba67a846157d2bd",
+  "countyRelations": [
+    {
+      "id": "osm-r3209073",
+      "name": "惠阳区",
+      "osmRelationId": "3209073",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3209659",
+      "name": "惠城区",
+      "osmRelationId": "3209659",
+      "adcode": null
+    },
+    {
+      "id": "441322",
+      "name": "博罗县",
+      "osmRelationId": "3209907",
+      "adcode": "441322"
+    },
+    {
+      "id": "osm-r3209908",
+      "name": "惠东县",
+      "osmRelationId": "3209908",
+      "adcode": null
+    },
+    {
+      "id": "441324",
+      "name": "龙门县",
+      "osmRelationId": "3209909",
+      "adcode": "441324"
+    }
+  ],
+  "parentRelationId": "3209912",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3209073",
+      "osmRelationId": "3209073",
+      "name": "惠阳区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739715"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3209659",
+      "osmRelationId": "3209659",
+      "name": "惠城区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084515"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "441322",
+      "osmRelationId": "3209907",
+      "name": "博罗县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5857314302"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3209908",
+      "osmRelationId": "3209908",
+      "name": "惠东县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6110847578"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "441324",
+      "osmRelationId": "3209909",
+      "name": "龙门县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "369489082"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

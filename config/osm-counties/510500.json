@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "510500",
+  "cityName": "泸州市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:54:07Z",
+  "parentTimestamp": "2026-12-21T16:54:07Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "43a42ed47e87ac4ab6ac6bdfdd27246c144aef9a8c40f158b5f5bec5758d8c41",
+  "parentRawSha256": "2636cfe4f8515ae612c30dccf229364a741bbd155760e89a2d5f91c230dc7826",
+  "sha256": "89e0ef3cffed71310695ef5e036004223a4c6ec1fd25c6ca7726b3e737cfeeda",
+  "bytes": 334910,
+  "parentBytes": 165524,
+  "parentSha256": "0e9c53087f3f614db40cc4a09e8fb72092ed89a58cab48937b0d3fe29ea05e1d",
+  "countyRelations": [
+    {
+      "id": "510525",
+      "name": "古蔺县",
+      "osmRelationId": "2194146",
+      "adcode": "510525"
+    },
+    {
+      "id": "510522",
+      "name": "合江县",
+      "osmRelationId": "2789337",
+      "adcode": "510522"
+    },
+    {
+      "id": "osm-r2789338",
+      "name": "江阳区",
+      "osmRelationId": "2789338",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2789339",
+      "name": "龙马潭区",
+      "osmRelationId": "2789339",
+      "adcode": null
+    },
+    {
+      "id": "510521",
+      "name": "泸县",
+      "osmRelationId": "2789340",
+      "adcode": "510521"
+    },
+    {
+      "id": "510503",
+      "name": "纳溪区",
+      "osmRelationId": "2789341",
+      "adcode": "510503"
+    },
+    {
+      "id": "510524",
+      "name": "叙永县",
+      "osmRelationId": "2789342",
+      "adcode": "510524"
+    }
+  ],
+  "parentRelationId": "2789344",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "510500",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "510525",
+      "osmRelationId": "2194146",
+      "name": "古蔺县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5736779983"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "510522",
+      "osmRelationId": "2789337",
+      "name": "合江县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5728383201"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2789338",
+      "osmRelationId": "2789338",
+      "name": "江阳区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083650"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2789339",
+      "osmRelationId": "2789339",
+      "name": "龙马潭区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083647"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "510521",
+      "osmRelationId": "2789340",
+      "name": "泸县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5728383200"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "510503",
+      "osmRelationId": "2789341",
+      "name": "纳溪区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081460"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "510524",
+      "osmRelationId": "2789342",
+      "name": "叙永县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5736779982"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

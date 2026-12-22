@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "220100",
+  "cityName": "长春市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:28:50Z",
+  "parentTimestamp": "2026-12-21T16:28:50Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "1bd1976fedc10e830c17a95c590cdc8e693c33d633a657a67919c50db71c2373",
+  "parentRawSha256": "8e8e29adfbda0f2c8cac5d0683f809f71efe52fcf29a29791f626e76c343f704",
+  "sha256": "f05cbc6e7b59ee08023d34d0bbf5d0211ecf53048877bd50f905e76bd7323b30",
+  "bytes": 359073,
+  "parentBytes": 107047,
+  "parentSha256": "30a5fc231502f48691f6f2aef2cc099fa3ea4ccc1d0c39e7e79dfa8cb8708226",
+  "countyRelations": [
+    {
+      "id": "osm-r2763789",
+      "name": "公主岭市",
+      "osmRelationId": "2763789",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2763987",
+      "name": "德惠市",
+      "osmRelationId": "2763987",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2763988",
+      "name": "九台区",
+      "osmRelationId": "2763988",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2763989",
+      "name": "农安县",
+      "osmRelationId": "2763989",
+      "adcode": null
+    },
+    {
+      "id": "220112",
+      "name": "双阳区",
+      "osmRelationId": "2763990",
+      "adcode": "220112"
+    },
+    {
+      "id": "220182",
+      "name": "榆树市",
+      "osmRelationId": "2763991",
+      "adcode": "220182"
+    },
+    {
+      "id": "osm-r5657245",
+      "name": "宽城区",
+      "osmRelationId": "5657245",
+      "adcode": null
+    },
+    {
+      "id": "osm-r5657383",
+      "name": "二道区",
+      "osmRelationId": "5657383",
+      "adcode": null
+    },
+    {
+      "id": "osm-r5657436",
+      "name": "朝阳区",
+      "osmRelationId": "5657436",
+      "adcode": null
+    },
+    {
+      "id": "osm-r5657437",
+      "name": "南关区",
+      "osmRelationId": "5657437",
+      "adcode": null
+    },
+    {
+      "id": "osm-r5657459",
+      "name": "绿园区",
+      "osmRelationId": "5657459",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "2763992",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r2763789",
+      "osmRelationId": "2763789",
+      "name": "公主岭市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080425"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2763987",
+      "osmRelationId": "2763987",
+      "name": "德惠市",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r2763988",
+      "osmRelationId": "2763988",
+      "name": "九台区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r2763989",
+      "osmRelationId": "2763989",
+      "name": "农安县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "220112",
+      "osmRelationId": "2763990",
+      "name": "双阳区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "220182",
+      "osmRelationId": "2763991",
+      "name": "榆树市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082787"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r5657245",
+      "osmRelationId": "5657245",
+      "name": "宽城区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r5657383",
+      "osmRelationId": "5657383",
+      "name": "二道区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r5657436",
+      "osmRelationId": "5657436",
+      "name": "朝阳区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740350"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r5657437",
+      "osmRelationId": "5657437",
+      "name": "南关区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r5657459",
+      "osmRelationId": "5657459",
+      "name": "绿园区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

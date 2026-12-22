@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "530500",
+  "cityName": "保山市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:58:21Z",
+  "parentTimestamp": "2026-12-21T16:58:21Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "80ca31b57ecf28f78594271172beb9f11e5e0542fdb6d29468131b92625d0dd8",
+  "parentRawSha256": "ed288e042b016b3e7308c688c73425a199e7b4df14542655ce7042ab0c882ddd",
+  "sha256": "394978b7918412d8e2ba21656ade4852b2826adb17804a44f7348663c590bc0a",
+  "bytes": 209818,
+  "parentBytes": 117246,
+  "parentSha256": "1b22aac142c2452a19706437ae43a4c3f47cf4a200c647c24c80cb8da90aa155",
+  "countyRelations": [
+    {
+      "id": "530524",
+      "name": "昌宁县",
+      "osmRelationId": "2725432",
+      "adcode": "530524"
+    },
+    {
+      "id": "530523",
+      "name": "龙陵县",
+      "osmRelationId": "2727142",
+      "adcode": "530523"
+    },
+    {
+      "id": "530502",
+      "name": "隆阳区",
+      "osmRelationId": "2727143",
+      "adcode": "530502"
+    },
+    {
+      "id": "530521",
+      "name": "施甸县",
+      "osmRelationId": "2727144",
+      "adcode": "530521"
+    },
+    {
+      "id": "530522",
+      "name": "腾冲市",
+      "osmRelationId": "2727145",
+      "adcode": "530522"
+    }
+  ],
+  "parentRelationId": "2727146",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "530500",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "530524",
+      "osmRelationId": "2725432",
+      "name": "昌宁县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244077182"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "530523",
+      "osmRelationId": "2727142",
+      "name": "龙陵县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "469623619"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "530502",
+      "osmRelationId": "2727143",
+      "name": "隆阳区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4574564522"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "530521",
+      "osmRelationId": "2727144",
+      "name": "施甸县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "469624475"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "530522",
+      "osmRelationId": "2727145",
+      "name": "腾冲市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081806"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "621000",
+  "cityName": "庆阳市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T17:02:23Z",
+  "parentTimestamp": "2026-12-21T17:02:23Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "66ef8f32c3aac5f608385f6631c31ae64a750cc90a6ef504400a56999672169b",
+  "parentRawSha256": "3e4bd2886e3313f6d2b41090815121af47ec29a9170b8cf973c98c044f7f0480",
+  "sha256": "841be8feaeb679c201603283e377331d4d2ac3ee19f01decb2da8e1929f978f4",
+  "bytes": 935385,
+  "parentBytes": 560264,
+  "parentSha256": "0c10b0435001bb06d1da05bbfe724381113cb53abffea77a64a9c096cce6e527",
+  "countyRelations": [
+    {
+      "id": "621021",
+      "name": "庆城县",
+      "osmRelationId": "1993963",
+      "adcode": "621021"
+    },
+    {
+      "id": "621024",
+      "name": "合水县",
+      "osmRelationId": "2696685",
+      "adcode": "621024"
+    },
+    {
+      "id": "621023",
+      "name": "华池县",
+      "osmRelationId": "2696686",
+      "adcode": "621023"
+    },
+    {
+      "id": "621026",
+      "name": "宁县",
+      "osmRelationId": "2696687",
+      "adcode": "621026"
+    },
+    {
+      "id": "621002",
+      "name": "西峰区",
+      "osmRelationId": "2696688",
+      "adcode": "621002"
+    },
+    {
+      "id": "621022",
+      "name": "环县",
+      "osmRelationId": "2696689",
+      "adcode": "621022"
+    },
+    {
+      "id": "621025",
+      "name": "正宁县",
+      "osmRelationId": "2696690",
+      "adcode": "621025"
+    },
+    {
+      "id": "621027",
+      "name": "镇原县",
+      "osmRelationId": "2696691",
+      "adcode": "621027"
+    }
+  ],
+  "parentRelationId": "165866",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "621000",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "621021",
+      "osmRelationId": "1993963",
+      "name": "庆城县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081535"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "621024",
+      "osmRelationId": "2696685",
+      "name": "合水县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3413835297"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "621023",
+      "osmRelationId": "2696686",
+      "name": "华池县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3413835299"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "621026",
+      "osmRelationId": "2696687",
+      "name": "宁县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "979126712"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "621002",
+      "osmRelationId": "2696688",
+      "name": "西峰区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6039244738"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "621022",
+      "osmRelationId": "2696689",
+      "name": "环县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3413835300"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "621025",
+      "osmRelationId": "2696690",
+      "name": "正宁县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3413835298"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "621027",
+      "osmRelationId": "2696691",
+      "name": "镇原县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3413835301"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

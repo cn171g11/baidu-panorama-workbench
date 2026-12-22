@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "370700",
+  "cityName": "潍坊市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:30:50Z",
+  "parentTimestamp": "2026-12-21T16:30:50Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "2e2d441417a5b4c3c0cead60cf88df5b4375818dfedad8e041a42df73b0afed1",
+  "parentRawSha256": "e92807ebebc7daf290672afbe4ffaf5440fe202a2a86b3444219649f9377b25b",
+  "sha256": "c2c5ac2c3b4ee4545fd84e385dc59e3536e393ae0f1817a3472c66056281b596",
+  "bytes": 194234,
+  "parentBytes": 78957,
+  "parentSha256": "7a10a9ab6c1c369de999482fa4001cc91838d4f5401e0f842984a945b8c92acd",
+  "countyRelations": [
+    {
+      "id": "osm-r3468758",
+      "name": "安丘市",
+      "osmRelationId": "3468758",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3468759",
+      "name": "昌乐县",
+      "osmRelationId": "3468759",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3468760",
+      "name": "昌邑市",
+      "osmRelationId": "3468760",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3468761",
+      "name": "坊子区",
+      "osmRelationId": "3468761",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3468762",
+      "name": "高密市",
+      "osmRelationId": "3468762",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3468763",
+      "name": "寒亭区",
+      "osmRelationId": "3468763",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3468764",
+      "name": "奎文区",
+      "osmRelationId": "3468764",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3468765",
+      "name": "临朐县",
+      "osmRelationId": "3468765",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3468766",
+      "name": "青州市",
+      "osmRelationId": "3468766",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3468768",
+      "name": "潍城区",
+      "osmRelationId": "3468768",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3468769",
+      "name": "诸城市",
+      "osmRelationId": "3468769",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3468564",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [
+    {
+      "scope": "county",
+      "osmRelationId": "3468767",
+      "name": "寿光市",
+      "reason": "Invalid OSM county relation: inner ring 0 has no strictly containing outer"
+    }
+  ],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3468758",
+      "osmRelationId": "3468758",
+      "name": "安丘市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244075895"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3468759",
+      "osmRelationId": "3468759",
+      "name": "昌乐县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5092136798"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3468760",
+      "osmRelationId": "3468760",
+      "name": "昌邑市",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3468761",
+      "osmRelationId": "3468761",
+      "name": "坊子区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4211641319"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3468762",
+      "osmRelationId": "3468762",
+      "name": "高密市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080174"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3468763",
+      "osmRelationId": "3468763",
+      "name": "寒亭区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3468764",
+      "osmRelationId": "3468764",
+      "name": "奎文区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3468765",
+      "osmRelationId": "3468765",
+      "name": "临朐县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2599235862"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3468766",
+      "osmRelationId": "3468766",
+      "name": "青州市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081544"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3468768",
+      "osmRelationId": "3468768",
+      "name": "潍城区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4351189938"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3468769",
+      "osmRelationId": "3468769",
+      "name": "诸城市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082522"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

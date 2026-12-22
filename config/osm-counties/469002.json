@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "469002",
+  "cityName": "琼海市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:21:36Z",
+  "parentTimestamp": "2026-12-21T16:21:36Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "94b1a8c153349bb666a314a64782ea3d7095b53da45a8ee050d7644164328422",
+  "parentRawSha256": "d32af77274b4c47c22bf4250cfa85676ce737b22b4a5d49c86acc68ea2f703e7",
+  "sha256": "e277296e50b983682cd818ecc45b053b0d2bbec267c11d862e193a30a69c9a2a",
+  "bytes": 7535,
+  "parentBytes": 7493,
+  "parentSha256": "074211322c35b17fce9b2b4d7c4f7249de0416e5a2a4fb0dd4662292d83c75f7",
+  "countyRelations": [
+    {
+      "id": "osm-r2784617",
+      "name": "琼海市",
+      "osmRelationId": "2784617",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "2784617",
+  "parentAdminLevel": 6,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r2784617",
+      "osmRelationId": "2784617",
+      "name": "琼海市",
+      "status": "associated",
+      "basis": "parent-relation-self",
+      "adminCentreRefs": [
+        "244081519"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

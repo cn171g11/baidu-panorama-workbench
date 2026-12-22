@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "440900",
+  "cityName": "茂名市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:48:03Z",
+  "parentTimestamp": "2026-12-21T16:48:03Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "a1c8e391d49bed5df4690ba0845ea414d87d39e141a4d37aaaedfd17ddf9af4a",
+  "parentRawSha256": "2536cee881c5493d3c3ef4db381ace5a48d48f48d9a82f964a302b315ca97907",
+  "sha256": "19239e6b6ef3f726cfd91af7e3a0fdabc1ac2d0bab06cf449bb40dc98ce49118",
+  "bytes": 431123,
+  "parentBytes": 204563,
+  "parentSha256": "30955706079204eb825398c16fcd01eee0292bb3960138b977004fc632d93caf",
+  "countyRelations": [
+    {
+      "id": "440981",
+      "name": "高州市",
+      "osmRelationId": "3180602",
+      "adcode": "440981"
+    },
+    {
+      "id": "440982",
+      "name": "化州市",
+      "osmRelationId": "3180603",
+      "adcode": "440982"
+    },
+    {
+      "id": "440983",
+      "name": "信宜市",
+      "osmRelationId": "3180604",
+      "adcode": "440983"
+    },
+    {
+      "id": "osm-r4581422",
+      "name": "电白区",
+      "osmRelationId": "4581422",
+      "adcode": null
+    },
+    {
+      "id": "osm-r4581423",
+      "name": "茂南区",
+      "osmRelationId": "4581423",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "2689018",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "440981",
+      "osmRelationId": "3180602",
+      "name": "高州市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5043309938"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "440982",
+      "osmRelationId": "3180603",
+      "name": "化州市",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "440983",
+      "osmRelationId": "3180604",
+      "name": "信宜市",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r4581422",
+      "osmRelationId": "4581422",
+      "name": "电白区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r4581423",
+      "osmRelationId": "4581423",
+      "name": "茂南区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740039"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

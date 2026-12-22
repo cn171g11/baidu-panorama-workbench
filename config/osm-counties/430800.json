@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "430800",
+  "cityName": "张家界市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:46:04Z",
+  "parentTimestamp": "2026-12-21T16:46:04Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "04ee1f8439db0bc820de45a1cd38b6560d60cb890aa38a2fd50e981740d88ccf",
+  "parentRawSha256": "6d7b67d29f937b20dbb8505a560907c626c9e0cd8cf84920307266328a31a3d7",
+  "sha256": "2bdc85588ef85d7b16d48ecad3514dad2fcf53d5ec0dd465c6e749c91791ce89",
+  "bytes": 184620,
+  "parentBytes": 135554,
+  "parentSha256": "e0988cbc4451173a5ab968a7a24c01a9dcbefdcc6a6f7191a5e7eecd79563eab",
+  "countyRelations": [
+    {
+      "id": "430821",
+      "name": "慈利县",
+      "osmRelationId": "3152584",
+      "adcode": "430821"
+    },
+    {
+      "id": "430822",
+      "name": "桑植县",
+      "osmRelationId": "3152585",
+      "adcode": "430822"
+    },
+    {
+      "id": "430811",
+      "name": "武陵源区",
+      "osmRelationId": "3152586",
+      "adcode": "430811"
+    }
+  ],
+  "parentRelationId": "3152588",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [
+    {
+      "scope": "county",
+      "osmRelationId": "3152587",
+      "name": "永定区",
+      "reason": "Invalid OSM county relation: member 1 has unsupported boundary role \"天门市国家森林公园\""
+    }
+  ],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "430821",
+      "osmRelationId": "3152584",
+      "name": "慈利县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2703828623"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "430822",
+      "osmRelationId": "3152585",
+      "name": "桑植县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081702"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "430811",
+      "osmRelationId": "3152586",
+      "name": "武陵源区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082697"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

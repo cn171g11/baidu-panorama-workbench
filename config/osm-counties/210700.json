@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "210700",
+  "cityName": "锦州市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:26:43Z",
+  "parentTimestamp": "2026-12-21T16:26:43Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "75c8ebfe54216f0fcd95009dba20da4fb84b0b4730b7adba349e953af183f03c",
+  "parentRawSha256": "1f864edb83d49f2a19f6805001ff57777770fdff031d2c660ccaf39684b000cb",
+  "sha256": "c6eb71d435efb779b89ad00692cb39b0a980e859801c64c60f9d7ba4efa9b692",
+  "bytes": 197952,
+  "parentBytes": 76961,
+  "parentSha256": "329fb3ed460d901b99bd94130187dcd0c20aa30d4bb00cec84cdd742f4eadbb7",
+  "countyRelations": [
+    {
+      "id": "210782",
+      "name": "北镇市",
+      "osmRelationId": "2770972",
+      "adcode": "210782"
+    },
+    {
+      "id": "210726",
+      "name": "黑山县",
+      "osmRelationId": "2770973",
+      "adcode": "210726"
+    },
+    {
+      "id": "osm-r2770974",
+      "name": "凌海市",
+      "osmRelationId": "2770974",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2770975",
+      "name": "太和区",
+      "osmRelationId": "2770975",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2770976",
+      "name": "义县",
+      "osmRelationId": "2770976",
+      "adcode": null
+    },
+    {
+      "id": "210702",
+      "name": "古塔区",
+      "osmRelationId": "5684760",
+      "adcode": "210702"
+    },
+    {
+      "id": "210703",
+      "name": "凌河区",
+      "osmRelationId": "5684762",
+      "adcode": "210703"
+    }
+  ],
+  "parentRelationId": "2770977",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "210782",
+      "osmRelationId": "2770972",
+      "name": "北镇市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244076902"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "210726",
+      "osmRelationId": "2770973",
+      "name": "黑山县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r2770974",
+      "osmRelationId": "2770974",
+      "name": "凌海市",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r2770975",
+      "osmRelationId": "2770975",
+      "name": "太和区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r2770976",
+      "osmRelationId": "2770976",
+      "name": "义县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082338"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "210702",
+      "osmRelationId": "5684760",
+      "name": "古塔区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740309"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "210703",
+      "osmRelationId": "5684762",
+      "name": "凌河区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740310"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

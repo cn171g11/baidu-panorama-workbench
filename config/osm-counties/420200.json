@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "420200",
+  "cityName": "黄石市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:31:50Z",
+  "parentTimestamp": "2026-12-21T16:31:50Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "7bcc03dbd8d9c973f502daf31449034dbe76efbcf70a818b6243e76d64cb2576",
+  "parentRawSha256": "a00065dd89683ddd360585b0ed8a9b4c43bb95adccd769b83ef9aa8cb0d4168d",
+  "sha256": "162252a2831d9c9e0d0cf887c33c2e4420f5a1d29df41cb9bcb46ef00405d1a8",
+  "bytes": 388200,
+  "parentBytes": 218365,
+  "parentSha256": "654d44fa958eebf56dd593ef641976b1803c5e300767fa8a3c0580c4606035db",
+  "countyRelations": [
+    {
+      "id": "osm-r3086394",
+      "name": "阳新县",
+      "osmRelationId": "3086394",
+      "adcode": null
+    },
+    {
+      "id": "420281",
+      "name": "大冶市",
+      "osmRelationId": "3086512",
+      "adcode": "420281"
+    },
+    {
+      "id": "420205",
+      "name": "铁山区",
+      "osmRelationId": "3086572",
+      "adcode": "420205"
+    },
+    {
+      "id": "420204",
+      "name": "下陆区",
+      "osmRelationId": "3216462",
+      "adcode": "420204"
+    },
+    {
+      "id": "420203",
+      "name": "西塞山区",
+      "osmRelationId": "3216463",
+      "adcode": "420203"
+    },
+    {
+      "id": "420202",
+      "name": "黄石港区",
+      "osmRelationId": "3216464",
+      "adcode": "420202"
+    }
+  ],
+  "parentRelationId": "3086592",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "420200",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3086394",
+      "osmRelationId": "3086394",
+      "name": "阳新县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082484"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "420281",
+      "osmRelationId": "3086512",
+      "name": "大冶市",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "420205",
+      "osmRelationId": "3086572",
+      "name": "铁山区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "420204",
+      "osmRelationId": "3216462",
+      "name": "下陆区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "420203",
+      "osmRelationId": "3216463",
+      "name": "西塞山区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "420202",
+      "osmRelationId": "3216464",
+      "name": "黄石港区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

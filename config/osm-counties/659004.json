@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "659004",
+  "cityName": "五家渠市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:25:38Z",
+  "parentTimestamp": "2026-12-21T16:25:38Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "3f24f3c51d84a003c85e6a7d1269c3d6f1241b6ece9f08581a52977e0853838d",
+  "parentRawSha256": "9c80e839a3031c609ba823915eb2444fc317312131116242b83a66142d4c615e",
+  "sha256": "30464799e7daad92b7c936187a8597ef6b0f98e0b568fd5b3a985b2beed65d72",
+  "bytes": 52585,
+  "parentBytes": 52543,
+  "parentSha256": "fce3b12c4f4dc03051bc7191609d441d7eb8c959cdfc48b76b8ff329f472ae5b",
+  "countyRelations": [
+    {
+      "id": "osm-r2752471",
+      "name": "五家渠市",
+      "osmRelationId": "2752471",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "2752471",
+  "parentAdminLevel": 6,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r2752471",
+      "osmRelationId": "2752471",
+      "name": "五家渠市",
+      "status": "associated",
+      "basis": "parent-relation-self",
+      "adminCentreRefs": [
+        "4373234376"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

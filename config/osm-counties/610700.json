@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "610700",
+  "cityName": "汉中市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:34:56Z",
+  "parentTimestamp": "2026-12-21T16:34:56Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "d2d16a849d11a0e728527665e49a28ec579dd587becf908ed2c907c1f039b468",
+  "parentRawSha256": "e72664d38150a9420660fc71e13882b8424aa5145cb6d37b451b9d3519987f66",
+  "sha256": "0bbd1c99734f0b96b86e8498c5ed24b454f40f70d6774044f8a290854bad5f74",
+  "bytes": 2027762,
+  "parentBytes": 581261,
+  "parentSha256": "dcb046b5876e228c5310b44036ff4efab0c9a6682403a0228e05c95d1adb5b2e",
+  "countyRelations": [
+    {
+      "id": "610727",
+      "name": "略阳县",
+      "osmRelationId": "2967643",
+      "adcode": "610727"
+    },
+    {
+      "id": "610722",
+      "name": "城固县",
+      "osmRelationId": "2967706",
+      "adcode": "610722"
+    },
+    {
+      "id": "610730",
+      "name": "佛坪县",
+      "osmRelationId": "2967707",
+      "adcode": "610730"
+    },
+    {
+      "id": "610702",
+      "name": "汉台区",
+      "osmRelationId": "2967708",
+      "adcode": "610702"
+    },
+    {
+      "id": "610729",
+      "name": "留坝县",
+      "osmRelationId": "2967709",
+      "adcode": "610729"
+    },
+    {
+      "id": "610725",
+      "name": "勉县",
+      "osmRelationId": "2967710",
+      "adcode": "610725"
+    },
+    {
+      "id": "610721",
+      "name": "南郑区",
+      "osmRelationId": "2967711",
+      "adcode": "610721"
+    },
+    {
+      "id": "610726",
+      "name": "宁强县",
+      "osmRelationId": "2967712",
+      "adcode": "610726"
+    },
+    {
+      "id": "610724",
+      "name": "西乡县",
+      "osmRelationId": "2967713",
+      "adcode": "610724"
+    },
+    {
+      "id": "610723",
+      "name": "洋县",
+      "osmRelationId": "2967714",
+      "adcode": "610723"
+    },
+    {
+      "id": "osm-r2967715",
+      "name": "镇巴县",
+      "osmRelationId": "2967715",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "2967716",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "610700",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "610727",
+      "osmRelationId": "2967643",
+      "name": "略阳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1964024152"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "610722",
+      "osmRelationId": "2967706",
+      "name": "城固县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3501032732"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "610730",
+      "osmRelationId": "2967707",
+      "name": "佛坪县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3014373677"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "610702",
+      "osmRelationId": "2967708",
+      "name": "汉台区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "610729",
+      "osmRelationId": "2967709",
+      "name": "留坝县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "610725",
+      "osmRelationId": "2967710",
+      "name": "勉县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1964024153"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "610721",
+      "osmRelationId": "2967711",
+      "name": "南郑区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3013883733"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "610726",
+      "osmRelationId": "2967712",
+      "name": "宁强县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "288454653"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "610724",
+      "osmRelationId": "2967713",
+      "name": "西乡县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1556058505"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "610723",
+      "osmRelationId": "2967714",
+      "name": "洋县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3013880332"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2967715",
+      "osmRelationId": "2967715",
+      "name": "镇巴县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3014440650"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

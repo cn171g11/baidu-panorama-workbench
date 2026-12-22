@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "530700",
+  "cityName": "丽江市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:58:21Z",
+  "parentTimestamp": "2026-12-21T16:58:21Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "9fd6c7c344941b33a95ae21942c24a8ed7fcec202369f5a14fcb9365098a4a18",
+  "parentRawSha256": "2ba4f049fec1a53d1951a6fd704bef1cc94f61d28f8e8a8e13df7f79522db407",
+  "sha256": "9cbc03c036d5e6b35d26ae44f6dcecb78ccb3c12b050c0b765794f14133f8d65",
+  "bytes": 212606,
+  "parentBytes": 102576,
+  "parentSha256": "0dce6baba353550ac94c3d31ac40619e8a994580990b2263b6d477b7d43783b7",
+  "countyRelations": [
+    {
+      "id": "530702",
+      "name": "古城区",
+      "osmRelationId": "2729824",
+      "adcode": "530702"
+    },
+    {
+      "id": "530723",
+      "name": "华坪县",
+      "osmRelationId": "2729825",
+      "adcode": "530723"
+    },
+    {
+      "id": "530724",
+      "name": "宁蒗彝族自治县",
+      "osmRelationId": "2729826",
+      "adcode": "530724"
+    },
+    {
+      "id": "530722",
+      "name": "永胜县",
+      "osmRelationId": "2729827",
+      "adcode": "530722"
+    },
+    {
+      "id": "530721",
+      "name": "玉龙纳西族自治县",
+      "osmRelationId": "2729828",
+      "adcode": "530721"
+    }
+  ],
+  "parentRelationId": "2729779",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "530700",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "530702",
+      "osmRelationId": "2729824",
+      "name": "古城区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084025"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "530723",
+      "osmRelationId": "2729825",
+      "name": "华坪县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080717"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "530724",
+      "osmRelationId": "2729826",
+      "name": "宁蒗彝族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "469624134"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "530722",
+      "osmRelationId": "2729827",
+      "name": "永胜县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082371"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "530721",
+      "osmRelationId": "2729828",
+      "name": "玉龙纳西族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083660"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

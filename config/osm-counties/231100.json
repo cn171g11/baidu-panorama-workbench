@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "231100",
+  "cityName": "黑河市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:40:02Z",
+  "parentTimestamp": "2026-12-21T16:40:02Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "9ec8355e37bfbb895eca7e914a2cdefa00e5f4d02935810c4fe92f424e639d17",
+  "parentRawSha256": "d8a6766037be8a54f4425366e35d8f571e3ac87426fc37f73e16811806c0d40b",
+  "sha256": "9334893df6e447ddfbf7e1cba5cfd61ccef60b5fdd79e0f28e4227258526a622",
+  "bytes": 239852,
+  "parentBytes": 114882,
+  "parentSha256": "e1db0354aa383eec879e8d13688fa3af36c58b7d3bc1cb5045acdf93f723bece",
+  "countyRelations": [
+    {
+      "id": "231102",
+      "name": "爱辉区",
+      "osmRelationId": "2754974",
+      "adcode": "231102"
+    },
+    {
+      "id": "231181",
+      "name": "北安市",
+      "osmRelationId": "2754975",
+      "adcode": "231181"
+    },
+    {
+      "id": "231183",
+      "name": "嫩江市",
+      "osmRelationId": "2754976",
+      "adcode": "231183"
+    },
+    {
+      "id": "231124",
+      "name": "孙吴县",
+      "osmRelationId": "2754977",
+      "adcode": "231124"
+    },
+    {
+      "id": "231182",
+      "name": "五大连池市",
+      "osmRelationId": "2754978",
+      "adcode": "231182"
+    },
+    {
+      "id": "231123",
+      "name": "逊克县",
+      "osmRelationId": "2754979",
+      "adcode": "231123"
+    }
+  ],
+  "parentRelationId": "2754980",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [
+    {
+      "id": "231100",
+      "osmRelationId": "2755368",
+      "name": "海伦市",
+      "status": "excluded",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080522"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "OSM admin_centre outside native parent geometry",
+      "outsideAdminCentres": [
+        {
+          "ref": "244080522",
+          "coordinates": [
+            126.9572246,
+            47.4583585
+          ]
+        }
+      ]
+    }
+  ],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "231100",
+      "osmRelationId": "2755368",
+      "name": "海伦市",
+      "status": "excluded",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080522"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "OSM admin_centre outside native parent geometry",
+      "outsideAdminCentres": [
+        {
+          "ref": "244080522",
+          "coordinates": [
+            126.9572246,
+            47.4583585
+          ]
+        }
+      ]
+    },
+    {
+      "id": "231102",
+      "osmRelationId": "2754974",
+      "name": "爱辉区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "11011830031"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "231181",
+      "osmRelationId": "2754975",
+      "name": "北安市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244076780"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "231183",
+      "osmRelationId": "2754976",
+      "name": "嫩江市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "469656125"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "231124",
+      "osmRelationId": "2754977",
+      "name": "孙吴县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1871095002"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "231182",
+      "osmRelationId": "2754978",
+      "name": "五大连池市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2703828598"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "231123",
+      "osmRelationId": "2754979",
+      "name": "逊克县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2703829451"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

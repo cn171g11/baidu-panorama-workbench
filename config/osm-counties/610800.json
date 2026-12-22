@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "610800",
+  "cityName": "榆林市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:34:56Z",
+  "parentTimestamp": "2026-12-21T16:34:56Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "86e3f472e6a6733061da57d0b80ec14ed5cb912a63435ac7a583e1e7453fdd14",
+  "parentRawSha256": "e7eb7be3d7ab770caeaa5f100651a5cffcd63958e2090c9fa9fae5cc8c057b17",
+  "sha256": "504c92f57a0ca922f4918e7f3c18b27b9704b65dbf767356afa8e5128095ee03",
+  "bytes": 4736515,
+  "parentBytes": 1571903,
+  "parentSha256": "39a9c89c550b6fbef96ff46b9018788701cc5b3a0163a08be3e43052f9447d19",
+  "countyRelations": [
+    {
+      "id": "610829",
+      "name": "吴堡县",
+      "osmRelationId": "2241199",
+      "adcode": "610829"
+    },
+    {
+      "id": "610825",
+      "name": "定边县",
+      "osmRelationId": "3016342",
+      "adcode": "610825"
+    },
+    {
+      "id": "610822",
+      "name": "府谷县",
+      "osmRelationId": "3016343",
+      "adcode": "610822"
+    },
+    {
+      "id": "610823",
+      "name": "横山区",
+      "osmRelationId": "3016344",
+      "adcode": "610823"
+    },
+    {
+      "id": "osm-r3016345",
+      "name": "佳县",
+      "osmRelationId": "3016345",
+      "adcode": null
+    },
+    {
+      "id": "610824",
+      "name": "靖边县",
+      "osmRelationId": "3016346",
+      "adcode": "610824"
+    },
+    {
+      "id": "610827",
+      "name": "米脂县",
+      "osmRelationId": "3016347",
+      "adcode": "610827"
+    },
+    {
+      "id": "610830",
+      "name": "清涧县",
+      "osmRelationId": "3016348",
+      "adcode": "610830"
+    },
+    {
+      "id": "610821",
+      "name": "神木市",
+      "osmRelationId": "3016349",
+      "adcode": "610821"
+    },
+    {
+      "id": "osm-r3016350",
+      "name": "绥德县",
+      "osmRelationId": "3016350",
+      "adcode": null
+    },
+    {
+      "id": "610802",
+      "name": "榆阳区",
+      "osmRelationId": "3016351",
+      "adcode": "610802"
+    },
+    {
+      "id": "osm-r3016352",
+      "name": "子洲县",
+      "osmRelationId": "3016352",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3016353",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "610800",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "610829",
+      "osmRelationId": "2241199",
+      "name": "吴堡县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1794373303"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "610825",
+      "osmRelationId": "3016342",
+      "name": "定边县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2526195993"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "610822",
+      "osmRelationId": "3016343",
+      "name": "府谷县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1787618203"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "610823",
+      "osmRelationId": "3016344",
+      "name": "横山区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3086924431"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3016345",
+      "osmRelationId": "3016345",
+      "name": "佳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080876"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "610824",
+      "osmRelationId": "3016346",
+      "name": "靖边县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3472734763"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "610827",
+      "osmRelationId": "3016347",
+      "name": "米脂县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "810219251"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "610830",
+      "osmRelationId": "3016348",
+      "name": "清涧县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1794059052"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "610821",
+      "osmRelationId": "3016349",
+      "name": "神木市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "810360585"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3016350",
+      "osmRelationId": "3016350",
+      "name": "绥德县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "810191346"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "610802",
+      "osmRelationId": "3016351",
+      "name": "榆阳区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "8254848029"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3016352",
+      "osmRelationId": "3016352",
+      "name": "子洲县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

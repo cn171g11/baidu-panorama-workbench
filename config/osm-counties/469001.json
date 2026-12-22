@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "469001",
+  "cityName": "五指山市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:20:35Z",
+  "parentTimestamp": "2026-12-21T16:20:35Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "3201587dddaeae4f23064f3033da69f0a2141f99fb8d0d3aae6dc088252c6937",
+  "parentRawSha256": "2c70bb048bdecfb957411ccf397e617c98b1fce27e506cb463243cfe9d0537b5",
+  "sha256": "7c94bf4f56bf8f0c9b55a539e91cf83c92f4b686ba0f1ef6ec6c72546a077d45",
+  "bytes": 9865,
+  "parentBytes": 9823,
+  "parentSha256": "1b6e07ce05aa456f0581aa5a6257e2ab2fb44cd81b84be48a16f14a61a18d461",
+  "countyRelations": [
+    {
+      "id": "469001",
+      "name": "五指山市",
+      "osmRelationId": "2784622",
+      "adcode": "469001"
+    }
+  ],
+  "parentRelationId": "2784622",
+  "parentAdminLevel": 6,
+  "parentDivisionCode": "469001",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "469001",
+      "osmRelationId": "2784622",
+      "name": "五指山市",
+      "status": "associated",
+      "basis": "parent-relation-self",
+      "adminCentreRefs": [
+        "244082029"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

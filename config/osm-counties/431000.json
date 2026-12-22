@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "431000",
+  "cityName": "郴州市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:46:04Z",
+  "parentTimestamp": "2026-12-21T16:46:04Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "aa419255e0c5886ab851b2752e0a2bc4c63b6ed5dbd23fca9d2919157173503f",
+  "parentRawSha256": "f92346cbaa3b8bc9e460955b78f98897496a545f269fc79607b106c585283eb9",
+  "sha256": "9ac61406789292dcf24cec252decec689b16737a8c8945b09b64015dba2151ee",
+  "bytes": 371279,
+  "parentBytes": 204272,
+  "parentSha256": "ef1825a4d7122f182d77d14a6b8f9aac019c7f2613d03b9e4807daa168287b91",
+  "countyRelations": [
+    {
+      "id": "431027",
+      "name": "桂东县",
+      "osmRelationId": "2095170",
+      "adcode": "431027"
+    },
+    {
+      "id": "431028",
+      "name": "安仁县",
+      "osmRelationId": "3123962",
+      "adcode": "431028"
+    },
+    {
+      "id": "431002",
+      "name": "北湖区",
+      "osmRelationId": "3123963",
+      "adcode": "431002"
+    },
+    {
+      "id": "431021",
+      "name": "桂阳县",
+      "osmRelationId": "3123964",
+      "adcode": "431021"
+    },
+    {
+      "id": "431024",
+      "name": "嘉禾县",
+      "osmRelationId": "3123965",
+      "adcode": "431024"
+    },
+    {
+      "id": "431025",
+      "name": "临武县",
+      "osmRelationId": "3123966",
+      "adcode": "431025"
+    },
+    {
+      "id": "431026",
+      "name": "汝城县",
+      "osmRelationId": "3123967",
+      "adcode": "431026"
+    },
+    {
+      "id": "osm-r3123968",
+      "name": "苏仙区",
+      "osmRelationId": "3123968",
+      "adcode": null
+    },
+    {
+      "id": "431022",
+      "name": "宜章县",
+      "osmRelationId": "3123969",
+      "adcode": "431022"
+    },
+    {
+      "id": "431023",
+      "name": "永兴县",
+      "osmRelationId": "3123970",
+      "adcode": "431023"
+    },
+    {
+      "id": "431081",
+      "name": "资兴市",
+      "osmRelationId": "3123971",
+      "adcode": "431081"
+    }
+  ],
+  "parentRelationId": "3123920",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "431000",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "431027",
+      "osmRelationId": "2095170",
+      "name": "桂东县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5123624152"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "431028",
+      "osmRelationId": "3123962",
+      "name": "安仁县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244075946"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "431002",
+      "osmRelationId": "3123963",
+      "name": "北湖区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082738"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "431021",
+      "osmRelationId": "3123964",
+      "name": "桂阳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5054024213"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "431024",
+      "osmRelationId": "3123965",
+      "name": "嘉禾县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080778"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "431025",
+      "osmRelationId": "3123966",
+      "name": "临武县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5127114011"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "431026",
+      "osmRelationId": "3123967",
+      "name": "汝城县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081685"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3123968",
+      "osmRelationId": "3123968",
+      "name": "苏仙区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082739"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "431022",
+      "osmRelationId": "3123969",
+      "name": "宜章县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1687160557"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "431023",
+      "osmRelationId": "3123970",
+      "name": "永兴县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5108217944"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "431081",
+      "osmRelationId": "3123971",
+      "name": "资兴市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082537"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

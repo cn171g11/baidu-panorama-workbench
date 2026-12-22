@@ -1,0 +1,200 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "530300",
+  "cityName": "曲靖市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:57:21Z",
+  "parentTimestamp": "2026-12-21T16:57:21Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "d7c001c2ee768d1254531d7ec8f7a47889900a860d5d8e9ccc5f149b20e30dca",
+  "parentRawSha256": "d5ad2dcc29f7817b37bba3ce278da9bec053642315adb1c00ab489f2d3fda44f",
+  "sha256": "5dca899635e71e8282e1983beef973673acdab61918c250887eb3356f30da5ea",
+  "bytes": 486351,
+  "parentBytes": 313576,
+  "parentSha256": "11865486c069558e81994a356b056378e6e3a097a59304c99df8d18da878a54d",
+  "countyRelations": [
+    {
+      "id": "530325",
+      "name": "富源县",
+      "osmRelationId": "2718624",
+      "adcode": "530325"
+    },
+    {
+      "id": "osm-r2718625",
+      "name": "会泽县",
+      "osmRelationId": "2718625",
+      "adcode": null
+    },
+    {
+      "id": "530322",
+      "name": "陆良县",
+      "osmRelationId": "2718626",
+      "adcode": "530322"
+    },
+    {
+      "id": "530324",
+      "name": "罗平县",
+      "osmRelationId": "2718627",
+      "adcode": "530324"
+    },
+    {
+      "id": "530321",
+      "name": "马龙区",
+      "osmRelationId": "2718628",
+      "adcode": "530321"
+    },
+    {
+      "id": "osm-r2718629",
+      "name": "麒麟区",
+      "osmRelationId": "2718629",
+      "adcode": "530302"
+    },
+    {
+      "id": "osm-r2718630",
+      "name": "师宗县",
+      "osmRelationId": "2718630",
+      "adcode": "530302"
+    },
+    {
+      "id": "530381",
+      "name": "宣威市",
+      "osmRelationId": "2718631",
+      "adcode": "530381"
+    },
+    {
+      "id": "530328",
+      "name": "沾益区",
+      "osmRelationId": "2718632",
+      "adcode": "530328"
+    }
+  ],
+  "parentRelationId": "2718030",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "530300",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [
+    {
+      "adcode": "530302",
+      "osmRelationId": "2718629",
+      "name": "麒麟区",
+      "id": "osm-r2718629"
+    },
+    {
+      "adcode": "530302",
+      "osmRelationId": "2718630",
+      "name": "师宗县",
+      "id": "osm-r2718630"
+    }
+  ],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "530325",
+      "osmRelationId": "2718624",
+      "name": "富源县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "469622976"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2718625",
+      "osmRelationId": "2718625",
+      "name": "会泽县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "469623225"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "530322",
+      "osmRelationId": "2718626",
+      "name": "陆良县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081254"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "530324",
+      "osmRelationId": "2718627",
+      "name": "罗平县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "469623828"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "530321",
+      "osmRelationId": "2718628",
+      "name": "马龙区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "469623895"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2718629",
+      "osmRelationId": "2718629",
+      "name": "麒麟区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083848"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2718630",
+      "osmRelationId": "2718630",
+      "name": "师宗县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "469624454"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "530381",
+      "osmRelationId": "2718631",
+      "name": "宣威市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082466"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "530328",
+      "osmRelationId": "2718632",
+      "name": "沾益区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4574281655"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

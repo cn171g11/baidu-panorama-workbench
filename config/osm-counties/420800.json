@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "420800",
+  "cityName": "荆门市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:31:50Z",
+  "parentTimestamp": "2026-12-21T16:31:50Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "20a75a9c3a9c85534871be3aba1f6f3282550375e12be5f7c5d9fe4c382cfe74",
+  "parentRawSha256": "1299a14b1e9fbe6af5f007151765ad075cdd65926c04c19cad58a0cf8132daad",
+  "sha256": "68e04cf7ac07ca6cbf3b6193f152e5a530178fd6ccd40bafe54792ea4841392a",
+  "bytes": 183095,
+  "parentBytes": 69358,
+  "parentSha256": "3ec40260e0768c9593387b98978f558efaf28b6595af70545a04a1e98e4baf66",
+  "countyRelations": [
+    {
+      "id": "osm-r3219960",
+      "name": "东宝区",
+      "osmRelationId": "3219960",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3219961",
+      "name": "掇刀区",
+      "osmRelationId": "3219961",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3219962",
+      "name": "京山市",
+      "osmRelationId": "3219962",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3219963",
+      "name": "沙洋县",
+      "osmRelationId": "3219963",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3219964",
+      "name": "钟祥市",
+      "osmRelationId": "3219964",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3219965",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3219960",
+      "osmRelationId": "3219960",
+      "name": "东宝区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082619"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3219961",
+      "osmRelationId": "3219961",
+      "name": "掇刀区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082612"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3219962",
+      "osmRelationId": "3219962",
+      "name": "京山市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5568599403"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3219963",
+      "osmRelationId": "3219963",
+      "name": "沙洋县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5568599402"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3219964",
+      "osmRelationId": "3219964",
+      "name": "钟祥市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083172"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

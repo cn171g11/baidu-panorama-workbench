@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "330800",
+  "cityName": "衢州市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:41:02Z",
+  "parentTimestamp": "2026-12-21T16:41:02Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "3065f10734391d6842e7ab75da803d7facea6487e9c2fe3453c39c3d20230cd5",
+  "parentRawSha256": "be811dcd62a50bba07640e54d58c4243be42e61f037d1fd657349fbf564f8d75",
+  "sha256": "954f66e848c8972c95006efe031426abe05230c8d1f0ee2b98f97a86d36aa152",
+  "bytes": 611670,
+  "parentBytes": 377677,
+  "parentSha256": "a6985fb621a451c9617a245f5756307d9472eab94f231a78da7260cc73e88c7a",
+  "countyRelations": [
+    {
+      "id": "osm-r3278461",
+      "name": "常山县",
+      "osmRelationId": "3278461",
+      "adcode": null
+    },
+    {
+      "id": "330881",
+      "name": "江山市",
+      "osmRelationId": "3278462",
+      "adcode": "330881"
+    },
+    {
+      "id": "osm-r3278463",
+      "name": "开化县",
+      "osmRelationId": "3278463",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3278464",
+      "name": "柯城区",
+      "osmRelationId": "3278464",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3278465",
+      "name": "龙游县",
+      "osmRelationId": "3278465",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3278466",
+      "name": "衢江区",
+      "osmRelationId": "3278466",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3278467",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "330800",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3278461",
+      "osmRelationId": "3278461",
+      "name": "常山县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244077220"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "330881",
+      "osmRelationId": "3278462",
+      "name": "江山市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080744"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3278463",
+      "osmRelationId": "3278463",
+      "name": "开化县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080913"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3278464",
+      "osmRelationId": "3278464",
+      "name": "柯城区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244085090"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3278465",
+      "osmRelationId": "3278465",
+      "name": "龙游县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081092"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3278466",
+      "osmRelationId": "3278466",
+      "name": "衢江区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4893689831"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

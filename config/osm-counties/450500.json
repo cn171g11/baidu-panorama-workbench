@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "450500",
+  "cityName": "北海市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:51:06Z",
+  "parentTimestamp": "2026-12-21T16:51:06Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "b2c42eaac7b3cdaad8c7221df15ca307a6493dd9eb7c33f9d2c2f983163e0590",
+  "parentRawSha256": "80207e5b3a2098ede58acd0f847ce4f4c127612a0978d88570daac851b7e7a8d",
+  "sha256": "89e0486d080905f1039424aa02eb513c255730edbfef9da10e6c18db35da9401",
+  "bytes": 114277,
+  "parentBytes": 62439,
+  "parentSha256": "cc28f29a39408e2c2bb9becd73d51874ab50efec265c868f298bebb6fbe1f70c",
+  "countyRelations": [
+    {
+      "id": "osm-r3241954",
+      "name": "海城区",
+      "osmRelationId": "3241954",
+      "adcode": null
+    },
+    {
+      "id": "450521",
+      "name": "合浦县",
+      "osmRelationId": "3241955",
+      "adcode": "450521"
+    },
+    {
+      "id": "osm-r3241956",
+      "name": "铁山港区",
+      "osmRelationId": "3241956",
+      "adcode": null
+    },
+    {
+      "id": "450503",
+      "name": "银海区",
+      "osmRelationId": "3241957",
+      "adcode": "450503"
+    }
+  ],
+  "parentRelationId": "2100680",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "450500",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3241954",
+      "osmRelationId": "3241954",
+      "name": "海城区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740046"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "450521",
+      "osmRelationId": "3241955",
+      "name": "合浦县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "907810011"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3241956",
+      "osmRelationId": "3241956",
+      "name": "铁山港区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740047"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "450503",
+      "osmRelationId": "3241957",
+      "name": "银海区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740048"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

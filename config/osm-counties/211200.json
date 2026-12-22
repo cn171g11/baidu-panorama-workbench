@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "211200",
+  "cityName": "铁岭市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:27:48Z",
+  "parentTimestamp": "2026-12-21T16:27:48Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "1e14f194b25747915755eac096da5642e44a506c7f613e15242b0b837b657792",
+  "parentRawSha256": "5cf3b0bc17de886c2f277ecd9dc98473cc35fee42dbae9f46f77d881efa8b555",
+  "sha256": "88e0e82fc8195b2bc5781ea35353bdced915ab37dc76909d8eaf6603380bbc03",
+  "bytes": 229529,
+  "parentBytes": 62369,
+  "parentSha256": "fb1de5b91bb8842fb8671940c76ad4644283345e28a7d7be8bca3384a7d3c07a",
+  "countyRelations": [
+    {
+      "id": "osm-r2767508",
+      "name": "昌图县",
+      "osmRelationId": "2767508",
+      "adcode": null
+    },
+    {
+      "id": "211281",
+      "name": "调兵山市",
+      "osmRelationId": "2767509",
+      "adcode": "211281"
+    },
+    {
+      "id": "211282",
+      "name": "开原市",
+      "osmRelationId": "2767510",
+      "adcode": "211282"
+    },
+    {
+      "id": "211204",
+      "name": "清河区",
+      "osmRelationId": "2767511",
+      "adcode": "211204"
+    },
+    {
+      "id": "osm-r2767512",
+      "name": "铁岭县",
+      "osmRelationId": "2767512",
+      "adcode": null
+    },
+    {
+      "id": "211223",
+      "name": "西丰县",
+      "osmRelationId": "2767513",
+      "adcode": "211223"
+    },
+    {
+      "id": "211202",
+      "name": "银州区",
+      "osmRelationId": "2767514",
+      "adcode": "211202"
+    }
+  ],
+  "parentRelationId": "2767515",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r2767508",
+      "osmRelationId": "2767508",
+      "name": "昌图县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2284141274"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "211281",
+      "osmRelationId": "2767509",
+      "name": "调兵山市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3224557313"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "211282",
+      "osmRelationId": "2767510",
+      "name": "开原市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080906"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "211204",
+      "osmRelationId": "2767511",
+      "name": "清河区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084430"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2767512",
+      "osmRelationId": "2767512",
+      "name": "铁岭县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082065"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "211223",
+      "osmRelationId": "2767513",
+      "name": "西丰县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082114"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "211202",
+      "osmRelationId": "2767514",
+      "name": "银州区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740346"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

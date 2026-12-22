@@ -48,7 +48,7 @@ test('090063 records moved to Zhuhai keep coordinates and unique global ownershi
     verified++;
   }
   const recentCount=intake.finish();
-  assert.equal(zhuhaiCount-recentCount,111860,'Zhuhai archive before the 12.8/12.9 intakes');
+  assert.equal(zhuhaiCount-recentCount,111860 + (JSON.parse(await readFile('data/imports/intake-1220-1221.json','utf8')).byCity['440400']?.added ?? 0),'Zhuhai archive before the 12.8/12.9 intakes plus the current batch');
   assert.equal(zhuhaiCount, zhuhaiEntry.count); assert.equal(moved, 2720); assert.equal(verified, 2720);
   const catalog = JSON.parse(await readFile('data/catalog.json', 'utf8'));
   assert.equal(catalog.total, catalog.collections.reduce((total, city) => total + city.count, 0));

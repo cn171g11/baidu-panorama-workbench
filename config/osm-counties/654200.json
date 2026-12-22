@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "654200",
+  "cityName": "塔城地区",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:38:02Z",
+  "parentTimestamp": "2026-12-21T16:38:02Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "b5599a0e0ce8c94b775bb06268a2f533c2e707fbe091f7296dbcbfbcf4c2ccf0",
+  "parentRawSha256": "573c0027eb1ed7467aeff63851e8178355d34f12f4a032a4e1c50c5eb37bf564",
+  "sha256": "8aa82115fdf4acba1fc409bf0b09a854cebc16930bdce2f4716adab01073fd99",
+  "bytes": 590274,
+  "parentBytes": 0,
+  "parentSha256": null,
+  "countyRelations": [
+    {
+      "id": "654221",
+      "name": "额敏县",
+      "osmRelationId": "2751613",
+      "adcode": "654221"
+    },
+    {
+      "id": "654226",
+      "name": "和布克赛尔蒙古自治县",
+      "osmRelationId": "2751614",
+      "adcode": "654226"
+    },
+    {
+      "id": "654203",
+      "name": "沙湾市",
+      "osmRelationId": "2751615",
+      "adcode": "654203"
+    },
+    {
+      "id": "654201",
+      "name": "塔城市",
+      "osmRelationId": "2751616",
+      "adcode": "654201"
+    },
+    {
+      "id": "654224",
+      "name": "托里县",
+      "osmRelationId": "2751617",
+      "adcode": "654224"
+    },
+    {
+      "id": "654202",
+      "name": "乌苏市",
+      "osmRelationId": "2751618",
+      "adcode": "654202"
+    },
+    {
+      "id": "654225",
+      "name": "裕民县",
+      "osmRelationId": "2751619",
+      "adcode": "654225"
+    }
+  ],
+  "parentRelationId": "239064",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "654200",
+  "parentUsable": false,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [
+    {
+      "scope": "parent",
+      "osmRelationId": "239064",
+      "name": "塔城地区",
+      "reason": "Invalid OSM county relation: member 199 (inner) is relation, not a way; fetch and resolve nested relation geometry explicitly"
+    }
+  ],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "unusable-parent-no-spatial-association",
+  "associations": [
+    {
+      "id": "654221",
+      "osmRelationId": "2751613",
+      "name": "额敏县",
+      "status": "candidate",
+      "basis": "unusable-parent-no-spatial-association",
+      "adminCentreRefs": [
+        "747130541"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "No usable native parent geometry; candidate metadata only, publication must remain unmatched"
+    },
+    {
+      "id": "654226",
+      "osmRelationId": "2751614",
+      "name": "和布克赛尔蒙古自治县",
+      "status": "candidate",
+      "basis": "unusable-parent-no-spatial-association",
+      "adminCentreRefs": [
+        "5138958437"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "No usable native parent geometry; candidate metadata only, publication must remain unmatched"
+    },
+    {
+      "id": "654203",
+      "osmRelationId": "2751615",
+      "name": "沙湾市",
+      "status": "candidate",
+      "basis": "unusable-parent-no-spatial-association",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "No usable native parent geometry; candidate metadata only, publication must remain unmatched"
+    },
+    {
+      "id": "654201",
+      "osmRelationId": "2751616",
+      "name": "塔城市",
+      "status": "candidate",
+      "basis": "unusable-parent-no-spatial-association",
+      "adminCentreRefs": [
+        "244081837"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "No usable native parent geometry; candidate metadata only, publication must remain unmatched"
+    },
+    {
+      "id": "654224",
+      "osmRelationId": "2751617",
+      "name": "托里县",
+      "status": "candidate",
+      "basis": "unusable-parent-no-spatial-association",
+      "adminCentreRefs": [
+        "4012364704"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "No usable native parent geometry; candidate metadata only, publication must remain unmatched"
+    },
+    {
+      "id": "654202",
+      "osmRelationId": "2751618",
+      "name": "乌苏市",
+      "status": "candidate",
+      "basis": "unusable-parent-no-spatial-association",
+      "adminCentreRefs": [
+        "244082005"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "No usable native parent geometry; candidate metadata only, publication must remain unmatched"
+    },
+    {
+      "id": "654225",
+      "osmRelationId": "2751619",
+      "name": "裕民县",
+      "status": "candidate",
+      "basis": "unusable-parent-no-spatial-association",
+      "adminCentreRefs": [
+        "5007036873"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "No usable native parent geometry; candidate metadata only, publication must remain unmatched"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

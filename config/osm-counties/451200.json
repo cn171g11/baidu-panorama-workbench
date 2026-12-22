@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "451200",
+  "cityName": "河池市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:52:06Z",
+  "parentTimestamp": "2026-12-21T16:52:06Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "4913d553e2651d8cde58061fe8737392a979cb5cade7c997d9c2e166b3b8af01",
+  "parentRawSha256": "22d674b7e16f3611e84fdf1437cc667a99a34893716458634b721eb0e414bc2e",
+  "sha256": "9f0c5d082e021a13098fb65017104b9e23e3ea974851bc7bf5283f4303be2d83",
+  "bytes": 686128,
+  "parentBytes": 266028,
+  "parentSha256": "83213cb8c371cb5ae68be170d8f8c73f72ecc78a18d37488b9fb7ab85d968b04",
+  "countyRelations": [
+    {
+      "id": "osm-r2099451",
+      "name": "环江毛南族自治县",
+      "osmRelationId": "2099451",
+      "adcode": null
+    },
+    {
+      "id": "451227",
+      "name": "巴马瑶族自治县",
+      "osmRelationId": "2774379",
+      "adcode": "451227"
+    },
+    {
+      "id": "451229",
+      "name": "大化瑶族自治县",
+      "osmRelationId": "2774380",
+      "adcode": "451229"
+    },
+    {
+      "id": "451224",
+      "name": "东兰县",
+      "osmRelationId": "2774381",
+      "adcode": "451224"
+    },
+    {
+      "id": "451228",
+      "name": "都安瑶族自治县",
+      "osmRelationId": "2774382",
+      "adcode": "451228"
+    },
+    {
+      "id": "451223",
+      "name": "凤山县",
+      "osmRelationId": "2774383",
+      "adcode": "451223"
+    },
+    {
+      "id": "451202",
+      "name": "金城江区",
+      "osmRelationId": "2774384",
+      "adcode": "451202"
+    },
+    {
+      "id": "451225",
+      "name": "罗城仫佬族自治县",
+      "osmRelationId": "2774385",
+      "adcode": "451225"
+    },
+    {
+      "id": "451221",
+      "name": "南丹县",
+      "osmRelationId": "2774386",
+      "adcode": "451221"
+    },
+    {
+      "id": "451222",
+      "name": "天峨县",
+      "osmRelationId": "2774387",
+      "adcode": "451222"
+    },
+    {
+      "id": "451281",
+      "name": "宜州区",
+      "osmRelationId": "2774388",
+      "adcode": "451281"
+    }
+  ],
+  "parentRelationId": "2774389",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "451200",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r2099451",
+      "osmRelationId": "2099451",
+      "name": "环江毛南族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5021389490"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "451227",
+      "osmRelationId": "2774379",
+      "name": "巴马瑶族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244076465"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "451229",
+      "osmRelationId": "2774380",
+      "name": "大化瑶族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "7755481377"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "451224",
+      "osmRelationId": "2774381",
+      "name": "东兰县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244078569"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "451228",
+      "osmRelationId": "2774382",
+      "name": "都安瑶族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244078646"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "451223",
+      "osmRelationId": "2774383",
+      "name": "凤山县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244078714"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "451202",
+      "osmRelationId": "2774384",
+      "name": "金城江区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "451225",
+      "osmRelationId": "2774385",
+      "name": "罗城仫佬族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5025045796"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "451221",
+      "osmRelationId": "2774386",
+      "name": "南丹县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081386"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "451222",
+      "osmRelationId": "2774387",
+      "name": "天峨县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082083"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "451281",
+      "osmRelationId": "2774388",
+      "name": "宜州区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5729719790"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

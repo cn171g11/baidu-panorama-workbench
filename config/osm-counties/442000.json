@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "442000",
+  "cityName": "中山市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:50:06Z",
+  "parentTimestamp": "2026-12-21T16:50:06Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "ed557f33113739ee5a2ced25b38fe00f3c648569a5dfbb79bf6261a2865b1298",
+  "parentRawSha256": "1dc940911b320e8d30691cf2123d199b950420935d114d0f61df9500d12d0326",
+  "sha256": "1d10d76f0af15d9798b10c92793534d77226bfaebd7c9996ff188e0b8c02c76e",
+  "bytes": 45360,
+  "parentBytes": 19297,
+  "parentSha256": "931f0b9883300ea0700f76c2fd36f5452ed4ee4e4660edebed95c2f34bb5b2ce",
+  "countyRelations": [
+    {
+      "id": "osm-r5664101",
+      "name": "宝安区",
+      "osmRelationId": "5664101",
+      "adcode": null
+    },
+    {
+      "id": "osm-r5664195",
+      "name": "南山区",
+      "osmRelationId": "5664195",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3464878",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r5664101",
+      "osmRelationId": "5664101",
+      "name": "宝安区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r5664195",
+      "osmRelationId": "5664195",
+      "name": "南山区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

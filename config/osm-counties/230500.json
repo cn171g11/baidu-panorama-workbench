@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "230500",
+  "cityName": "双鸭山市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:40:02Z",
+  "parentTimestamp": "2026-12-21T16:40:02Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "2c73dacf2d970d740067088bd75e31e83423e1f716f10dbaf21855bfb703fa6c",
+  "parentRawSha256": "beff92a83ee4f9efa8d3fb8e5ff9163fbb189c5e3735809bb24f3d4683cd5e52",
+  "sha256": "61e4ed0f342409cc3f33f616b5abdb86a7e5bf475e1e4ac7950271514603fafd",
+  "bytes": 240885,
+  "parentBytes": 138481,
+  "parentSha256": "9acbc79b049b7a7e9afb06b4eb20e2f00ecc3fed89d0a840206f5e9968bff2d5",
+  "countyRelations": [
+    {
+      "id": "osm-r2757094",
+      "name": "宝清县",
+      "osmRelationId": "2757094",
+      "adcode": null
+    },
+    {
+      "id": "230521",
+      "name": "集贤县",
+      "osmRelationId": "2757095",
+      "adcode": "230521"
+    },
+    {
+      "id": "osm-r2757096",
+      "name": "饶河县",
+      "osmRelationId": "2757096",
+      "adcode": null
+    },
+    {
+      "id": "230522",
+      "name": "友谊县",
+      "osmRelationId": "2757097",
+      "adcode": "230522"
+    },
+    {
+      "id": "230506",
+      "name": "宝山区",
+      "osmRelationId": "5651666",
+      "adcode": "230506"
+    },
+    {
+      "id": "230502",
+      "name": "尖山区",
+      "osmRelationId": "5651667",
+      "adcode": "230502"
+    },
+    {
+      "id": "230503",
+      "name": "岭东区",
+      "osmRelationId": "5651668",
+      "adcode": "230503"
+    },
+    {
+      "id": "230505",
+      "name": "四方台区",
+      "osmRelationId": "5651669",
+      "adcode": "230505"
+    }
+  ],
+  "parentRelationId": "203483",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r2757094",
+      "osmRelationId": "2757094",
+      "name": "宝清县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244076615"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "230521",
+      "osmRelationId": "2757095",
+      "name": "集贤县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080927"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2757096",
+      "osmRelationId": "2757096",
+      "name": "饶河县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "277002776"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "230522",
+      "osmRelationId": "2757097",
+      "name": "友谊县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082359"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "230506",
+      "osmRelationId": "5651666",
+      "name": "宝山区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084361"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "230502",
+      "osmRelationId": "5651667",
+      "name": "尖山区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5406869429"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "230503",
+      "osmRelationId": "5651668",
+      "name": "岭东区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "230505",
+      "osmRelationId": "5651669",
+      "name": "四方台区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

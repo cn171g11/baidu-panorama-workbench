@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "370900",
+  "cityName": "泰安市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:41:02Z",
+  "parentTimestamp": "2026-12-21T16:41:02Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "d97a3a3858d58834cc2833d17923d53a10d225476cb3e6a22f79ca6065eb3c40",
+  "parentRawSha256": "a016cb1ca01b4c37097e6e612b7e619f9eb958021af5c531b56b6d0d44126e57",
+  "sha256": "1e7e064a2b1332e14b4c7445e24251643e689c8ca5f534019c6451277432a381",
+  "bytes": 252687,
+  "parentBytes": 124102,
+  "parentSha256": "79e79d2bdfd12b4cf048e033ff3893f80e9250b8f29e9a8e84e1ca67976c0b16",
+  "countyRelations": [
+    {
+      "id": "osm-r4602410",
+      "name": "东平县",
+      "osmRelationId": "4602410",
+      "adcode": null
+    },
+    {
+      "id": "370903",
+      "name": "岱岳区",
+      "osmRelationId": "5676296",
+      "adcode": "370903"
+    },
+    {
+      "id": "osm-r5676297",
+      "name": "肥城市",
+      "osmRelationId": "5676297",
+      "adcode": null
+    },
+    {
+      "id": "osm-r5676298",
+      "name": "宁阳县",
+      "osmRelationId": "5676298",
+      "adcode": null
+    },
+    {
+      "id": "370902",
+      "name": "泰山区",
+      "osmRelationId": "5676299",
+      "adcode": "370902"
+    },
+    {
+      "id": "370982",
+      "name": "新泰市",
+      "osmRelationId": "5676301",
+      "adcode": "370982"
+    }
+  ],
+  "parentRelationId": "3486494",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "370900",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r4602410",
+      "osmRelationId": "4602410",
+      "name": "东平县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244078563"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "370903",
+      "osmRelationId": "5676296",
+      "name": "岱岳区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "9147154804"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r5676297",
+      "osmRelationId": "5676297",
+      "name": "肥城市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244078845"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r5676298",
+      "osmRelationId": "5676298",
+      "name": "宁阳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081308"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "370902",
+      "osmRelationId": "5676299",
+      "name": "泰山区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "9148785849"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "370982",
+      "osmRelationId": "5676301",
+      "name": "新泰市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082428"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

@@ -1,0 +1,216 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "370600",
+  "cityName": "烟台市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:29:51Z",
+  "parentTimestamp": "2026-12-21T16:29:51Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "6190871b368c141c4e690251924435b1f895b7e06b9b379ed67d239534bf3f00",
+  "parentRawSha256": "2fd1146dfd67868244b2d73861906019f71c703b9a5705b74416298311a40074",
+  "sha256": "53b459207f1d9dc857ef6b503083f868b82350556235e36fa0f26473d9d14137",
+  "bytes": 522630,
+  "parentBytes": 136567,
+  "parentSha256": "5b7ce66768c8a9269cb4b8d615f7bbe84689c5be011ff4bc1e52a0f83decc0ad",
+  "countyRelations": [
+    {
+      "id": "370602",
+      "name": "芝罘区",
+      "osmRelationId": "5653048",
+      "adcode": "370602"
+    },
+    {
+      "id": "370611",
+      "name": "福山区",
+      "osmRelationId": "5653486",
+      "adcode": "370611"
+    },
+    {
+      "id": "370612",
+      "name": "牟平区",
+      "osmRelationId": "5653933",
+      "adcode": "370612"
+    },
+    {
+      "id": "370613",
+      "name": "莱山区",
+      "osmRelationId": "5654121",
+      "adcode": "370613"
+    },
+    {
+      "id": "370681",
+      "name": "龙口市",
+      "osmRelationId": "5654313",
+      "adcode": "370681"
+    },
+    {
+      "id": "370683",
+      "name": "莱州市",
+      "osmRelationId": "5654336",
+      "adcode": "370683"
+    },
+    {
+      "id": "370685",
+      "name": "招远市",
+      "osmRelationId": "5654933",
+      "adcode": "370685"
+    },
+    {
+      "id": "370686",
+      "name": "栖霞市",
+      "osmRelationId": "5654957",
+      "adcode": "370686"
+    },
+    {
+      "id": "370687",
+      "name": "海阳市",
+      "osmRelationId": "5654961",
+      "adcode": "370687"
+    },
+    {
+      "id": "370682",
+      "name": "莱阳市",
+      "osmRelationId": "5654962",
+      "adcode": "370682"
+    },
+    {
+      "id": "370614",
+      "name": "蓬莱区",
+      "osmRelationId": "11246458",
+      "adcode": "370614"
+    }
+  ],
+  "parentRelationId": "3469843",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "370600",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "370602",
+      "osmRelationId": "5653048",
+      "name": "芝罘区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "370611",
+      "osmRelationId": "5653486",
+      "name": "福山区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "8433475297"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "370612",
+      "osmRelationId": "5653933",
+      "name": "牟平区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "370613",
+      "osmRelationId": "5654121",
+      "name": "莱山区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "9572124788"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "370681",
+      "osmRelationId": "5654313",
+      "name": "龙口市",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "370683",
+      "osmRelationId": "5654336",
+      "name": "莱州市",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "370685",
+      "osmRelationId": "5654933",
+      "name": "招远市",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "370686",
+      "osmRelationId": "5654957",
+      "name": "栖霞市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081724"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "370687",
+      "osmRelationId": "5654961",
+      "name": "海阳市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080529"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "370682",
+      "osmRelationId": "5654962",
+      "name": "莱阳市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081023"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "370614",
+      "osmRelationId": "11246458",
+      "name": "蓬莱区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "9606270624"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

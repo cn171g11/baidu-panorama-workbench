@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "620600",
+  "cityName": "武威市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:35:59Z",
+  "parentTimestamp": "2026-12-21T16:35:59Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "808a378f5734f987bb64e1547c15a9bb3db0650e05254e3fe9fa7b8ac839ecca",
+  "parentRawSha256": "429473512e8fa8e717755dc0c3f8e54da2ccf656a2feb358a887dde0e7e3b290",
+  "sha256": "ee80e5da78f5f1f043bb1788e8af9a4be43480f10ec59a3ec537cd388140bfba",
+  "bytes": 930510,
+  "parentBytes": 476769,
+  "parentSha256": "f30b45d0bb823ecaece5db3d00b0b7155eeda8563483776c27e1ed9041142309",
+  "countyRelations": [
+    {
+      "id": "osm-r165831",
+      "name": "民勤县",
+      "osmRelationId": "165831",
+      "adcode": null
+    },
+    {
+      "id": "osm-r165844",
+      "name": "古浪县",
+      "osmRelationId": "165844",
+      "adcode": null
+    },
+    {
+      "id": "osm-r165845",
+      "name": "凉州区",
+      "osmRelationId": "165845",
+      "adcode": null
+    },
+    {
+      "id": "osm-r165846",
+      "name": "天祝藏族自治县",
+      "osmRelationId": "165846",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "165830",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r165831",
+      "osmRelationId": "165831",
+      "name": "民勤县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081210"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r165844",
+      "osmRelationId": "165844",
+      "name": "古浪县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3688875912"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r165845",
+      "osmRelationId": "165845",
+      "name": "凉州区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "8097280921"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r165846",
+      "osmRelationId": "165846",
+      "name": "天祝藏族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3227964516"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

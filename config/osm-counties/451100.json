@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "451100",
+  "cityName": "贺州市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:52:06Z",
+  "parentTimestamp": "2026-12-21T16:52:06Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "c3100ed5dd40e9a5122657ee205dedc40e64e2a6f39a92d4f6dbd211b584a0fb",
+  "parentRawSha256": "c6c61039f542e378aa7a99c47e60a4a4b3dd2afd3a63dac4488f971078c7f0f8",
+  "sha256": "484b2de8ee12cf45fdcdfc4715a3ad06b51d7a7760c5d9eb4f084de94dd6aad7",
+  "bytes": 404216,
+  "parentBytes": 188418,
+  "parentSha256": "07ae0acbca624b382b7f51b053177fb8ce6f28ae219a32528bf60ceec24ac94d",
+  "countyRelations": [
+    {
+      "id": "451102",
+      "name": "八步区",
+      "osmRelationId": "2096529",
+      "adcode": "451102"
+    },
+    {
+      "id": "451123",
+      "name": "富川瑶族自治县",
+      "osmRelationId": "2773738",
+      "adcode": "451123"
+    },
+    {
+      "id": "451121",
+      "name": "昭平县",
+      "osmRelationId": "2773739",
+      "adcode": "451121"
+    },
+    {
+      "id": "osm-r2773740",
+      "name": "钟山县",
+      "osmRelationId": "2773740",
+      "adcode": null
+    },
+    {
+      "id": "451103",
+      "name": "平桂区",
+      "osmRelationId": "11578047",
+      "adcode": "451103"
+    }
+  ],
+  "parentRelationId": "2773741",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "451100",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "451102",
+      "osmRelationId": "2096529",
+      "name": "八步区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "451123",
+      "osmRelationId": "2773738",
+      "name": "富川瑶族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244079415"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "451121",
+      "osmRelationId": "2773739",
+      "name": "昭平县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5072277105"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2773740",
+      "osmRelationId": "2773740",
+      "name": "钟山县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083222"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "451103",
+      "osmRelationId": "11578047",
+      "name": "平桂区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "7883446511"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

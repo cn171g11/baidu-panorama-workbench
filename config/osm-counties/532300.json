@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "532300",
+  "cityName": "楚雄彝族自治州",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:58:21Z",
+  "parentTimestamp": "2026-12-21T16:59:21Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "3f177c0f0a4dd423222383be59c2861cf9260fd6cb9609b622111422279d1259",
+  "parentRawSha256": "ba7e94179253b427b0327a3f160970f34958130b425453db0452d647baad305d",
+  "sha256": "cb80412b3a1027f5c54bacad5c3e899933290e1df9b938319e7df4df1be13581",
+  "bytes": 404736,
+  "parentBytes": 177227,
+  "parentSha256": "0498cac953b9b9000980e71d1226bda029f1728206e8096321df7bf1c6c9f8d7",
+  "countyRelations": [
+    {
+      "id": "532301",
+      "name": "楚雄市",
+      "osmRelationId": "2727332",
+      "adcode": "532301"
+    },
+    {
+      "id": "532326",
+      "name": "大姚县",
+      "osmRelationId": "2727333",
+      "adcode": "532326"
+    },
+    {
+      "id": "532331",
+      "name": "禄丰市",
+      "osmRelationId": "2727334",
+      "adcode": "532331"
+    },
+    {
+      "id": "532323",
+      "name": "牟定县",
+      "osmRelationId": "2727335",
+      "adcode": "532323"
+    },
+    {
+      "id": "532324",
+      "name": "南华县",
+      "osmRelationId": "2727336",
+      "adcode": "532324"
+    },
+    {
+      "id": "532322",
+      "name": "双柏县",
+      "osmRelationId": "2727337",
+      "adcode": "532322"
+    },
+    {
+      "id": "532329",
+      "name": "武定县",
+      "osmRelationId": "2727338",
+      "adcode": "532329"
+    },
+    {
+      "id": "532325",
+      "name": "姚安县",
+      "osmRelationId": "2727339",
+      "adcode": "532325"
+    },
+    {
+      "id": "osm-r2727340",
+      "name": "永仁县",
+      "osmRelationId": "2727340",
+      "adcode": null
+    },
+    {
+      "id": "532328",
+      "name": "元谋县",
+      "osmRelationId": "2727341",
+      "adcode": "532328"
+    }
+  ],
+  "parentRelationId": "2727342",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "532300",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "532301",
+      "osmRelationId": "2727332",
+      "name": "楚雄市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244077937"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "532326",
+      "osmRelationId": "2727333",
+      "name": "大姚县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244078537"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "532331",
+      "osmRelationId": "2727334",
+      "name": "禄丰市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081248"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "532323",
+      "osmRelationId": "2727335",
+      "name": "牟定县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081231"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "532324",
+      "osmRelationId": "2727336",
+      "name": "南华县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081378"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "532322",
+      "osmRelationId": "2727337",
+      "name": "双柏县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081901"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "532329",
+      "osmRelationId": "2727338",
+      "name": "武定县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "469624828"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "532325",
+      "osmRelationId": "2727339",
+      "name": "姚安县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082268"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2727340",
+      "osmRelationId": "2727340",
+      "name": "永仁县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "469625582"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "532328",
+      "osmRelationId": "2727341",
+      "name": "元谋县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "469625848"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "620500",
+  "cityName": "天水市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T17:01:21Z",
+  "parentTimestamp": "2026-12-21T17:01:21Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "910b34333f1c659226440bce2941ac820a66d132995b773ec0b92d17b429e551",
+  "parentRawSha256": "dfec211c93d63a99ab3b8125df9931ea92dd11f40711a237cbac861353ef78c0",
+  "sha256": "1561009cb7b526456c6f2784cd2732c3d90048b0b5549233a9b013ed07fcada5",
+  "bytes": 2546980,
+  "parentBytes": 898178,
+  "parentSha256": "43013b8e0237dab6c86719fe63e282a190cb3e6933aa1ae9ff57eb341c67cbc2",
+  "countyRelations": [
+    {
+      "id": "osm-r2697470",
+      "name": "甘谷县",
+      "osmRelationId": "2697470",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2697471",
+      "name": "麦积区",
+      "osmRelationId": "2697471",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2697472",
+      "name": "秦安县",
+      "osmRelationId": "2697472",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2697473",
+      "name": "清水县",
+      "osmRelationId": "2697473",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2697474",
+      "name": "秦州区",
+      "osmRelationId": "2697474",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2697475",
+      "name": "武山县",
+      "osmRelationId": "2697475",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2697476",
+      "name": "张家川回族自治县",
+      "osmRelationId": "2697476",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "2697305",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r2697470",
+      "osmRelationId": "2697470",
+      "name": "甘谷县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3393478152"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2697471",
+      "osmRelationId": "2697471",
+      "name": "麦积区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083757"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2697472",
+      "osmRelationId": "2697472",
+      "name": "秦安县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3216864577"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2697473",
+      "osmRelationId": "2697473",
+      "name": "清水县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3216864579"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2697474",
+      "osmRelationId": "2697474",
+      "name": "秦州区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083756"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2697475",
+      "osmRelationId": "2697475",
+      "name": "武山县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082171"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2697476",
+      "osmRelationId": "2697476",
+      "name": "张家川回族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4905854718"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

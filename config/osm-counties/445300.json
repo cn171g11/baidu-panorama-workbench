@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "445300",
+  "cityName": "云浮市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:50:06Z",
+  "parentTimestamp": "2026-12-21T16:50:06Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "bfc65a77206a7c3d8169a8ac2da37d20d8d53fdd193576491e1ed57aa3563cd8",
+  "parentRawSha256": "a5e839a699c4db7dfcd46c8c0c40a6529c42a3f4b26380d78ffd8a96f82ca832",
+  "sha256": "b20f7ee7c63d7c918cf6a895c4622f38276d50d4c2e7ba5b2bd382e8e72ce2c6",
+  "bytes": 219625,
+  "parentBytes": 95726,
+  "parentSha256": "61d2f4820aa054bc2ab18db4074c80053a679c3dd44d581fd5b266901c6bf2fa",
+  "countyRelations": [
+    {
+      "id": "osm-r3031848",
+      "name": "新兴县",
+      "osmRelationId": "3031848",
+      "adcode": null
+    },
+    {
+      "id": "445381",
+      "name": "罗定市",
+      "osmRelationId": "3032076",
+      "adcode": "445381"
+    },
+    {
+      "id": "445303",
+      "name": "云安区",
+      "osmRelationId": "3032077",
+      "adcode": "445303"
+    },
+    {
+      "id": "445322",
+      "name": "郁南县",
+      "osmRelationId": "3032078",
+      "adcode": "445322"
+    },
+    {
+      "id": "445302",
+      "name": "云城区",
+      "osmRelationId": "3032079",
+      "adcode": "445302"
+    }
+  ],
+  "parentRelationId": "3032080",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3031848",
+      "osmRelationId": "3031848",
+      "name": "新兴县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1668242381"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "445381",
+      "osmRelationId": "3032076",
+      "name": "罗定市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2465415975"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "445303",
+      "osmRelationId": "3032077",
+      "name": "云安区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6138897560"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "445322",
+      "osmRelationId": "3032078",
+      "name": "郁南县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5045344989"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "445302",
+      "osmRelationId": "3032079",
+      "name": "云城区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5586275742"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

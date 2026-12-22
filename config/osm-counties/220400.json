@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "220400",
+  "cityName": "辽源市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:39:02Z",
+  "parentTimestamp": "2026-12-21T16:39:02Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "37006c13db0ac5c3363455126fb67143e0c32ed2e2415d257e136ca997f08443",
+  "parentRawSha256": "cc9cd7e6ca3aedae888a78ddb9b75c4f9b40a1503cd2712a2dbd21ca553b2023",
+  "sha256": "9b68da54d952b48cfdc0de729436ca6a6069cde56fac53170a0565f6af643ea9",
+  "bytes": 139489,
+  "parentBytes": 48355,
+  "parentSha256": "f67de7e2649a5eb38e54d9a6d1d169eb3db7cd1d4ebc4a08b4c74227b269c20f",
+  "countyRelations": [
+    {
+      "id": "osm-r2764065",
+      "name": "东丰县",
+      "osmRelationId": "2764065",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2764066",
+      "name": "东辽县",
+      "osmRelationId": "2764066",
+      "adcode": null
+    },
+    {
+      "id": "220402",
+      "name": "龙山区",
+      "osmRelationId": "2764067",
+      "adcode": "220402"
+    },
+    {
+      "id": "220403",
+      "name": "西安区",
+      "osmRelationId": "2764068",
+      "adcode": "220403"
+    }
+  ],
+  "parentRelationId": "2764045",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r2764065",
+      "osmRelationId": "2764065",
+      "name": "东丰县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244078558"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2764066",
+      "osmRelationId": "2764066",
+      "name": "东辽县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6404093053"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "220402",
+      "osmRelationId": "2764067",
+      "name": "龙山区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084981"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "220403",
+      "osmRelationId": "2764068",
+      "name": "西安区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6406122131"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

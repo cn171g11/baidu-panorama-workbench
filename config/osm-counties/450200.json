@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "450200",
+  "cityName": "柳州市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:50:06Z",
+  "parentTimestamp": "2026-12-21T16:50:06Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "4d888116ce042f23e12daf71b53ff606f085eee0476e56567035f2cdbb6e108f",
+  "parentRawSha256": "32d49d15672d32d1278e59d80f58c1efef7083ee78b34a3812d06d67a28dd1d0",
+  "sha256": "5c284803f631c13d491228a713228f22a678ae35ce3ab80c54b3d17981d971aa",
+  "bytes": 357503,
+  "parentBytes": 173949,
+  "parentSha256": "8b6a3de7304e67c25c0f5094089a97f001c37d8319e1d74495db485ef47bb377",
+  "countyRelations": [
+    {
+      "id": "450222",
+      "name": "柳城县",
+      "osmRelationId": "2774461",
+      "adcode": "450222"
+    },
+    {
+      "id": "450206",
+      "name": "柳江区",
+      "osmRelationId": "2774463",
+      "adcode": "450206"
+    },
+    {
+      "id": "450223",
+      "name": "鹿寨县",
+      "osmRelationId": "2774464",
+      "adcode": "450223"
+    },
+    {
+      "id": "450224",
+      "name": "融安县",
+      "osmRelationId": "2774465",
+      "adcode": "450224"
+    },
+    {
+      "id": "450225",
+      "name": "融水苗族自治县",
+      "osmRelationId": "2774466",
+      "adcode": "450225"
+    },
+    {
+      "id": "450226",
+      "name": "三江侗族自治县",
+      "osmRelationId": "2774467",
+      "adcode": "450226"
+    },
+    {
+      "id": "450202",
+      "name": "城中区",
+      "osmRelationId": "4586929",
+      "adcode": "450202"
+    },
+    {
+      "id": "osm-r4586930",
+      "name": "柳北区",
+      "osmRelationId": "4586930",
+      "adcode": null
+    },
+    {
+      "id": "450204",
+      "name": "柳南区",
+      "osmRelationId": "4586931",
+      "adcode": "450204"
+    },
+    {
+      "id": "450203",
+      "name": "鱼峰区",
+      "osmRelationId": "4586932",
+      "adcode": "450203"
+    }
+  ],
+  "parentRelationId": "2774469",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "450200",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "450222",
+      "osmRelationId": "2774461",
+      "name": "柳城县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081062"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "450206",
+      "osmRelationId": "2774463",
+      "name": "柳江区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5456686471"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "450223",
+      "osmRelationId": "2774464",
+      "name": "鹿寨县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081282"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "450224",
+      "osmRelationId": "2774465",
+      "name": "融安县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4856923607"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "450225",
+      "osmRelationId": "2774466",
+      "name": "融水苗族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3471197002"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "450226",
+      "osmRelationId": "2774467",
+      "name": "三江侗族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4812854284"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "450202",
+      "osmRelationId": "4586929",
+      "name": "城中区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5979045749"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r4586930",
+      "osmRelationId": "4586930",
+      "name": "柳北区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739749"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "450204",
+      "osmRelationId": "4586931",
+      "name": "柳南区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739747"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "450203",
+      "osmRelationId": "4586932",
+      "name": "鱼峰区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5128229012"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

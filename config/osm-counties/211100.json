@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "211100",
+  "cityName": "盘锦市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:27:48Z",
+  "parentTimestamp": "2026-12-21T16:27:48Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "5a301e86a4c1d1189127a8f4a296e48a50af1e2df26441a18c1086bad67c6f9a",
+  "parentRawSha256": "bdbda093cd0847a8c2be0a9c08a009271dbc80e56fcf5d6d8368035098743d99",
+  "sha256": "c30e9754a17829257ab6f55fc8d6e86047739f7fdb1e9791f5ccf0d37cd0b416",
+  "bytes": 76831,
+  "parentBytes": 20183,
+  "parentSha256": "4977daec90e14716adc8fb2e7d9173edf6d5cb514d6d67295054fc1a92d776b4",
+  "countyRelations": [
+    {
+      "id": "osm-r2771967",
+      "name": "大洼区",
+      "osmRelationId": "2771967",
+      "adcode": null
+    },
+    {
+      "id": "211122",
+      "name": "盘山县",
+      "osmRelationId": "2771968",
+      "adcode": "211122"
+    },
+    {
+      "id": "osm-r3834183",
+      "name": "兴隆台区",
+      "osmRelationId": "3834183",
+      "adcode": null
+    },
+    {
+      "id": "211102",
+      "name": "双台子区",
+      "osmRelationId": "3834184",
+      "adcode": "211102"
+    }
+  ],
+  "parentRelationId": "2771970",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r2771967",
+      "osmRelationId": "2771967",
+      "name": "大洼区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "211122",
+      "osmRelationId": "2771968",
+      "name": "盘山县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081370"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3834183",
+      "osmRelationId": "3834183",
+      "name": "兴隆台区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "211102",
+      "osmRelationId": "3834184",
+      "name": "双台子区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

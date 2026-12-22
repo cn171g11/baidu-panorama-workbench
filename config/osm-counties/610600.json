@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "610600",
+  "cityName": "延安市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T17:00:18Z",
+  "parentTimestamp": "2026-12-21T17:00:18Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "d6c4c2af4d596469f0cab66413c74a74280a9140794d74329da77c25d35d1c22",
+  "parentRawSha256": "574fa7db958337d712bfab3d37f14d6c84aa0f506e37c57ccda519a579af2df9",
+  "sha256": "0fba075a394d7bac0514f360823c68d462912cef7d8fba282900aa426e5c17aa",
+  "bytes": 5672292,
+  "parentBytes": 1797292,
+  "parentSha256": "da31a51bcf03723c66f5e72a0139d5b2be039c7b2c4f3ca6540433c52cf0c01f",
+  "countyRelations": [
+    {
+      "id": "osm-r3019988",
+      "name": "安塞区",
+      "osmRelationId": "3019988",
+      "adcode": null
+    },
+    {
+      "id": "610602",
+      "name": "宝塔区",
+      "osmRelationId": "3019989",
+      "adcode": "610602"
+    },
+    {
+      "id": "osm-r3019990",
+      "name": "富县",
+      "osmRelationId": "3019990",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3019991",
+      "name": "甘泉县",
+      "osmRelationId": "3019991",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3019992",
+      "name": "黄陵县",
+      "osmRelationId": "3019992",
+      "adcode": null
+    },
+    {
+      "id": "610631",
+      "name": "黄龙县",
+      "osmRelationId": "3019993",
+      "adcode": "610631"
+    },
+    {
+      "id": "610629",
+      "name": "洛川县",
+      "osmRelationId": "3019994",
+      "adcode": "610629"
+    },
+    {
+      "id": "610626",
+      "name": "吴起县",
+      "osmRelationId": "3019995",
+      "adcode": "610626"
+    },
+    {
+      "id": "610621",
+      "name": "延长县",
+      "osmRelationId": "3019996",
+      "adcode": "610621"
+    },
+    {
+      "id": "610622",
+      "name": "延川县",
+      "osmRelationId": "3019997",
+      "adcode": "610622"
+    },
+    {
+      "id": "610630",
+      "name": "宜川县",
+      "osmRelationId": "3019998",
+      "adcode": "610630"
+    },
+    {
+      "id": "610625",
+      "name": "志丹县",
+      "osmRelationId": "3019999",
+      "adcode": "610625"
+    },
+    {
+      "id": "osm-r3020000",
+      "name": "子长市",
+      "osmRelationId": "3020000",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3020001",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "610600",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3019988",
+      "osmRelationId": "3019988",
+      "name": "安塞区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1608571840"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "610602",
+      "osmRelationId": "3019989",
+      "name": "宝塔区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3019990",
+      "osmRelationId": "3019990",
+      "name": "富县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "988945600"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3019991",
+      "osmRelationId": "3019991",
+      "name": "甘泉县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3029466637"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3019992",
+      "osmRelationId": "3019992",
+      "name": "黄陵县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080697"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "610631",
+      "osmRelationId": "3019993",
+      "name": "黄龙县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3086926527"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "610629",
+      "osmRelationId": "3019994",
+      "name": "洛川县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3027319550"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "610626",
+      "osmRelationId": "3019995",
+      "name": "吴起县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2360222032"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "610621",
+      "osmRelationId": "3019996",
+      "name": "延长县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082507"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "610622",
+      "osmRelationId": "3019997",
+      "name": "延川县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2703828550"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "610630",
+      "osmRelationId": "3019998",
+      "name": "宜川县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3356766802"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "610625",
+      "osmRelationId": "3019999",
+      "name": "志丹县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3574682102"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3020000",
+      "osmRelationId": "3020000",
+      "name": "子长市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1606444062"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

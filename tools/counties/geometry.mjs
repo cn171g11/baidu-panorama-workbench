@@ -383,14 +383,77 @@ export function prepareCountyMatcher(features) {
     }
     return { county: match, status: match === null ? "unmatched" : "matched" };
   }
+  const nearestGrid = new Map();
+  const gridSize = 0.25;
+  const ringIds = new WeakMap();
+  let nextRingId = 0;
+  for (let countyIndex = 0; countyIndex < counties.length; countyIndex++) {
+    const county = counties[countyIndex];
+    for (let componentIndex = 0; componentIndex < county.polygons.length; componentIndex++) {
+      const polygon = county.polygons[componentIndex];
+      for (let ringIndex = 0; ringIndex < polygon.rings.length; ringIndex++) {
+        const ring = polygon.rings[ringIndex];
+        ringIds.set(ring, nextRingId++);
+        for (let edge = 0; edge < ring.size; edge++) {
+          const current = edge * 2, next = edge + 1 === ring.size ? 0 : current + 2;
+          const minX = Math.min(ring.coords[current], ring.coords[next]);
+          const maxX = Math.max(ring.coords[current], ring.coords[next]);
+          const minY = Math.min(ring.coords[current + 1], ring.coords[next + 1]);
+          const maxY = Math.max(ring.coords[current + 1], ring.coords[next + 1]);
+          for (let gx = Math.floor(minX / gridSize); gx <= Math.floor(maxX / gridSize); gx++) {
+            for (let gy = Math.floor(minY / gridSize); gy <= Math.floor(maxY / gridSize); gy++) {
+              const key = `${gx}|${gy}`;
+              const edges = nearestGrid.get(key) || [];
+              edges.push({ countyIndex, ring, edge, minX, minY, maxX, maxY });
+              nearestGrid.set(key, edges);
+            }
+          }
+        }
+      }
+    }
+  }
   // Nearest county ring segment, used only for explicit nearest-boundary attribution
   // of otherwise unknown rows. Equirectangular metres at the query latitude; this is
   // a local approximation, not a geodesic or cadastral measurement. Ties keep the
   // earlier county in input order and report tieCount so callers can audit them.
-  function nearest(lng, lat) {
+  function nearest(lng, lat, candidateIds = null) {
     validateCoordinate(lng, lat, "query point");
     const kx = 111320 * Math.cos(lat * Math.PI / 180), ky = 110540;
-    let best = null;
+    const allowed = candidateIds ? new Set(candidateIds) : null;
+    let best = null, checked = new Set();
+    const segment = (index, ring, edge) => {
+      const county = counties[index].properties;
+      const checkKey = `${index}|${ringIds.get(ring)}|${edge}`;
+      if ((allowed && !allowed.has(county.id)) || checked.has(checkKey)) return;
+      checked.add(checkKey);
+      const coords = ring.coords, current = edge * 2, next = edge + 1 === ring.size ? 0 : current + 2;
+      const ax = (coords[current] - lng) * kx, ay = (coords[current + 1] - lat) * ky;
+      const bx = (coords[next] - lng) * kx, by = (coords[next + 1] - lat) * ky;
+      const dx = bx - ax, dy = by - ay, length = dx * dx + dy * dy;
+      const t = length ? Math.max(0, Math.min(1, -(ax * dx + ay * dy) / length)) : 0;
+      const distance = Math.hypot(ax + dx * t, ay + dy * t);
+      if (best === null || distance < best.distance - 1e-9) best = { county, distance, tieCount: 1 };
+      else if (Math.abs(distance - best.distance) <= 1e-9) best.tieCount++;
+    };
+    const maxRings = Math.ceil(180 / gridSize) + 1;
+    for (let radius = 0; radius <= maxRings; radius++) {
+      const centerX = Math.floor(lng / gridSize), centerY = Math.floor(lat / gridSize);
+      for (let gx = centerX - radius; gx <= centerX + radius; gx++) {
+        for (let gy = centerY - radius; gy <= centerY + radius; gy++) {
+          if (radius && gx !== centerX - radius && gx !== centerX + radius && gy !== centerY - radius && gy !== centerY + radius) continue;
+          const edges = nearestGrid.get(`${gx}|${gy}`);
+          if (edges) for (const e of edges) segment(e.countyIndex, e.ring, e.edge);
+        }
+      }
+      if (best) {
+        const left = (centerX - radius) * gridSize, right = (centerX + radius + 1) * gridSize;
+        const bottom = (centerY - radius) * gridSize, top = (centerY + radius + 1) * gridSize;
+        const lower = Math.min((lng - left) * kx, (right - lng) * kx, (lat - bottom) * ky, (top - lat) * ky);
+        if (lower > best.distance + 1) break;
+      }
+    }
+    return best;
+    /* legacy full scan retained below for reference
     for (let index = 0; index < counties.length; index++) {
       const county = counties[index];
       for (let component = 0; component < county.polygons.length; component++) {
@@ -410,7 +473,7 @@ export function prepareCountyMatcher(features) {
         }
       }
     }
-    return best;
+    return best; */
   }
   return Object.freeze({ assign, nearest, districts });
 }

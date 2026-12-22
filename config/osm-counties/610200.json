@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "610200",
+  "cityName": "铜川市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T17:00:18Z",
+  "parentTimestamp": "2026-12-21T17:00:18Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "e9e7936633cf6d07513cafa78ba9697ce6daa8f652bbe3db08538f3b017ad3a5",
+  "parentRawSha256": "5c312516dbe5669ce3666a15ead31db07a95d362141752f3bc78364ff53aff47",
+  "sha256": "b371e4c3d489251c5b82bd695e461f7e7ec48e89bfb52b0c45a4fd61c3150d35",
+  "bytes": 783958,
+  "parentBytes": 361397,
+  "parentSha256": "aa5f9dc3aa4740e6c3e037957e6a556ec42b81aafeb2b0ac17438c24a08c0f06",
+  "countyRelations": [
+    {
+      "id": "610202",
+      "name": "王益区",
+      "osmRelationId": "3226167",
+      "adcode": "610202"
+    },
+    {
+      "id": "610204",
+      "name": "耀州区",
+      "osmRelationId": "3226168",
+      "adcode": "610204"
+    },
+    {
+      "id": "610222",
+      "name": "宜君县",
+      "osmRelationId": "3226169",
+      "adcode": "610222"
+    },
+    {
+      "id": "osm-r3226170",
+      "name": "印台区",
+      "osmRelationId": "3226170",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3226142",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "610202",
+      "osmRelationId": "3226167",
+      "name": "王益区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "13695231929"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "610204",
+      "osmRelationId": "3226168",
+      "name": "耀州区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2703829290"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "610222",
+      "osmRelationId": "3226169",
+      "name": "宜君县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3027339319"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3226170",
+      "osmRelationId": "3226170",
+      "name": "印台区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2958198790"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

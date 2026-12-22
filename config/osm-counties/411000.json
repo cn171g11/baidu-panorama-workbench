@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "411000",
+  "cityName": "许昌市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:43:00Z",
+  "parentTimestamp": "2026-12-21T16:43:00Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "1a31e3682334cf982c0334649f4cc7c005346f7c1fc475e7ae454fbd5b09a4e2",
+  "parentRawSha256": "107906127349e69d523fc9f63f7a28d6694754038e7519bbd74534522da17857",
+  "sha256": "6097bce9cdf097738ebc514bcd96173b32d5cc26e36ef6896fe7c50330a524d4",
+  "bytes": 291648,
+  "parentBytes": 132877,
+  "parentSha256": "3d0c317af3c8964ad5b6282f243cf52971b0378913b3d4803a181594959fc137",
+  "countyRelations": [
+    {
+      "id": "411082",
+      "name": "长葛市",
+      "osmRelationId": "3283881",
+      "adcode": "411082"
+    },
+    {
+      "id": "411002",
+      "name": "魏都区",
+      "osmRelationId": "3283882",
+      "adcode": "411002"
+    },
+    {
+      "id": "411025",
+      "name": "襄城县",
+      "osmRelationId": "3283883",
+      "adcode": "411025"
+    },
+    {
+      "id": "osm-r3283884",
+      "name": "建安区",
+      "osmRelationId": "3283884",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3283885",
+      "name": "鄢陵县",
+      "osmRelationId": "3283885",
+      "adcode": null
+    },
+    {
+      "id": "411081",
+      "name": "禹州市",
+      "osmRelationId": "3283886",
+      "adcode": "411081"
+    }
+  ],
+  "parentRelationId": "3283887",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "411000",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "411082",
+      "osmRelationId": "3283881",
+      "name": "长葛市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244076976"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411002",
+      "osmRelationId": "3283882",
+      "name": "魏都区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084875"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411025",
+      "osmRelationId": "3283883",
+      "name": "襄城县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4308260188"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3283884",
+      "osmRelationId": "3283884",
+      "name": "建安区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6828357207"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3283885",
+      "osmRelationId": "3283885",
+      "name": "鄢陵县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416757598"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411081",
+      "osmRelationId": "3283886",
+      "name": "禹州市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082802"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

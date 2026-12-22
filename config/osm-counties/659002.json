@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "659002",
+  "cityName": "阿拉尔市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:24:36Z",
+  "parentTimestamp": "2026-12-21T16:24:36Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "8854586944fc5e598ea95039bce192281556d887e14788400a36158039b6d997",
+  "parentRawSha256": "b862a1c6c0725d916017ebfc01cf087871f80be08af572447752a10ea856cfd4",
+  "sha256": "fb7adc92a9b632e8130fd0bd30fa6a8e4bc27faf020b16957aa487b4ce824e5b",
+  "bytes": 42161,
+  "parentBytes": 42119,
+  "parentSha256": "8163f61e2a05638a1b4ff0f3f2d48d85fa501bd7f1dd95b2ef81a468f8a9c181",
+  "countyRelations": [
+    {
+      "id": "659002",
+      "name": "阿拉尔市",
+      "osmRelationId": "2748887",
+      "adcode": "659002"
+    }
+  ],
+  "parentRelationId": "2748887",
+  "parentAdminLevel": 6,
+  "parentDivisionCode": "659002",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "659002",
+      "osmRelationId": "2748887",
+      "name": "阿拉尔市",
+      "status": "associated",
+      "basis": "parent-relation-self",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

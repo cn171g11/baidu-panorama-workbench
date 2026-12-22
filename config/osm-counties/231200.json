@@ -1,0 +1,203 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "231200",
+  "cityName": "绥化市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:29:51Z",
+  "parentTimestamp": "2026-12-21T16:29:51Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "d20faa50786e2d25d3be9d0d645f94b220c0a5a91f3733af8a430ccefc43f3b7",
+  "parentRawSha256": "c29423cd2ffcd49fe55abe0d07c4a22b21567e87434039581df4aff3780d7152",
+  "sha256": "a5938534fe1920c24c5afb41e6fd8c2329d1110ff0d5e4556118b76efb8b2dd2",
+  "bytes": 337403,
+  "parentBytes": 151374,
+  "parentSha256": "c963ac6078b5a267025c14c8ba87a4f89e9c30e6dd84dd534887b5c5fa1f6277",
+  "countyRelations": [
+    {
+      "id": "osm-r2755366",
+      "name": "安达市",
+      "osmRelationId": "2755366",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2755367",
+      "name": "北林区",
+      "osmRelationId": "2755367",
+      "adcode": null
+    },
+    {
+      "id": "231100",
+      "name": "海伦市",
+      "osmRelationId": "2755368",
+      "adcode": "231100"
+    },
+    {
+      "id": "231222",
+      "name": "兰西县",
+      "osmRelationId": "2755369",
+      "adcode": "231222"
+    },
+    {
+      "id": "osm-r2755370",
+      "name": "明水县",
+      "osmRelationId": "2755370",
+      "adcode": null
+    },
+    {
+      "id": "231224",
+      "name": "庆安县",
+      "osmRelationId": "2755371",
+      "adcode": "231224"
+    },
+    {
+      "id": "231223",
+      "name": "青冈县",
+      "osmRelationId": "2755372",
+      "adcode": "231223"
+    },
+    {
+      "id": "231226",
+      "name": "绥棱县",
+      "osmRelationId": "2755373",
+      "adcode": "231226"
+    },
+    {
+      "id": "231221",
+      "name": "望奎县",
+      "osmRelationId": "2755374",
+      "adcode": "231221"
+    },
+    {
+      "id": "231282",
+      "name": "肇东市",
+      "osmRelationId": "2755375",
+      "adcode": "231282"
+    }
+  ],
+  "parentRelationId": "2755376",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r2755366",
+      "osmRelationId": "2755366",
+      "name": "安达市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3373092558"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2755367",
+      "osmRelationId": "2755367",
+      "name": "北林区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739763"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "231100",
+      "osmRelationId": "2755368",
+      "name": "海伦市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080522"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "231222",
+      "osmRelationId": "2755369",
+      "name": "兰西县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081001"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2755370",
+      "osmRelationId": "2755370",
+      "name": "明水县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739051"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "231224",
+      "osmRelationId": "2755371",
+      "name": "庆安县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6335198429"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "231223",
+      "osmRelationId": "2755372",
+      "name": "青冈县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2289954546"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "231226",
+      "osmRelationId": "2755373",
+      "name": "绥棱县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2166854825"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "231221",
+      "osmRelationId": "2755374",
+      "name": "望奎县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "231282",
+      "osmRelationId": "2755375",
+      "name": "肇东市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082958"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

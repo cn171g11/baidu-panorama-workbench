@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "420300",
+  "cityName": "十堰市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:31:50Z",
+  "parentTimestamp": "2026-12-21T16:31:50Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "ef8be61dda18f213a7d2fa29446176660965fb52cc4af3f0580e1136611a3d6f",
+  "parentRawSha256": "ec9ed31a52ce48492f0380fe7f1e37a3943eed41b4103c9e5e99f9a9e7e26f2c",
+  "sha256": "ea76f308761b6268f9e17c3ae39d861de2edee087629b918bc7aeac507d126a4",
+  "bytes": 394040,
+  "parentBytes": 326799,
+  "parentSha256": "5b2e16fa3b14c0d746d216b2b86d38c11de41a630875420fa2b4a2200764669b",
+  "countyRelations": [
+    {
+      "id": "osm-r2137350",
+      "name": "郧西县",
+      "osmRelationId": "2137350",
+      "adcode": null
+    },
+    {
+      "id": "420381",
+      "name": "丹江口市",
+      "osmRelationId": "3206789",
+      "adcode": "420381"
+    },
+    {
+      "id": "420325",
+      "name": "房县",
+      "osmRelationId": "3206790",
+      "adcode": "420325"
+    },
+    {
+      "id": "osm-r3206791",
+      "name": "茅箭区",
+      "osmRelationId": "3206791",
+      "adcode": null
+    },
+    {
+      "id": "420304",
+      "name": "郧阳区",
+      "osmRelationId": "3206792",
+      "adcode": "420304"
+    },
+    {
+      "id": "osm-r3206793",
+      "name": "张湾区",
+      "osmRelationId": "3206793",
+      "adcode": null
+    },
+    {
+      "id": "420323",
+      "name": "竹山县",
+      "osmRelationId": "3206794",
+      "adcode": "420323"
+    },
+    {
+      "id": "420324",
+      "name": "竹溪县",
+      "osmRelationId": "3206795",
+      "adcode": "420324"
+    }
+  ],
+  "parentRelationId": "3206796",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r2137350",
+      "osmRelationId": "2137350",
+      "name": "郧西县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1718196209"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "420381",
+      "osmRelationId": "3206789",
+      "name": "丹江口市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244078404"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "420325",
+      "osmRelationId": "3206790",
+      "name": "房县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3617051043"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3206791",
+      "osmRelationId": "3206791",
+      "name": "茅箭区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "420304",
+      "osmRelationId": "3206792",
+      "name": "郧阳区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2688261289"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3206793",
+      "osmRelationId": "3206793",
+      "name": "张湾区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739688"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "420323",
+      "osmRelationId": "3206794",
+      "name": "竹山县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3617051042"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "420324",
+      "osmRelationId": "3206795",
+      "name": "竹溪县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082513"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

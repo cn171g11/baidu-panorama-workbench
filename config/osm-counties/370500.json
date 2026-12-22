@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "370500",
+  "cityName": "东营市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:29:51Z",
+  "parentTimestamp": "2026-12-21T16:29:51Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "7d4639fe67593f1fe935d2775f098e2b9d57cd276b26c1d0db930310b9b498dc",
+  "parentRawSha256": "e7f1c9fb2dadff45f17e5a04b7ce92adaacd870d8944a27c3139f8a59595559b",
+  "sha256": "27690197111be2d688d0f5f904f61fd07027d3297e2ef3d78b5126eee2a9bfea",
+  "bytes": 74019,
+  "parentBytes": 38991,
+  "parentSha256": "8236a748fc58940f31a080a34afc2b92ae422422a58f259dbf1a7dc2467c03de",
+  "countyRelations": [
+    {
+      "id": "370502",
+      "name": "东营区",
+      "osmRelationId": "5678407",
+      "adcode": "370502"
+    },
+    {
+      "id": "370523",
+      "name": "广饶县",
+      "osmRelationId": "5678408",
+      "adcode": "370523"
+    },
+    {
+      "id": "370503",
+      "name": "河口区",
+      "osmRelationId": "5678409",
+      "adcode": "370503"
+    },
+    {
+      "id": "370521",
+      "name": "垦利区",
+      "osmRelationId": "5678410",
+      "adcode": "370521"
+    },
+    {
+      "id": "370522",
+      "name": "利津县",
+      "osmRelationId": "5678411",
+      "adcode": "370522"
+    }
+  ],
+  "parentRelationId": "4433983",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "370500",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "370502",
+      "osmRelationId": "5678407",
+      "name": "东营区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "370523",
+      "osmRelationId": "5678408",
+      "name": "广饶县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080448"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "370503",
+      "osmRelationId": "5678409",
+      "name": "河口区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "370521",
+      "osmRelationId": "5678410",
+      "name": "垦利区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "370522",
+      "osmRelationId": "5678411",
+      "name": "利津县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

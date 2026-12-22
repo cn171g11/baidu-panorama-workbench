@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "510600",
+  "cityName": "德阳市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:54:07Z",
+  "parentTimestamp": "2026-12-21T16:54:07Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "3c6b80ccb06606bc35ec6075f68c90cdc78a32ed83c7be7c5b551484374e15ab",
+  "parentRawSha256": "884747e5177c6002611d4ecc98c80b163b20369703759763e062da7ffdaf1848",
+  "sha256": "43daa5f9110e7569a0b068d51f1126f2a75de870fe24483fd07e5dcf81d94878",
+  "bytes": 166377,
+  "parentBytes": 81484,
+  "parentSha256": "49743aa565cf1b5705b186cac053a1f31e165bf54f54513f362feef599cfd758",
+  "countyRelations": [
+    {
+      "id": "510681",
+      "name": "广汉市",
+      "osmRelationId": "2787555",
+      "adcode": "510681"
+    },
+    {
+      "id": "osm-r2787556",
+      "name": "旌阳区",
+      "osmRelationId": "2787556",
+      "adcode": null
+    },
+    {
+      "id": "510604",
+      "name": "罗江区",
+      "osmRelationId": "2787557",
+      "adcode": "510604"
+    },
+    {
+      "id": "510683",
+      "name": "绵竹市",
+      "osmRelationId": "2787558",
+      "adcode": "510683"
+    },
+    {
+      "id": "osm-r2787559",
+      "name": "什邡市",
+      "osmRelationId": "2787559",
+      "adcode": null
+    },
+    {
+      "id": "510623",
+      "name": "中江县",
+      "osmRelationId": "2787560",
+      "adcode": "510623"
+    }
+  ],
+  "parentRelationId": "2787561",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "510600",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "510681",
+      "osmRelationId": "2787555",
+      "name": "广汉市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080433"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2787556",
+      "osmRelationId": "2787556",
+      "name": "旌阳区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244078515"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "510604",
+      "osmRelationId": "2787557",
+      "name": "罗江区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083623"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "510683",
+      "osmRelationId": "2787558",
+      "name": "绵竹市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081206"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2787559",
+      "osmRelationId": "2787559",
+      "name": "什邡市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081879"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "510623",
+      "osmRelationId": "2787560",
+      "name": "中江县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5806538097"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

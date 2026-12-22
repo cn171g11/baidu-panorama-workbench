@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "430200",
+  "cityName": "株洲市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:45:02Z",
+  "parentTimestamp": "2026-12-21T16:45:02Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "7cccbc3f4a7894b00cd32b21d33cd17bbe8d2f916faed29bf040fc31b058538b",
+  "parentRawSha256": "40c7733306640fa82415e67b0a539bc39d4968dcaab4025f5df77b2d76e9607e",
+  "sha256": "5d37f15f7fb43f34f46792dffa9e3982ed12012a3fa1f6b33bb3823115d60a7c",
+  "bytes": 233789,
+  "parentBytes": 134657,
+  "parentSha256": "941ada80541e2094dc82652c79ad0890897974e9c86e6bfe5b079b4ee5d1f60e",
+  "countyRelations": [
+    {
+      "id": "osm-r2972711",
+      "name": "茶陵县",
+      "osmRelationId": "2972711",
+      "adcode": null
+    },
+    {
+      "id": "430202",
+      "name": "荷塘区",
+      "osmRelationId": "2972712",
+      "adcode": "430202"
+    },
+    {
+      "id": "osm-r2972713",
+      "name": "醴陵市",
+      "osmRelationId": "2972713",
+      "adcode": null
+    },
+    {
+      "id": "430203",
+      "name": "芦淞区",
+      "osmRelationId": "2972714",
+      "adcode": "430203"
+    },
+    {
+      "id": "430204",
+      "name": "石峰区",
+      "osmRelationId": "2972715",
+      "adcode": "430204"
+    },
+    {
+      "id": "430211",
+      "name": "天元区",
+      "osmRelationId": "2972716",
+      "adcode": "430211"
+    },
+    {
+      "id": "430225",
+      "name": "炎陵县",
+      "osmRelationId": "2972717",
+      "adcode": "430225"
+    },
+    {
+      "id": "osm-r2972718",
+      "name": "攸县",
+      "osmRelationId": "2972718",
+      "adcode": null
+    },
+    {
+      "id": "430212",
+      "name": "渌口区",
+      "osmRelationId": "2972719",
+      "adcode": "430212"
+    }
+  ],
+  "parentRelationId": "2972720",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "430200",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r2972711",
+      "osmRelationId": "2972711",
+      "name": "茶陵县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5049809540"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "430202",
+      "osmRelationId": "2972712",
+      "name": "荷塘区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083744"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2972713",
+      "osmRelationId": "2972713",
+      "name": "醴陵市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081121"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "430203",
+      "osmRelationId": "2972714",
+      "name": "芦淞区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5768810711"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "430204",
+      "osmRelationId": "2972715",
+      "name": "石峰区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082747"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "430211",
+      "osmRelationId": "2972716",
+      "name": "天元区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082745"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "430225",
+      "osmRelationId": "2972717",
+      "name": "炎陵县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4310779327"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2972718",
+      "osmRelationId": "2972718",
+      "name": "攸县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4975582356"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "430212",
+      "osmRelationId": "2972719",
+      "name": "渌口区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

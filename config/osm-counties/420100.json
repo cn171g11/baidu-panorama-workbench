@@ -1,0 +1,249 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "420100",
+  "cityName": "武汉市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:30:50Z",
+  "parentTimestamp": "2026-12-21T16:31:50Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "f1d55e3d9c6341102ab737ced82d3a8d0cc8672bd32fc1047f4b4ec132524b33",
+  "parentRawSha256": "7812d67d352c556ab7ae4e5a9e5c52c144088d43c804b14d7341cbd0eb72c9ef",
+  "sha256": "6ad0b602981b0e6473899270c98a96ab22b4829db71f7d77d7d65e12e1078271",
+  "bytes": 431982,
+  "parentBytes": 122831,
+  "parentSha256": "5d0359f5717ba74b44a16db0b1c0cac58b3dcc2e69b06fc703ec5b83ec3c16f4",
+  "countyRelations": [
+    {
+      "id": "osm-r3076292",
+      "name": "蔡甸区",
+      "osmRelationId": "3076292",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3076293",
+      "name": "东西湖区",
+      "osmRelationId": "3076293",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3076294",
+      "name": "武汉经济技术开发区（汉南区）",
+      "osmRelationId": "3076294",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3076295",
+      "name": "汉阳区",
+      "osmRelationId": "3076295",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3076296",
+      "name": "黄陂区",
+      "osmRelationId": "3076296",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3076297",
+      "name": "武昌区",
+      "osmRelationId": "3076297",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3076298",
+      "name": "新洲区",
+      "osmRelationId": "3076298",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3077255",
+      "name": "江岸区",
+      "osmRelationId": "3077255",
+      "adcode": null
+    },
+    {
+      "id": "420103",
+      "name": "江汉区",
+      "osmRelationId": "3077256",
+      "adcode": "420103"
+    },
+    {
+      "id": "osm-r3077257",
+      "name": "硚口区",
+      "osmRelationId": "3077257",
+      "adcode": null
+    },
+    {
+      "id": "420107",
+      "name": "青山区",
+      "osmRelationId": "3079613",
+      "adcode": "420107"
+    },
+    {
+      "id": "420111",
+      "name": "洪山区",
+      "osmRelationId": "3080399",
+      "adcode": "420111"
+    },
+    {
+      "id": "420115",
+      "name": "江夏区",
+      "osmRelationId": "3080417",
+      "adcode": "420115"
+    }
+  ],
+  "parentRelationId": "3076268",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "420100",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3076292",
+      "osmRelationId": "3076292",
+      "name": "蔡甸区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3076293",
+      "osmRelationId": "3076293",
+      "name": "东西湖区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5575026073"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3076294",
+      "osmRelationId": "3076294",
+      "name": "武汉经济技术开发区（汉南区）",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3076295",
+      "osmRelationId": "3076295",
+      "name": "汉阳区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3076296",
+      "osmRelationId": "3076296",
+      "name": "黄陂区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "385050682"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3076297",
+      "osmRelationId": "3076297",
+      "name": "武昌区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3076298",
+      "osmRelationId": "3076298",
+      "name": "新洲区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082412"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3077255",
+      "osmRelationId": "3077255",
+      "name": "江岸区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082647"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "420103",
+      "osmRelationId": "3077256",
+      "name": "江汉区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3077257",
+      "osmRelationId": "3077257",
+      "name": "硚口区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082670"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "420107",
+      "osmRelationId": "3079613",
+      "name": "青山区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "420111",
+      "osmRelationId": "3080399",
+      "name": "洪山区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082656"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "420115",
+      "osmRelationId": "3080417",
+      "name": "江夏区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082653"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

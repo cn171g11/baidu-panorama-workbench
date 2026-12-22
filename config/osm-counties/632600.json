@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "632600",
+  "cityName": "果洛藏族自治州",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:37:02Z",
+  "parentTimestamp": "2026-12-21T16:37:02Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "c42b21c1d9fba166746a1a16c1d201f3fe1348f750efa26d28d35fd4ccbbf3fc",
+  "parentRawSha256": "292f3f5031148d220b6e4ebcdc5ff38516d913da08d80b34810fbf8a90225966",
+  "sha256": "3498bdae750141a96e7ab9ce98dfd562e661d79e57fe38582a36c6c1718016cb",
+  "bytes": 320644,
+  "parentBytes": 209916,
+  "parentSha256": "fa58bc5768cc5de9839acdccb6c2f4623d4f7abb1df9415674acb03357b03765",
+  "countyRelations": [
+    {
+      "id": "632626",
+      "name": "玛多县",
+      "osmRelationId": "4493110",
+      "adcode": "632626"
+    },
+    {
+      "id": "632624",
+      "name": "达日县",
+      "osmRelationId": "4494512",
+      "adcode": "632624"
+    },
+    {
+      "id": "632623",
+      "name": "甘德县",
+      "osmRelationId": "4495153",
+      "adcode": "632623"
+    },
+    {
+      "id": "632621",
+      "name": "玛沁县",
+      "osmRelationId": "4495388",
+      "adcode": "632621"
+    },
+    {
+      "id": "632622",
+      "name": "班玛县",
+      "osmRelationId": "4495622",
+      "adcode": "632622"
+    },
+    {
+      "id": "632625",
+      "name": "久治县",
+      "osmRelationId": "4495623",
+      "adcode": "632625"
+    }
+  ],
+  "parentRelationId": "2707987",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "632626",
+      "osmRelationId": "4493110",
+      "name": "玛多县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "632624",
+      "osmRelationId": "4494512",
+      "name": "达日县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "632623",
+      "osmRelationId": "4495153",
+      "name": "甘德县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "632621",
+      "osmRelationId": "4495388",
+      "name": "玛沁县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "632622",
+      "osmRelationId": "4495622",
+      "name": "班玛县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "632625",
+      "osmRelationId": "4495623",
+      "name": "久治县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

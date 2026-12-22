@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "632500",
+  "cityName": "海南藏族自治州",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:35:59Z",
+  "parentTimestamp": "2026-12-21T16:35:59Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "90238fb2eb2726a6a77f4c40247a76fedf7210cdbd29158cacec4c304fd936e4",
+  "parentRawSha256": "608fbbe3685317b5ad6e94695390aba86e3248dd511170891d44733fd8f090bf",
+  "sha256": "ed6390cb6bb22426ccab0194e108489d1cb6bc337b687c8fd60d838fa7036b20",
+  "bytes": 134595,
+  "parentBytes": 43102,
+  "parentSha256": "0e5b6a6d3436c8d90079d2fc1ef42596fcba3b6aed9af4a7b23249e698936481",
+  "countyRelations": [
+    {
+      "id": "632525",
+      "name": "贵南县",
+      "osmRelationId": "4477905",
+      "adcode": "632525"
+    },
+    {
+      "id": "632522",
+      "name": "同德县",
+      "osmRelationId": "4478821",
+      "adcode": "632522"
+    },
+    {
+      "id": "632523",
+      "name": "贵德县",
+      "osmRelationId": "4478884",
+      "adcode": "632523"
+    },
+    {
+      "id": "632524",
+      "name": "兴海县",
+      "osmRelationId": "4479112",
+      "adcode": "632524"
+    },
+    {
+      "id": "632521",
+      "name": "共和县",
+      "osmRelationId": "4479119",
+      "adcode": "632521"
+    }
+  ],
+  "parentRelationId": "2707863",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "632525",
+      "osmRelationId": "4477905",
+      "name": "贵南县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "632522",
+      "osmRelationId": "4478821",
+      "name": "同德县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3282572767"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "632523",
+      "osmRelationId": "4478884",
+      "name": "贵德县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "527783465"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "632524",
+      "osmRelationId": "4479112",
+      "name": "兴海县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2077363708"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "632521",
+      "osmRelationId": "4479119",
+      "name": "共和县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

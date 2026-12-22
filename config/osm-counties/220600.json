@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "220600",
+  "cityName": "白山市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:39:02Z",
+  "parentTimestamp": "2026-12-21T16:39:02Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "fb9c33dc73e76531615c608b10bd3cb8b7368190f6e7526fe52f73783db74cda",
+  "parentRawSha256": "8c9f4c84148e2aa1dbeb82fb3c3b89bee5626206ba0559d05fd3ff0bbc54103c",
+  "sha256": "671274535a62967eb48578a0e6c7d5fd673877d16a7c52204f496c175199ed68",
+  "bytes": 226036,
+  "parentBytes": 111195,
+  "parentSha256": "b086d43f4b4e03099832cc2cef5c520c7b1f5519d903931c143f7bf5f96eacc7",
+  "countyRelations": [
+    {
+      "id": "osm-r2762619",
+      "name": "长白朝鲜族自治县",
+      "osmRelationId": "2762619",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2762620",
+      "name": "抚松县",
+      "osmRelationId": "2762620",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2762621",
+      "name": "浑江区",
+      "osmRelationId": "2762621",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2762622",
+      "name": "江源区",
+      "osmRelationId": "2762622",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2762623",
+      "name": "靖宇县",
+      "osmRelationId": "2762623",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2762624",
+      "name": "临江市",
+      "osmRelationId": "2762624",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "2762626",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r2762619",
+      "osmRelationId": "2762619",
+      "name": "长白朝鲜族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1651840626"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2762620",
+      "osmRelationId": "2762620",
+      "name": "抚松县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4622106403"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2762621",
+      "osmRelationId": "2762621",
+      "name": "浑江区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r2762622",
+      "osmRelationId": "2762622",
+      "name": "江源区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084685"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2762623",
+      "osmRelationId": "2762623",
+      "name": "靖宇县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r2762624",
+      "osmRelationId": "2762624",
+      "name": "临江市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084978"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

@@ -1,0 +1,312 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "513400",
+  "cityName": "凉山彝族自治州",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:55:14Z",
+  "parentTimestamp": "2026-12-21T16:55:14Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "b9b676e05346f2fad237297d16d519daa7c4fc69857dc6bcc7e14cebabffb81e",
+  "parentRawSha256": "8eb65cec4066f7888ac19d6894fa9c02ae366619fee266f6132c0cd3e815c922",
+  "sha256": "728b76d3eccc2d9f3d5475aa5d372e7ee43d57c729b7d40876ee424d1d4fb042",
+  "bytes": 325093,
+  "parentBytes": 139463,
+  "parentSha256": "37d49da432cc8208c677129b1ccafdc31978e13a337447aa7a81925621834d5a",
+  "countyRelations": [
+    {
+      "id": "513426",
+      "name": "会东县",
+      "osmRelationId": "2189948",
+      "adcode": "513426"
+    },
+    {
+      "id": "513402",
+      "name": "会理市",
+      "osmRelationId": "2189949",
+      "adcode": "513402"
+    },
+    {
+      "id": "513427",
+      "name": "宁南县",
+      "osmRelationId": "2189950",
+      "adcode": "513427"
+    },
+    {
+      "id": "513429",
+      "name": "布拖县",
+      "osmRelationId": "2786737",
+      "adcode": "513429"
+    },
+    {
+      "id": "513424",
+      "name": "德昌县",
+      "osmRelationId": "2786738",
+      "adcode": "513424"
+    },
+    {
+      "id": "513435",
+      "name": "甘洛县",
+      "osmRelationId": "2786739",
+      "adcode": "513435"
+    },
+    {
+      "id": "513430",
+      "name": "金阳县",
+      "osmRelationId": "2786740",
+      "adcode": "513430"
+    },
+    {
+      "id": "513437",
+      "name": "雷波县",
+      "osmRelationId": "2786741",
+      "adcode": "513437"
+    },
+    {
+      "id": "513436",
+      "name": "美姑县",
+      "osmRelationId": "2786742",
+      "adcode": "513436"
+    },
+    {
+      "id": "513433",
+      "name": "冕宁县",
+      "osmRelationId": "2786743",
+      "adcode": "513433"
+    },
+    {
+      "id": "513422",
+      "name": "木里藏族自治县",
+      "osmRelationId": "2786744",
+      "adcode": "513422"
+    },
+    {
+      "id": "513428",
+      "name": "普格县",
+      "osmRelationId": "2786745",
+      "adcode": "513428"
+    },
+    {
+      "id": "513401",
+      "name": "西昌市",
+      "osmRelationId": "2786746",
+      "adcode": "513401"
+    },
+    {
+      "id": "513432",
+      "name": "喜德县",
+      "osmRelationId": "2786747",
+      "adcode": "513432"
+    },
+    {
+      "id": "513423",
+      "name": "盐源县",
+      "osmRelationId": "2786748",
+      "adcode": "513423"
+    },
+    {
+      "id": "513434",
+      "name": "越西县",
+      "osmRelationId": "2786749",
+      "adcode": "513434"
+    },
+    {
+      "id": "513431",
+      "name": "昭觉县",
+      "osmRelationId": "2786750",
+      "adcode": "513431"
+    }
+  ],
+  "parentRelationId": "2785750",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "513400",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "513426",
+      "osmRelationId": "2189948",
+      "name": "会东县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "513402",
+      "osmRelationId": "2189949",
+      "name": "会理市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080654"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "513427",
+      "osmRelationId": "2189950",
+      "name": "宁南县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "513429",
+      "osmRelationId": "2786737",
+      "name": "布拖县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "513424",
+      "osmRelationId": "2786738",
+      "name": "德昌县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "513435",
+      "osmRelationId": "2786739",
+      "name": "甘洛县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3069465046"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "513430",
+      "osmRelationId": "2786740",
+      "name": "金阳县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "513437",
+      "osmRelationId": "2786741",
+      "name": "雷波县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "597336352"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "513436",
+      "osmRelationId": "2786742",
+      "name": "美姑县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3069520797"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "513433",
+      "osmRelationId": "2786743",
+      "name": "冕宁县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "513422",
+      "osmRelationId": "2786744",
+      "name": "木里藏族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081444"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "513428",
+      "osmRelationId": "2786745",
+      "name": "普格县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "513401",
+      "osmRelationId": "2786746",
+      "name": "西昌市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6546353839"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "513432",
+      "osmRelationId": "2786747",
+      "name": "喜德县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "513423",
+      "osmRelationId": "2786748",
+      "name": "盐源县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "513434",
+      "osmRelationId": "2786749",
+      "name": "越西县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "513431",
+      "osmRelationId": "2786750",
+      "name": "昭觉县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

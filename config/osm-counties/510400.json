@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "510400",
+  "cityName": "攀枝花市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:53:06Z",
+  "parentTimestamp": "2026-12-21T16:53:06Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "a0d0ddd282f2e12b9cdd8f6f900ebc7fcc7018b50def8b2c66dad3dd0868bb79",
+  "parentRawSha256": "c93f0b4d9176aa9a59f6ae6fe271d81196fa16690ee033e8595baafc22665a7b",
+  "sha256": "f791cc8831befb2fa3d0eac9d48679e2dd0a08ddcfa4eadeac73e383e36ab2c3",
+  "bytes": 81511,
+  "parentBytes": 43036,
+  "parentSha256": "960e70404f5c6590be97afd54b80bd98a5b9ed1558246c392895901099fce6e7",
+  "countyRelations": [
+    {
+      "id": "osm-r2785684",
+      "name": "东区",
+      "osmRelationId": "2785684",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2785685",
+      "name": "米易县",
+      "osmRelationId": "2785685",
+      "adcode": null
+    },
+    {
+      "id": "510411",
+      "name": "仁和区",
+      "osmRelationId": "2785686",
+      "adcode": "510411"
+    },
+    {
+      "id": "510403",
+      "name": "西区",
+      "osmRelationId": "2785687",
+      "adcode": "510403"
+    },
+    {
+      "id": "510422",
+      "name": "盐边县",
+      "osmRelationId": "2785688",
+      "adcode": "510422"
+    }
+  ],
+  "parentRelationId": "2785689",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "510400",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r2785684",
+      "osmRelationId": "2785684",
+      "name": "东区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4966162080"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2785685",
+      "osmRelationId": "2785685",
+      "name": "米易县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "7035093585"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "510411",
+      "osmRelationId": "2785686",
+      "name": "仁和区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "7033160471"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "510403",
+      "osmRelationId": "2785687",
+      "name": "西区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1737997004"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "510422",
+      "osmRelationId": "2785688",
+      "name": "盐边县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6541715565"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

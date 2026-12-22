@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "511700",
+  "cityName": "达州市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:55:14Z",
+  "parentTimestamp": "2026-12-21T16:55:14Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "c902ec9185c30f807973c78eb507b70df6f3a07971ebeb6dad1817783f45d306",
+  "parentRawSha256": "9730eed03e1de8c1bc7b77f5365d0e5dfd34ab76ffebd8f1836ef711f2b7e3c5",
+  "sha256": "bdf54485791245dc16f00514d4337905dd69ebab1c3b16feef2467a0e8bd26d4",
+  "bytes": 200748,
+  "parentBytes": 133136,
+  "parentSha256": "772589a82482d8b4fa9787c9c481268ce1ae9431d97a83bc1a38755a69c37815",
+  "countyRelations": [
+    {
+      "id": "511703",
+      "name": "达川区",
+      "osmRelationId": "2787734",
+      "adcode": "511703"
+    },
+    {
+      "id": "511724",
+      "name": "大竹县",
+      "osmRelationId": "2787735",
+      "adcode": "511724"
+    },
+    {
+      "id": "511723",
+      "name": "开江县",
+      "osmRelationId": "2787736",
+      "adcode": "511723"
+    },
+    {
+      "id": "511725",
+      "name": "渠县",
+      "osmRelationId": "2787737",
+      "adcode": "511725"
+    },
+    {
+      "id": "511702",
+      "name": "通川区",
+      "osmRelationId": "2787738",
+      "adcode": "511702"
+    },
+    {
+      "id": "511781",
+      "name": "万源市",
+      "osmRelationId": "2787739",
+      "adcode": "511781"
+    },
+    {
+      "id": "511722",
+      "name": "宣汉县",
+      "osmRelationId": "2787740",
+      "adcode": "511722"
+    }
+  ],
+  "parentRelationId": "2787741",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "511700",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "511703",
+      "osmRelationId": "2787734",
+      "name": "达川区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "7228374451"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511724",
+      "osmRelationId": "2787735",
+      "name": "大竹县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3493529264"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511723",
+      "osmRelationId": "2787736",
+      "name": "开江县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5340842209"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511725",
+      "osmRelationId": "2787737",
+      "name": "渠县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4715160191"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511702",
+      "osmRelationId": "2787738",
+      "name": "通川区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244077971"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511781",
+      "osmRelationId": "2787739",
+      "name": "万源市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081988"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511722",
+      "osmRelationId": "2787740",
+      "name": "宣汉县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4825881165"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "511800",
+  "cityName": "雅安市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:55:14Z",
+  "parentTimestamp": "2026-12-21T16:55:14Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "78a34d0d1315b20c7c6c097a9e2915a7f87c0f33b734d105e9c9be982b0dce30",
+  "parentRawSha256": "97eca991cb89b5d85de14f7ea9f4762ba9ab03b2f32f3b1328c71be59c5ac512",
+  "sha256": "a11f1f8704668e3dd758c48642e5795a4fd11da518bf7bc7b48f0d9a870c91bb",
+  "bytes": 374768,
+  "parentBytes": 189919,
+  "parentSha256": "9a34f76e4a4fc49c07fa9a371e71f4e30b9000b6aa30cc35977c926b922e1d5b",
+  "countyRelations": [
+    {
+      "id": "511827",
+      "name": "宝兴县",
+      "osmRelationId": "2789723",
+      "adcode": "511827"
+    },
+    {
+      "id": "511823",
+      "name": "汉源县",
+      "osmRelationId": "2789724",
+      "adcode": "511823"
+    },
+    {
+      "id": "511826",
+      "name": "芦山县",
+      "osmRelationId": "2789725",
+      "adcode": "511826"
+    },
+    {
+      "id": "osm-r2789726",
+      "name": "名山区",
+      "osmRelationId": "2789726",
+      "adcode": null
+    },
+    {
+      "id": "511824",
+      "name": "石棉县",
+      "osmRelationId": "2789727",
+      "adcode": "511824"
+    },
+    {
+      "id": "511825",
+      "name": "天全县",
+      "osmRelationId": "2789728",
+      "adcode": "511825"
+    },
+    {
+      "id": "511822",
+      "name": "荥经县",
+      "osmRelationId": "2789729",
+      "adcode": "511822"
+    },
+    {
+      "id": "511802",
+      "name": "雨城区",
+      "osmRelationId": "2789730",
+      "adcode": "511802"
+    }
+  ],
+  "parentRelationId": "2789731",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "511800",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "511827",
+      "osmRelationId": "2789723",
+      "name": "宝兴县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "13814925781"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511823",
+      "osmRelationId": "2789724",
+      "name": "汉源县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4075370598"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511826",
+      "osmRelationId": "2789725",
+      "name": "芦山县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3019911808"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2789726",
+      "osmRelationId": "2789726",
+      "name": "名山区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740064"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511824",
+      "osmRelationId": "2789727",
+      "name": "石棉县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5036074434"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511825",
+      "osmRelationId": "2789728",
+      "name": "天全县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "7352169390"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511822",
+      "osmRelationId": "2789729",
+      "name": "荥经县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5175815856"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511802",
+      "osmRelationId": "2789730",
+      "name": "雨城区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740065"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

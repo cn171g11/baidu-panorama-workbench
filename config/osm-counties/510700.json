@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "510700",
+  "cityName": "绵阳市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:54:07Z",
+  "parentTimestamp": "2026-12-21T16:54:07Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "925ba0a73bfd73df60579dbeede29b564632ec2009440e69bada60e3fe894507",
+  "parentRawSha256": "9600231dbd0c5ae61890ce19d22d77fe54b998ff1386b5082cb838f9dcba56d3",
+  "sha256": "e61221a133fb647863f3487c5a257ea97c86638b4342137e6ace0c6b8841f06a",
+  "bytes": 327362,
+  "parentBytes": 113510,
+  "parentSha256": "24177626093f5bfee253ad49146d2d89f61f84d17018f88fe159db3a8dd8deb0",
+  "countyRelations": [
+    {
+      "id": "510727",
+      "name": "平武县",
+      "osmRelationId": "2167812",
+      "adcode": "510727"
+    },
+    {
+      "id": "510781",
+      "name": "江油市",
+      "osmRelationId": "2172152",
+      "adcode": "510781"
+    },
+    {
+      "id": "510705",
+      "name": "安州区",
+      "osmRelationId": "2787456",
+      "adcode": "510705"
+    },
+    {
+      "id": "510726",
+      "name": "北川羌族自治县",
+      "osmRelationId": "2787457",
+      "adcode": "510726"
+    },
+    {
+      "id": "510703",
+      "name": "涪城区",
+      "osmRelationId": "2787458",
+      "adcode": "510703"
+    },
+    {
+      "id": "510722",
+      "name": "三台县",
+      "osmRelationId": "2787459",
+      "adcode": "510722"
+    },
+    {
+      "id": "510723",
+      "name": "盐亭县",
+      "osmRelationId": "2787460",
+      "adcode": "510723"
+    },
+    {
+      "id": "510704",
+      "name": "游仙区",
+      "osmRelationId": "2787461",
+      "adcode": "510704"
+    },
+    {
+      "id": "510725",
+      "name": "梓潼县",
+      "osmRelationId": "2787462",
+      "adcode": "510725"
+    }
+  ],
+  "parentRelationId": "2787464",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "510700",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "510727",
+      "osmRelationId": "2167812",
+      "name": "平武县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1796454784"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "510781",
+      "osmRelationId": "2172152",
+      "name": "江油市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080750"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "510705",
+      "osmRelationId": "2787456",
+      "name": "安州区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "7148175426"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "510726",
+      "osmRelationId": "2787457",
+      "name": "北川羌族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3833910972"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "510703",
+      "osmRelationId": "2787458",
+      "name": "涪城区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "7149350731"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "510722",
+      "osmRelationId": "2787459",
+      "name": "三台县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5806544127"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "510723",
+      "osmRelationId": "2787460",
+      "name": "盐亭县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6012797110"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "510704",
+      "osmRelationId": "2787461",
+      "name": "游仙区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083657"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "510725",
+      "osmRelationId": "2787462",
+      "name": "梓潼县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2101973541"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "620800",
+  "cityName": "平凉市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T17:01:21Z",
+  "parentTimestamp": "2026-12-21T17:01:21Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "2aaf7fb277fe2ea6d07cf6543b932e4d3b792a1ba5fdb3011c9c6fe4892b16bb",
+  "parentRawSha256": "d1248aaafc711fe77ee296560f3b74d2f74da995b0932b1d8a72392e73d4441d",
+  "sha256": "548a8409c54d292d701b5eea140a97d053ea0af22e74c4dd7e10331c4cc51e07",
+  "bytes": 2321784,
+  "parentBytes": 1010604,
+  "parentSha256": "424b1ef2cc68076d9144d0706acf446b14f0eacf61a2ec1ecbc674a52d9874d8",
+  "countyRelations": [
+    {
+      "id": "osm-r2696776",
+      "name": "崇信县",
+      "osmRelationId": "2696776",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2696777",
+      "name": "华亭市",
+      "osmRelationId": "2696777",
+      "adcode": null
+    },
+    {
+      "id": "620821",
+      "name": "泾川县",
+      "osmRelationId": "2696778",
+      "adcode": "620821"
+    },
+    {
+      "id": "osm-r2696779",
+      "name": "静宁县",
+      "osmRelationId": "2696779",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2696780",
+      "name": "崆峒区",
+      "osmRelationId": "2696780",
+      "adcode": null
+    },
+    {
+      "id": "620822",
+      "name": "灵台县",
+      "osmRelationId": "2696781",
+      "adcode": "620822"
+    },
+    {
+      "id": "osm-r2696782",
+      "name": "庄浪县",
+      "osmRelationId": "2696782",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "2696771",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r2696776",
+      "osmRelationId": "2696776",
+      "name": "崇信县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3413833352"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2696777",
+      "osmRelationId": "2696777",
+      "name": "华亭市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3410708707"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "620821",
+      "osmRelationId": "2696778",
+      "name": "泾川县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080870"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2696779",
+      "osmRelationId": "2696779",
+      "name": "静宁县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3410701375"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2696780",
+      "osmRelationId": "2696780",
+      "name": "崆峒区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "8110376212"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "620822",
+      "osmRelationId": "2696781",
+      "name": "灵台县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3413835296"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2696782",
+      "osmRelationId": "2696782",
+      "name": "庄浪县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3409833705"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

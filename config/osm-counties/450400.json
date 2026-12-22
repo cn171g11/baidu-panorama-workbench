@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "450400",
+  "cityName": "梧州市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:51:06Z",
+  "parentTimestamp": "2026-12-21T16:51:06Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "0a41bdf55d0e657b7ab775f49b56c5390c889aff981c68c6d22d297849607e5e",
+  "parentRawSha256": "026e250309331078f1a159222feab8472139587f5b7da145c14ed09a984a72a2",
+  "sha256": "707c98d3313bd161f102d70759b446c92b9bcdac1b3919dd1be063b31540def6",
+  "bytes": 531696,
+  "parentBytes": 298627,
+  "parentSha256": "67a75a531cb19ad0c1c18d0c58587d79b685b537270f0b65bbfc73d59b089dbe",
+  "countyRelations": [
+    {
+      "id": "450421",
+      "name": "苍梧县",
+      "osmRelationId": "2044150",
+      "adcode": "450421"
+    },
+    {
+      "id": "450481",
+      "name": "岑溪市",
+      "osmRelationId": "2044151",
+      "adcode": "450481"
+    },
+    {
+      "id": "450423",
+      "name": "蒙山县",
+      "osmRelationId": "2044152",
+      "adcode": "450423"
+    },
+    {
+      "id": "osm-r2044153",
+      "name": "藤县",
+      "osmRelationId": "2044153",
+      "adcode": null
+    },
+    {
+      "id": "450405",
+      "name": "长洲区",
+      "osmRelationId": "4588607",
+      "adcode": "450405"
+    },
+    {
+      "id": "450406",
+      "name": "龙圩区",
+      "osmRelationId": "4588608",
+      "adcode": "450406"
+    },
+    {
+      "id": "osm-r4588609",
+      "name": "万秀区",
+      "osmRelationId": "4588609",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "2044154",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "450400",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "450421",
+      "osmRelationId": "2044150",
+      "name": "苍梧县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "7887531488"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "450481",
+      "osmRelationId": "2044151",
+      "name": "岑溪市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3145155219"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "450423",
+      "osmRelationId": "2044152",
+      "name": "蒙山县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081197"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2044153",
+      "osmRelationId": "2044153",
+      "name": "藤县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1005907495"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "450405",
+      "osmRelationId": "4588607",
+      "name": "长洲区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739707"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "450406",
+      "osmRelationId": "4588608",
+      "name": "龙圩区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739709"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r4588609",
+      "osmRelationId": "4588609",
+      "name": "万秀区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739708"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

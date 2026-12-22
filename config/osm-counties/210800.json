@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "210800",
+  "cityName": "营口市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:26:43Z",
+  "parentTimestamp": "2026-12-21T16:26:43Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "f987e8e6cefda15b606afddc0ec6478e1d5f18c3c983edcd5680a47a37a27072",
+  "parentRawSha256": "ead514d2c2ee58294bf1bfd92d1c92ffd68a8285522a58bf9fd81f7e8afa35e9",
+  "sha256": "57170a4c11587b0885a7538bf1e0cd39362cadda296ad50c5874c6166c407ac1",
+  "bytes": 127156,
+  "parentBytes": 50307,
+  "parentSha256": "23ba9502a57e700cecd5051465783e1b958aa55b3ec1a425fb480daf839f406d",
+  "countyRelations": [
+    {
+      "id": "210882",
+      "name": "大石桥市",
+      "osmRelationId": "2771990",
+      "adcode": "210882"
+    },
+    {
+      "id": "osm-r2771991",
+      "name": "盖州市",
+      "osmRelationId": "2771991",
+      "adcode": null
+    },
+    {
+      "id": "osm-r5642661",
+      "name": "鲅鱼圈区",
+      "osmRelationId": "5642661",
+      "adcode": null
+    },
+    {
+      "id": "210811",
+      "name": "老边区",
+      "osmRelationId": "5642662",
+      "adcode": "210811"
+    },
+    {
+      "id": "osm-r5642663",
+      "name": "西市区",
+      "osmRelationId": "5642663",
+      "adcode": null
+    },
+    {
+      "id": "210802",
+      "name": "站前区",
+      "osmRelationId": "5642664",
+      "adcode": "210802"
+    }
+  ],
+  "parentRelationId": "2771992",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "210882",
+      "osmRelationId": "2771990",
+      "name": "大石桥市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082298"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2771991",
+      "osmRelationId": "2771991",
+      "name": "盖州市",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r5642661",
+      "osmRelationId": "5642661",
+      "name": "鲅鱼圈区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "210811",
+      "osmRelationId": "5642662",
+      "name": "老边区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740316"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r5642663",
+      "osmRelationId": "5642663",
+      "name": "西市区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "210802",
+      "osmRelationId": "5642664",
+      "name": "站前区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740315"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

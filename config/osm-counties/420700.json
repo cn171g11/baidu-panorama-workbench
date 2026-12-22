@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "420700",
+  "cityName": "鄂州市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:31:50Z",
+  "parentTimestamp": "2026-12-21T16:31:50Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "b490f4ee978345088f5ca1daeaa78b9a639163073261775fb6a3a021341fd935",
+  "parentRawSha256": "c7121f123ecaab9e5a6151978c4426d173d35e1a2c9cc6db7e849eaca0887115",
+  "sha256": "e90a1f2194dc9ab6c1aa9de5863a638bb8406122d5cb8f4feeddb0dbb0c51595",
+  "bytes": 167773,
+  "parentBytes": 0,
+  "parentSha256": null,
+  "countyRelations": [
+    {
+      "id": "420704",
+      "name": "鄂城区",
+      "osmRelationId": "4570743",
+      "adcode": "420704"
+    },
+    {
+      "id": "420703",
+      "name": "华容区",
+      "osmRelationId": "4570744",
+      "adcode": "420703"
+    },
+    {
+      "id": "420702",
+      "name": "梁子湖区",
+      "osmRelationId": "4570745",
+      "adcode": "420702"
+    }
+  ],
+  "parentRelationId": "3086618",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": false,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [
+    {
+      "scope": "parent",
+      "osmRelationId": "3086618",
+      "name": "鄂州市",
+      "reason": "Invalid OSM county relation: inner ring 1 has no strictly containing outer"
+    }
+  ],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "unusable-parent-no-spatial-association",
+  "associations": [
+    {
+      "id": "420704",
+      "osmRelationId": "4570743",
+      "name": "鄂城区",
+      "status": "candidate",
+      "basis": "unusable-parent-no-spatial-association",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "No usable native parent geometry; candidate metadata only, publication must remain unmatched"
+    },
+    {
+      "id": "420703",
+      "osmRelationId": "4570744",
+      "name": "华容区",
+      "status": "candidate",
+      "basis": "unusable-parent-no-spatial-association",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "No usable native parent geometry; candidate metadata only, publication must remain unmatched"
+    },
+    {
+      "id": "420702",
+      "osmRelationId": "4570745",
+      "name": "梁子湖区",
+      "status": "candidate",
+      "basis": "unusable-parent-no-spatial-association",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "No usable native parent geometry; candidate metadata only, publication must remain unmatched"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

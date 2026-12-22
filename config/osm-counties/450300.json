@@ -1,0 +1,320 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "450300",
+  "cityName": "桂林市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:50:06Z",
+  "parentTimestamp": "2026-12-21T16:50:06Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "fee3be2ad75b5366f751ec2526f87b901005d46b6b2128b34f8ff54fa890d778",
+  "parentRawSha256": "acae2e1adc735b29068c079ca9a60fdfa89dc7e34c8a5aa223a07fce639515a2",
+  "sha256": "4ebebb0ef7d55c9fe3d3c9f077c3f8b6175b0c3c06a214d977e29002ed559a23",
+  "bytes": 615091,
+  "parentBytes": 142843,
+  "parentSha256": "f07a6f728f8e7471709025e8015b207fbd784bad770843812791ae4c8c710594",
+  "countyRelations": [
+    {
+      "id": "450327",
+      "name": "灌阳县",
+      "osmRelationId": "2098520",
+      "adcode": "450327"
+    },
+    {
+      "id": "450332",
+      "name": "恭城县",
+      "osmRelationId": "2773814",
+      "adcode": "450332"
+    },
+    {
+      "id": "450323",
+      "name": "灵川县",
+      "osmRelationId": "2773816",
+      "adcode": "450323"
+    },
+    {
+      "id": "450312",
+      "name": "临桂区",
+      "osmRelationId": "2773817",
+      "adcode": "450312"
+    },
+    {
+      "id": "450381",
+      "name": "荔浦市",
+      "osmRelationId": "2773818",
+      "adcode": "450381"
+    },
+    {
+      "id": "450328",
+      "name": "龙胜各族自治县",
+      "osmRelationId": "2773819",
+      "adcode": "450328"
+    },
+    {
+      "id": "osm-r2773820",
+      "name": "平乐县",
+      "osmRelationId": "2773820",
+      "adcode": null
+    },
+    {
+      "id": "450324",
+      "name": "全州县",
+      "osmRelationId": "2773821",
+      "adcode": "450324"
+    },
+    {
+      "id": "450325",
+      "name": "兴安县",
+      "osmRelationId": "2773822",
+      "adcode": "450325"
+    },
+    {
+      "id": "450321",
+      "name": "阳朔县",
+      "osmRelationId": "2773823",
+      "adcode": "450321"
+    },
+    {
+      "id": "450326",
+      "name": "永福县",
+      "osmRelationId": "2773824",
+      "adcode": "450326"
+    },
+    {
+      "id": "450329",
+      "name": "资源县",
+      "osmRelationId": "2773825",
+      "adcode": "450329"
+    },
+    {
+      "id": "450303",
+      "name": "叠彩区",
+      "osmRelationId": "3471977",
+      "adcode": "450303"
+    },
+    {
+      "id": "450305",
+      "name": "七星区",
+      "osmRelationId": "3471978",
+      "adcode": "450305"
+    },
+    {
+      "id": "osm-r3471979",
+      "name": "象山区",
+      "osmRelationId": "3471979",
+      "adcode": null
+    },
+    {
+      "id": "450302",
+      "name": "秀峰区",
+      "osmRelationId": "3471980",
+      "adcode": "450302"
+    },
+    {
+      "id": "450311",
+      "name": "雁山区",
+      "osmRelationId": "3471981",
+      "adcode": "450311"
+    }
+  ],
+  "parentRelationId": "3471982",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "450300",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "450327",
+      "osmRelationId": "2098520",
+      "name": "灌阳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080452"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "450332",
+      "osmRelationId": "2773814",
+      "name": "恭城县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "703049247"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "450323",
+      "osmRelationId": "2773816",
+      "name": "灵川县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4553931319"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "450312",
+      "osmRelationId": "2773817",
+      "name": "临桂区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4452850266"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "450381",
+      "osmRelationId": "2773818",
+      "name": "荔浦市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5843162393"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "450328",
+      "osmRelationId": "2773819",
+      "name": "龙胜各族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4283687914"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2773820",
+      "osmRelationId": "2773820",
+      "name": "平乐县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081563"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "450324",
+      "osmRelationId": "2773821",
+      "name": "全州县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081722"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "450325",
+      "osmRelationId": "2773822",
+      "name": "兴安县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "450321",
+      "osmRelationId": "2773823",
+      "name": "阳朔县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "11211900130"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "450326",
+      "osmRelationId": "2773824",
+      "name": "永福县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "450329",
+      "osmRelationId": "2773825",
+      "name": "资源县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "450303",
+      "osmRelationId": "3471977",
+      "name": "叠彩区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4553931340"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "450305",
+      "osmRelationId": "3471978",
+      "name": "七星区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4553931221"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3471979",
+      "osmRelationId": "3471979",
+      "name": "象山区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6328485542"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "450302",
+      "osmRelationId": "3471980",
+      "name": "秀峰区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4553931161"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "450311",
+      "osmRelationId": "3471981",
+      "name": "雁山区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6328489847"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

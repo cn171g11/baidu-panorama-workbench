@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "451300",
+  "cityName": "来宾市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:53:06Z",
+  "parentTimestamp": "2026-12-21T16:53:06Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "ace05a0fe359ffb41ebe682c0c0d0bbe779327f67a478d14c5b72a6831829853",
+  "parentRawSha256": "3143e630b029f813a81b80413067e6e3914dad4cf01fcc890c6712007ac90c00",
+  "sha256": "45c6150af975951c6f047cd1fd92bf98f616044a005c4d94f60fe81fd4c171ae",
+  "bytes": 487302,
+  "parentBytes": 316923,
+  "parentSha256": "91cdb85b6bc11dc8ff696486297dab87aef2cb39dacbed3e728a655e5fd5b833",
+  "countyRelations": [
+    {
+      "id": "451381",
+      "name": "合山市",
+      "osmRelationId": "2775859",
+      "adcode": "451381"
+    },
+    {
+      "id": "osm-r2775860",
+      "name": "金秀瑶族自治县",
+      "osmRelationId": "2775860",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2775861",
+      "name": "武宣县",
+      "osmRelationId": "2775861",
+      "adcode": null
+    },
+    {
+      "id": "451322",
+      "name": "象州县",
+      "osmRelationId": "2775862",
+      "adcode": "451322"
+    },
+    {
+      "id": "451321",
+      "name": "忻城县",
+      "osmRelationId": "2775863",
+      "adcode": "451321"
+    },
+    {
+      "id": "osm-r2775864",
+      "name": "兴宾区",
+      "osmRelationId": "2775864",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "2775865",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "451300",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "451381",
+      "osmRelationId": "2775859",
+      "name": "合山市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080578"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2775860",
+      "osmRelationId": "2775860",
+      "name": "金秀瑶族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6054048243"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2775861",
+      "osmRelationId": "2775861",
+      "name": "武宣县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6298697877"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "451322",
+      "osmRelationId": "2775862",
+      "name": "象州县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5957279355"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "451321",
+      "osmRelationId": "2775863",
+      "name": "忻城县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4064881141"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2775864",
+      "osmRelationId": "2775864",
+      "name": "兴宾区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739750"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

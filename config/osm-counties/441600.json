@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "441600",
+  "cityName": "河源市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:49:04Z",
+  "parentTimestamp": "2026-12-21T16:49:04Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "665dda9aa8c10d75587b7d765f9e8c8790fdb8b3832117737cdcc32c78979812",
+  "parentRawSha256": "cb51bc1c99b59c4a37ea9e748c92fd03b37cf48af1696b11e9eb9161dc248406",
+  "sha256": "f6359ea8d8084a00cd25fb433ce917c3fdc0d80db3a4d669e42a5c48627c1069",
+  "bytes": 284053,
+  "parentBytes": 190129,
+  "parentSha256": "f44305c3643fa19d084386cc7673d5bb91abd2dd87f8b8dd5131d932d31d2490",
+  "countyRelations": [
+    {
+      "id": "441625",
+      "name": "东源县",
+      "osmRelationId": "3241964",
+      "adcode": "441625"
+    },
+    {
+      "id": "441624",
+      "name": "和平县",
+      "osmRelationId": "3241965",
+      "adcode": "441624"
+    },
+    {
+      "id": "441623",
+      "name": "连平县",
+      "osmRelationId": "3241966",
+      "adcode": "441623"
+    },
+    {
+      "id": "441622",
+      "name": "龙川县",
+      "osmRelationId": "3241967",
+      "adcode": "441622"
+    },
+    {
+      "id": "osm-r3241968",
+      "name": "源城区",
+      "osmRelationId": "3241968",
+      "adcode": null
+    },
+    {
+      "id": "441621",
+      "name": "紫金县",
+      "osmRelationId": "3241969",
+      "adcode": "441621"
+    }
+  ],
+  "parentRelationId": "3241970",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "441600",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "441625",
+      "osmRelationId": "3241964",
+      "name": "东源县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "441624",
+      "osmRelationId": "3241965",
+      "name": "和平县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5160860803"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "441623",
+      "osmRelationId": "3241966",
+      "name": "连平县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "441622",
+      "osmRelationId": "3241967",
+      "name": "龙川县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5054891304"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3241968",
+      "osmRelationId": "3241968",
+      "name": "源城区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739713"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "441621",
+      "osmRelationId": "3241969",
+      "name": "紫金县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082539"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

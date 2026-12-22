@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "469026",
+  "cityName": "昌江黎族自治县",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:22:36Z",
+  "parentTimestamp": "2026-12-21T16:22:36Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "61daefdd5b4870a14c9d40ce853d3a44923ed8c6bbab7d23f32be2157b3d33ea",
+  "parentRawSha256": "9f6b13b462229cae8d98c432955c59d2d589ee146a4cb8b74c77f96e828964dd",
+  "sha256": "b8864fa73dfe0a95c12cc921958dfc47ca84c32c124be5481329f9122b0c2164",
+  "bytes": 8939,
+  "parentBytes": 8897,
+  "parentSha256": "77b6fe6f76a981a59fe90dd890e0ee12ece15faaac613a0d5961fece7a1bb1b5",
+  "countyRelations": [
+    {
+      "id": "osm-r2784608",
+      "name": "昌江黎族自治县",
+      "osmRelationId": "2784608",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "2784608",
+  "parentAdminLevel": 6,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [
+    {
+      "id": "469007",
+      "osmRelationId": "2784612",
+      "name": "东方市",
+      "status": "excluded",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244078559"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "OSM admin_centre outside native parent geometry",
+      "outsideAdminCentres": [
+        {
+          "ref": "244078559",
+          "coordinates": [
+            108.6482353,
+            19.0979286
+          ]
+        }
+      ]
+    }
+  ],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r2784608",
+      "osmRelationId": "2784608",
+      "name": "昌江黎族自治县",
+      "status": "associated",
+      "basis": "parent-relation-self",
+      "adminCentreRefs": [
+        "4531938559"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "469007",
+      "osmRelationId": "2784612",
+      "name": "东方市",
+      "status": "excluded",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244078559"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "OSM admin_centre outside native parent geometry",
+      "outsideAdminCentres": [
+        {
+          "ref": "244078559",
+          "coordinates": [
+            108.6482353,
+            19.0979286
+          ]
+        }
+      ]
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

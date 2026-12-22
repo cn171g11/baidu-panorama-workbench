@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "522300",
+  "cityName": "黔西南布依族苗族自治州",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:57:21Z",
+  "parentTimestamp": "2026-12-21T16:57:21Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "503bd3c95efb8cebbe452e14a97772bba5db0ab45e64860d8dda183199549ff9",
+  "parentRawSha256": "63f2963cd5b33b321e12051f7395f8f5fbf142a8df96fda06b5ef870faee7ae0",
+  "sha256": "801a864654729fef4eefd0b1e578b246fa040d52533294262e9cda6343c69c3c",
+  "bytes": 110407,
+  "parentBytes": 47634,
+  "parentSha256": "65f3eb81bb70d099947cffe545f64d7522234e4975c9b30566d6e7d9b00b9508",
+  "countyRelations": [
+    {
+      "id": "522328",
+      "name": "安龙县",
+      "osmRelationId": "2781283",
+      "adcode": "522328"
+    },
+    {
+      "id": "osm-r2781284",
+      "name": "册亨县",
+      "osmRelationId": "2781284",
+      "adcode": null
+    },
+    {
+      "id": "522323",
+      "name": "普安县",
+      "osmRelationId": "2781285",
+      "adcode": "522323"
+    },
+    {
+      "id": "522324",
+      "name": "晴隆县",
+      "osmRelationId": "2781286",
+      "adcode": "522324"
+    },
+    {
+      "id": "osm-r2781287",
+      "name": "望谟县",
+      "osmRelationId": "2781287",
+      "adcode": null
+    },
+    {
+      "id": "522322",
+      "name": "兴仁市",
+      "osmRelationId": "2781288",
+      "adcode": "522322"
+    },
+    {
+      "id": "522301",
+      "name": "兴义市",
+      "osmRelationId": "2781289",
+      "adcode": "522301"
+    },
+    {
+      "id": "osm-r2781290",
+      "name": "贞丰县",
+      "osmRelationId": "2781290",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "2781292",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "522300",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "522328",
+      "osmRelationId": "2781283",
+      "name": "安龙县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3138121200"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2781284",
+      "osmRelationId": "2781284",
+      "name": "册亨县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3138432172"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "522323",
+      "osmRelationId": "2781285",
+      "name": "普安县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5116275850"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "522324",
+      "osmRelationId": "2781286",
+      "name": "晴隆县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r2781287",
+      "osmRelationId": "2781287",
+      "name": "望谟县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3341925734"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "522322",
+      "osmRelationId": "2781288",
+      "name": "兴仁市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082402"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "522301",
+      "osmRelationId": "2781289",
+      "name": "兴义市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4353983565",
+        "244082376"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2781290",
+      "osmRelationId": "2781290",
+      "name": "贞丰县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6954892129"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

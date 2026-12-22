@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "430900",
+  "cityName": "益阳市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:46:04Z",
+  "parentTimestamp": "2026-12-21T16:46:04Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "47fde3aaa90995ddef5aeb069e496bea0d31b66e4de73640fe28dd417d63c234",
+  "parentRawSha256": "77d9380e45d0f68c15360a1ed9ab88909f5700306127dfbf07e16de6e9510f2d",
+  "sha256": "f93f9dfcb8601ec3884bd62ce0bbb655862e164741a0448cbdb64fae10b19690",
+  "bytes": 218906,
+  "parentBytes": 156118,
+  "parentSha256": "8ac7da8a94d48cbcc02744c595ba7d247f3ee06691aaed4875a49c328641e89a",
+  "countyRelations": [
+    {
+      "id": "430923",
+      "name": "安化县",
+      "osmRelationId": "3202587",
+      "adcode": "430923"
+    },
+    {
+      "id": "osm-r3202588",
+      "name": "赫山区",
+      "osmRelationId": "3202588",
+      "adcode": null
+    },
+    {
+      "id": "430921",
+      "name": "南县",
+      "osmRelationId": "3202589",
+      "adcode": "430921"
+    },
+    {
+      "id": "osm-r3202590",
+      "name": "桃江县",
+      "osmRelationId": "3202590",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3202591",
+      "name": "沅江市",
+      "osmRelationId": "3202591",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3202592",
+      "name": "资阳区",
+      "osmRelationId": "3202592",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3202593",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "430900",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "430923",
+      "osmRelationId": "3202587",
+      "name": "安化县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4643776803"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3202588",
+      "osmRelationId": "3202588",
+      "name": "赫山区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082749"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "430921",
+      "osmRelationId": "3202589",
+      "name": "南县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5348813566"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3202590",
+      "osmRelationId": "3202590",
+      "name": "桃江县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "639570422"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3202591",
+      "osmRelationId": "3202591",
+      "name": "沅江市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082354"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3202592",
+      "osmRelationId": "3202592",
+      "name": "资阳区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4779907347"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

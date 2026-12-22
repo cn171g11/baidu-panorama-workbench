@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "410500",
+  "cityName": "安阳市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:42:02Z",
+  "parentTimestamp": "2026-12-21T16:42:02Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "1ef63beeab5b34475f43531bbfcfc926f92d442bf9ce7147d88fda91f1b31337",
+  "parentRawSha256": "41ed1018876050aca124dc55c1748845fa9b82c7cb7254fbd346e4f5d641ab45",
+  "sha256": "b798487fc6cd630dcf587bf87579ebda589eafca6244b87d07cd273d0d7ed9fd",
+  "bytes": 254762,
+  "parentBytes": 134318,
+  "parentSha256": "86c192eedcfa21b44d86aec23be83345a3ab2fe440ef7d409341453c27eaad5e",
+  "countyRelations": [
+    {
+      "id": "osm-r3060560",
+      "name": "滑县",
+      "osmRelationId": "3060560",
+      "adcode": null
+    },
+    {
+      "id": "410527",
+      "name": "内黄县",
+      "osmRelationId": "3060563",
+      "adcode": "410527"
+    },
+    {
+      "id": "410581",
+      "name": "林州市",
+      "osmRelationId": "4433331",
+      "adcode": "410581"
+    },
+    {
+      "id": "410522",
+      "name": "安阳县",
+      "osmRelationId": "4485471",
+      "adcode": "410522"
+    },
+    {
+      "id": "410523",
+      "name": "汤阴县",
+      "osmRelationId": "4485472",
+      "adcode": "410523"
+    },
+    {
+      "id": "osm-r4485606",
+      "name": "北关区",
+      "osmRelationId": "4485606",
+      "adcode": null
+    },
+    {
+      "id": "410506",
+      "name": "龙安区",
+      "osmRelationId": "4485607",
+      "adcode": "410506"
+    },
+    {
+      "id": "410502",
+      "name": "文峰区",
+      "osmRelationId": "4485608",
+      "adcode": "410502"
+    },
+    {
+      "id": "410505",
+      "name": "殷都区",
+      "osmRelationId": "4485609",
+      "adcode": "410505"
+    }
+  ],
+  "parentRelationId": "4433277",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "410500",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3060560",
+      "osmRelationId": "3060560",
+      "name": "滑县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080706"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410527",
+      "osmRelationId": "3060563",
+      "name": "内黄县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081464"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410581",
+      "osmRelationId": "4433331",
+      "name": "林州市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3977756719"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410522",
+      "osmRelationId": "4485471",
+      "name": "安阳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244075994"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410523",
+      "osmRelationId": "4485472",
+      "name": "汤阴县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081803"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r4485606",
+      "osmRelationId": "4485606",
+      "name": "北关区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416757607"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410506",
+      "osmRelationId": "4485607",
+      "name": "龙安区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416757605"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410502",
+      "osmRelationId": "4485608",
+      "name": "文峰区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416757608"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410505",
+      "osmRelationId": "4485609",
+      "name": "殷都区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416757606"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

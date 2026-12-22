@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "469005",
+  "cityName": "文昌市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:21:36Z",
+  "parentTimestamp": "2026-12-21T16:21:36Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "0cb05d1d29bde56cf78c45994d6456876a61c2376e815765e7950f546260e22b",
+  "parentRawSha256": "66e471fec3d7a4b7eaf4159bdd151de09b6edcd9b9a66aecfde9242272aff2fe",
+  "sha256": "1f1cf4d1c517539c9efab66a289aa7055cd642b734fec1fd23705f8e7d4b2c2a",
+  "bytes": 12662,
+  "parentBytes": 12620,
+  "parentSha256": "0ae38d69c31fbade5663acf24e5372c2c4794828623c53027de2619e48e94c5b",
+  "countyRelations": [
+    {
+      "id": "469005",
+      "name": "文昌市",
+      "osmRelationId": "2784621",
+      "adcode": "469005"
+    }
+  ],
+  "parentRelationId": "2784621",
+  "parentAdminLevel": 6,
+  "parentDivisionCode": "469005",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "469005",
+      "osmRelationId": "2784621",
+      "name": "文昌市",
+      "status": "associated",
+      "basis": "parent-relation-self",
+      "adminCentreRefs": [
+        "244081928"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

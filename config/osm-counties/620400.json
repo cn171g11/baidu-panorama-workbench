@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "620400",
+  "cityName": "白银市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T17:01:21Z",
+  "parentTimestamp": "2026-12-21T17:01:21Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "7d53f3af7f1be0cc1dcebf33949f8f4680fd61a93250d009d66d00a58867e310",
+  "parentRawSha256": "20553cb3b10a99d1c4ac58ee7287fd04644fb78f671a78dc4dd0058c3ff2e949",
+  "sha256": "7d345199a869df24997ecb0627807518ea1a2a72b1c4f0236ba7af467fbb3fd5",
+  "bytes": 1958269,
+  "parentBytes": 863493,
+  "parentSha256": "c7597ef16e2d5643b2ca20e4f09f63adbb693cc7f41dbc1f14fa6c73b9769ea8",
+  "countyRelations": [
+    {
+      "id": "osm-r2702849",
+      "name": "平川区",
+      "osmRelationId": "2702849",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2702850",
+      "name": "白银区",
+      "osmRelationId": "2702850",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2702851",
+      "name": "会宁县",
+      "osmRelationId": "2702851",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2702852",
+      "name": "景泰县",
+      "osmRelationId": "2702852",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2702853",
+      "name": "靖远县",
+      "osmRelationId": "2702853",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "2702854",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r2702849",
+      "osmRelationId": "2702849",
+      "name": "平川区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083751"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2702850",
+      "osmRelationId": "2702850",
+      "name": "白银区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244076327"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2702851",
+      "osmRelationId": "2702851",
+      "name": "会宁县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "429937625"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2702852",
+      "osmRelationId": "2702852",
+      "name": "景泰县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3688881392"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2702853",
+      "osmRelationId": "2702853",
+      "name": "靖远县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080786"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

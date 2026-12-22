@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "659003",
+  "cityName": "图木舒克市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:24:36Z",
+  "parentTimestamp": "2026-12-21T16:24:36Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "dabad1d8afa1819b6746e86b84fb8861e544b700be9aee61b13b5088e4bb35ea",
+  "parentRawSha256": "cbd763a6ba327c65d2372920286852171260e243e804677cc5a5d7aafccfa0e3",
+  "sha256": "735f9ab51152ddf5f45597a6cfe2699368940fb56e7b45e75d839d8a980aa87a",
+  "bytes": 18786,
+  "parentBytes": 18744,
+  "parentSha256": "90c4839cf79efa6fd58fbc0472d211a8ef86fdba2112d5d7c2c9cc986a8900fb",
+  "countyRelations": [
+    {
+      "id": "659003",
+      "name": "图木舒克市",
+      "osmRelationId": "2748778",
+      "adcode": "659003"
+    }
+  ],
+  "parentRelationId": "2748778",
+  "parentAdminLevel": 6,
+  "parentDivisionCode": "659003",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "659003",
+      "osmRelationId": "2748778",
+      "name": "图木舒克市",
+      "status": "associated",
+      "basis": "parent-relation-self",
+      "adminCentreRefs": [
+        "3247880061"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

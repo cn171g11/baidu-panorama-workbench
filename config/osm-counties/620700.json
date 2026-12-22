@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "620700",
+  "cityName": "张掖市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:35:59Z",
+  "parentTimestamp": "2026-12-21T16:35:59Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "ebc57117e678f8c71903ef08ad97fc74ab552aeb552a2d2489042dfbd7059c03",
+  "parentRawSha256": "61b8fa8aa697ac1b80e67bd2da3eafd58ca246dcfe28a824df0c0a51a4066e87",
+  "sha256": "cb565a9076754c7c4d99453485c548ee67f3de355f5a22516da6155c2e2925c5",
+  "bytes": 1596232,
+  "parentBytes": 597125,
+  "parentSha256": "eedace2749a2c165745f32a0bba06c8193fb0225d8df7be9402bd5385d28f91e",
+  "countyRelations": [
+    {
+      "id": "osm-r165824",
+      "name": "肃南裕固族自治县",
+      "osmRelationId": "165824",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2706353",
+      "name": "甘州区",
+      "osmRelationId": "2706353",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2706354",
+      "name": "高台县",
+      "osmRelationId": "2706354",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2706355",
+      "name": "临泽县",
+      "osmRelationId": "2706355",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2706356",
+      "name": "民乐县",
+      "osmRelationId": "2706356",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2706357",
+      "name": "山丹县",
+      "osmRelationId": "2706357",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "165803",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r165824",
+      "osmRelationId": "165824",
+      "name": "肃南裕固族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739757"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2706353",
+      "osmRelationId": "2706353",
+      "name": "甘州区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739758"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2706354",
+      "osmRelationId": "2706354",
+      "name": "高台县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "431407170"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2706355",
+      "osmRelationId": "2706355",
+      "name": "临泽县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3688894413"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2706356",
+      "osmRelationId": "2706356",
+      "name": "民乐县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3688894411"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2706357",
+      "osmRelationId": "2706357",
+      "name": "山丹县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "779195515"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

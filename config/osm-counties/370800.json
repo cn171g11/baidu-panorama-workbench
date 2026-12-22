@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "370800",
+  "cityName": "济宁市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:41:02Z",
+  "parentTimestamp": "2026-12-21T16:41:02Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "bf296f6eeabbbb3946f7a3e0dd7eeaad3f81bc5736be88c0c37987e69237c605",
+  "parentRawSha256": "9bafb1345e2aa349c22ca070687741c3a3279b17e0c8cfdad718ac4b97106b7f",
+  "sha256": "4ff99cc1fce4f0e00dff9183cb23f412feda690f6f6894e1ea01c91b8c7fbe9c",
+  "bytes": 513657,
+  "parentBytes": 246130,
+  "parentSha256": "fb4567e0a55dc213fdc12c4f1c2374a37c97ec4516df4e5ceedfd34e67110aec",
+  "countyRelations": [
+    {
+      "id": "osm-r3286949",
+      "name": "嘉祥县",
+      "osmRelationId": "3286949",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3286950",
+      "name": "金乡县",
+      "osmRelationId": "3286950",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3286951",
+      "name": "梁山县",
+      "osmRelationId": "3286951",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3286952",
+      "name": "曲阜市",
+      "osmRelationId": "3286952",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3286953",
+      "name": "任城区",
+      "osmRelationId": "3286953",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3286955",
+      "name": "泗水县",
+      "osmRelationId": "3286955",
+      "adcode": null
+    },
+    {
+      "id": "370826",
+      "name": "微山县",
+      "osmRelationId": "3286956",
+      "adcode": "370826"
+    },
+    {
+      "id": "osm-r3286957",
+      "name": "汶上县",
+      "osmRelationId": "3286957",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3286958",
+      "name": "兖州区",
+      "osmRelationId": "3286958",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3286959",
+      "name": "鱼台县",
+      "osmRelationId": "3286959",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3286960",
+      "name": "邹城市",
+      "osmRelationId": "3286960",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3286961",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3286949",
+      "osmRelationId": "3286949",
+      "name": "嘉祥县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080877"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3286950",
+      "osmRelationId": "3286950",
+      "name": "金乡县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080953"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3286951",
+      "osmRelationId": "3286951",
+      "name": "梁山县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3286952",
+      "osmRelationId": "3286952",
+      "name": "曲阜市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081716"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3286953",
+      "osmRelationId": "3286953",
+      "name": "任城区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3286955",
+      "osmRelationId": "3286955",
+      "name": "泗水县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1613210005"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "370826",
+      "osmRelationId": "3286956",
+      "name": "微山县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3286957",
+      "osmRelationId": "3286957",
+      "name": "汶上县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081906"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3286958",
+      "osmRelationId": "3286958",
+      "name": "兖州区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082269"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3286959",
+      "osmRelationId": "3286959",
+      "name": "鱼台县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6285787420"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3286960",
+      "osmRelationId": "3286960",
+      "name": "邹城市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082550"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

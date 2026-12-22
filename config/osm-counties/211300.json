@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "211300",
+  "cityName": "朝阳市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:27:48Z",
+  "parentTimestamp": "2026-12-21T16:27:48Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "b1c795c97eff3c60d166ed068b6d898fe47b4f2ff3b16515452d2c73973e31c0",
+  "parentRawSha256": "755294be01dfd1164d4c859c055db80cd87385d65d61c2d3d6a881e3f8e8ef96",
+  "sha256": "d9bcd96237d16e7c1792c6048599f8b2dc0b3ab4622efd04f8e0b9765999883f",
+  "bytes": 215386,
+  "parentBytes": 137702,
+  "parentSha256": "8309e3e49586b4b11da3331cab2ea9fd19bd9c6583db63068387528c0679dc6c",
+  "countyRelations": [
+    {
+      "id": "211382",
+      "name": "凌源市",
+      "osmRelationId": "2145044",
+      "adcode": "211382"
+    },
+    {
+      "id": "211381",
+      "name": "北票市",
+      "osmRelationId": "2769823",
+      "adcode": "211381"
+    },
+    {
+      "id": "211321",
+      "name": "朝阳县",
+      "osmRelationId": "2769824",
+      "adcode": "211321"
+    },
+    {
+      "id": "211324",
+      "name": "喀喇沁左翼蒙古族自治县",
+      "osmRelationId": "2769825",
+      "adcode": "211324"
+    },
+    {
+      "id": "211322",
+      "name": "建平县",
+      "osmRelationId": "2769826",
+      "adcode": "211322"
+    },
+    {
+      "id": "osm-r2769827",
+      "name": "龙城区",
+      "osmRelationId": "2769827",
+      "adcode": null
+    },
+    {
+      "id": "211302",
+      "name": "双塔区",
+      "osmRelationId": "2769828",
+      "adcode": "211302"
+    }
+  ],
+  "parentRelationId": "2769829",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "211300",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "211382",
+      "osmRelationId": "2145044",
+      "name": "凌源市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081164"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "211381",
+      "osmRelationId": "2769823",
+      "name": "北票市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244076930"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "211321",
+      "osmRelationId": "2769824",
+      "name": "朝阳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739045"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "211324",
+      "osmRelationId": "2769825",
+      "name": "喀喇沁左翼蒙古族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2280474399"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "211322",
+      "osmRelationId": "2769826",
+      "name": "建平县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2277095429"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2769827",
+      "osmRelationId": "2769827",
+      "name": "龙城区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6487664304"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "211302",
+      "osmRelationId": "2769828",
+      "name": "双塔区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6487575227"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

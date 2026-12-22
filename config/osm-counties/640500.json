@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "640500",
+  "cityName": "中卫市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:37:02Z",
+  "parentTimestamp": "2026-12-21T16:37:02Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "87fa890ab06f0912d2f79e4831432bdb17c179f5e1b5d1883353dffe8fa4b4f5",
+  "parentRawSha256": "4e9ea3cb61c4404e5d819d0c8b9f342d7e0b6b30e6c4060032988a1440e40000",
+  "sha256": "e75395fd42c2574058e65601d7ba8988268d092e1f25ebf4a615c763eedb03e6",
+  "bytes": 235800,
+  "parentBytes": 153099,
+  "parentSha256": "1e4d882ee61bf3b58ffe0adb1dfd95aaf8a0605a4620d47b5ad282a67e9be3a7",
+  "countyRelations": [
+    {
+      "id": "640522",
+      "name": "海原县",
+      "osmRelationId": "2793619",
+      "adcode": "640522"
+    },
+    {
+      "id": "640502",
+      "name": "沙坡头区",
+      "osmRelationId": "2793620",
+      "adcode": "640502"
+    },
+    {
+      "id": "640521",
+      "name": "中宁县",
+      "osmRelationId": "2793621",
+      "adcode": "640521"
+    }
+  ],
+  "parentRelationId": "2793622",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "640522",
+      "osmRelationId": "2793619",
+      "name": "海原县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2614840274"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "640502",
+      "osmRelationId": "2793620",
+      "name": "沙坡头区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3189737120"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "640521",
+      "osmRelationId": "2793621",
+      "name": "中宁县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3628168980"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

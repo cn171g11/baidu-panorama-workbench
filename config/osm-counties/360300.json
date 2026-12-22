@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "360300",
+  "cityName": "萍乡市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:29:51Z",
+  "parentTimestamp": "2026-12-21T16:29:51Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "3574439464567fc912274f783666a7ef8cf6c25c58815543f206e07090c898e6",
+  "parentRawSha256": "c648c6729cc164bf855cacff085c64884a33b075974649e0b04c638a95d014aa",
+  "sha256": "49a16084496f847ecba8d8508f3458d21581eb1d15d9ca15c430a2e2d145c84b",
+  "bytes": 253135,
+  "parentBytes": 109147,
+  "parentSha256": "69cec2d9a0471e0c1aefbeab1be2db0089c820bb6def438cb0211b389104e536",
+  "countyRelations": [
+    {
+      "id": "360302",
+      "name": "安源区",
+      "osmRelationId": "3189979",
+      "adcode": "360302"
+    },
+    {
+      "id": "360321",
+      "name": "莲花县",
+      "osmRelationId": "3189980",
+      "adcode": "360321"
+    },
+    {
+      "id": "360323",
+      "name": "芦溪县",
+      "osmRelationId": "3189981",
+      "adcode": "360323"
+    },
+    {
+      "id": "360322",
+      "name": "上栗县",
+      "osmRelationId": "3189982",
+      "adcode": "360322"
+    },
+    {
+      "id": "360313",
+      "name": "湘东区",
+      "osmRelationId": "3189983",
+      "adcode": "360313"
+    }
+  ],
+  "parentRelationId": "3189984",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "360300",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "360302",
+      "osmRelationId": "3189979",
+      "name": "安源区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "360321",
+      "osmRelationId": "3189980",
+      "name": "莲花县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3016129253"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "360323",
+      "osmRelationId": "3189981",
+      "name": "芦溪县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3016127321"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "360322",
+      "osmRelationId": "3189982",
+      "name": "上栗县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3016133565"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "360313",
+      "osmRelationId": "3189983",
+      "name": "湘东区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084371"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

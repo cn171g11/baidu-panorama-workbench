@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "611000",
+  "cityName": "商洛市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T17:03:20Z",
+  "parentTimestamp": "2026-12-21T17:03:20Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "d8be059f52dfa66754d4e653bb1d235fab74f879ec57ef45d5ead6ff20fc0214",
+  "parentRawSha256": "665e440dc050233cad08392c0df4ef3a044da8539041264bcf862844114882dd",
+  "sha256": "1dfb3b93e1205acd845553dacb532c3bf410f68f4c14b20843c7559968d8ebf4",
+  "bytes": 1231625,
+  "parentBytes": 587438,
+  "parentSha256": "43dd6b04c2fb0d5b67596e97b51aecc432f1e536ff9a89df812e23847902d6a3",
+  "countyRelations": [
+    {
+      "id": "611022",
+      "name": "丹凤县",
+      "osmRelationId": "2971122",
+      "adcode": "611022"
+    },
+    {
+      "id": "611021",
+      "name": "洛南县",
+      "osmRelationId": "2971123",
+      "adcode": "611021"
+    },
+    {
+      "id": "611023",
+      "name": "商南县",
+      "osmRelationId": "2971124",
+      "adcode": "611023"
+    },
+    {
+      "id": "611002",
+      "name": "商州区",
+      "osmRelationId": "2971125",
+      "adcode": "611002"
+    },
+    {
+      "id": "611024",
+      "name": "山阳县",
+      "osmRelationId": "2971126",
+      "adcode": "611024"
+    },
+    {
+      "id": "osm-r2971127",
+      "name": "柞水县",
+      "osmRelationId": "2971127",
+      "adcode": null
+    },
+    {
+      "id": "611025",
+      "name": "镇安县",
+      "osmRelationId": "2971128",
+      "adcode": "611025"
+    }
+  ],
+  "parentRelationId": "2971129",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "611000",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "611022",
+      "osmRelationId": "2971122",
+      "name": "丹凤县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3014370588"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "611021",
+      "osmRelationId": "2971123",
+      "name": "洛南县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3002830342"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "611023",
+      "osmRelationId": "2971124",
+      "name": "商南县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081670"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "611002",
+      "osmRelationId": "2971125",
+      "name": "商州区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "611024",
+      "osmRelationId": "2971126",
+      "name": "山阳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1715840255"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2971127",
+      "osmRelationId": "2971127",
+      "name": "柞水县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2703828784"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "611025",
+      "osmRelationId": "2971128",
+      "name": "镇安县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2491275560"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

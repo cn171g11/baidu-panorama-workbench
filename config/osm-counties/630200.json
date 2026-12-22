@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "630200",
+  "cityName": "海东市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T17:02:23Z",
+  "parentTimestamp": "2026-12-21T17:02:23Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "9cea3657e03717534e9ee3aeb8b83f3872fcecb6d10109417044adb9544915ff",
+  "parentRawSha256": "b9a39d03b1660947b2170bc4d381f90f1f3a296055e3a3b173e0ad46686b7ab3",
+  "sha256": "60a830d2a9965f0568a20991c913ae7aef8085a15230e58da1ba9c82773853d2",
+  "bytes": 178842,
+  "parentBytes": 147461,
+  "parentSha256": "da9505c70365068d5cba4396f302c949a9c8a72d763a3ae16a9bc1967b788c0c",
+  "countyRelations": [
+    {
+      "id": "630224",
+      "name": "化隆回族自治县",
+      "osmRelationId": "4470184",
+      "adcode": "630224"
+    },
+    {
+      "id": "osm-r4470185",
+      "name": "互助土族自治县",
+      "osmRelationId": "4470185",
+      "adcode": null
+    },
+    {
+      "id": "osm-r4470186",
+      "name": "乐都区",
+      "osmRelationId": "4470186",
+      "adcode": null
+    },
+    {
+      "id": "630222",
+      "name": "民和回族土族自治县",
+      "osmRelationId": "4470187",
+      "adcode": "630222"
+    },
+    {
+      "id": "osm-r4470188",
+      "name": "平安区",
+      "osmRelationId": "4470188",
+      "adcode": null
+    },
+    {
+      "id": "osm-r4470189",
+      "name": "循化撒拉族自治县",
+      "osmRelationId": "4470189",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "2707988",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "630200",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "630224",
+      "osmRelationId": "4470184",
+      "name": "化隆回族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3408488875"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r4470185",
+      "osmRelationId": "4470185",
+      "name": "互助土族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3226531147"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r4470186",
+      "osmRelationId": "4470186",
+      "name": "乐都区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3308209775"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "630222",
+      "osmRelationId": "4470187",
+      "name": "民和回族土族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081214"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r4470188",
+      "osmRelationId": "4470188",
+      "name": "平安区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081352"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r4470189",
+      "osmRelationId": "4470189",
+      "name": "循化撒拉族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3278567955"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

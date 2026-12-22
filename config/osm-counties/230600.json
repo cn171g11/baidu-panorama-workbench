@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "230600",
+  "cityName": "大庆市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:29:51Z",
+  "parentTimestamp": "2026-12-21T16:29:51Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "78fb903e7fa9392870e677cb529f87fd2bb8ef6421539a5280975972a9a846e8",
+  "parentRawSha256": "c6aeb7a94a07a825b2633d5e73e9b1dea73f53aea1eb98367e7ce400803f7a44",
+  "sha256": "003ff2527c6453f94ff3ac39d3229bf5c93a523e96cd63a387797204ee95c271",
+  "bytes": 100690,
+  "parentBytes": 62244,
+  "parentSha256": "7265429f3dc23e749f6fe3bb8692f165cd51b12c1962936ec99d84309302e242",
+  "countyRelations": [
+    {
+      "id": "230606",
+      "name": "大同区",
+      "osmRelationId": "2755188",
+      "adcode": "230606"
+    },
+    {
+      "id": "230624",
+      "name": "杜尔伯特蒙古族自治县",
+      "osmRelationId": "2755189",
+      "adcode": "230624"
+    },
+    {
+      "id": "osm-r2755190",
+      "name": "红岗区",
+      "osmRelationId": "2755190",
+      "adcode": null
+    },
+    {
+      "id": "230623",
+      "name": "林甸县",
+      "osmRelationId": "2755191",
+      "adcode": "230623"
+    },
+    {
+      "id": "230603",
+      "name": "龙凤区",
+      "osmRelationId": "2755192",
+      "adcode": "230603"
+    },
+    {
+      "id": "230604",
+      "name": "让胡路区",
+      "osmRelationId": "2755193",
+      "adcode": "230604"
+    },
+    {
+      "id": "230602",
+      "name": "萨尔图区",
+      "osmRelationId": "2755194",
+      "adcode": "230602"
+    },
+    {
+      "id": "230622",
+      "name": "肇源县",
+      "osmRelationId": "2755195",
+      "adcode": "230622"
+    },
+    {
+      "id": "osm-r2755196",
+      "name": "肇州县",
+      "osmRelationId": "2755196",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "2755197",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "230606",
+      "osmRelationId": "2755188",
+      "name": "大同区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "230624",
+      "osmRelationId": "2755189",
+      "name": "杜尔伯特蒙古族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2173105736"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2755190",
+      "osmRelationId": "2755190",
+      "name": "红岗区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083518"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "230623",
+      "osmRelationId": "2755191",
+      "name": "林甸县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081128"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "230603",
+      "osmRelationId": "2755192",
+      "name": "龙凤区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083504"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "230604",
+      "osmRelationId": "2755193",
+      "name": "让胡路区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083519"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "230602",
+      "osmRelationId": "2755194",
+      "name": "萨尔图区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740364"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "230622",
+      "osmRelationId": "2755195",
+      "name": "肇源县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083020"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2755196",
+      "osmRelationId": "2755196",
+      "name": "肇州县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083017"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

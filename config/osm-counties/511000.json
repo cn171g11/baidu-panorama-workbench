@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "511000",
+  "cityName": "内江市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:54:07Z",
+  "parentTimestamp": "2026-12-21T16:54:07Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "b58dcb96d6f75548f222a0f58571f5746709272b86d2dbed14091275d0b42af6",
+  "parentRawSha256": "83ff5e7810dac5e4405e4bd2ce470ab87713d6e02fe434eab17b9b9014a3e090",
+  "sha256": "57018801609f59ee0a5d89f99a47e85bff744d6db3ed0846f8f2f8c293679c85",
+  "bytes": 193472,
+  "parentBytes": 139373,
+  "parentSha256": "1f5f5ecd0b4dc4b644161f86cbbc1f6fae7618e16bddeb53564f45abb0e2832c",
+  "countyRelations": [
+    {
+      "id": "511011",
+      "name": "东兴区",
+      "osmRelationId": "2789476",
+      "adcode": "511011"
+    },
+    {
+      "id": "511083",
+      "name": "隆昌市",
+      "osmRelationId": "2789477",
+      "adcode": "511083"
+    },
+    {
+      "id": "511002",
+      "name": "市中区",
+      "osmRelationId": "2789478",
+      "adcode": "511002"
+    },
+    {
+      "id": "511024",
+      "name": "威远县",
+      "osmRelationId": "2789479",
+      "adcode": "511024"
+    },
+    {
+      "id": "511025",
+      "name": "资中县",
+      "osmRelationId": "2789480",
+      "adcode": "511025"
+    }
+  ],
+  "parentRelationId": "2789481",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "511000",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "511011",
+      "osmRelationId": "2789476",
+      "name": "东兴区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081450"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511083",
+      "osmRelationId": "2789477",
+      "name": "隆昌市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "628651703"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511002",
+      "osmRelationId": "2789478",
+      "name": "市中区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083649"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511024",
+      "osmRelationId": "2789479",
+      "name": "威远县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5637016540"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511025",
+      "osmRelationId": "2789480",
+      "name": "资中县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4469917833"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

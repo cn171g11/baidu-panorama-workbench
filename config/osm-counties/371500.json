@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "371500",
+  "cityName": "聊城市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:42:02Z",
+  "parentTimestamp": "2026-12-21T16:42:02Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "5427cef92fd02c7095c4531180bf4864aa6badabb43727bc20939ea712ca2ef0",
+  "parentRawSha256": "e6c09e8f729bbd8d2a5e84a077394bb79a6f5376b13cd7303d2140ad3629d952",
+  "sha256": "2e420e6ab1fddf83f23a4e1d6e3b64356cc94e7cc5b02f206cb21ac192438e68",
+  "bytes": 196056,
+  "parentBytes": 105105,
+  "parentSha256": "1e0f4f12f1892ed7a7ad7e1bedbccd844a132c07796ca62eda2f8d084b6b84e1",
+  "countyRelations": [
+    {
+      "id": "371523",
+      "name": "茌平区",
+      "osmRelationId": "5675848",
+      "adcode": "371523"
+    },
+    {
+      "id": "371524",
+      "name": "东阿县",
+      "osmRelationId": "5675849",
+      "adcode": "371524"
+    },
+    {
+      "id": "371502",
+      "name": "东昌府区",
+      "osmRelationId": "5675850",
+      "adcode": "371502"
+    },
+    {
+      "id": "371526",
+      "name": "高唐县",
+      "osmRelationId": "5675851",
+      "adcode": "371526"
+    },
+    {
+      "id": "371525",
+      "name": "冠县",
+      "osmRelationId": "5675852",
+      "adcode": "371525"
+    },
+    {
+      "id": "371581",
+      "name": "临清市",
+      "osmRelationId": "5675853",
+      "adcode": "371581"
+    },
+    {
+      "id": "371522",
+      "name": "莘县",
+      "osmRelationId": "5675854",
+      "adcode": "371522"
+    },
+    {
+      "id": "371521",
+      "name": "阳谷县",
+      "osmRelationId": "5675855",
+      "adcode": "371521"
+    }
+  ],
+  "parentRelationId": "3485816",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "371500",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "371523",
+      "osmRelationId": "5675848",
+      "name": "茌平区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244077913"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "371524",
+      "osmRelationId": "5675849",
+      "name": "东阿县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "371502",
+      "osmRelationId": "5675850",
+      "name": "东昌府区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "371526",
+      "osmRelationId": "5675851",
+      "name": "高唐县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5280007629"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "371525",
+      "osmRelationId": "5675852",
+      "name": "冠县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080450"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "371581",
+      "osmRelationId": "5675853",
+      "name": "临清市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081166"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "371522",
+      "osmRelationId": "5675854",
+      "name": "莘县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081637"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "371521",
+      "osmRelationId": "5675855",
+      "name": "阳谷县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

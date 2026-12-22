@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "410900",
+  "cityName": "濮阳市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:43:00Z",
+  "parentTimestamp": "2026-12-21T16:43:00Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "280906ba3ed48c9a0898bd703e81cdecac89348e7eafff2f914af8a76392d104",
+  "parentRawSha256": "12d5550469aac7d36a38fcfa2502562b01dce2268d5380838b2353de3effb672",
+  "sha256": "81abf5ec984d1d906f14d1cff8623460c8be07c41a42fe0b0ce8b81973304346",
+  "bytes": 162543,
+  "parentBytes": 83159,
+  "parentSha256": "8d18d632318578f328a7616e319bfd0fb9648d952f4f4a4a0ad909c91b3002ab",
+  "countyRelations": [
+    {
+      "id": "osm-r3060559",
+      "name": "范县",
+      "osmRelationId": "3060559",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3060561",
+      "name": "华龙区",
+      "osmRelationId": "3060561",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3060562",
+      "name": "南乐县",
+      "osmRelationId": "3060562",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3060564",
+      "name": "濮阳县",
+      "osmRelationId": "3060564",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3060565",
+      "name": "清丰县",
+      "osmRelationId": "3060565",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3060566",
+      "name": "台前县",
+      "osmRelationId": "3060566",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3060567",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3060559",
+      "osmRelationId": "3060559",
+      "name": "范县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5048009260"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3060561",
+      "osmRelationId": "3060561",
+      "name": "华龙区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3060562",
+      "osmRelationId": "3060562",
+      "name": "南乐县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081475"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3060564",
+      "osmRelationId": "3060564",
+      "name": "濮阳县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3060565",
+      "osmRelationId": "3060565",
+      "name": "清丰县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3719521248"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3060566",
+      "osmRelationId": "3060566",
+      "name": "台前县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5047914690"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

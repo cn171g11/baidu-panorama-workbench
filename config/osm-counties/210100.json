@@ -1,0 +1,253 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "210100",
+  "cityName": "沈阳市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:16:24Z",
+  "parentTimestamp": "2026-12-21T16:16:24Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "818281aed78ad21b9cd57647f87cf59cc0fa1173d9522845c8bb4810379eed14",
+  "parentRawSha256": "2b5f98a11c12826e33998aabaa1cf3f83f17a8505721dd134834dc2b3464ce3d",
+  "sha256": "f60624ad99ce9b8ccf5f43edd067ca64b66ad8bcd1d4ec107c5eea08216fb0e3",
+  "bytes": 211938,
+  "parentBytes": 95940,
+  "parentSha256": "58e5e50415ebd93eb2ec67ac851e4f8299dfa00da5af7449bfb23580a76f4a11",
+  "countyRelations": [
+    {
+      "id": "210112",
+      "name": "浑南区",
+      "osmRelationId": "2769594",
+      "adcode": "210112"
+    },
+    {
+      "id": "210124",
+      "name": "法库县",
+      "osmRelationId": "2769595",
+      "adcode": "210124"
+    },
+    {
+      "id": "osm-r2769598",
+      "name": "康平县",
+      "osmRelationId": "2769598",
+      "adcode": null
+    },
+    {
+      "id": "210122",
+      "name": "辽中区",
+      "osmRelationId": "2769599",
+      "adcode": "210122"
+    },
+    {
+      "id": "210113",
+      "name": "沈北新区",
+      "osmRelationId": "2769600",
+      "adcode": "210113"
+    },
+    {
+      "id": "210111",
+      "name": "苏家屯区",
+      "osmRelationId": "2769601",
+      "adcode": "210111"
+    },
+    {
+      "id": "210181",
+      "name": "新民市",
+      "osmRelationId": "2769602",
+      "adcode": "210181"
+    },
+    {
+      "id": "210114",
+      "name": "于洪区",
+      "osmRelationId": "2769603",
+      "adcode": "210114"
+    },
+    {
+      "id": "210104",
+      "name": "大东区",
+      "osmRelationId": "3292238",
+      "adcode": "210104"
+    },
+    {
+      "id": "210102",
+      "name": "和平区",
+      "osmRelationId": "3292239",
+      "adcode": "210102"
+    },
+    {
+      "id": "osm-r3292240",
+      "name": "皇姑区",
+      "osmRelationId": "3292240",
+      "adcode": null
+    },
+    {
+      "id": "210103",
+      "name": "沈河区",
+      "osmRelationId": "3292241",
+      "adcode": "210103"
+    },
+    {
+      "id": "210106",
+      "name": "铁西区",
+      "osmRelationId": "3292242",
+      "adcode": "210106"
+    }
+  ],
+  "parentRelationId": "2769604",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "210100",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "210112",
+      "osmRelationId": "2769594",
+      "name": "浑南区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740335"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "210124",
+      "osmRelationId": "2769595",
+      "name": "法库县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2195335774"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2769598",
+      "osmRelationId": "2769598",
+      "name": "康平县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080896"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "210122",
+      "osmRelationId": "2769599",
+      "name": "辽中区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739043"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "210113",
+      "osmRelationId": "2769600",
+      "name": "沈北新区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "210111",
+      "osmRelationId": "2769601",
+      "name": "苏家屯区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "210181",
+      "osmRelationId": "2769602",
+      "name": "新民市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082424"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "210114",
+      "osmRelationId": "2769603",
+      "name": "于洪区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084854"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "210104",
+      "osmRelationId": "3292238",
+      "name": "大东区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740337"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "210102",
+      "osmRelationId": "3292239",
+      "name": "和平区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740334"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3292240",
+      "osmRelationId": "3292240",
+      "name": "皇姑区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740339"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "210103",
+      "osmRelationId": "3292241",
+      "name": "沈河区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740336"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "210106",
+      "osmRelationId": "3292242",
+      "name": "铁西区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740338"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

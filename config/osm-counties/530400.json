@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "530400",
+  "cityName": "玉溪市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:58:21Z",
+  "parentTimestamp": "2026-12-21T16:58:21Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "cc0a87bb70ecf5e50805cc8a311c9930093958e234b2fb68e1d9b28e4bc10735",
+  "parentRawSha256": "0a5e6fbac0746c642db5c7e77e08490cb1f4bd44004709e71c4cd846788f21ff",
+  "sha256": "cef52b670a92b14fc067ae13313557bf0a4fe2ba2805a3243ef9319b8d0e3a6b",
+  "bytes": 365572,
+  "parentBytes": 285500,
+  "parentSha256": "3afaa33c883b16efb854b383ed81cb2a3e547f997f9660a7d535df491b90e849",
+  "countyRelations": [
+    {
+      "id": "530422",
+      "name": "澄江市",
+      "osmRelationId": "2723531",
+      "adcode": "530422"
+    },
+    {
+      "id": "530426",
+      "name": "峨山彝族自治县",
+      "osmRelationId": "2723532",
+      "adcode": "530426"
+    },
+    {
+      "id": "530402",
+      "name": "红塔区",
+      "osmRelationId": "2723533",
+      "adcode": "530402"
+    },
+    {
+      "id": "530424",
+      "name": "华宁县",
+      "osmRelationId": "2723534",
+      "adcode": "530424"
+    },
+    {
+      "id": "530403",
+      "name": "江川区",
+      "osmRelationId": "2723535",
+      "adcode": "530403"
+    },
+    {
+      "id": "530423",
+      "name": "通海县",
+      "osmRelationId": "2723536",
+      "adcode": "530423"
+    },
+    {
+      "id": "530427",
+      "name": "新平彝族傣族自治县",
+      "osmRelationId": "2723537",
+      "adcode": "530427"
+    },
+    {
+      "id": "530425",
+      "name": "易门县",
+      "osmRelationId": "2723538",
+      "adcode": "530425"
+    },
+    {
+      "id": "530428",
+      "name": "元江哈尼族彝族傣族自治县",
+      "osmRelationId": "2723539",
+      "adcode": "530428"
+    }
+  ],
+  "parentRelationId": "2723502",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "530400",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "530422",
+      "osmRelationId": "2723531",
+      "name": "澄江市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1575527417"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "530426",
+      "osmRelationId": "2723532",
+      "name": "峨山彝族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "469622857"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "530402",
+      "osmRelationId": "2723533",
+      "name": "红塔区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4574540674"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "530424",
+      "osmRelationId": "2723534",
+      "name": "华宁县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "469623190"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "530403",
+      "osmRelationId": "2723535",
+      "name": "江川区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "7021142371"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "530423",
+      "osmRelationId": "2723536",
+      "name": "通海县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5860569085"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "530427",
+      "osmRelationId": "2723537",
+      "name": "新平彝族傣族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "469625000"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "530425",
+      "osmRelationId": "2723538",
+      "name": "易门县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4271255906"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "530428",
+      "osmRelationId": "2723539",
+      "name": "元江哈尼族彝族傣族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "7023344301"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

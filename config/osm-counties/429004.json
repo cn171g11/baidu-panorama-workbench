@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "429004",
+  "cityName": "仙桃市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:33:55Z",
+  "parentTimestamp": "2026-12-21T16:33:55Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "c5b178a0148606be5db353489ac4b5bbaaf54014ece454be072d41dd10af24e5",
+  "parentRawSha256": "0be3ef2911ddb0492fed7249c1a8241368a9cdc714a9df2eb4d7f27aa88332f4",
+  "sha256": "7d235bca994f776947cf3dd5724beefbe0ac745d35e988f18244b678c442afbc",
+  "bytes": 30289,
+  "parentBytes": 30247,
+  "parentSha256": "55c23aa6b4408fe036bc59633882f4f564ee9793c7f96e85cbec925340cc30a3",
+  "countyRelations": [
+    {
+      "id": "429004",
+      "name": "仙桃市",
+      "osmRelationId": "3258834",
+      "adcode": "429004"
+    }
+  ],
+  "parentRelationId": "3258834",
+  "parentAdminLevel": 6,
+  "parentDivisionCode": "429004",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "429004",
+      "osmRelationId": "3258834",
+      "name": "仙桃市",
+      "status": "associated",
+      "basis": "parent-relation-self",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

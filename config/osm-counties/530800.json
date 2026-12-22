@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "530800",
+  "cityName": "普洱市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:58:21Z",
+  "parentTimestamp": "2026-12-21T16:58:21Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "a075ece2284859cd9cc91e6bca8e7597ea7ae1240c5775aa072391c9c5ea5fa5",
+  "parentRawSha256": "52613ceee84a8fa0db82f1b91c056bf7ca82df73396afd4206f16b08572f683b",
+  "sha256": "522b6b032fe120d604e4f3e4852a1305d56d70c2f414a6754c43aa60de12cac3",
+  "bytes": 468655,
+  "parentBytes": 266319,
+  "parentSha256": "93d15929ac7e766f147f276f0fb612ba2e99a2b8040c36b0b5a62096769d250c",
+  "countyRelations": [
+    {
+      "id": "530828",
+      "name": "澜沧拉祜族自治县",
+      "osmRelationId": "2715426",
+      "adcode": "530828"
+    },
+    {
+      "id": "530826",
+      "name": "江城哈尼族彝族自治县",
+      "osmRelationId": "2716218",
+      "adcode": "530826"
+    },
+    {
+      "id": "530802",
+      "name": "思茅区",
+      "osmRelationId": "2716233",
+      "adcode": "530802"
+    },
+    {
+      "id": "530827",
+      "name": "孟连傣族拉祜族佤族自治县",
+      "osmRelationId": "2716241",
+      "adcode": "530827"
+    },
+    {
+      "id": "530829",
+      "name": "西盟佤族自治县",
+      "osmRelationId": "2716254",
+      "adcode": "530829"
+    },
+    {
+      "id": "osm-r2716373",
+      "name": "景东彝族自治县",
+      "osmRelationId": "2716373",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2716374",
+      "name": "景谷傣族彝族自治县",
+      "osmRelationId": "2716374",
+      "adcode": null
+    },
+    {
+      "id": "530822",
+      "name": "墨江哈尼族自治县",
+      "osmRelationId": "2716375",
+      "adcode": "530822"
+    },
+    {
+      "id": "osm-r2716376",
+      "name": "宁洱哈尼族彝族自治县",
+      "osmRelationId": "2716376",
+      "adcode": null
+    },
+    {
+      "id": "530825",
+      "name": "镇沅彝族哈尼族拉祜族自治县",
+      "osmRelationId": "2716377",
+      "adcode": "530825"
+    }
+  ],
+  "parentRelationId": "2716205",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "530800",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "530828",
+      "osmRelationId": "2715426",
+      "name": "澜沧拉祜族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "469623539"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "530826",
+      "osmRelationId": "2716218",
+      "name": "江城哈尼族彝族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6885513808"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "530802",
+      "osmRelationId": "2716233",
+      "name": "思茅区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4527824590"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "530827",
+      "osmRelationId": "2716241",
+      "name": "孟连傣族拉祜族佤族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "469623935"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "530829",
+      "osmRelationId": "2716254",
+      "name": "西盟佤族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "469624920"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2716373",
+      "osmRelationId": "2716373",
+      "name": "景东彝族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "469623398"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2716374",
+      "osmRelationId": "2716374",
+      "name": "景谷傣族彝族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1624934119"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "530822",
+      "osmRelationId": "2716375",
+      "name": "墨江哈尼族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "469624005"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2716376",
+      "osmRelationId": "2716376",
+      "name": "宁洱哈尼族彝族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "469624248"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "530825",
+      "osmRelationId": "2716377",
+      "name": "镇沅彝族哈尼族拉祜族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "469626017"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

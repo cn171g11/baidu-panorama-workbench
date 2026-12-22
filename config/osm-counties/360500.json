@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "360500",
+  "cityName": "新余市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:41:02Z",
+  "parentTimestamp": "2026-12-21T16:41:02Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "a4500667579c922ff8f40a2f024b8fdc32cee7842145db8f443dc3a42a047376",
+  "parentRawSha256": "5f7df434da15d3c874cece65bf552de2ac6f5f426d0422a755c2345dfe019f53",
+  "sha256": "35260d60caf4bc7f032605237e91ed7a2f00f9d7e04df3205ef0592af4df1c72",
+  "bytes": 249716,
+  "parentBytes": 150777,
+  "parentSha256": "86ff272638712042af6400a31f7724620615b1166e90ad21ae4ddd46b2ba6683",
+  "countyRelations": [
+    {
+      "id": "360521",
+      "name": "分宜县",
+      "osmRelationId": "3182929",
+      "adcode": "360521"
+    },
+    {
+      "id": "360502",
+      "name": "渝水区",
+      "osmRelationId": "3182930",
+      "adcode": "360502"
+    }
+  ],
+  "parentRelationId": "3182912",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "360500",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "360521",
+      "osmRelationId": "3182929",
+      "name": "分宜县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3016103818"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "360502",
+      "osmRelationId": "3182930",
+      "name": "渝水区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084392"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "440700",
+  "cityName": "江门市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:48:03Z",
+  "parentTimestamp": "2026-12-21T16:48:03Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "cf8f9b0457b3ffa98b094ff0bbc4bad9e7a18204d0998d5b400242d702a32125",
+  "parentRawSha256": "91333b0bc649310629109907989339506a122d22944470a7c8923f88344cd0ab",
+  "sha256": "7ba00cdb0cdfdf52c23903cc64418838cfdedf1948eabea080f3c966ea8d5d66",
+  "bytes": 361018,
+  "parentBytes": 97589,
+  "parentSha256": "c3a5e7b59423687458eca2f5024bdb44f747f95d0182f65444aef6be4e0531ef",
+  "countyRelations": [
+    {
+      "id": "osm-r3032046",
+      "name": "恩平市",
+      "osmRelationId": "3032046",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3032047",
+      "name": "开平市",
+      "osmRelationId": "3032047",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3463955",
+      "name": "鹤山市",
+      "osmRelationId": "3463955",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3463956",
+      "name": "江海区",
+      "osmRelationId": "3463956",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3463957",
+      "name": "蓬江区",
+      "osmRelationId": "3463957",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3463958",
+      "name": "台山市",
+      "osmRelationId": "3463958",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3463959",
+      "name": "新会区",
+      "osmRelationId": "3463959",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3463901",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3032046",
+      "osmRelationId": "3032046",
+      "name": "恩平市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5485661874"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3032047",
+      "osmRelationId": "3032047",
+      "name": "开平市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "528558670"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3463955",
+      "osmRelationId": "3463955",
+      "name": "鹤山市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2071437668"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3463956",
+      "osmRelationId": "3463956",
+      "name": "江海区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740036"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3463957",
+      "osmRelationId": "3463957",
+      "name": "蓬江区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740035"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3463958",
+      "osmRelationId": "3463958",
+      "name": "台山市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "665326357"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3463959",
+      "osmRelationId": "3463959",
+      "name": "新会区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740034"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "469022",
+  "cityName": "屯昌县",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:22:36Z",
+  "parentTimestamp": "2026-12-21T16:22:36Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "2a14a184c2de710f954b7d567787caae3e47686ee0de787d2f52e70a400ce916",
+  "parentRawSha256": "f5946e29afe54a34588db706871f4181ea3d950d041f93c200a0dacc28c7aa69",
+  "sha256": "8e08016612f076c2ba1339824625921106f02529d9167216ce338529251d9774",
+  "bytes": 11918,
+  "parentBytes": 11876,
+  "parentSha256": "e2a5448a1053fd5dc0b8632e93bfd205d8ed1e3c14e590fe103389d0cd550dbb",
+  "countyRelations": [
+    {
+      "id": "469022",
+      "name": "屯昌县",
+      "osmRelationId": "2784619",
+      "adcode": "469022"
+    }
+  ],
+  "parentRelationId": "2784619",
+  "parentAdminLevel": 6,
+  "parentDivisionCode": "469022",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "469022",
+      "osmRelationId": "2784619",
+      "name": "屯昌县",
+      "status": "associated",
+      "basis": "parent-relation-self",
+      "adminCentreRefs": [
+        "4531916096"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

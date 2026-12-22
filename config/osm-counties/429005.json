@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "429005",
+  "cityName": "潜江市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:33:55Z",
+  "parentTimestamp": "2026-12-21T16:33:55Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "4f195b82b827ad22315408237ee55dbcd12e5cc22dc66b7df247aba7f1b33a7c",
+  "parentRawSha256": "6a0d0bb4a23909d9f5d4dd53292d7470fa5c67512149f74f7f2bbc8f726b4809",
+  "sha256": "5cc7a293b24bf8e866175be0c376883dbf703be7d83498ade8f9dcba6f4d3357",
+  "bytes": 30915,
+  "parentBytes": 30873,
+  "parentSha256": "a8fdf70c44546fefe502500c541d78a04264c2b060baa9877d60b0cb751712f7",
+  "countyRelations": [
+    {
+      "id": "429005",
+      "name": "潜江市",
+      "osmRelationId": "3258831",
+      "adcode": "429005"
+    }
+  ],
+  "parentRelationId": "3258831",
+  "parentAdminLevel": 6,
+  "parentDivisionCode": "429005",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "429005",
+      "osmRelationId": "3258831",
+      "name": "潜江市",
+      "status": "associated",
+      "basis": "parent-relation-self",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

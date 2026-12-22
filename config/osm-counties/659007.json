@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "659007",
+  "cityName": "双河市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:25:38Z",
+  "parentTimestamp": "2026-12-21T16:25:38Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "90a72eb3043573d429db3ff55297168d72f2ea0b4427cf685efce3f92862e743",
+  "parentRawSha256": "f238bc4b990a2deffe7eedf72520697156d437b92ca69fcbc9ccf21e1e33237e",
+  "sha256": "6cb0f8625f85e4f235df37044202e0733ee56e4862880ce42f65314a4d2e5319",
+  "bytes": 18840,
+  "parentBytes": 18798,
+  "parentSha256": "50d08756a6ec6a7a1781f8cd223d2bf29e58b6dfe22ddf124b8f7f984d29617d",
+  "countyRelations": [
+    {
+      "id": "659007",
+      "name": "双河市",
+      "osmRelationId": "9068337",
+      "adcode": "659007"
+    }
+  ],
+  "parentRelationId": "9068337",
+  "parentAdminLevel": 6,
+  "parentDivisionCode": "659007",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "659007",
+      "osmRelationId": "9068337",
+      "name": "双河市",
+      "status": "associated",
+      "basis": "parent-relation-self",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

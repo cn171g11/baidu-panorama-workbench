@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "511600",
+  "cityName": "广安市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T17:04:27Z",
+  "parentTimestamp": "2026-12-21T17:04:27Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "10d2d760470bd9dd9016ed194a60fa68dae8a80f9e4aa957108947c6292755d5",
+  "parentRawSha256": "466fb4a6be5dc2afd44996544078a587ca8a22ac6379ac89a2235a5b79d55f48",
+  "sha256": "ad25542bb653dcc44b9df9234c1df46ec3b34d8caf5574320b14054390db680f",
+  "bytes": 120267,
+  "parentBytes": 82840,
+  "parentSha256": "bb248d4f8e0d4fc635f5efe5d25daf56a1b12bf1f641e9fbe4e81d4de7226240",
+  "countyRelations": [
+    {
+      "id": "511602",
+      "name": "广安区",
+      "osmRelationId": "2787846",
+      "adcode": "511602"
+    },
+    {
+      "id": "511681",
+      "name": "华蓥市",
+      "osmRelationId": "2787847",
+      "adcode": "511681"
+    },
+    {
+      "id": "511623",
+      "name": "邻水县",
+      "osmRelationId": "2787848",
+      "adcode": "511623"
+    },
+    {
+      "id": "511622",
+      "name": "武胜县",
+      "osmRelationId": "2787849",
+      "adcode": "511622"
+    },
+    {
+      "id": "511621",
+      "name": "岳池县",
+      "osmRelationId": "2787850",
+      "adcode": "511621"
+    },
+    {
+      "id": "511603",
+      "name": "前锋区",
+      "osmRelationId": "8023117",
+      "adcode": "511603"
+    }
+  ],
+  "parentRelationId": "2787851",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "511600",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "511602",
+      "osmRelationId": "2787846",
+      "name": "广安区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "7207588831"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511681",
+      "osmRelationId": "2787847",
+      "name": "华蓥市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080707"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511623",
+      "osmRelationId": "2787848",
+      "name": "邻水县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081154"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511622",
+      "osmRelationId": "2787849",
+      "name": "武胜县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6571915998"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511621",
+      "osmRelationId": "2787850",
+      "name": "岳池县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739701"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511603",
+      "osmRelationId": "8023117",
+      "name": "前锋区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "7207938775"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

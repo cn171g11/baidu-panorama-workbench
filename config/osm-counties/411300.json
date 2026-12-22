@@ -1,0 +1,255 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "411300",
+  "cityName": "南阳市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:44:01Z",
+  "parentTimestamp": "2026-12-21T16:44:01Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "a4ba5f746b246d59d6e3e376c41087a5684ffe456b30c60aab44b81ee450fd66",
+  "parentRawSha256": "87e56b34f9f01e8347772fd87bf233caf0c120218623f25b89b89d7cef44b277",
+  "sha256": "3f3da6cea4ca6ddfaef89148b2996fe91b25ac6931594d227405723d5eb11044",
+  "bytes": 823483,
+  "parentBytes": 228413,
+  "parentSha256": "1b2c229dcc652cb5f2557167153cca2e8c7a868df9cfa1b84abfae80014d668e",
+  "countyRelations": [
+    {
+      "id": "411323",
+      "name": "西峡县",
+      "osmRelationId": "2991438",
+      "adcode": "411323"
+    },
+    {
+      "id": "411325",
+      "name": "内乡县",
+      "osmRelationId": "2992026",
+      "adcode": "411325"
+    },
+    {
+      "id": "osm-r3206841",
+      "name": "邓州市",
+      "osmRelationId": "3206841",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3206842",
+      "name": "方城县",
+      "osmRelationId": "3206842",
+      "adcode": null
+    },
+    {
+      "id": "411321",
+      "name": "南召县",
+      "osmRelationId": "3206843",
+      "adcode": "411321"
+    },
+    {
+      "id": "411327",
+      "name": "社旗县",
+      "osmRelationId": "3206844",
+      "adcode": "411327"
+    },
+    {
+      "id": "osm-r3206845",
+      "name": "唐河县",
+      "osmRelationId": "3206845",
+      "adcode": null
+    },
+    {
+      "id": "411330",
+      "name": "桐柏县",
+      "osmRelationId": "3206846",
+      "adcode": "411330"
+    },
+    {
+      "id": "osm-r3206847",
+      "name": "宛城区",
+      "osmRelationId": "3206847",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3206848",
+      "name": "卧龙区",
+      "osmRelationId": "3206848",
+      "adcode": null
+    },
+    {
+      "id": "411326",
+      "name": "淅川县",
+      "osmRelationId": "3206849",
+      "adcode": "411326"
+    },
+    {
+      "id": "411329",
+      "name": "新野县",
+      "osmRelationId": "3206850",
+      "adcode": "411329"
+    },
+    {
+      "id": "411324",
+      "name": "镇平县",
+      "osmRelationId": "3206851",
+      "adcode": "411324"
+    }
+  ],
+  "parentRelationId": "3206852",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "411300",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "411323",
+      "osmRelationId": "2991438",
+      "name": "西峡县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5000022892"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411325",
+      "osmRelationId": "2992026",
+      "name": "内乡县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "900224366"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3206841",
+      "osmRelationId": "3206841",
+      "name": "邓州市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244078510"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3206842",
+      "osmRelationId": "3206842",
+      "name": "方城县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244078960"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411321",
+      "osmRelationId": "3206843",
+      "name": "南召县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081472"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411327",
+      "osmRelationId": "3206844",
+      "name": "社旗县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2703829219"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3206845",
+      "osmRelationId": "3206845",
+      "name": "唐河县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "899507573"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411330",
+      "osmRelationId": "3206846",
+      "name": "桐柏县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082057"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3206847",
+      "osmRelationId": "3206847",
+      "name": "宛城区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084909"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3206848",
+      "osmRelationId": "3206848",
+      "name": "卧龙区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6770361089"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411326",
+      "osmRelationId": "3206849",
+      "name": "淅川县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "747882813"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411329",
+      "osmRelationId": "3206850",
+      "name": "新野县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3248959540"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "411324",
+      "osmRelationId": "3206851",
+      "name": "镇平县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083118"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

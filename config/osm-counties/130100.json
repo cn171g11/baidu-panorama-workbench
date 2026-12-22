@@ -1,0 +1,407 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "130100",
+  "cityName": "石家庄市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:25:38Z",
+  "parentTimestamp": "2026-12-21T16:25:38Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "c1d64ab443e3910923afe4fd7931b97aee142ed10fedbf0e30e1ca1c50bf70d1",
+  "parentRawSha256": "b340bd26e4dce9f05a310b9e3973c46170020944052427c1d575c4565c4f436e",
+  "sha256": "47603ec371f8624ef2431377980ab965ea3f4a9ad67c08fe17ddf128a0cdedef",
+  "bytes": 239548,
+  "parentBytes": 108383,
+  "parentSha256": "678de5d13f6538c58d5a863f98f3b17b31958c300a83d883352164bdd89e24a6",
+  "countyRelations": [
+    {
+      "id": "130102",
+      "name": "长安区",
+      "osmRelationId": "2975376",
+      "adcode": "130102"
+    },
+    {
+      "id": "130104",
+      "name": "桥西区",
+      "osmRelationId": "2975378",
+      "adcode": "130104"
+    },
+    {
+      "id": "130105",
+      "name": "新华区",
+      "osmRelationId": "2975379",
+      "adcode": "130105"
+    },
+    {
+      "id": "130108",
+      "name": "裕华区",
+      "osmRelationId": "2975380",
+      "adcode": "130108"
+    },
+    {
+      "id": "130131",
+      "name": "平山县",
+      "osmRelationId": "3009294",
+      "adcode": "130131"
+    },
+    {
+      "id": "130121",
+      "name": "井陉县",
+      "osmRelationId": "3009730",
+      "adcode": "130121"
+    },
+    {
+      "id": "osm-r3009731",
+      "name": "井陉矿区",
+      "osmRelationId": "3009731",
+      "adcode": null
+    },
+    {
+      "id": "130110",
+      "name": "鹿泉区",
+      "osmRelationId": "3009751",
+      "adcode": "130110"
+    },
+    {
+      "id": "130109",
+      "name": "藁城区",
+      "osmRelationId": "3290455",
+      "adcode": "130109"
+    },
+    {
+      "id": "130127",
+      "name": "高邑县",
+      "osmRelationId": "3290456",
+      "adcode": "130127"
+    },
+    {
+      "id": "130183",
+      "name": "晋州市",
+      "osmRelationId": "3290457",
+      "adcode": "130183"
+    },
+    {
+      "id": "130126",
+      "name": "灵寿县",
+      "osmRelationId": "3290458",
+      "adcode": "130126"
+    },
+    {
+      "id": "130111",
+      "name": "栾城区",
+      "osmRelationId": "3290459",
+      "adcode": "130111"
+    },
+    {
+      "id": "130128",
+      "name": "深泽县",
+      "osmRelationId": "3290460",
+      "adcode": "130128"
+    },
+    {
+      "id": "130130",
+      "name": "无极县",
+      "osmRelationId": "3290461",
+      "adcode": "130130"
+    },
+    {
+      "id": "130125",
+      "name": "行唐县",
+      "osmRelationId": "3290462",
+      "adcode": "130125"
+    },
+    {
+      "id": "130181",
+      "name": "辛集市",
+      "osmRelationId": "3290463",
+      "adcode": "130181"
+    },
+    {
+      "id": "130184",
+      "name": "新乐市",
+      "osmRelationId": "3290464",
+      "adcode": "130184"
+    },
+    {
+      "id": "130132",
+      "name": "元氏县",
+      "osmRelationId": "3290465",
+      "adcode": "130132"
+    },
+    {
+      "id": "130129",
+      "name": "赞皇县",
+      "osmRelationId": "3290466",
+      "adcode": "130129"
+    },
+    {
+      "id": "130133",
+      "name": "赵县",
+      "osmRelationId": "3290467",
+      "adcode": "130133"
+    },
+    {
+      "id": "130123",
+      "name": "正定县",
+      "osmRelationId": "3290468",
+      "adcode": "130123"
+    }
+  ],
+  "parentRelationId": "3009732",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "130100",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "130102",
+      "osmRelationId": "2975376",
+      "name": "长安区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739990"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130104",
+      "osmRelationId": "2975378",
+      "name": "桥西区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3169844079"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130105",
+      "osmRelationId": "2975379",
+      "name": "新华区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3169844077"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130108",
+      "osmRelationId": "2975380",
+      "name": "裕华区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739989"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130131",
+      "osmRelationId": "3009294",
+      "name": "平山县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081576"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130121",
+      "osmRelationId": "3009730",
+      "name": "井陉县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080830"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3009731",
+      "osmRelationId": "3009731",
+      "name": "井陉矿区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084950"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130110",
+      "osmRelationId": "3009751",
+      "name": "鹿泉区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080672"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130109",
+      "osmRelationId": "3290455",
+      "name": "藁城区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080317"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130127",
+      "osmRelationId": "3290456",
+      "name": "高邑县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080057"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130183",
+      "osmRelationId": "3290457",
+      "name": "晋州市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080956"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130126",
+      "osmRelationId": "3290458",
+      "name": "灵寿县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081140"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130111",
+      "osmRelationId": "3290459",
+      "name": "栾城区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081237"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130128",
+      "osmRelationId": "3290460",
+      "name": "深泽县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081626"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130130",
+      "osmRelationId": "3290461",
+      "name": "无极县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082226"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130125",
+      "osmRelationId": "3290462",
+      "name": "行唐县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082406"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130181",
+      "osmRelationId": "3290463",
+      "name": "辛集市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082425"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130184",
+      "osmRelationId": "3290464",
+      "name": "新乐市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082426"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130132",
+      "osmRelationId": "3290465",
+      "name": "元氏县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082351"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130129",
+      "osmRelationId": "3290466",
+      "name": "赞皇县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082836"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "130133",
+      "osmRelationId": "3290467",
+      "name": "赵县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "130123",
+      "osmRelationId": "3290468",
+      "name": "正定县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083053"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

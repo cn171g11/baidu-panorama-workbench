@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "451400",
+  "cityName": "崇左市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:53:06Z",
+  "parentTimestamp": "2026-12-21T16:53:06Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "751dddefa26e64637ec557558009454da0c48d8de1ac910ea03e9595a863100a",
+  "parentRawSha256": "d1ab15e2a43a6509dfbe572dadf0855923a8af6c04eacff421358d273619d855",
+  "sha256": "86b75883eb1afb61eb08e9833494a1edfbf3d323eaac37f6af7aaee382469bd8",
+  "bytes": 475282,
+  "parentBytes": 250084,
+  "parentSha256": "6da51051f19322e5f958283a2539f35cafb0dd22a5d33daec2f3cec5b09fdbf6",
+  "countyRelations": [
+    {
+      "id": "451424",
+      "name": "大新县",
+      "osmRelationId": "2773865",
+      "adcode": "451424"
+    },
+    {
+      "id": "osm-r2773866",
+      "name": "扶绥县",
+      "osmRelationId": "2773866",
+      "adcode": null
+    },
+    {
+      "id": "451402",
+      "name": "江州区",
+      "osmRelationId": "2773867",
+      "adcode": "451402"
+    },
+    {
+      "id": "451423",
+      "name": "龙州县",
+      "osmRelationId": "2773868",
+      "adcode": "451423"
+    },
+    {
+      "id": "451422",
+      "name": "宁明县",
+      "osmRelationId": "2773869",
+      "adcode": "451422"
+    },
+    {
+      "id": "451425",
+      "name": "天等县",
+      "osmRelationId": "2773871",
+      "adcode": "451425"
+    },
+    {
+      "id": "451481",
+      "name": "凭祥市",
+      "osmRelationId": "6881348",
+      "adcode": "451481"
+    }
+  ],
+  "parentRelationId": "2127478",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "451400",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "451424",
+      "osmRelationId": "2773865",
+      "name": "大新县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244078536"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2773866",
+      "osmRelationId": "2773866",
+      "name": "扶绥县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2703828636"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "451402",
+      "osmRelationId": "2773867",
+      "name": "江州区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "7724285085"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "451423",
+      "osmRelationId": "2773868",
+      "name": "龙州县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5041574342"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "451422",
+      "osmRelationId": "2773869",
+      "name": "宁明县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4681759190"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "451425",
+      "osmRelationId": "2773871",
+      "name": "天等县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5811914404"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "451481",
+      "osmRelationId": "6881348",
+      "name": "凭祥市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2531998392"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

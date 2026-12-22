@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "440500",
+  "cityName": "汕头市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:47:05Z",
+  "parentTimestamp": "2026-12-21T16:47:05Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "ba72e7db50a675dafdac0d8bff3ac1abe405dbae8e34e141ff745b16708d1899",
+  "parentRawSha256": "317a45b1e8b65499a9b43d41dede485004c47ca2698aecad41846cbd6a8a2372",
+  "sha256": "7936bf3b3b241b1bc9ceb9d285ce7bd5326c7d2da8abee05603bf5c08e5d5520",
+  "bytes": 52574,
+  "parentBytes": 32593,
+  "parentSha256": "a3b4ad4204698de89dfbde2e796b229198df1398c5f3806728d77cb4a8091668",
+  "countyRelations": [
+    {
+      "id": "osm-r3283303",
+      "name": "潮南区",
+      "osmRelationId": "3283303",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3283304",
+      "name": "潮阳区",
+      "osmRelationId": "3283304",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3283305",
+      "name": "澄海区",
+      "osmRelationId": "3283305",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3283306",
+      "name": "濠江区",
+      "osmRelationId": "3283306",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3283307",
+      "name": "金平区",
+      "osmRelationId": "3283307",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3283308",
+      "name": "龙湖区",
+      "osmRelationId": "3283308",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3283309",
+      "name": "南澳县",
+      "osmRelationId": "3283309",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3282750",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3283303",
+      "osmRelationId": "3283303",
+      "name": "潮南区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3283304",
+      "osmRelationId": "3283304",
+      "name": "潮阳区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2703829111"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3283305",
+      "osmRelationId": "3283305",
+      "name": "澄海区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739723"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3283306",
+      "osmRelationId": "3283306",
+      "name": "濠江区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3283307",
+      "osmRelationId": "3283307",
+      "name": "金平区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3283308",
+      "osmRelationId": "3283308",
+      "name": "龙湖区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084521"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3283309",
+      "osmRelationId": "3283309",
+      "name": "南澳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081436"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "659008",
+  "cityName": "可克达拉市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T17:03:20Z",
+  "parentTimestamp": "2026-12-21T17:03:20Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "23d856426025d3a066bae09c8b1004aa5228926eb9bdd8b3faba79744f6f3af3",
+  "parentRawSha256": "e51469ddbf9b9f8ad3cffa1c919725091c3fed38b24b3ad455f3a061df93b93c",
+  "sha256": "23be837865d88c524882485fedff46494c9433899cc1ffbe0812f7a71c4faa57",
+  "bytes": 7917,
+  "parentBytes": 7875,
+  "parentSha256": "3589cf6ff09bc950ed625e4942d9812bc9c0c75fc877f038d3e5164edf87dd81",
+  "countyRelations": [
+    {
+      "id": "osm-r20281769",
+      "name": "可克达拉市",
+      "osmRelationId": "20281769",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "20281769",
+  "parentAdminLevel": 6,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r20281769",
+      "osmRelationId": "20281769",
+      "name": "可克达拉市",
+      "status": "associated",
+      "basis": "parent-relation-self",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

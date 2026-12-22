@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "230300",
+  "cityName": "鸡西市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:39:02Z",
+  "parentTimestamp": "2026-12-21T16:39:02Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "7e5c47aac71c62e34074f5a59101af9964c6e5c3b37649d55e2155f75a6acbf8",
+  "parentRawSha256": "857d01657fb41a46a5a7dfb7d7686044d21eba26002d7b07d4a1c56e68b2e54f",
+  "sha256": "cd178c62cd88138c001681ed9e72c36bd02d4e5578a91890d7fc6f5264a1efce",
+  "bytes": 264138,
+  "parentBytes": 185151,
+  "parentSha256": "55575be3fb51af9c872583a80706573fe23cc73f249cfa57f5c5da3312f6cbdd",
+  "countyRelations": [
+    {
+      "id": "230300",
+      "name": "密山市",
+      "osmRelationId": "2757021",
+      "adcode": "230300"
+    },
+    {
+      "id": "230381",
+      "name": "虎林市",
+      "osmRelationId": "2757018",
+      "adcode": "230381"
+    },
+    {
+      "id": "230321",
+      "name": "鸡东县",
+      "osmRelationId": "2757020",
+      "adcode": "230321"
+    },
+    {
+      "id": "230306",
+      "name": "城子河区",
+      "osmRelationId": "2978848",
+      "adcode": "230306"
+    },
+    {
+      "id": "osm-r2978849",
+      "name": "滴道区",
+      "osmRelationId": "2978849",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2978850",
+      "name": "恒山区",
+      "osmRelationId": "2978850",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2978851",
+      "name": "鸡冠区",
+      "osmRelationId": "2978851",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2978852",
+      "name": "梨树区",
+      "osmRelationId": "2978852",
+      "adcode": null
+    },
+    {
+      "id": "230307",
+      "name": "麻山区",
+      "osmRelationId": "2978853",
+      "adcode": "230307"
+    }
+  ],
+  "parentRelationId": "199188",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "230300",
+      "osmRelationId": "2757021",
+      "name": "密山市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081221"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "230381",
+      "osmRelationId": "2757018",
+      "name": "虎林市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "502260771"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "230321",
+      "osmRelationId": "2757020",
+      "name": "鸡东县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2186702150"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "230306",
+      "osmRelationId": "2978848",
+      "name": "城子河区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "10992050073"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2978849",
+      "osmRelationId": "2978849",
+      "name": "滴道区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083847"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2978850",
+      "osmRelationId": "2978850",
+      "name": "恒山区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084003"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2978851",
+      "osmRelationId": "2978851",
+      "name": "鸡冠区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083995"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2978852",
+      "osmRelationId": "2978852",
+      "name": "梨树区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "230307",
+      "osmRelationId": "2978853",
+      "name": "麻山区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

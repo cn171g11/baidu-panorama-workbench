@@ -1,0 +1,255 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "420500",
+  "cityName": "宜昌市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:31:50Z",
+  "parentTimestamp": "2026-12-21T16:31:50Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "16b9251782ce58332db8f3b8ba21ad9da99066bb523a5bb02fbc9045a84584d9",
+  "parentRawSha256": "c83909bcaf2b20079bb796c7daeef6d92c0e13845b650918254bb73b76a66576",
+  "sha256": "67444e17130e61c3e121cfc14131eb06ce22bcadbaa6beb7b9b460ab9348a31b",
+  "bytes": 145779,
+  "parentBytes": 42614,
+  "parentSha256": "2c9e7e5e75369d5b9815d9a2d39c6fdaf4eb4cd9e7ad54debb4e65f6e6b1cd6f",
+  "countyRelations": [
+    {
+      "id": "osm-r2719052",
+      "name": "秭归县",
+      "osmRelationId": "2719052",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2983911",
+      "name": "长阳土家族自治县",
+      "osmRelationId": "2983911",
+      "adcode": null
+    },
+    {
+      "id": "420582",
+      "name": "当阳市",
+      "osmRelationId": "2983912",
+      "adcode": "420582"
+    },
+    {
+      "id": "osm-r2983913",
+      "name": "点军区",
+      "osmRelationId": "2983913",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2983914",
+      "name": "五峰土家族自治县",
+      "osmRelationId": "2983914",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2983915",
+      "name": "伍家岗区",
+      "osmRelationId": "2983915",
+      "adcode": null
+    },
+    {
+      "id": "420505",
+      "name": "猇亭区",
+      "osmRelationId": "2983916",
+      "adcode": "420505"
+    },
+    {
+      "id": "420502",
+      "name": "西陵区",
+      "osmRelationId": "2983917",
+      "adcode": "420502"
+    },
+    {
+      "id": "osm-r2983918",
+      "name": "兴山县",
+      "osmRelationId": "2983918",
+      "adcode": null
+    },
+    {
+      "id": "420581",
+      "name": "宜都市",
+      "osmRelationId": "2983919",
+      "adcode": "420581"
+    },
+    {
+      "id": "420506",
+      "name": "夷陵区",
+      "osmRelationId": "2983920",
+      "adcode": "420506"
+    },
+    {
+      "id": "osm-r2983921",
+      "name": "远安县",
+      "osmRelationId": "2983921",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2983922",
+      "name": "枝江市",
+      "osmRelationId": "2983922",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "2983923",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "420500",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r2719052",
+      "osmRelationId": "2719052",
+      "name": "秭归县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3049832568"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2983911",
+      "osmRelationId": "2983911",
+      "name": "长阳土家族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5050339291"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "420582",
+      "osmRelationId": "2983912",
+      "name": "当阳市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244078319"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2983913",
+      "osmRelationId": "2983913",
+      "name": "点军区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5575193326"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2983914",
+      "osmRelationId": "2983914",
+      "name": "五峰土家族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5052476135"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2983915",
+      "osmRelationId": "2983915",
+      "name": "伍家岗区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5575181283"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "420505",
+      "osmRelationId": "2983916",
+      "name": "猇亭区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082673"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "420502",
+      "osmRelationId": "2983917",
+      "name": "西陵区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5575181284"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2983918",
+      "osmRelationId": "2983918",
+      "name": "兴山县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082403"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "420581",
+      "osmRelationId": "2983919",
+      "name": "宜都市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082252"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "420506",
+      "osmRelationId": "2983920",
+      "name": "夷陵区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082562"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2983921",
+      "osmRelationId": "2983921",
+      "name": "远安县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5575210136"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2983922",
+      "osmRelationId": "2983922",
+      "name": "枝江市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083169"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

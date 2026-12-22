@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "520300",
+  "cityName": "遵义市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:56:18Z",
+  "parentTimestamp": "2026-12-21T16:56:18Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "614188f35a224af36c603be8afb1ae0ad5b3e62057cc1b4d383e805c1644c1a2",
+  "parentRawSha256": "acc6dedbbc1d2a727d6f2883f8f637299bd9a15240c74982f97c2cbaa6698f96",
+  "sha256": "8779c8d10cc71881481512743f8ebd5b1e5ad6bc692b0a7203e8468472196df1",
+  "bytes": 352456,
+  "parentBytes": 127570,
+  "parentSha256": "dac4ad041e6c6bbc7476ae4139ce2b68d1e57b2fa5fffba0ce2b1bf88b5fb216",
+  "countyRelations": [
+    {
+      "id": "520381",
+      "name": "赤水市",
+      "osmRelationId": "2778808",
+      "adcode": "520381"
+    },
+    {
+      "id": "osm-r2778809",
+      "name": "仁怀市",
+      "osmRelationId": "2778809",
+      "adcode": null
+    },
+    {
+      "id": "520330",
+      "name": "习水县",
+      "osmRelationId": "2778810",
+      "adcode": "520330"
+    },
+    {
+      "id": "520304",
+      "name": "播州区",
+      "osmRelationId": "2778811",
+      "adcode": "520304"
+    },
+    {
+      "id": "520325",
+      "name": "道真仡佬族苗族自治县",
+      "osmRelationId": "2778857",
+      "adcode": "520325"
+    },
+    {
+      "id": "520327",
+      "name": "凤冈县",
+      "osmRelationId": "2778858",
+      "adcode": "520327"
+    },
+    {
+      "id": "osm-r2778859",
+      "name": "红花岗区",
+      "osmRelationId": "2778859",
+      "adcode": null
+    },
+    {
+      "id": "520328",
+      "name": "湄潭县",
+      "osmRelationId": "2778860",
+      "adcode": "520328"
+    },
+    {
+      "id": "520323",
+      "name": "绥阳县",
+      "osmRelationId": "2778861",
+      "adcode": "520323"
+    },
+    {
+      "id": "520322",
+      "name": "桐梓县",
+      "osmRelationId": "2778862",
+      "adcode": "520322"
+    },
+    {
+      "id": "osm-r2778863",
+      "name": "务川仡佬族苗族自治县",
+      "osmRelationId": "2778863",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2778864",
+      "name": "余庆县",
+      "osmRelationId": "2778864",
+      "adcode": null
+    },
+    {
+      "id": "520324",
+      "name": "正安县",
+      "osmRelationId": "2778865",
+      "adcode": "520324"
+    },
+    {
+      "id": "520303",
+      "name": "汇川区",
+      "osmRelationId": "2778880",
+      "adcode": "520303"
+    }
+  ],
+  "parentRelationId": "2778812",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "520300",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "520381",
+      "osmRelationId": "2778808",
+      "name": "赤水市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244077914"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2778809",
+      "osmRelationId": "2778809",
+      "name": "仁怀市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081738"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "520330",
+      "osmRelationId": "2778810",
+      "name": "习水县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4594662642"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "520304",
+      "osmRelationId": "2778811",
+      "name": "播州区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4498446276"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "520325",
+      "osmRelationId": "2778857",
+      "name": "道真仡佬族苗族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3886153301"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "520327",
+      "osmRelationId": "2778858",
+      "name": "凤冈县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3171695969"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2778859",
+      "osmRelationId": "2778859",
+      "name": "红花岗区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739746"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "520328",
+      "osmRelationId": "2778860",
+      "name": "湄潭县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081180"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "520323",
+      "osmRelationId": "2778861",
+      "name": "绥阳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3171695962"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "520322",
+      "osmRelationId": "2778862",
+      "name": "桐梓县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5535100274"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2778863",
+      "osmRelationId": "2778863",
+      "name": "务川仡佬族苗族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5632505238"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2778864",
+      "osmRelationId": "2778864",
+      "name": "余庆县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739705"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "520324",
+      "osmRelationId": "2778865",
+      "name": "正安县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083056"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "520303",
+      "osmRelationId": "2778880",
+      "name": "汇川区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739745"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

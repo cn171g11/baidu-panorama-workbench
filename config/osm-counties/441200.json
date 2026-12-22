@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "441200",
+  "cityName": "肇庆市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:48:03Z",
+  "parentTimestamp": "2026-12-21T16:48:03Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "ad76da1a430f33127fe393a42c96b162caffe4ec0ce2dba2fe06de4e5589132c",
+  "parentRawSha256": "f76c194a59911741bba51d93374fe670b8b33e144dab127ea46c61bfc41a3e70",
+  "sha256": "6042afeaa42f15c644917cb72cdc7efeea473cd0634945a3c17f2614be452d27",
+  "bytes": 225147,
+  "parentBytes": 97612,
+  "parentSha256": "4c75ee24a004f946c8f99fcde68639d6126ee7656f272b4cc8c947a33ad826af",
+  "countyRelations": [
+    {
+      "id": "osm-r3205794",
+      "name": "德庆县",
+      "osmRelationId": "3205794",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3205795",
+      "name": "鼎湖区",
+      "osmRelationId": "3205795",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3205796",
+      "name": "端州区",
+      "osmRelationId": "3205796",
+      "adcode": null
+    },
+    {
+      "id": "441225",
+      "name": "封开县",
+      "osmRelationId": "3205797",
+      "adcode": "441225"
+    },
+    {
+      "id": "osm-r3205798",
+      "name": "高要区",
+      "osmRelationId": "3205798",
+      "adcode": null
+    },
+    {
+      "id": "441223",
+      "name": "广宁县",
+      "osmRelationId": "3205799",
+      "adcode": "441223"
+    },
+    {
+      "id": "441224",
+      "name": "怀集县",
+      "osmRelationId": "3205800",
+      "adcode": "441224"
+    },
+    {
+      "id": "osm-r3205801",
+      "name": "四会市",
+      "osmRelationId": "3205801",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3205802",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3205794",
+      "osmRelationId": "3205794",
+      "name": "德庆县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3205795",
+      "osmRelationId": "3205795",
+      "name": "鼎湖区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244085038"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3205796",
+      "osmRelationId": "3205796",
+      "name": "端州区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244085037"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "441225",
+      "osmRelationId": "3205797",
+      "name": "封开县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5045344478"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3205798",
+      "osmRelationId": "3205798",
+      "name": "高要区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080132"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "441223",
+      "osmRelationId": "3205799",
+      "name": "广宁县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080446"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "441224",
+      "osmRelationId": "3205800",
+      "name": "怀集县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080568"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3205801",
+      "osmRelationId": "3205801",
+      "name": "四会市",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "220500",
+  "cityName": "通化市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:39:02Z",
+  "parentTimestamp": "2026-12-21T16:39:02Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "0f263e1eb6e64ed006ae8c8c74e820883ef4a904ba76a460da26ec0055790561",
+  "parentRawSha256": "221a943201c79ee4916cf7f87afa486a2b80f0bd96ae38ccdf690552640b1d40",
+  "sha256": "bc4dc9ce32f6ed9db93f77580b0d5908a3c4bd0bee10f6e915728a011e715db4",
+  "bytes": 247061,
+  "parentBytes": 81715,
+  "parentSha256": "22764ca54d4bcb59d3af631d807c345e40a69e71e8626555a6496210c9e25d66",
+  "countyRelations": [
+    {
+      "id": "220582",
+      "name": "集安市",
+      "osmRelationId": "2072081",
+      "adcode": "220582"
+    },
+    {
+      "id": "osm-r2762950",
+      "name": "辉南县",
+      "osmRelationId": "2762950",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2762951",
+      "name": "柳河县",
+      "osmRelationId": "2762951",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2762952",
+      "name": "梅河口市",
+      "osmRelationId": "2762952",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2762953",
+      "name": "通化县",
+      "osmRelationId": "2762953",
+      "adcode": null
+    },
+    {
+      "id": "osm-r5658101",
+      "name": "东昌区",
+      "osmRelationId": "5658101",
+      "adcode": null
+    },
+    {
+      "id": "osm-r5658102",
+      "name": "二道江区",
+      "osmRelationId": "5658102",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "2762954",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "220500",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "220582",
+      "osmRelationId": "2072081",
+      "name": "集安市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2340232921"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2762950",
+      "osmRelationId": "2762950",
+      "name": "辉南县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1652176684"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2762951",
+      "osmRelationId": "2762951",
+      "name": "柳河县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "13775671245"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2762952",
+      "osmRelationId": "2762952",
+      "name": "梅河口市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "13775671244"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2762953",
+      "osmRelationId": "2762953",
+      "name": "通化县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r5658101",
+      "osmRelationId": "5658101",
+      "name": "东昌区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740340"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r5658102",
+      "osmRelationId": "5658102",
+      "name": "二道江区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084979"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

@@ -1,0 +1,202 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "230800",
+  "cityName": "佳木斯市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:40:02Z",
+  "parentTimestamp": "2026-12-21T16:40:02Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "9fe65d35ce8d1a60b2080315e7546e8ea50fdb5e68a030869e8264049ffc39f1",
+  "parentRawSha256": "a3d6c73c3ed03f639cc65ca2409aebbb41c026649422ea7c26994d56b32100be",
+  "sha256": "147dac23244443d2cf98980fe19bd7aa0406e3afaf4e7bc3f8cff18ef72ba136",
+  "bytes": 268335,
+  "parentBytes": 123979,
+  "parentSha256": "ba32af46512b3f65316efb8f0c195a84ae74774ffc2f5071757704732d17e9bb",
+  "countyRelations": [
+    {
+      "id": "230882",
+      "name": "富锦市",
+      "osmRelationId": "2758643",
+      "adcode": "230882"
+    },
+    {
+      "id": "230883",
+      "name": "抚远市",
+      "osmRelationId": "2758644",
+      "adcode": "230883"
+    },
+    {
+      "id": "230826",
+      "name": "桦川县",
+      "osmRelationId": "2758645",
+      "adcode": "230826"
+    },
+    {
+      "id": "230822",
+      "name": "桦南县",
+      "osmRelationId": "2758646",
+      "adcode": "230822"
+    },
+    {
+      "id": "230828",
+      "name": "汤原县",
+      "osmRelationId": "2758647",
+      "adcode": "230828"
+    },
+    {
+      "id": "230881",
+      "name": "同江市",
+      "osmRelationId": "2758648",
+      "adcode": "230881"
+    },
+    {
+      "id": "230805",
+      "name": "东风区",
+      "osmRelationId": "5651147",
+      "adcode": "230805"
+    },
+    {
+      "id": "230811",
+      "name": "郊区",
+      "osmRelationId": "5651148",
+      "adcode": "230811"
+    },
+    {
+      "id": "230804",
+      "name": "前进区",
+      "osmRelationId": "5651149",
+      "adcode": "230804"
+    },
+    {
+      "id": "230803",
+      "name": "向阳区",
+      "osmRelationId": "5651150",
+      "adcode": "230803"
+    }
+  ],
+  "parentRelationId": "206437",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "230800",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "230882",
+      "osmRelationId": "2758643",
+      "name": "富锦市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244079326"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "230883",
+      "osmRelationId": "2758644",
+      "name": "抚远市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1314981119"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "230826",
+      "osmRelationId": "2758645",
+      "name": "桦川县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080577"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "230822",
+      "osmRelationId": "2758646",
+      "name": "桦南县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080693"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "230828",
+      "osmRelationId": "2758647",
+      "name": "汤原县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2168348198"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "230881",
+      "osmRelationId": "2758648",
+      "name": "同江市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "304754403"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "230805",
+      "osmRelationId": "5651147",
+      "name": "东风区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "230811",
+      "osmRelationId": "5651148",
+      "name": "郊区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084358"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "230804",
+      "osmRelationId": "5651149",
+      "name": "前进区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "230803",
+      "osmRelationId": "5651150",
+      "name": "向阳区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084357"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

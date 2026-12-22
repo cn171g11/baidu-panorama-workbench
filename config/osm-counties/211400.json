@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "211400",
+  "cityName": "葫芦岛市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:27:48Z",
+  "parentTimestamp": "2026-12-21T16:27:48Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "d929dd9bcf4a6fb8d322cb62f04a72414ad1a0630fa27ff750a7bfa69ecb9944",
+  "parentRawSha256": "31817cc3faec64e5e46cded795c1aa7f5fecdda07530bfd04d5250d4a87c6f7f",
+  "sha256": "2f7c5bbb22baeb2a1e845201f74a698dc512bb565d882777ed758a7ce389900c",
+  "bytes": 138295,
+  "parentBytes": 75164,
+  "parentSha256": "9471bf79309271c735f890824c881ab79ad223a356abf53d033efe92b86bab84",
+  "countyRelations": [
+    {
+      "id": "211422",
+      "name": "建昌县",
+      "osmRelationId": "2769896",
+      "adcode": "211422"
+    },
+    {
+      "id": "osm-r2769897",
+      "name": "连山区",
+      "osmRelationId": "2769897",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2769898",
+      "name": "龙港区",
+      "osmRelationId": "2769898",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2769899",
+      "name": "南票区",
+      "osmRelationId": "2769899",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2769900",
+      "name": "绥中县",
+      "osmRelationId": "2769900",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2769901",
+      "name": "兴城市",
+      "osmRelationId": "2769901",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "2769902",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "211422",
+      "osmRelationId": "2769896",
+      "name": "建昌县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080758"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2769897",
+      "osmRelationId": "2769897",
+      "name": "连山区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r2769898",
+      "osmRelationId": "2769898",
+      "name": "龙港区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r2769899",
+      "osmRelationId": "2769899",
+      "name": "南票区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739044"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2769900",
+      "osmRelationId": "2769900",
+      "name": "绥中县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r2769901",
+      "osmRelationId": "2769901",
+      "name": "兴城市",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

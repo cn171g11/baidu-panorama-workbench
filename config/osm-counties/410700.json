@@ -1,0 +1,236 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "410700",
+  "cityName": "新乡市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:19:34Z",
+  "parentTimestamp": "2026-12-21T16:19:34Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "dca42dc7bf2d37fb53fe742189403f9ebd4004d68acb10a83cb74c08f7d04f06",
+  "parentRawSha256": "223fbf9bf912ac1135674fb6c5433aa6ef0a224e7febc13ad8523b05dff03a12",
+  "sha256": "cac1dd8f7e57a4b93df0a6341767419763f99d951d6ea81d75a5d747576f5df4",
+  "bytes": 335259,
+  "parentBytes": 114967,
+  "parentSha256": "9b4310f7a6e9317d534b9bbfb373e9f8fe6bd1c763ac08e45d378658988c6736",
+  "countyRelations": [
+    {
+      "id": "410782",
+      "name": "辉县市",
+      "osmRelationId": "3236754",
+      "adcode": "410782"
+    },
+    {
+      "id": "osm-r3237000",
+      "name": "长垣市",
+      "osmRelationId": "3237000",
+      "adcode": null
+    },
+    {
+      "id": "410727",
+      "name": "封丘县",
+      "osmRelationId": "3237001",
+      "adcode": "410727"
+    },
+    {
+      "id": "osm-r3237002",
+      "name": "凤泉区",
+      "osmRelationId": "3237002",
+      "adcode": null
+    },
+    {
+      "id": "410702",
+      "name": "红旗区",
+      "osmRelationId": "3237003",
+      "adcode": "410702"
+    },
+    {
+      "id": "410724",
+      "name": "获嘉县",
+      "osmRelationId": "3237004",
+      "adcode": "410724"
+    },
+    {
+      "id": "410711",
+      "name": "牧野区",
+      "osmRelationId": "3237005",
+      "adcode": "410711"
+    },
+    {
+      "id": "410703",
+      "name": "卫滨区",
+      "osmRelationId": "3237006",
+      "adcode": "410703"
+    },
+    {
+      "id": "410781",
+      "name": "卫辉市",
+      "osmRelationId": "3237007",
+      "adcode": "410781"
+    },
+    {
+      "id": "410721",
+      "name": "新乡县",
+      "osmRelationId": "3237008",
+      "adcode": "410721"
+    },
+    {
+      "id": "410726",
+      "name": "延津县",
+      "osmRelationId": "3237009",
+      "adcode": "410726"
+    },
+    {
+      "id": "410725",
+      "name": "原阳县",
+      "osmRelationId": "3237010",
+      "adcode": "410725"
+    }
+  ],
+  "parentRelationId": "3237011",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "410700",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "410782",
+      "osmRelationId": "3236754",
+      "name": "辉县市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080655"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3237000",
+      "osmRelationId": "3237000",
+      "name": "长垣市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244077385"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410727",
+      "osmRelationId": "3237001",
+      "name": "封丘县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244078649"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3237002",
+      "osmRelationId": "3237002",
+      "name": "凤泉区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "410702",
+      "osmRelationId": "3237003",
+      "name": "红旗区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084887"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410724",
+      "osmRelationId": "3237004",
+      "name": "获嘉县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080671"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410711",
+      "osmRelationId": "3237005",
+      "name": "牧野区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1705589150"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410703",
+      "osmRelationId": "3237006",
+      "name": "卫滨区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084888"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410781",
+      "osmRelationId": "3237007",
+      "name": "卫辉市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080932"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410721",
+      "osmRelationId": "3237008",
+      "name": "新乡县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082432"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410726",
+      "osmRelationId": "3237009",
+      "name": "延津县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416757601"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410725",
+      "osmRelationId": "3237010",
+      "name": "原阳县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

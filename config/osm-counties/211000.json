@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "211000",
+  "cityName": "辽阳市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:26:43Z",
+  "parentTimestamp": "2026-12-21T16:27:48Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "56641c326a1150169d70d68189843f6db44fd3388feec541c834660f6e153f49",
+  "parentRawSha256": "d87549738719ae1667af32e06a32669b1828de47866cc893b986b81e314ce78f",
+  "sha256": "0786032e88b9c2db97c031fdda31af15f95cbf78a7d6c1f57281867cd00ceda9",
+  "bytes": 117862,
+  "parentBytes": 72829,
+  "parentSha256": "266cb35e56a1aa46da6f927414cf9e045a7dd7ee28dd577713877236b6cb247d",
+  "countyRelations": [
+    {
+      "id": "211081",
+      "name": "灯塔市",
+      "osmRelationId": "2769640",
+      "adcode": "211081"
+    },
+    {
+      "id": "211005",
+      "name": "弓长岭区",
+      "osmRelationId": "2769641",
+      "adcode": "211005"
+    },
+    {
+      "id": "211021",
+      "name": "辽阳县",
+      "osmRelationId": "2769642",
+      "adcode": "211021"
+    },
+    {
+      "id": "211002",
+      "name": "白塔区",
+      "osmRelationId": "5658576",
+      "adcode": "211002"
+    },
+    {
+      "id": "211004",
+      "name": "宏伟区",
+      "osmRelationId": "5658577",
+      "adcode": "211004"
+    },
+    {
+      "id": "211011",
+      "name": "太子河区",
+      "osmRelationId": "5658578",
+      "adcode": "211011"
+    },
+    {
+      "id": "211003",
+      "name": "文圣区",
+      "osmRelationId": "5658579",
+      "adcode": "211003"
+    }
+  ],
+  "parentRelationId": "2769643",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "211000",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "211081",
+      "osmRelationId": "2769640",
+      "name": "灯塔市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244078507"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "211005",
+      "osmRelationId": "2769641",
+      "name": "弓长岭区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084426"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "211021",
+      "osmRelationId": "2769642",
+      "name": "辽阳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740322"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "211002",
+      "osmRelationId": "5658576",
+      "name": "白塔区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084843"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "211004",
+      "osmRelationId": "5658577",
+      "name": "宏伟区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740323"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "211011",
+      "osmRelationId": "5658578",
+      "name": "太子河区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084845"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "211003",
+      "osmRelationId": "5658579",
+      "name": "文圣区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084844"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

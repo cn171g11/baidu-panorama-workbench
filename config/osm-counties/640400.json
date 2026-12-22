@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "640400",
+  "cityName": "固原市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T17:02:23Z",
+  "parentTimestamp": "2026-12-21T17:02:23Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "879cb36bbbda87555194b69849ec7148ba1638fd45c7db7aeafdf58b498034b3",
+  "parentRawSha256": "600ecd3874d9ec8dfa75a5fdaec5df823514d749848ee49c237aa3aa154f9558",
+  "sha256": "8ef668a68f29b5bead1dbd1a6499bac8a9c20a1e1b4cf289c23686891758c6ff",
+  "bytes": 484589,
+  "parentBytes": 424489,
+  "parentSha256": "9b7ba31ac4f9a8de445cfd0e59c18b006d98dc858a6de39c391f24d2f3ba21b2",
+  "countyRelations": [
+    {
+      "id": "640424",
+      "name": "泾源县",
+      "osmRelationId": "2700340",
+      "adcode": "640424"
+    },
+    {
+      "id": "640423",
+      "name": "隆德县",
+      "osmRelationId": "2700341",
+      "adcode": "640423"
+    },
+    {
+      "id": "640425",
+      "name": "彭阳县",
+      "osmRelationId": "2793580",
+      "adcode": "640425"
+    },
+    {
+      "id": "640422",
+      "name": "西吉县",
+      "osmRelationId": "2793581",
+      "adcode": "640422"
+    },
+    {
+      "id": "640402",
+      "name": "原州区",
+      "osmRelationId": "2793582",
+      "adcode": "640402"
+    }
+  ],
+  "parentRelationId": "2793583",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "640400",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "640424",
+      "osmRelationId": "2700340",
+      "name": "泾源县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3410708706"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "640423",
+      "osmRelationId": "2700341",
+      "name": "隆德县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081080"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "640425",
+      "osmRelationId": "2793580",
+      "name": "彭阳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2671043831"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "640422",
+      "osmRelationId": "2793581",
+      "name": "西吉县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3219753470"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "640402",
+      "osmRelationId": "2793582",
+      "name": "原州区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5954552003"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

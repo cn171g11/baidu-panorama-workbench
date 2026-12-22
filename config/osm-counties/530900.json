@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "530900",
+  "cityName": "临沧市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:58:21Z",
+  "parentTimestamp": "2026-12-21T16:58:21Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "7e5be87694086071031e19bdfa52fbd0c4830b5c570cfb97b764e0bc2c23819a",
+  "parentRawSha256": "54eb3aacf7e024da16742aa13976d174257e8cbb89fe32867a124ba346ddc96c",
+  "sha256": "684976246fea0ed0791c5e9806fc9d04252bf8877a89f36a664f27a98e0b774f",
+  "bytes": 278485,
+  "parentBytes": 118723,
+  "parentSha256": "4fd6e261b79bba32b82ef97471182113076130c6401542972d97b85cc112be62",
+  "countyRelations": [
+    {
+      "id": "530927",
+      "name": "沧源佤族自治县",
+      "osmRelationId": "2726016",
+      "adcode": "530927"
+    },
+    {
+      "id": "530921",
+      "name": "凤庆县",
+      "osmRelationId": "2726017",
+      "adcode": "530921"
+    },
+    {
+      "id": "530926",
+      "name": "耿马傣族佤族自治县",
+      "osmRelationId": "2726018",
+      "adcode": "530926"
+    },
+    {
+      "id": "osm-r2726021",
+      "name": "双江拉祜族佤族布朗族傣族自治县",
+      "osmRelationId": "2726021",
+      "adcode": null
+    },
+    {
+      "id": "530923",
+      "name": "永德县",
+      "osmRelationId": "2726022",
+      "adcode": "530923"
+    },
+    {
+      "id": "530922",
+      "name": "云县",
+      "osmRelationId": "2726023",
+      "adcode": "530922"
+    },
+    {
+      "id": "530924",
+      "name": "镇康县",
+      "osmRelationId": "2726024",
+      "adcode": "530924"
+    },
+    {
+      "id": "530902",
+      "name": "临翔区",
+      "osmRelationId": "2726304",
+      "adcode": "530902"
+    }
+  ],
+  "parentRelationId": "2725393",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "530900",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "530927",
+      "osmRelationId": "2726016",
+      "name": "沧源佤族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6871809611"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "530921",
+      "osmRelationId": "2726017",
+      "name": "凤庆县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "469622893"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "530926",
+      "osmRelationId": "2726018",
+      "name": "耿马傣族佤族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "469623046"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2726021",
+      "osmRelationId": "2726021",
+      "name": "双江拉祜族佤族布朗族傣族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739755"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "530923",
+      "osmRelationId": "2726022",
+      "name": "永德县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082323"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "530922",
+      "osmRelationId": "2726023",
+      "name": "云县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5908051258"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "530924",
+      "osmRelationId": "2726024",
+      "name": "镇康县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "469625977"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "530902",
+      "osmRelationId": "2726304",
+      "name": "临翔区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "430500",
+  "cityName": "邵阳市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:45:02Z",
+  "parentTimestamp": "2026-12-21T16:45:02Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "bd5a100d27341f68469cb99a2abd3b1473eba225b8bfe259602b0994de945567",
+  "parentRawSha256": "d0dd9645dde1e8dcebf759f11e7ac6aa11d79b012cc95105670d7b2ccc778994",
+  "sha256": "aeb27263b7be36e236471abb5358292e4fa1604962cc9a80d9b9f94599bed977",
+  "bytes": 324010,
+  "parentBytes": 149552,
+  "parentSha256": "ee2a2a89553cbf0e31fde8127c8ee264c5eb9e7bc26359be8419a99ab25a9044",
+  "countyRelations": [
+    {
+      "id": "430521",
+      "name": "邵东市",
+      "osmRelationId": "3070613",
+      "adcode": "430521"
+    },
+    {
+      "id": "430522",
+      "name": "新邵县",
+      "osmRelationId": "3070614",
+      "adcode": "430522"
+    },
+    {
+      "id": "430511",
+      "name": "北塔区",
+      "osmRelationId": "3075368",
+      "adcode": "430511"
+    },
+    {
+      "id": "430529",
+      "name": "城步苗族自治县",
+      "osmRelationId": "3075369",
+      "adcode": "430529"
+    },
+    {
+      "id": "osm-r3075370",
+      "name": "大祥区",
+      "osmRelationId": "3075370",
+      "adcode": null
+    },
+    {
+      "id": "430525",
+      "name": "洞口县",
+      "osmRelationId": "3075371",
+      "adcode": "430525"
+    },
+    {
+      "id": "430524",
+      "name": "隆回县",
+      "osmRelationId": "3075372",
+      "adcode": "430524"
+    },
+    {
+      "id": "430523",
+      "name": "邵阳县",
+      "osmRelationId": "3075373",
+      "adcode": "430523"
+    },
+    {
+      "id": "430502",
+      "name": "双清区",
+      "osmRelationId": "3075374",
+      "adcode": "430502"
+    },
+    {
+      "id": "430527",
+      "name": "绥宁县",
+      "osmRelationId": "3075375",
+      "adcode": "430527"
+    },
+    {
+      "id": "430581",
+      "name": "武冈市",
+      "osmRelationId": "3075376",
+      "adcode": "430581"
+    },
+    {
+      "id": "430528",
+      "name": "新宁县",
+      "osmRelationId": "3075377",
+      "adcode": "430528"
+    }
+  ],
+  "parentRelationId": "3075378",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "430500",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "430521",
+      "osmRelationId": "3070613",
+      "name": "邵东市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2135542342"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "430522",
+      "osmRelationId": "3070614",
+      "name": "新邵县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082427"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "430511",
+      "osmRelationId": "3075368",
+      "name": "北塔区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083749"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "430529",
+      "osmRelationId": "3075369",
+      "name": "城步苗族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244077332"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3075370",
+      "osmRelationId": "3075370",
+      "name": "大祥区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083748"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "430525",
+      "osmRelationId": "3075371",
+      "name": "洞口县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244078552"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "430524",
+      "osmRelationId": "3075372",
+      "name": "隆回县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081075"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "430523",
+      "osmRelationId": "3075373",
+      "name": "邵阳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081615"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "430502",
+      "osmRelationId": "3075374",
+      "name": "双清区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083747"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "430527",
+      "osmRelationId": "3075375",
+      "name": "绥宁县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081822"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "430581",
+      "osmRelationId": "3075376",
+      "name": "武冈市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082238"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "430528",
+      "osmRelationId": "3075377",
+      "name": "新宁县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082429"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

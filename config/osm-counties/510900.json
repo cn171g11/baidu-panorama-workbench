@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "510900",
+  "cityName": "遂宁市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T17:03:20Z",
+  "parentTimestamp": "2026-12-21T17:03:20Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "4ed2662f69da72767352a43b23a38dc1a190e46db80d45791fa56fa9c5252cbf",
+  "parentRawSha256": "1f52300a178bfd711b6cdfa1d5c560938484798238082f7c1ca57dff20223339",
+  "sha256": "7410ea0691e1e91dbde1ec770c20b99f6105fdb0d9b46e73745be2c9de71b1a4",
+  "bytes": 170364,
+  "parentBytes": 74992,
+  "parentSha256": "8ffa9e0ef0e5d87a95a1001ba1920619937411abe91bd981241628fbd298f353",
+  "countyRelations": [
+    {
+      "id": "510904",
+      "name": "安居区",
+      "osmRelationId": "2788705",
+      "adcode": "510904"
+    },
+    {
+      "id": "510903",
+      "name": "船山区",
+      "osmRelationId": "2788706",
+      "adcode": "510903"
+    },
+    {
+      "id": "510923",
+      "name": "大英县",
+      "osmRelationId": "2788707",
+      "adcode": "510923"
+    },
+    {
+      "id": "510921",
+      "name": "蓬溪县",
+      "osmRelationId": "2788708",
+      "adcode": "510921"
+    },
+    {
+      "id": "510981",
+      "name": "射洪市",
+      "osmRelationId": "2788709",
+      "adcode": "510981"
+    }
+  ],
+  "parentRelationId": "2788710",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "510900",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "510904",
+      "osmRelationId": "2788705",
+      "name": "安居区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083648"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "510903",
+      "osmRelationId": "2788706",
+      "name": "船山区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "7176002020"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "510923",
+      "osmRelationId": "2788707",
+      "name": "大英县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083645"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "510921",
+      "osmRelationId": "2788708",
+      "name": "蓬溪县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416739700"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "510981",
+      "osmRelationId": "2788709",
+      "name": "射洪市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6323243204"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

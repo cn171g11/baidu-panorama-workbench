@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "533100",
+  "cityName": "德宏傣族景颇族自治州",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T17:00:18Z",
+  "parentTimestamp": "2026-12-21T17:00:18Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "d7e1f83bdb757d10a2edde3addd12459bd6428d1800f8864977dff828ec774f4",
+  "parentRawSha256": "76dc04ece364d9cfe9895d1ff984330fa0b1c603a791b78d4d42b379cb24184f",
+  "sha256": "fd1119d57a106a1c9a4f79cfe9c410110e295bb01dd2b297656cc9b74e523152",
+  "bytes": 237478,
+  "parentBytes": 182134,
+  "parentSha256": "87b7db8ee225c6b6edcfedc17a1cebf0ccfca2e942b2cbc78b8fdb19d04425a2",
+  "countyRelations": [
+    {
+      "id": "533122",
+      "name": "梁河县",
+      "osmRelationId": "2717272",
+      "adcode": "533122"
+    },
+    {
+      "id": "533124",
+      "name": "陇川县",
+      "osmRelationId": "2717273",
+      "adcode": "533124"
+    },
+    {
+      "id": "533103",
+      "name": "芒市",
+      "osmRelationId": "2717274",
+      "adcode": "533103"
+    },
+    {
+      "id": "533102",
+      "name": "瑞丽市",
+      "osmRelationId": "2717275",
+      "adcode": "533102"
+    },
+    {
+      "id": "533123",
+      "name": "盈江县",
+      "osmRelationId": "2717276",
+      "adcode": "533123"
+    }
+  ],
+  "parentRelationId": "2717249",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "533100",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "533122",
+      "osmRelationId": "2717272",
+      "name": "梁河县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "469623573"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "533124",
+      "osmRelationId": "2717273",
+      "name": "陇川县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5021346919"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "533103",
+      "osmRelationId": "2717274",
+      "name": "芒市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6854779279"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "533102",
+      "osmRelationId": "2717275",
+      "name": "瑞丽市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081673"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "533123",
+      "osmRelationId": "2717276",
+      "name": "盈江县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "469625421"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

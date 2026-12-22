@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "421200",
+  "cityName": "咸宁市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:32:51Z",
+  "parentTimestamp": "2026-12-21T16:32:51Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "a3ce2d6f8d514299bdc94e9bdab3cc1ee66bf74c248fc53f3242e4a78856678b",
+  "parentRawSha256": "31db71ec3c341baad9226177e7b1ae7140adb6c4e5bb695332d4e9a2ae72fc43",
+  "sha256": "96f1071b2d3b928aaa61310449a501d13440ea2c61cef59556f50d8f7b4bfcb5",
+  "bytes": 421537,
+  "parentBytes": 117899,
+  "parentSha256": "b63dbfa5eb88a31641244a588cd74cc8bf01c23826f595b158edc34c2595f8b7",
+  "countyRelations": [
+    {
+      "id": "osm-r3084896",
+      "name": "赤壁市",
+      "osmRelationId": "3084896",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3210405",
+      "name": "崇阳县",
+      "osmRelationId": "3210405",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3210406",
+      "name": "嘉鱼县",
+      "osmRelationId": "3210406",
+      "adcode": null
+    },
+    {
+      "id": "421222",
+      "name": "通城县",
+      "osmRelationId": "3210407",
+      "adcode": "421222"
+    },
+    {
+      "id": "osm-r3210408",
+      "name": "通山县",
+      "osmRelationId": "3210408",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3210409",
+      "name": "咸安区",
+      "osmRelationId": "3210409",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3106518",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "421200",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r3084896",
+      "osmRelationId": "3084896",
+      "name": "赤壁市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081602"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3210405",
+      "osmRelationId": "3210405",
+      "name": "崇阳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244077899"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3210406",
+      "osmRelationId": "3210406",
+      "name": "嘉鱼县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5575379729"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "421222",
+      "osmRelationId": "3210407",
+      "name": "通城县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082056"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3210408",
+      "osmRelationId": "3210408",
+      "name": "通山县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082027"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3210409",
+      "osmRelationId": "3210409",
+      "name": "咸安区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082559"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

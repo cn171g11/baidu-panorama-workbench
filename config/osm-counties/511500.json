@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "511500",
+  "cityName": "宜宾市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:54:07Z",
+  "parentTimestamp": "2026-12-21T16:54:07Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "aeb9bb3834c36ccec80bed21e5fcfc02bae08f3bd976e1f14810b993f0ed7b1e",
+  "parentRawSha256": "47603d2039a2c3eff3b4fda93bc5554219cd74bf8007a8661dbf6e44f56f9d83",
+  "sha256": "142af14d03fef8967c32e395e459c03e984d8bd498c1ba17783a33c23b4b68db",
+  "bytes": 258189,
+  "parentBytes": 78727,
+  "parentSha256": "dffd59faecc1fa4fe7f2b0b5552d260877d619d0d337365ad3d81e36eebd887e",
+  "countyRelations": [
+    {
+      "id": "511524",
+      "name": "长宁县",
+      "osmRelationId": "2791219",
+      "adcode": "511524"
+    },
+    {
+      "id": "osm-r2791220",
+      "name": "翠屏区",
+      "osmRelationId": "2791220",
+      "adcode": null
+    },
+    {
+      "id": "511525",
+      "name": "高县",
+      "osmRelationId": "2791221",
+      "adcode": "511525"
+    },
+    {
+      "id": "511526",
+      "name": "珙县",
+      "osmRelationId": "2791222",
+      "adcode": "511526"
+    },
+    {
+      "id": "511523",
+      "name": "江安县",
+      "osmRelationId": "2791223",
+      "adcode": "511523"
+    },
+    {
+      "id": "511527",
+      "name": "筠连县",
+      "osmRelationId": "2791224",
+      "adcode": "511527"
+    },
+    {
+      "id": "511503",
+      "name": "南溪区",
+      "osmRelationId": "2791225",
+      "adcode": "511503"
+    },
+    {
+      "id": "511529",
+      "name": "屏山县",
+      "osmRelationId": "2791226",
+      "adcode": "511529"
+    },
+    {
+      "id": "511528",
+      "name": "兴文县",
+      "osmRelationId": "2791227",
+      "adcode": "511528"
+    },
+    {
+      "id": "511521",
+      "name": "叙州区",
+      "osmRelationId": "2791228",
+      "adcode": "511521"
+    }
+  ],
+  "parentRelationId": "2791229",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "511500",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "511524",
+      "osmRelationId": "2791219",
+      "name": "长宁县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244077258"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2791220",
+      "osmRelationId": "2791220",
+      "name": "翠屏区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082259"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511525",
+      "osmRelationId": "2791221",
+      "name": "高县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6207268536"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511526",
+      "osmRelationId": "2791222",
+      "name": "珙县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6207268537"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511523",
+      "osmRelationId": "2791223",
+      "name": "江安县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1760656615"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511527",
+      "osmRelationId": "2791224",
+      "name": "筠连县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740063"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511503",
+      "osmRelationId": "2791225",
+      "name": "南溪区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081469"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511529",
+      "osmRelationId": "2791226",
+      "name": "屏山县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2869692123"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511528",
+      "osmRelationId": "2791227",
+      "name": "兴文县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6094683493"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "511521",
+      "osmRelationId": "2791228",
+      "name": "叙州区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5813926323"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

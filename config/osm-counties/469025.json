@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "469025",
+  "cityName": "白沙黎族自治县",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:22:36Z",
+  "parentTimestamp": "2026-12-21T16:22:36Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "3a885f282b64ab26b51d197cd4dafbb67087937a11df855e6bbf80db38ce02b3",
+  "parentRawSha256": "448e94f08299e56954c9e3a6d2c3dc6df9436d0c8d2b1088a5825d1c9fb03d57",
+  "sha256": "f25ea748c741f81345db817fee577d3dca78a16fd129eb09924035b87cc2ea1c",
+  "bytes": 14669,
+  "parentBytes": 14627,
+  "parentSha256": "a573e8ddbc013ed9f316a5b8074367af949b36a64815d40c7db635fa9ee35c9a",
+  "countyRelations": [
+    {
+      "id": "469025",
+      "name": "白沙黎族自治县",
+      "osmRelationId": "2784606",
+      "adcode": "469025"
+    }
+  ],
+  "parentRelationId": "2784606",
+  "parentAdminLevel": 6,
+  "parentDivisionCode": "469025",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [
+    {
+      "id": "osm-r2784608",
+      "osmRelationId": "2784608",
+      "name": "昌江黎族自治县",
+      "status": "excluded",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4531938559"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "OSM admin_centre outside native parent geometry",
+      "outsideAdminCentres": [
+        {
+          "ref": "4531938559",
+          "coordinates": [
+            109.0514948,
+            19.2983749
+          ]
+        }
+      ]
+    }
+  ],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "469025",
+      "osmRelationId": "2784606",
+      "name": "白沙黎族自治县",
+      "status": "associated",
+      "basis": "parent-relation-self",
+      "adminCentreRefs": [
+        "3913144279"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2784608",
+      "osmRelationId": "2784608",
+      "name": "昌江黎族自治县",
+      "status": "excluded",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4531938559"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "OSM admin_centre outside native parent geometry",
+      "outsideAdminCentres": [
+        {
+          "ref": "4531938559",
+          "coordinates": [
+            109.0514948,
+            19.2983749
+          ]
+        }
+      ]
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

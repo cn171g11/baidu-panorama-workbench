@@ -1,0 +1,270 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "530100",
+  "cityName": "昆明市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:57:21Z",
+  "parentTimestamp": "2026-12-21T16:57:21Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "5ceb08f9be92f89a9addbff63403eb599612c82d9047519a79e027f69a9d3df3",
+  "parentRawSha256": "49d9896881ad3c6bcf4cc8de035b5aa3f2be449b0efd355f09d232be1bbb3193",
+  "sha256": "5f325fa90625b7ff35590809b05dc50a7abb61cb3b184c693bf5f458d6593384",
+  "bytes": 668785,
+  "parentBytes": 408032,
+  "parentSha256": "c86643e61d2eb379b5f258b0711a9e89a026a1b046682563101755e1f2d00f52",
+  "countyRelations": [
+    {
+      "id": "530181",
+      "name": "安宁市",
+      "osmRelationId": "2723594",
+      "adcode": "530181"
+    },
+    {
+      "id": "530124",
+      "name": "富民县",
+      "osmRelationId": "2723595",
+      "adcode": "530124"
+    },
+    {
+      "id": "530128",
+      "name": "禄劝彝族苗族自治县",
+      "osmRelationId": "2723596",
+      "adcode": "530128"
+    },
+    {
+      "id": "530114",
+      "name": "呈贡区",
+      "osmRelationId": "2723827",
+      "adcode": "530114"
+    },
+    {
+      "id": "530113",
+      "name": "东川区",
+      "osmRelationId": "2723828",
+      "adcode": "530113"
+    },
+    {
+      "id": "530122",
+      "name": "晋宁区",
+      "osmRelationId": "2723829",
+      "adcode": "530122"
+    },
+    {
+      "id": "530126",
+      "name": "石林彝族自治县",
+      "osmRelationId": "2723830",
+      "adcode": "530126"
+    },
+    {
+      "id": "530127",
+      "name": "嵩明县",
+      "osmRelationId": "2723831",
+      "adcode": "530127"
+    },
+    {
+      "id": "530129",
+      "name": "寻甸回族彝族自治县",
+      "osmRelationId": "2723833",
+      "adcode": "530129"
+    },
+    {
+      "id": "530125",
+      "name": "宜良县",
+      "osmRelationId": "2723834",
+      "adcode": "530125"
+    },
+    {
+      "id": "530111",
+      "name": "官渡区",
+      "osmRelationId": "2723923",
+      "adcode": "530111"
+    },
+    {
+      "id": "530103",
+      "name": "盘龙区",
+      "osmRelationId": "2723924",
+      "adcode": "530103"
+    },
+    {
+      "id": "530102",
+      "name": "五华区",
+      "osmRelationId": "2723925",
+      "adcode": "530102"
+    },
+    {
+      "id": "osm-r2723926",
+      "name": "西山区",
+      "osmRelationId": "2723926",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "2723597",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "530100",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "530181",
+      "osmRelationId": "2723594",
+      "name": "安宁市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244075875"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "530124",
+      "osmRelationId": "2723595",
+      "name": "富民县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "469622936"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "530128",
+      "osmRelationId": "2723596",
+      "name": "禄劝彝族苗族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "7010810864"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "530114",
+      "osmRelationId": "2723827",
+      "name": "呈贡区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "530113",
+      "osmRelationId": "2723828",
+      "name": "东川区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "530122",
+      "osmRelationId": "2723829",
+      "name": "晋宁区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "469623362"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "530126",
+      "osmRelationId": "2723830",
+      "name": "石林彝族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "469624504"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "530127",
+      "osmRelationId": "2723831",
+      "name": "嵩明县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "469626084"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "530129",
+      "osmRelationId": "2723833",
+      "name": "寻甸回族彝族自治县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "469625089"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "530125",
+      "osmRelationId": "2723834",
+      "name": "宜良县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4167687091"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "530111",
+      "osmRelationId": "2723923",
+      "name": "官渡区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5145278442"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "530103",
+      "osmRelationId": "2723924",
+      "name": "盘龙区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3114075051"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "530102",
+      "osmRelationId": "2723925",
+      "name": "五华区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3112091020"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2723926",
+      "osmRelationId": "2723926",
+      "name": "西山区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3114075050"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

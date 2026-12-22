@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "371000",
+  "cityName": "威海市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:41:02Z",
+  "parentTimestamp": "2026-12-21T16:42:02Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "d1ac56121858df42463833281aa3bb2e385519dac9a50b5bdd62db426c18a4a5",
+  "parentRawSha256": "3dfb7dc743114a74ac1689b5acaf74041f8f4be8158a66ce2edf81c2c76d2529",
+  "sha256": "a1f5e504688193a74ae502637bf02b1e73cb7ec69fac1e1e25c15bfd3b13cd1e",
+  "bytes": 42858,
+  "parentBytes": 12967,
+  "parentSha256": "d919ef09749d03dcfc89b65e4e7f41346d9ffa007cc4633966615af1f3dc5036",
+  "countyRelations": [
+    {
+      "id": "371082",
+      "name": "荣成市",
+      "osmRelationId": "3307447",
+      "adcode": "371082"
+    },
+    {
+      "id": "371002",
+      "name": "环翠区",
+      "osmRelationId": "5652860",
+      "adcode": "371002"
+    },
+    {
+      "id": "371083",
+      "name": "乳山市",
+      "osmRelationId": "5652861",
+      "adcode": "371083"
+    },
+    {
+      "id": "371003",
+      "name": "文登区",
+      "osmRelationId": "5652862",
+      "adcode": "371003"
+    }
+  ],
+  "parentRelationId": "3307448",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "371000",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "371082",
+      "osmRelationId": "3307447",
+      "name": "荣成市",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "371002",
+      "osmRelationId": "5652860",
+      "name": "环翠区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "371083",
+      "osmRelationId": "5652861",
+      "name": "乳山市",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "371003",
+      "osmRelationId": "5652862",
+      "name": "文登区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "445100",
+  "cityName": "潮州市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:50:06Z",
+  "parentTimestamp": "2026-12-21T16:50:06Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "a61684cf9be6245ae27a0c699286c9c0b04784adeb5f6d9fd7687071d490b9d9",
+  "parentRawSha256": "2679df94e3cfdd7a0df84865741819b170cd1f6563e0186bcc537f0e924b8d91",
+  "sha256": "b7df17c349f37c8d5601c32c66a1e1290b8e5df27fe2b3e11b2952ca749375a9",
+  "bytes": 76533,
+  "parentBytes": 55244,
+  "parentSha256": "4b5f2c2ebd94995b0793ff314432319eb75578627c61aa656e728888628fa8c7",
+  "countyRelations": [
+    {
+      "id": "445103",
+      "name": "潮安区",
+      "osmRelationId": "3244424",
+      "adcode": "445103"
+    },
+    {
+      "id": "osm-r3244425",
+      "name": "饶平县",
+      "osmRelationId": "3244425",
+      "adcode": null
+    },
+    {
+      "id": "445102",
+      "name": "湘桥区",
+      "osmRelationId": "3244427",
+      "adcode": "445102"
+    }
+  ],
+  "parentRelationId": "3244431",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "445103",
+      "osmRelationId": "3244424",
+      "name": "潮安区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3244425",
+      "osmRelationId": "3244425",
+      "name": "饶平县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3882963395"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "445102",
+      "osmRelationId": "3244427",
+      "name": "湘桥区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

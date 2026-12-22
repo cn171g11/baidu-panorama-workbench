@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "610500",
+  "cityName": "渭南市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:24:36Z",
+  "parentTimestamp": "2026-12-21T16:24:36Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "f4f46748276a372f96b8d8daa6630ef601ce983d3027a6193a7a285f53b08469",
+  "parentRawSha256": "a9be4982e9faa3f39f6eac5da032cdb8bab87f387ae3d30ca281ddc402827aad",
+  "sha256": "493eef9bd5b66b400b54b86d9236c56427632890a8a98a5ed3e3fe9aedd2bb3d",
+  "bytes": 1787857,
+  "parentBytes": 678076,
+  "parentSha256": "bc0425068a0d8c924f061b898c793100900004394d21065c91e494208cd52fe4",
+  "countyRelations": [
+    {
+      "id": "610527",
+      "name": "白水县",
+      "osmRelationId": "3028610",
+      "adcode": "610527"
+    },
+    {
+      "id": "610525",
+      "name": "澄城县",
+      "osmRelationId": "3028611",
+      "adcode": "610525"
+    },
+    {
+      "id": "610523",
+      "name": "大荔县",
+      "osmRelationId": "3028612",
+      "adcode": "610523"
+    },
+    {
+      "id": "osm-r3028613",
+      "name": "富平县",
+      "osmRelationId": "3028613",
+      "adcode": null
+    },
+    {
+      "id": "610581",
+      "name": "韩城市",
+      "osmRelationId": "3028614",
+      "adcode": "610581"
+    },
+    {
+      "id": "osm-r3028615",
+      "name": "合阳县",
+      "osmRelationId": "3028615",
+      "adcode": null
+    },
+    {
+      "id": "610503",
+      "name": "华州区",
+      "osmRelationId": "3028616",
+      "adcode": "610503"
+    },
+    {
+      "id": "osm-r3028617",
+      "name": "华阴市",
+      "osmRelationId": "3028617",
+      "adcode": null
+    },
+    {
+      "id": "610502",
+      "name": "临渭区",
+      "osmRelationId": "3028618",
+      "adcode": "610502"
+    },
+    {
+      "id": "610526",
+      "name": "蒲城县",
+      "osmRelationId": "3028619",
+      "adcode": "610526"
+    },
+    {
+      "id": "610522",
+      "name": "潼关县",
+      "osmRelationId": "3028620",
+      "adcode": "610522"
+    }
+  ],
+  "parentRelationId": "3028621",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "610500",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "610527",
+      "osmRelationId": "3028610",
+      "name": "白水县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244076355"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "610525",
+      "osmRelationId": "3028611",
+      "name": "澄城县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3013880329"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "610523",
+      "osmRelationId": "3028612",
+      "name": "大荔县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3013880328"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3028613",
+      "osmRelationId": "3028613",
+      "name": "富平县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "731889747"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "610581",
+      "osmRelationId": "3028614",
+      "name": "韩城市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080534"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3028615",
+      "osmRelationId": "3028615",
+      "name": "合阳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3013880330"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "610503",
+      "osmRelationId": "3028616",
+      "name": "华州区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3028617",
+      "osmRelationId": "3028617",
+      "name": "华阴市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080708"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "610502",
+      "osmRelationId": "3028618",
+      "name": "临渭区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "728273472"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "610526",
+      "osmRelationId": "3028619",
+      "name": "蒲城县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "610522",
+      "osmRelationId": "3028620",
+      "name": "潼关县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3011802424"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

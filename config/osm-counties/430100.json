@@ -1,0 +1,216 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "430100",
+  "cityName": "长沙市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:33:55Z",
+  "parentTimestamp": "2026-12-21T16:33:55Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "407c43c1eae82a8bf11de5880dc1177e6fc70fdd5a730e50966b70455956289d",
+  "parentRawSha256": "3334dc6497289a232a5ba9c37a2b66eed912a6bb1994c6b18636c075bc22c542",
+  "sha256": "53fc382eee427241e1ac03bdadaf98256d0a028819553d0120d152679297c8f1",
+  "bytes": 320168,
+  "parentBytes": 0,
+  "parentSha256": null,
+  "countyRelations": [
+    {
+      "id": "430181",
+      "name": "浏阳市",
+      "osmRelationId": "3200778",
+      "adcode": "430181"
+    },
+    {
+      "id": "osm-r3202703",
+      "name": "长沙县",
+      "osmRelationId": "3202703",
+      "adcode": "430103"
+    },
+    {
+      "id": "osm-r3202704",
+      "name": "芙蓉区",
+      "osmRelationId": "3202704",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3202705",
+      "name": "开福区",
+      "osmRelationId": "3202705",
+      "adcode": null
+    },
+    {
+      "id": "430182",
+      "name": "宁乡市",
+      "osmRelationId": "3202706",
+      "adcode": "430182"
+    },
+    {
+      "id": "osm-r3202707",
+      "name": "天心区",
+      "osmRelationId": "3202707",
+      "adcode": "430103"
+    },
+    {
+      "id": "430112",
+      "name": "望城区",
+      "osmRelationId": "3202708",
+      "adcode": "430112"
+    },
+    {
+      "id": "430104",
+      "name": "岳麓区",
+      "osmRelationId": "3202709",
+      "adcode": "430104"
+    },
+    {
+      "id": "osm-r3202710",
+      "name": "雨花区",
+      "osmRelationId": "3202710",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3202711",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "430100",
+  "parentUsable": false,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [
+    {
+      "scope": "parent",
+      "osmRelationId": "3202711",
+      "name": "长沙市",
+      "reason": "Invalid OSM county relation: member 2 has unsupported boundary role \"urban_centre\""
+    }
+  ],
+  "idConflicts": [
+    {
+      "adcode": "430103",
+      "osmRelationId": "3202703",
+      "name": "长沙县",
+      "id": "osm-r3202703"
+    },
+    {
+      "adcode": "430103",
+      "osmRelationId": "3202707",
+      "name": "天心区",
+      "id": "osm-r3202707"
+    }
+  ],
+  "excluded": [],
+  "associationBasis": "unusable-parent-no-spatial-association",
+  "associations": [
+    {
+      "id": "430181",
+      "osmRelationId": "3200778",
+      "name": "浏阳市",
+      "status": "candidate",
+      "basis": "unusable-parent-no-spatial-association",
+      "adminCentreRefs": [
+        "5773610960"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "No usable native parent geometry; candidate metadata only, publication must remain unmatched"
+    },
+    {
+      "id": "osm-r3202703",
+      "osmRelationId": "3202703",
+      "name": "长沙县",
+      "status": "candidate",
+      "basis": "unusable-parent-no-spatial-association",
+      "adminCentreRefs": [
+        "244077026"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "No usable native parent geometry; candidate metadata only, publication must remain unmatched"
+    },
+    {
+      "id": "osm-r3202704",
+      "osmRelationId": "3202704",
+      "name": "芙蓉区",
+      "status": "candidate",
+      "basis": "unusable-parent-no-spatial-association",
+      "adminCentreRefs": [
+        "244083743"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "No usable native parent geometry; candidate metadata only, publication must remain unmatched"
+    },
+    {
+      "id": "osm-r3202705",
+      "osmRelationId": "3202705",
+      "name": "开福区",
+      "status": "candidate",
+      "basis": "unusable-parent-no-spatial-association",
+      "adminCentreRefs": [
+        "244082700"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "No usable native parent geometry; candidate metadata only, publication must remain unmatched"
+    },
+    {
+      "id": "430182",
+      "osmRelationId": "3202706",
+      "name": "宁乡市",
+      "status": "candidate",
+      "basis": "unusable-parent-no-spatial-association",
+      "adminCentreRefs": [
+        "244081309"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "No usable native parent geometry; candidate metadata only, publication must remain unmatched"
+    },
+    {
+      "id": "osm-r3202707",
+      "osmRelationId": "3202707",
+      "name": "天心区",
+      "status": "candidate",
+      "basis": "unusable-parent-no-spatial-association",
+      "adminCentreRefs": [
+        "244082703"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "No usable native parent geometry; candidate metadata only, publication must remain unmatched"
+    },
+    {
+      "id": "430112",
+      "osmRelationId": "3202708",
+      "name": "望城区",
+      "status": "candidate",
+      "basis": "unusable-parent-no-spatial-association",
+      "adminCentreRefs": [
+        "244081993"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "No usable native parent geometry; candidate metadata only, publication must remain unmatched"
+    },
+    {
+      "id": "430104",
+      "osmRelationId": "3202709",
+      "name": "岳麓区",
+      "status": "candidate",
+      "basis": "unusable-parent-no-spatial-association",
+      "adminCentreRefs": [
+        "7985081165"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "No usable native parent geometry; candidate metadata only, publication must remain unmatched"
+    },
+    {
+      "id": "osm-r3202710",
+      "osmRelationId": "3202710",
+      "name": "雨花区",
+      "status": "candidate",
+      "basis": "unusable-parent-no-spatial-association",
+      "adminCentreRefs": [
+        "244082709"
+      ],
+      "unresolvedAdminCentres": 0,
+      "reason": "No usable native parent geometry; candidate metadata only, publication must remain unmatched"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

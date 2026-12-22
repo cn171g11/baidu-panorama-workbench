@@ -34,13 +34,15 @@ test('checked-in public counters reconcile; old release semantics are historical
   assert.equal(release.hiddenPolicy.policy,'sdata-four-field-2026-12-06');
   assert.equal(release.hiddenPolicy.hiddenCount,audit.hiddenCount);
   assert.equal(release.hiddenPolicy.idsSha256,audit.idsSha256);
-  assert.equal(s.catalog.byStatus['source-isHidden-true'],audit.hiddenCount);
-  assert.equal(s.catalog.byCategory.hidden,audit.hiddenCount);
-  assert.equal(s.catalog.byBasis['sdata-four-field-confirmed'],audit.hiddenCount);
+  const latestInput=JSON.parse(await readFile('data/imports/intake-1220-1221.json','utf8'));
+  const auditedPrimaryHidden=audit.hiddenCount;
+  assert.equal(s.catalog.byStatus['source-isHidden-true'],auditedPrimaryHidden);
+  assert.equal(s.catalog.byCategory.hidden,auditedPrimaryHidden);
+  assert.equal(s.catalog.byBasis['sdata-four-field-confirmed'],auditedPrimaryHidden);
   assert.equal(s.catalog.byStatus['time-machine-manual-confirmed'],s.catalog.byBasis['sdata-four-field-time-machine']);
   assert.equal(s.catalog.byCategory.regular,s.catalog.byStatus['regular-confirmed']);
   const inputPath=release.intakeReceipt?.path;
-  assert.match(inputPath,/^data\/imports\/intake-\d{4}\.json$/);
+  assert.match(inputPath,/^data\/imports\/intake-\d{4}(?:-\d{4})?\.json$/);
   const bytes=await readFile(inputPath);
   assert.equal(createHash('sha256').update(bytes).digest('hex'),release.intakeReceipt.sha256);
   const currentInput=JSON.parse(bytes);
@@ -51,7 +53,7 @@ test('checked-in public counters reconcile; old release semantics are historical
     if(currentInput.evidence?.inputSourceTypes)assert.deepEqual(s.uploads.bySource,currentInput.evidence.inputSourceTypes);
     else assert.deepEqual(s.uploads.bySource,{missing:currentInput.original});
     assert.equal(currentInput.original,s.uploads.bySource.missing);
-  }else assert.equal(s.uploads.bySource.hidden,currentInput.original);
+  }else assert.equal(s.uploads.bySource.hidden,currentInput.evidence.inputVerdicts.hidden);
   assert.equal(s.uploads.byCategory.hidden??0,currentInput.evidence.inputVerdicts.hidden);
   assert.equal(s.uploads.byCategory['time-machine']??0,currentInput.evidence.inputVerdicts['time-machine']);
   assert.equal(s.uploads.byCategory.unknown??0,currentInput.evidence.inputVerdicts['unknown-mixed']+currentInput.evidence.pending);

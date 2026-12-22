@@ -1,0 +1,202 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "610900",
+  "cityName": "安康市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T17:01:21Z",
+  "parentTimestamp": "2026-12-21T17:01:21Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "4a02fdaede30b4894c0a54a6defe72bf88cbe3451cd14db5e8e9e0660597c70d",
+  "parentRawSha256": "4f231ceb5e553607ba8740a5d5ae655f3d6d1f1c89103c9310396e0d9ebc3a10",
+  "sha256": "460764726dce143b3ff8a67df1f677fedb03569993688224aa2464e175b919c5",
+  "bytes": 1329705,
+  "parentBytes": 542231,
+  "parentSha256": "7f40bd290f9cf444535c532396c414a38cf6692f6b442d99e26fb58adbe87d3f",
+  "countyRelations": [
+    {
+      "id": "osm-r2134760",
+      "name": "镇坪县",
+      "osmRelationId": "2134760",
+      "adcode": null
+    },
+    {
+      "id": "610929",
+      "name": "白河县",
+      "osmRelationId": "2996857",
+      "adcode": "610929"
+    },
+    {
+      "id": "osm-r2996858",
+      "name": "汉滨区",
+      "osmRelationId": "2996858",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2996859",
+      "name": "汉阴县",
+      "osmRelationId": "2996859",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2996860",
+      "name": "岚皋县",
+      "osmRelationId": "2996860",
+      "adcode": null
+    },
+    {
+      "id": "610923",
+      "name": "宁陕县",
+      "osmRelationId": "2996861",
+      "adcode": "610923"
+    },
+    {
+      "id": "osm-r2996862",
+      "name": "平利县",
+      "osmRelationId": "2996862",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2996863",
+      "name": "石泉县",
+      "osmRelationId": "2996863",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2996864",
+      "name": "旬阳市",
+      "osmRelationId": "2996864",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2996865",
+      "name": "紫阳县",
+      "osmRelationId": "2996865",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "2996866",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r2134760",
+      "osmRelationId": "2134760",
+      "name": "镇坪县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3014459421"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "610929",
+      "osmRelationId": "2996857",
+      "name": "白河县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2703829181"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2996858",
+      "osmRelationId": "2996858",
+      "name": "汉滨区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r2996859",
+      "osmRelationId": "2996859",
+      "name": "汉阴县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1556058467"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2996860",
+      "osmRelationId": "2996860",
+      "name": "岚皋县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "610923",
+      "osmRelationId": "2996861",
+      "name": "宁陕县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "288425852"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2996862",
+      "osmRelationId": "2996862",
+      "name": "平利县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1717896191"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2996863",
+      "osmRelationId": "2996863",
+      "name": "石泉县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081882"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2996864",
+      "osmRelationId": "2996864",
+      "name": "旬阳市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3013859946"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r2996865",
+      "osmRelationId": "2996865",
+      "name": "紫阳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1556058515"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "410400",
+  "cityName": "平顶山市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:30:50Z",
+  "parentTimestamp": "2026-12-21T16:30:50Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "a7f9b63d4e07749367a257552ab8d810c532045202e04c3c545e7c457ff8535e",
+  "parentRawSha256": "e23da18c082cef6a67cac3f80724296fbe00b14167139071f7e8e07d96e0139e",
+  "sha256": "df00d5152bc036ccf8dc8435f300a9ac6ca92219a41801cd5b86e2b1a6fb1b5c",
+  "bytes": 430151,
+  "parentBytes": 183271,
+  "parentSha256": "e78947808f55f88677cac23acbc73b30d5dab7f5b766a6c1ce9daae392ba1fe6",
+  "countyRelations": [
+    {
+      "id": "410421",
+      "name": "宝丰县",
+      "osmRelationId": "3259439",
+      "adcode": "410421"
+    },
+    {
+      "id": "410425",
+      "name": "郏县",
+      "osmRelationId": "3259440",
+      "adcode": "410425"
+    },
+    {
+      "id": "410423",
+      "name": "鲁山县",
+      "osmRelationId": "3259441",
+      "adcode": "410423"
+    },
+    {
+      "id": "410482",
+      "name": "汝州市",
+      "osmRelationId": "3259442",
+      "adcode": "410482"
+    },
+    {
+      "id": "410404",
+      "name": "石龙区",
+      "osmRelationId": "3259443",
+      "adcode": "410404"
+    },
+    {
+      "id": "410403",
+      "name": "卫东区",
+      "osmRelationId": "3259444",
+      "adcode": "410403"
+    },
+    {
+      "id": "410481",
+      "name": "舞钢市",
+      "osmRelationId": "3259445",
+      "adcode": "410481"
+    },
+    {
+      "id": "osm-r3259446",
+      "name": "新华区",
+      "osmRelationId": "3259446",
+      "adcode": null
+    },
+    {
+      "id": "410422",
+      "name": "叶县",
+      "osmRelationId": "3259447",
+      "adcode": "410422"
+    },
+    {
+      "id": "410411",
+      "name": "湛河区",
+      "osmRelationId": "3259448",
+      "adcode": "410411"
+    }
+  ],
+  "parentRelationId": "3259379",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "410400",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "410421",
+      "osmRelationId": "3259439",
+      "name": "宝丰县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244076438"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410425",
+      "osmRelationId": "3259440",
+      "name": "郏县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5021243190"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410423",
+      "osmRelationId": "3259441",
+      "name": "鲁山县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "1577895083"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410482",
+      "osmRelationId": "3259442",
+      "name": "汝州市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081155"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410404",
+      "osmRelationId": "3259443",
+      "name": "石龙区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416757596"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410403",
+      "osmRelationId": "3259444",
+      "name": "卫东区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084925"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410481",
+      "osmRelationId": "3259445",
+      "name": "舞钢市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3984724577"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3259446",
+      "osmRelationId": "3259446",
+      "name": "新华区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084913"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410422",
+      "osmRelationId": "3259447",
+      "name": "叶县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5021250121"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "410411",
+      "osmRelationId": "3259448",
+      "name": "湛河区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084924"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

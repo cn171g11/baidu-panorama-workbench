@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "640300",
+  "cityName": "吴忠市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:37:02Z",
+  "parentTimestamp": "2026-12-21T16:37:02Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "a5cad3fc3dd02130bf3f7376e16dd1e4dd6cf4e3573f89435846aec8ce3c2076",
+  "parentRawSha256": "702a5d0fc10076759b879094bdabc4e3b814adbc0de6938ac64814a9559d1fb8",
+  "sha256": "6afb1291c9d190fcbccece5b2f3ac39ec9b4c86193b9efda561d6818a4925336",
+  "bytes": 160603,
+  "parentBytes": 114604,
+  "parentSha256": "b840c5cb7ffde2dae1c2bc35ef030e66e114b0e641dae8545c662595d2288d7f",
+  "countyRelations": [
+    {
+      "id": "640323",
+      "name": "盐池县",
+      "osmRelationId": "3924669",
+      "adcode": "640323"
+    },
+    {
+      "id": "osm-r4429427",
+      "name": "青铜峡市",
+      "osmRelationId": "4429427",
+      "adcode": null
+    },
+    {
+      "id": "640324",
+      "name": "同心县",
+      "osmRelationId": "4562843",
+      "adcode": "640324"
+    },
+    {
+      "id": "osm-r4563635",
+      "name": "利通区",
+      "osmRelationId": "4563635",
+      "adcode": null
+    },
+    {
+      "id": "640303",
+      "name": "红寺堡区",
+      "osmRelationId": "4563684",
+      "adcode": "640303"
+    }
+  ],
+  "parentRelationId": "3307137",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "640300",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "640323",
+      "osmRelationId": "3924669",
+      "name": "盐池县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2611664899"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r4429427",
+      "osmRelationId": "4429427",
+      "name": "青铜峡市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3233713906"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "640324",
+      "osmRelationId": "4562843",
+      "name": "同心县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082025",
+        "3628168979"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r4563635",
+      "osmRelationId": "4563635",
+      "name": "利通区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082155"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "640303",
+      "osmRelationId": "4563684",
+      "name": "红寺堡区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3628168981"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "469029",
+  "cityName": "保亭黎族苗族自治县",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:23:36Z",
+  "parentTimestamp": "2026-12-21T16:23:36Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "1d03e1de1c472013cc039cab34fe3ff5878977ea56023c63adf3744b8e4e7054",
+  "parentRawSha256": "a49ef5151b045f8cb93102252ac9b7ee4b4d992d847939dd2c050374c5073a99",
+  "sha256": "13d7141680654b1aee0992972d7a6f8959b06873495da671cf8f0aa150e2ca8d",
+  "bytes": 12669,
+  "parentBytes": 12627,
+  "parentSha256": "444c838e3c1b443734f7d2dcf07ce9867e2186bce467b8ab95b98b5421be2647",
+  "countyRelations": [
+    {
+      "id": "469029",
+      "name": "保亭黎族苗族自治县",
+      "osmRelationId": "2784607",
+      "adcode": "469029"
+    }
+  ],
+  "parentRelationId": "2784607",
+  "parentAdminLevel": 6,
+  "parentDivisionCode": "469029",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "469029",
+      "osmRelationId": "2784607",
+      "name": "保亭黎族苗族自治县",
+      "status": "associated",
+      "basis": "parent-relation-self",
+      "adminCentreRefs": [
+        "3924117306"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

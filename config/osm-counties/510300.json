@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "510300",
+  "cityName": "自贡市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:53:06Z",
+  "parentTimestamp": "2026-12-21T16:53:06Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "694b925abc34c608a1ddb2d473a604b109efb0f389582f676610784c31555e3c",
+  "parentRawSha256": "3eabcfadb6061da69c71bfdd21c453ba8715a58942381b2b80cb4bd0ed348d10",
+  "sha256": "2826c10d2e80d1a3a278979484c9c59bd55b24b99ba410f9ed29a33954cc0201",
+  "bytes": 435572,
+  "parentBytes": 180865,
+  "parentSha256": "51822364de1ce7c3665e123674d8764fe91e33020faba752481c14eaf4c814cd",
+  "countyRelations": [
+    {
+      "id": "510304",
+      "name": "大安区",
+      "osmRelationId": "2791313",
+      "adcode": "510304"
+    },
+    {
+      "id": "510322",
+      "name": "富顺县",
+      "osmRelationId": "2791314",
+      "adcode": "510322"
+    },
+    {
+      "id": "510303",
+      "name": "贡井区",
+      "osmRelationId": "2791315",
+      "adcode": "510303"
+    },
+    {
+      "id": "510321",
+      "name": "荣县",
+      "osmRelationId": "2791316",
+      "adcode": "510321"
+    },
+    {
+      "id": "510311",
+      "name": "沿滩区",
+      "osmRelationId": "2791317",
+      "adcode": "510311"
+    },
+    {
+      "id": "510302",
+      "name": "自流井区",
+      "osmRelationId": "2791318",
+      "adcode": "510302"
+    }
+  ],
+  "parentRelationId": "2791218",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "510300",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "510304",
+      "osmRelationId": "2791313",
+      "name": "大安区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740071"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "510322",
+      "osmRelationId": "2791314",
+      "name": "富顺县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6546353837"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "510303",
+      "osmRelationId": "2791315",
+      "name": "贡井区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416740072"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "510321",
+      "osmRelationId": "2791316",
+      "name": "荣县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081681"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "510311",
+      "osmRelationId": "2791317",
+      "name": "沿滩区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "7523741823"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "510302",
+      "osmRelationId": "2791318",
+      "name": "自流井区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244083667"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

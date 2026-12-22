@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "421000",
+  "cityName": "荆州市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:32:51Z",
+  "parentTimestamp": "2026-12-21T16:32:51Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "4ae527523daf4ff9f33a9a3f8cd6a6f0c44caee59bb6d66a2fbb749e50fb5d0e",
+  "parentRawSha256": "605445f07c0e0d667b272320cb621cfa3218b80c0c3791aa237d1e046008f7f1",
+  "sha256": "aae14ada459caa2f5268a9af4b3bd04ef332ea14ad0929e2d381b05a39078710",
+  "bytes": 118589,
+  "parentBytes": 58407,
+  "parentSha256": "fadee831ebd12c6088b980ec841ff49d75590333089b0a26e516cf409e50f4ce",
+  "countyRelations": [
+    {
+      "id": "421022",
+      "name": "公安县",
+      "osmRelationId": "2709805",
+      "adcode": "421022"
+    },
+    {
+      "id": "421083",
+      "name": "洪湖市",
+      "osmRelationId": "2709806",
+      "adcode": "421083"
+    },
+    {
+      "id": "421024",
+      "name": "江陵县",
+      "osmRelationId": "2709807",
+      "adcode": "421024"
+    },
+    {
+      "id": "421023",
+      "name": "监利市",
+      "osmRelationId": "2709808",
+      "adcode": "421023"
+    },
+    {
+      "id": "421003",
+      "name": "荆州区",
+      "osmRelationId": "2709809",
+      "adcode": "421003"
+    },
+    {
+      "id": "421002",
+      "name": "沙市区",
+      "osmRelationId": "2709810",
+      "adcode": "421002"
+    },
+    {
+      "id": "421081",
+      "name": "石首市",
+      "osmRelationId": "2709811",
+      "adcode": "421081"
+    },
+    {
+      "id": "421087",
+      "name": "松滋市",
+      "osmRelationId": "2709812",
+      "adcode": "421087"
+    }
+  ],
+  "parentRelationId": "2709754",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "421000",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "421022",
+      "osmRelationId": "2709805",
+      "name": "公安县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080038"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "421083",
+      "osmRelationId": "2709806",
+      "name": "洪湖市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080561"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "421024",
+      "osmRelationId": "2709807",
+      "name": "江陵县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5055219962"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "421023",
+      "osmRelationId": "2709808",
+      "name": "监利市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5575326873"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "421003",
+      "osmRelationId": "2709809",
+      "name": "荆州区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082580"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "421002",
+      "osmRelationId": "2709810",
+      "name": "沙市区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "421081",
+      "osmRelationId": "2709811",
+      "name": "石首市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081881"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "421087",
+      "osmRelationId": "2709812",
+      "name": "松滋市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081865"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

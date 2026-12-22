@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "360600",
+  "cityName": "鹰潭市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:41:02Z",
+  "parentTimestamp": "2026-12-21T16:41:02Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "075d6dde17bda3ba98f2b4fa88df7a7e4a94acfa31ed1e752bfbaf3747e02b3d",
+  "parentRawSha256": "2a107a9e549314d4214bffd4c1d91bc75409d45ba89cd284c5e221b8d9b464ee",
+  "sha256": "3c7ebfbecf65cdb85a6513b5abdf833b2ea0ef131c0e503ddc0f846ef7e0fe7c",
+  "bytes": 407617,
+  "parentBytes": 204418,
+  "parentSha256": "a79acd25982e6dd84df60df69e2673d24fb1265a88f08422fef2f814c3e06dca",
+  "countyRelations": [
+    {
+      "id": "360681",
+      "name": "贵溪市",
+      "osmRelationId": "3245897",
+      "adcode": "360681"
+    },
+    {
+      "id": "360602",
+      "name": "月湖区",
+      "osmRelationId": "3245898",
+      "adcode": "360602"
+    },
+    {
+      "id": "360603",
+      "name": "余江区",
+      "osmRelationId": "3245899",
+      "adcode": "360603"
+    }
+  ],
+  "parentRelationId": "3245900",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "360600",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "360681",
+      "osmRelationId": "3245897",
+      "name": "贵溪市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3004970420"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "360602",
+      "osmRelationId": "3245898",
+      "name": "月湖区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244084418"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "360603",
+      "osmRelationId": "3245899",
+      "name": "余江区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3016081971"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

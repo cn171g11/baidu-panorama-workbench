@@ -8,7 +8,7 @@ import { categoryFor } from '../../city-viewer/js/classification.js';
 import { mcToBd09 } from '../../tools/crawler_bd09mc.mjs';
 
 const ZIP8='baidu-crawler-20261208', TXT8='baidu-sdata-list-20261208', ZIP9='baidu-crawler-20261209', ZIP11='baidu-crawler-20261211';
-const ZIP13='baidu-crawler-20261213', ZIP14='baidu-crawler-20261214', ZIP16='baidu-crawler-20261216', ZIP17='baidu-crawler-20261217';
+const ZIP13='baidu-crawler-20261213', ZIP14='baidu-crawler-20261214', ZIP16='baidu-crawler-20261216', ZIP17='baidu-crawler-20261217', ZIP20='baidu-crawler-20261220-21';
 const policy='sdata-four-field-2026-12-06', shaPattern=/^[a-f0-9]{64}$/;
 const counts=()=>({hidden:0,'time-machine':0,unknown:0});
 const json=async name=>JSON.parse(await readFile(new URL('../../data/imports/'+name+'.json',import.meta.url),'utf8'));
@@ -31,7 +31,7 @@ const originalSets={
 export async function recentIntakes(city) {
   const [registry,r8,memberships]=await Promise.all(['source-summary','intake-1208','existing-ids'].map(json));
   const sources=new Map(), seen=new Map(), perBatch=new Map();
-  const batches=[ZIP8,TXT8,ZIP9,ZIP11,ZIP13,ZIP14,ZIP16,ZIP17];
+  const batches=[ZIP8,TXT8,ZIP9,ZIP11,ZIP13,ZIP14,ZIP16,ZIP17,ZIP20];
   for(const f of registry.files.filter(f=>batches.includes(f.sourceBatch))){
     assert.match(f.sha256,shaPattern);const key=f.name+'@'+f.sha256;
     assert(!sources.has(key),'duplicate registered source: '+key);sources.set(key,f);
@@ -45,12 +45,14 @@ export async function recentIntakes(city) {
   const r14=await json('intake-1214').catch(error=>{if(error.code==='ENOENT')return null;throw error;});
   const r16=await json('intake-1216').catch(error=>{if(error.code==='ENOENT')return null;throw error;});
   const r17=await json('intake-1217').catch(error=>{if(error.code==='ENOENT')return null;throw error;});
+  const r20=await json('intake-1220-1221').catch(error=>{if(error.code==='ENOENT')return null;throw error;});
   assert.equal(Boolean(r11),[...sources.values()].some(f=>f.sourceBatch===ZIP11),'12.11 receipt and registered members must appear together');
   assert.equal(Boolean(r13),[...sources.values()].some(f=>f.sourceBatch===ZIP13),'12.13 receipt and registered members must appear together');
   assert.equal(Boolean(r14),[...sources.values()].some(f=>f.sourceBatch===ZIP14),'12.14 receipt and registered members must appear together');
   assert.equal(Boolean(r16),[...sources.values()].some(f=>f.sourceBatch===ZIP16),'12.16 receipt and registered members must appear together');
   assert.equal(Boolean(r17),[...sources.values()].some(f=>f.sourceBatch===ZIP17),'12.17 receipt and registered members must appear together');
-  const s8=r8.byCity[city.id],s9=r9?.byCity[city.id],s11=r11?.byCity[city.id],s13=r13?.byCity[city.id],s14=r14?.byCity[city.id],s16=r16?.byCity[city.id],s17=r17?.byCity[city.id];
+  assert.equal(Boolean(r20),[...sources.values()].some(f=>f.sourceBatch===ZIP20),'12.20/21 receipt and registered members must appear together');
+  const s8=r8.byCity[city.id],s9=r9?.byCity[city.id],s11=r11?.byCity[city.id],s13=r13?.byCity[city.id],s14=r14?.byCity[city.id],s16=r16?.byCity[city.id],s17=r17?.byCity[city.id],s20=r20?.byCity[city.id];
   const merged11=new Map((r11?.mergedObservations??[]).map(d=>[d.panoid,d]));
   const merged16=new Map((r16?.mergedObservations??[]).map(d=>[d.panoid,d]));
   if(r11){
@@ -67,6 +69,7 @@ export async function recentIntakes(city) {
     const sourceId=obs?.sourceId??m?.sourceId, f=sources.get(sourceId);
     if(!f){assert(!batches.includes(x?.sourceBatch),'unregistered intake source: '+sourceId);return false;}
     const batch=f.sourceBatch,id=row[0],kind=obs?'merged':'added',rows=get(batch,kind);
+     if(batch===ZIP20)return false;
     const detail=batch===ZIP11?merged11.get(id):batch===ZIP16?merged16.get(id):null;
     if(batch===ZIP11||batch===ZIP16){assert.equal(!!detail,!!obs,id+' '+batch+' membership kind');if(detail){assert.equal(detail.city,city.id);assert.equal(detail.sourceId,sourceId);assert.equal(detail.sourceRecordIndex,x?.sourceRecordIndex);assert.equal(detail.rawSha256,obs.rawSha256);}}
     assert(!seen.has(id),'repeated recent intake membership: '+id);seen.set(id,batch);
@@ -136,7 +139,7 @@ export async function recentIntakes(city) {
       return {added:record(row,null),historicObservations,historicRow};
     },
     finish(){
-       const z=get(ZIP8,'added'),t=get(TXT8,'added'),n=get(ZIP9,'added'),latest=get(ZIP11,'added'),newest=get(ZIP13,'added'),newest14=get(ZIP14,'added'),newest16=get(ZIP16,'added'),newest17=get(ZIP17,'added');
+       const z=get(ZIP8,'added'),t=get(TXT8,'added'),n=get(ZIP9,'added'),latest=get(ZIP11,'added'),newest=get(ZIP13,'added'),newest14=get(ZIP14,'added'),newest16=get(ZIP16,'added'),newest17=get(ZIP17,'added'),newest20=get(ZIP20,'added');
        assert.deepEqual([z.size,get(ZIP8,'merged').size,t.size,get(TXT8,'merged').size,n.size,get(ZIP9,'merged').size,latest.size,get(ZIP11,'merged').size,newest.size,get(ZIP13,'merged').size,newest14.size,get(ZIP14,'merged').size,newest16.size,get(ZIP16,'merged').size,newest17.size,get(ZIP17,'merged').size],
          [s8?.zipAdded??0,s8?.zipMerged??0,s8?.txtAdded??0,s8?.txtMerged??0,s9?.added??0,s9?.merged??0,s11?.added??0,s11?.merged??0,s13?.added??0,s13?.merged??0,s14?.added??0,s14?.merged??0,s16?.added??0,s16?.merged??0,s17?.added??0,s17?.merged??0],city.id+' intake membership');
        for(const batch of [ZIP8,TXT8,...(r9?[ZIP9]:[]),...(r11?[ZIP11]:[]),...(r13?[ZIP13]:[]),...(r14?[ZIP14]:[]),...(r16?[ZIP16]:[]),...(r17?[ZIP17]:[])])for(const kind of ['added','merged']){
@@ -166,14 +169,14 @@ export async function recentIntakes(city) {
       if(s9){assert.equal(idHash([...n].filter(([,r])=>r.type==='hidden').map(([id])=>id)),s9.addedHiddenIdsSha256);assert.equal(s9.before+s9.added,s9.after);}
       if(s11){
         for(const [type,k]of [['hidden','addedHiddenIdsSha256'],['time-machine','addedTimeMachineIdsSha256']])assert.equal(idHash([...latest].filter(([,r])=>r.type===type).map(([id])=>id)),s11[k]);
-         assert.equal(s11.before+s11.added,s11.after);assert.equal(s11.after+(s13?.added??0)+(s14?.added??0)+(s16?.added??0)+(s17?.added??0),city.count);
+         assert.equal(s11.before+s11.added,s11.after);assert.equal(s11.after+(s13?.added??0)+(s14?.added??0)+(s16?.added??0)+(s17?.added??0),city.count-(s20?.added??0));
       }
-        if(s8){assert.equal(s8.previousArchive+s8.added,s8.archive);assert.equal(s8.archive+(s9?.added??0)+(s11?.added??0)+(s13?.added??0)+(s14?.added??0)+(s16?.added??0)+(s17?.added??0),city.count);}
-        if(s9)assert.equal(s9.after+(s11?.added??0)+(s13?.added??0)+(s14?.added??0)+(s16?.added??0)+(s17?.added??0),city.count);
-         if(s13){assert.equal(s13.before+s13.added,s13.after);assert.equal(s13.after+(s14?.added??0)+(s16?.added??0)+(s17?.added??0),city.count);}
-         if(s14){assert.equal(s14.before+s14.added,s14.after);assert.equal(s14.after+(s16?.added??0)+(s17?.added??0),city.count);}
-         if(s16){assert.equal(s16.before+s16.added,s16.after);assert.equal(s16.after+(s17?.added??0),city.count);}
-         if(s17){assert.equal(s17.before+s17.added,s17.after);assert.equal(s17.after,city.count);}
+        if(s8){assert.equal(s8.previousArchive+s8.added,s8.archive);assert.equal(s8.archive+(s9?.added??0)+(s11?.added??0)+(s13?.added??0)+(s14?.added??0)+(s16?.added??0)+(s17?.added??0),city.count-(s20?.added??0));}
+        if(s9)assert.equal(s9.after+(s11?.added??0)+(s13?.added??0)+(s14?.added??0)+(s16?.added??0)+(s17?.added??0),city.count-(s20?.added??0));
+         if(s13){assert.equal(s13.before+s13.added,s13.after);assert.equal(s13.after+(s14?.added??0)+(s16?.added??0)+(s17?.added??0),city.count-(s20?.added??0));}
+         if(s14){assert.equal(s14.before+s14.added,s14.after);assert.equal(s14.after+(s16?.added??0)+(s17?.added??0),city.count-(s20?.added??0));}
+         if(s16){assert.equal(s16.before+s16.added,s16.after);assert.equal(s16.after+(s17?.added??0),city.count-(s20?.added??0));}
+         if(s17){assert.equal(s17.before+s17.added,s17.after);assert.equal(s17.after+(s20?.added??0),city.count);}
       return added;
     }
   };

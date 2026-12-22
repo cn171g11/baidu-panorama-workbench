@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "371700",
+  "cityName": "菏泽市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:42:02Z",
+  "parentTimestamp": "2026-12-21T16:42:02Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "17373a438c08b989dc24973e254bd366450e25d54ea5e175028d4b8a4c3f49e3",
+  "parentRawSha256": "16a0068d51ec1ef3bde752bfe71d38b6cceff71df3b38080cf107ae0083f7f6b",
+  "sha256": "823eced8afc014e05b2e7e859761ecbe428c233ba6e4aaf917d3f51a8f36b138",
+  "bytes": 391546,
+  "parentBytes": 103959,
+  "parentSha256": "af1ca029bf915e40fe0c3fc8b07f60276548ef1324ea8ebe9d22f25738ee009f",
+  "countyRelations": [
+    {
+      "id": "371721",
+      "name": "曹县",
+      "osmRelationId": "3284909",
+      "adcode": "371721"
+    },
+    {
+      "id": "osm-r3284910",
+      "name": "成武县",
+      "osmRelationId": "3284910",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3284911",
+      "name": "定陶区",
+      "osmRelationId": "3284911",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3284912",
+      "name": "东明县",
+      "osmRelationId": "3284912",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3284913",
+      "name": "鄄城县",
+      "osmRelationId": "3284913",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3284914",
+      "name": "巨野县",
+      "osmRelationId": "3284914",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3284915",
+      "name": "牡丹区",
+      "osmRelationId": "3284915",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3284916",
+      "name": "单县",
+      "osmRelationId": "3284916",
+      "adcode": null
+    },
+    {
+      "id": "osm-r3284917",
+      "name": "郓城县",
+      "osmRelationId": "3284917",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3284918",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "371700",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "371721",
+      "osmRelationId": "3284909",
+      "name": "曹县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244076964"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3284910",
+      "osmRelationId": "3284910",
+      "name": "成武县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3284911",
+      "osmRelationId": "3284911",
+      "name": "定陶区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3284912",
+      "osmRelationId": "3284912",
+      "name": "东明县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3284913",
+      "osmRelationId": "3284913",
+      "name": "鄄城县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080919"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3284914",
+      "osmRelationId": "3284914",
+      "name": "巨野县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3284915",
+      "osmRelationId": "3284915",
+      "name": "牡丹区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r3284916",
+      "osmRelationId": "3284916",
+      "name": "单县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5166672521"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3284917",
+      "osmRelationId": "3284917",
+      "name": "郓城县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6416757609"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

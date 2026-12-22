@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "512000",
+  "cityName": "资阳市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:55:14Z",
+  "parentTimestamp": "2026-12-21T16:55:14Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "2ce823de9bb90b9dc803934641d83201fc4b241c18c03024bfac383142d84933",
+  "parentRawSha256": "0e908f887eca80e713dfe477c0e3e2e5dc579d9e3d0537c346881511de70baaf",
+  "sha256": "b5f587915c6bdf92066b362e6e9e85e4aa10910ac27783fceb45c70e5f0d0891",
+  "bytes": 116924,
+  "parentBytes": 87611,
+  "parentSha256": "3dfb615804b1ae565d7477e31014211ef228bea1bd926158da701d8ecaf6d977",
+  "countyRelations": [
+    {
+      "id": "512021",
+      "name": "安岳县",
+      "osmRelationId": "2788720",
+      "adcode": "512021"
+    },
+    {
+      "id": "512022",
+      "name": "乐至县",
+      "osmRelationId": "2788722",
+      "adcode": "512022"
+    },
+    {
+      "id": "512002",
+      "name": "雁江区",
+      "osmRelationId": "2788723",
+      "adcode": "512002"
+    }
+  ],
+  "parentRelationId": "2788724",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "512000",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "512021",
+      "osmRelationId": "2788720",
+      "name": "安岳县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4622572810"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "512022",
+      "osmRelationId": "2788722",
+      "name": "乐至县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "6038505617"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "512002",
+      "osmRelationId": "2788723",
+      "name": "雁江区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082527"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

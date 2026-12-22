@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "422800",
+  "cityName": "恩施土家族苗族自治州",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:33:55Z",
+  "parentTimestamp": "2026-12-21T16:33:55Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "3af92e912b5f076b80f82a248cd8af4a1c3dc8ab149bdbe46b77e3fbe3d6d8c9",
+  "parentRawSha256": "9dd78bdf7f588cb7ee1703ac10c7999fc5a8d4826db21cc550a67dc315f67ef9",
+  "sha256": "5732f6c1fed9da939eabaedc83493ad8ac8e47a2e8ed68a5ebd4af98530b1f6f",
+  "bytes": 150156,
+  "parentBytes": 83039,
+  "parentSha256": "13e8a7532fd140205efc245db6d844d439c3225f569664488eeb3fa5887762ab",
+  "countyRelations": [
+    {
+      "id": "osm-r2983956",
+      "name": "巴东县",
+      "osmRelationId": "2983956",
+      "adcode": null
+    },
+    {
+      "id": "422801",
+      "name": "恩施市",
+      "osmRelationId": "2984068",
+      "adcode": "422801"
+    },
+    {
+      "id": "422828",
+      "name": "鹤峰县",
+      "osmRelationId": "2984069",
+      "adcode": "422828"
+    },
+    {
+      "id": "422822",
+      "name": "建始县",
+      "osmRelationId": "2984070",
+      "adcode": "422822"
+    },
+    {
+      "id": "422827",
+      "name": "来凤县",
+      "osmRelationId": "2984071",
+      "adcode": "422827"
+    },
+    {
+      "id": "422802",
+      "name": "利川市",
+      "osmRelationId": "2984072",
+      "adcode": "422802"
+    },
+    {
+      "id": "422826",
+      "name": "咸丰县",
+      "osmRelationId": "2984073",
+      "adcode": "422826"
+    },
+    {
+      "id": "422825",
+      "name": "宣恩县",
+      "osmRelationId": "2984074",
+      "adcode": "422825"
+    }
+  ],
+  "parentRelationId": "2984075",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "422800",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r2983956",
+      "osmRelationId": "2983956",
+      "name": "巴东县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244076136"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "422801",
+      "osmRelationId": "2984068",
+      "name": "恩施市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244078618"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "422828",
+      "osmRelationId": "2984069",
+      "name": "鹤峰县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5055232789"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "422822",
+      "osmRelationId": "2984070",
+      "name": "建始县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5046883716"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "422827",
+      "osmRelationId": "2984071",
+      "name": "来凤县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "3880284774"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "422802",
+      "osmRelationId": "2984072",
+      "name": "利川市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081133"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "422826",
+      "osmRelationId": "2984073",
+      "name": "咸丰县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4940609736"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "422825",
+      "osmRelationId": "2984074",
+      "name": "宣恩县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5575439422"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

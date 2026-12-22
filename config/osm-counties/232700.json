@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "232700",
+  "cityName": "大兴安岭地区",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:40:02Z",
+  "parentTimestamp": "2026-12-21T16:40:02Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "9cac7d133853698981ee7ec76486689b8fe50f17a3869c05298b11238c49b8b6",
+  "parentRawSha256": "2d706b7ce595d6e2fe3e0a71cbaa81d37cd6490503ca023be6019ab4c5934263",
+  "sha256": "2dfd7d56514da66a852358992463e89b710122c466612d49eb00b92f1d1ac721",
+  "bytes": 734061,
+  "parentBytes": 154601,
+  "parentSha256": "318400ce18b995471b1df41eaad5f6fc3b3e6f2359bb6d81ec0f4dfd7053801b",
+  "countyRelations": [
+    {
+      "id": "232721",
+      "name": "呼玛县",
+      "osmRelationId": "2754955",
+      "adcode": "232721"
+    },
+    {
+      "id": "232764",
+      "name": "呼中区",
+      "osmRelationId": "2754956",
+      "adcode": "232764"
+    },
+    {
+      "id": "232701",
+      "name": "漠河市",
+      "osmRelationId": "2754957",
+      "adcode": "232701"
+    },
+    {
+      "id": "232722",
+      "name": "塔河县",
+      "osmRelationId": "2754958",
+      "adcode": "232722"
+    },
+    {
+      "id": "232763",
+      "name": "新林区",
+      "osmRelationId": "2754959",
+      "adcode": "232763"
+    },
+    {
+      "id": "232761",
+      "name": "加格达奇区",
+      "osmRelationId": "9355837",
+      "adcode": "232761"
+    },
+    {
+      "id": "232762",
+      "name": "松岭区",
+      "osmRelationId": "10672503",
+      "adcode": "232762"
+    }
+  ],
+  "parentRelationId": "199127",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "232721",
+      "osmRelationId": "2754955",
+      "name": "呼玛县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2195478814"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "232764",
+      "osmRelationId": "2754956",
+      "name": "呼中区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "962010477"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "232701",
+      "osmRelationId": "2754957",
+      "name": "漠河市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "280162986"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "232722",
+      "osmRelationId": "2754958",
+      "name": "塔河县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "962010355"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "232763",
+      "osmRelationId": "2754959",
+      "name": "新林区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "962012736"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "232761",
+      "osmRelationId": "9355837",
+      "name": "加格达奇区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "232762",
+      "osmRelationId": "10672503",
+      "name": "松岭区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "7187213818"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

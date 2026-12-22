@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "421300",
+  "cityName": "随州市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:32:51Z",
+  "parentTimestamp": "2026-12-21T16:32:51Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "ab7bfb26156a39c09d130125052b642eaa8e24c2f68600d8aea7720d9233a492",
+  "parentRawSha256": "f2e18f0a8e77689df3811640738d23f6a8afda9b07763f19e8be011bd1602d9b",
+  "sha256": "4da07e78a46431f1dd1322c3a619417b27247c2d6efe03bc104aa05f5ca038ed",
+  "bytes": 60622,
+  "parentBytes": 43899,
+  "parentSha256": "dc40728c72279e6513d22c8fdc4dddd91dc110da302fffcf4057e079c8f245cd",
+  "countyRelations": [
+    {
+      "id": "421381",
+      "name": "广水市",
+      "osmRelationId": "3216517",
+      "adcode": "421381"
+    },
+    {
+      "id": "421321",
+      "name": "随县",
+      "osmRelationId": "3216518",
+      "adcode": "421321"
+    },
+    {
+      "id": "osm-r3216519",
+      "name": "曾都区",
+      "osmRelationId": "3216519",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3216520",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "421300",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "421381",
+      "osmRelationId": "3216517",
+      "name": "广水市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082642"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "421321",
+      "osmRelationId": "3216518",
+      "name": "随县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5575413127"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "osm-r3216519",
+      "osmRelationId": "3216519",
+      "name": "曾都区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5575397156"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

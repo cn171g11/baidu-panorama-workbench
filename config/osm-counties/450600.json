@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "450600",
+  "cityName": "防城港市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:51:06Z",
+  "parentTimestamp": "2026-12-21T16:51:06Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "333915b8951c1d54f7461cee455bcc2fb4231113240bd2171e24f68a116c967c",
+  "parentRawSha256": "87f08a56846abf5cd255aff74da38eec7627d5c3213b2d7016f16abe629da7b5",
+  "sha256": "495542dd31d73a1e890c5b78b43daf2f4e7dc68d2a7deab9f1c62c6c87c52453",
+  "bytes": 181107,
+  "parentBytes": 103785,
+  "parentSha256": "41e644fdd54dc568958bdfa5510d2fdf0599163d54a08a143e51f918ad9b4900",
+  "countyRelations": [
+    {
+      "id": "450681",
+      "name": "东兴市",
+      "osmRelationId": "2774209",
+      "adcode": "450681"
+    },
+    {
+      "id": "450603",
+      "name": "防城区",
+      "osmRelationId": "2774210",
+      "adcode": "450603"
+    },
+    {
+      "id": "450602",
+      "name": "港口区",
+      "osmRelationId": "2774211",
+      "adcode": "450602"
+    },
+    {
+      "id": "450621",
+      "name": "上思县",
+      "osmRelationId": "2774212",
+      "adcode": "450621"
+    }
+  ],
+  "parentRelationId": "2774214",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "450600",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "450681",
+      "osmRelationId": "2774209",
+      "name": "东兴市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "622293873"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "450603",
+      "osmRelationId": "2774210",
+      "name": "防城区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5111126856"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "450602",
+      "osmRelationId": "2774211",
+      "name": "港口区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "2271689811"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "450621",
+      "osmRelationId": "2774212",
+      "name": "上思县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244081657"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

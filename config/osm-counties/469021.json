@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "469021",
+  "cityName": "定安县",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:21:36Z",
+  "parentTimestamp": "2026-12-21T16:22:36Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "271d9749c9673f5f4ad16f02c42d5fd0edca13625d26e8bba6bfd696398ddee4",
+  "parentRawSha256": "9a63b9d99c6d8c35bc509f064b2154d1fea1261a0b44c1d58bc4ec2f89c51cb4",
+  "sha256": "0003e5842207e774ba65a90bf2f412a6bc2fa5efe29b592a695c114f743089b1",
+  "bytes": 15854,
+  "parentBytes": 15812,
+  "parentSha256": "5fa9bea02742df31f3e64c67b0ecf8c2a3947769676e6a10c1c3f432e44d127b",
+  "countyRelations": [
+    {
+      "id": "osm-r2784611",
+      "name": "定安县",
+      "osmRelationId": "2784611",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "2784611",
+  "parentAdminLevel": 6,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r2784611",
+      "osmRelationId": "2784611",
+      "name": "定安县",
+      "status": "associated",
+      "basis": "parent-relation-self",
+      "adminCentreRefs": [
+        "4531903453"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

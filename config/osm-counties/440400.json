@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "440400",
+  "cityName": "珠海市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:47:05Z",
+  "parentTimestamp": "2026-12-21T16:47:05Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "101305c34c65e119373a925e1743e4aa4b040eb622b7159061cd16af6564c7e8",
+  "parentRawSha256": "284403c0b79912bb4f76934d66d79ef9bf02af68d88e8e094bd03c7a5381d1b7",
+  "sha256": "6494490b97bf9726da04f1dbf423f44b48639f978b78947ad0a38626a4a9e96d",
+  "bytes": 44811,
+  "parentBytes": 29726,
+  "parentSha256": "741650af5844d2a2605284d8fd9ce1b63c1c6ae6aa1d36b37dd30c1b3513481b",
+  "countyRelations": [
+    {
+      "id": "osm-r5405551",
+      "name": "香洲区",
+      "osmRelationId": "5405551",
+      "adcode": null
+    },
+    {
+      "id": "osm-r5405557",
+      "name": "斗门区",
+      "osmRelationId": "5405557",
+      "adcode": null
+    },
+    {
+      "id": "osm-r5405561",
+      "name": "金湾区",
+      "osmRelationId": "5405561",
+      "adcode": null
+    }
+  ],
+  "parentRelationId": "3464829",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r5405551",
+      "osmRelationId": "5405551",
+      "name": "香洲区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r5405557",
+      "osmRelationId": "5405557",
+      "name": "斗门区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r5405561",
+      "osmRelationId": "5405561",
+      "name": "金湾区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

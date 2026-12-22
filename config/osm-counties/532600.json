@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "532600",
+  "cityName": "文山壮族苗族自治州",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:59:21Z",
+  "parentTimestamp": "2026-12-21T16:59:21Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "7918d9e363ee4191fcf1751050641273b814e52e2b020f93623b660a84350450",
+  "parentRawSha256": "81569aa841667fa6edf95c76291b076a17c49a3638627812280f54fc93d58be1",
+  "sha256": "f4f003c287a2b9c0bb295c3812dace46d0aa203ed9e0fd092b6708146d5e5f40",
+  "bytes": 375469,
+  "parentBytes": 218365,
+  "parentSha256": "ffff64a3f483c249d0b3294f4f6cc9ba358ea6165dc27f7c94f76153584c05f6",
+  "countyRelations": [
+    {
+      "id": "532628",
+      "name": "富宁县",
+      "osmRelationId": "2723220",
+      "adcode": "532628"
+    },
+    {
+      "id": "532627",
+      "name": "广南县",
+      "osmRelationId": "2723221",
+      "adcode": "532627"
+    },
+    {
+      "id": "532625",
+      "name": "马关县",
+      "osmRelationId": "2723222",
+      "adcode": "532625"
+    },
+    {
+      "id": "532624",
+      "name": "麻栗坡县",
+      "osmRelationId": "2723223",
+      "adcode": "532624"
+    },
+    {
+      "id": "532626",
+      "name": "丘北县",
+      "osmRelationId": "2723224",
+      "adcode": "532626"
+    },
+    {
+      "id": "532601",
+      "name": "文山市",
+      "osmRelationId": "2723225",
+      "adcode": "532601"
+    },
+    {
+      "id": "532623",
+      "name": "西畴县",
+      "osmRelationId": "2723226",
+      "adcode": "532623"
+    },
+    {
+      "id": "532622",
+      "name": "砚山县",
+      "osmRelationId": "2723227",
+      "adcode": "532622"
+    }
+  ],
+  "parentRelationId": "2718941",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": "532600",
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "532628",
+      "osmRelationId": "2723220",
+      "name": "富宁县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4566459224"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "532627",
+      "osmRelationId": "2723221",
+      "name": "广南县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244080436"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "532625",
+      "osmRelationId": "2723222",
+      "name": "马关县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5203627748"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "532624",
+      "osmRelationId": "2723223",
+      "name": "麻栗坡县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "469623851"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "532626",
+      "osmRelationId": "2723224",
+      "name": "丘北县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "5203627746"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "532601",
+      "osmRelationId": "2723225",
+      "name": "文山市",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "469624814"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "532623",
+      "osmRelationId": "2723226",
+      "name": "西畴县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "244082111"
+      ],
+      "unresolvedAdminCentres": 0
+    },
+    {
+      "id": "532622",
+      "osmRelationId": "2723227",
+      "name": "砚山县",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "4359038042"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}

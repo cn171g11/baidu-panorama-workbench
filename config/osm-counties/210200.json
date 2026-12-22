@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "cityId": "210200",
+  "cityName": "大连市",
+  "coordinateSystem": "WGS84",
+  "timestamp": "2026-12-21T16:16:24Z",
+  "parentTimestamp": "2026-12-21T16:16:24Z",
+  "endpoint": "https://api.fairwaymapper.com/api/interpreter",
+  "rawSha256": "5b364cadaa3564edac1474c2d357c791d55706314dff779bc0bb83855cec57b1",
+  "parentRawSha256": "74f036969756f8cb9db2ecdf277644306deb4b2e7f9b11c3d2dccc2c0f7947cd",
+  "sha256": "a78d14fbe280e8ba3e83f2aa3ef748c1b6e69c1065f30e019fc812e17a36ef37",
+  "bytes": 362089,
+  "parentBytes": 92618,
+  "parentSha256": "257c5af629455a3e86a434617a2a1abe2c37ecd6b210f17a49313ec2a323ced7",
+  "countyRelations": [
+    {
+      "id": "osm-r2764566",
+      "name": "甘井子区",
+      "osmRelationId": "2764566",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2764567",
+      "name": "旅顺口区",
+      "osmRelationId": "2764567",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2764628",
+      "name": "长海县",
+      "osmRelationId": "2764628",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2764629",
+      "name": "金州区",
+      "osmRelationId": "2764629",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2764630",
+      "name": "普兰店区",
+      "osmRelationId": "2764630",
+      "adcode": null
+    },
+    {
+      "id": "osm-r2764631",
+      "name": "瓦房店市",
+      "osmRelationId": "2764631",
+      "adcode": null
+    },
+    {
+      "id": "210283",
+      "name": "庄河市",
+      "osmRelationId": "2764632",
+      "adcode": "210283"
+    },
+    {
+      "id": "210204",
+      "name": "沙河口区",
+      "osmRelationId": "9671680",
+      "adcode": "210204"
+    },
+    {
+      "id": "210203",
+      "name": "西岗区",
+      "osmRelationId": "9672024",
+      "adcode": "210203"
+    },
+    {
+      "id": "210202",
+      "name": "中山区",
+      "osmRelationId": "9672077",
+      "adcode": "210202"
+    }
+  ],
+  "parentRelationId": "2764565",
+  "parentAdminLevel": 5,
+  "parentDivisionCode": null,
+  "parentUsable": true,
+  "parentSelectionBasis": "name-lowest-admin-level",
+  "parentFenceRequired": true,
+  "rejected": [],
+  "idConflicts": [],
+  "excluded": [],
+  "associationBasis": "osm-admin-centre-point-in-parent",
+  "associations": [
+    {
+      "id": "osm-r2764566",
+      "osmRelationId": "2764566",
+      "name": "甘井子区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r2764567",
+      "osmRelationId": "2764567",
+      "name": "旅顺口区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r2764628",
+      "osmRelationId": "2764628",
+      "name": "长海县",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r2764629",
+      "osmRelationId": "2764629",
+      "name": "金州区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r2764630",
+      "osmRelationId": "2764630",
+      "name": "普兰店区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "osm-r2764631",
+      "osmRelationId": "2764631",
+      "name": "瓦房店市",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "210283",
+      "osmRelationId": "2764632",
+      "name": "庄河市",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "210204",
+      "osmRelationId": "9671680",
+      "name": "沙河口区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "210203",
+      "osmRelationId": "9672024",
+      "name": "西岗区",
+      "status": "candidate",
+      "basis": "no-osm-admin-centre-parent-fence-required",
+      "adminCentreRefs": [],
+      "unresolvedAdminCentres": 0,
+      "reason": "Unverified county candidate retained; publisher must apply native parent geometry fence"
+    },
+    {
+      "id": "210202",
+      "osmRelationId": "9672077",
+      "name": "中山区",
+      "status": "associated",
+      "basis": "osm-admin-centre-point-in-parent",
+      "adminCentreRefs": [
+        "13072096201"
+      ],
+      "unresolvedAdminCentres": 0
+    }
+  ],
+  "associationCaveat": "OSM node admin_centre association is boundary-inclusive, not full county-polygon intersection or an official registry. Missing centres are unverified candidates; publication requires the independent native WGS84 parent fence.",
+  "matchBasis": "OSM county admin-centre association + exact county and parent geometry matching WGS84. Historical OSM codes are retained, not official administrative certification."
+}
