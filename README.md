@@ -4,15 +4,16 @@
 
 **License: [MIT](LICENSE).** The project's own code, tools, interface and documentation are MIT-licensed; third-party material keeps its own terms (see [License](#license)).
 
-## National corpus (v1.2)
+## National corpus (v1.27.0)
 
-- 280 city collections and **18,991,223 unique Baidu panoids**, imported from 281 user-supplied JSON files containing 19,012,500 records.
-- The source coordinate system was confirmed by the user as **GCJ-02**. Stored coordinates are converted to BD-09. The original files are not modified.
-- 21,276 exact duplicate records are counted and deduplicated. One panoid has differing neighbor-link metadata; both source variants and their memberships are preserved.
+- 396 city collections and **22,580,138 unique Baidu panoids**, imported from 929 user-supplied source files containing 23,050,436 records.
+- Source coordinate systems are declared per import (the original 281-file corpus was confirmed by the user as **GCJ-02**). Stored coordinates are normalized to BD-09; the original files are not modified.
+- 352,145 exact duplicates and 118,153 differing duplicates are counted and deduplicated. Differing duplicates keep both source variants and their memberships in `observations`. The archive reconciles as `23,050,436 = 22,580,138 + 352,145 + 118,153 + 0 invalid`.
 - Explicit `imageDate`, `country`, links, heading, pitch, zoom, source and source extras are preserved. Where applicable, a separate display date is derived from the documented panoid encoding without overwriting a source date.
+- New crawler batches and explicitly re-audited records use the same-panoid `sdata` four-field policy; a mixed-field verdict stays `unknown` rather than being treated as hidden. Earlier history/observation labels remain in the archive as provenance and are not claimed to be new per-panoid audits. See the [hidden four-field audit receipt](<config/reviews/hidden-four-field-audit.json>).
 - No images are downloaded or stored. Panorama links open Baidu's official map viewer.
 
-The viewer serves selected Chinese street-view collections as same-origin gzip shards and verifies their byte lengths and SHA-256 hashes. The 28 non-China collections (97 records) remain in the source archive but have no viewer entry, published shards or manifest URLs. Blue points are a separate layer. See the [publication policy](<config/pages-publication.json>) and [county coverage rules](<docs/county-shards.md>).
+The viewer serves selected Chinese street-view collections as same-origin gzip shards and verifies their byte lengths and SHA-256 hashes. The publication allow-list covers 367 domestic collections, including Hong Kong and Macao; the 28 non-China collections (97 records) and the unmatched source bucket `659900` (20,096 records) remain in the source archive but have no viewer entry, published shards or manifest URLs. Blue points are a separate layer, loaded from city-level gzip shards as soon as a city is selected. See the [publication policy](<config/pages-publication.json>), [city-level blue-dot shards](<docs/blue-city-shards.md>), [county coverage rules](<docs/county-shards.md>) and [release notes](<config/release-notes.json>).
 
 ## Local verification
 

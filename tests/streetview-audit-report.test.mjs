@@ -34,7 +34,12 @@ test('checked-in public counters reconcile; old release semantics are historical
   assert.equal(release.hiddenPolicy.policy,'sdata-four-field-2026-12-06');
   assert.equal(release.hiddenPolicy.hiddenCount,audit.hiddenCount);
   assert.equal(release.hiddenPolicy.idsSha256,audit.idsSha256);
-  const latestInput=JSON.parse(await readFile('data/imports/intake-1220-1221.json','utf8'));
+  // The receipt's aggregate buckets must cover every archived row, so a new import
+  // cannot leave the audit summary behind while the catalog total moves on.
+  assert.equal(Object.values(audit.verdicts).reduce((sum,n)=>sum+n,0),catalog.total);
+  assert.equal(audit.auditedTargets,catalog.total-audit.verdicts['no-audit']);
+  assert.equal(audit.hiddenCount,audit.verdicts.confirmed);
+  const latestInput=JSON.parse(await readFile('data/imports/intake-1222.json','utf8'));
   const auditedPrimaryHidden=audit.hiddenCount;
   assert.equal(s.catalog.byStatus['source-isHidden-true'],auditedPrimaryHidden);
   assert.equal(s.catalog.byCategory.hidden,auditedPrimaryHidden);
@@ -53,7 +58,7 @@ test('checked-in public counters reconcile; old release semantics are historical
     if(currentInput.evidence?.inputSourceTypes)assert.deepEqual(s.uploads.bySource,currentInput.evidence.inputSourceTypes);
     else assert.deepEqual(s.uploads.bySource,{missing:currentInput.original});
     assert.equal(currentInput.original,s.uploads.bySource.missing);
-  }else assert.equal(s.uploads.bySource.hidden,currentInput.evidence.inputVerdicts.hidden);
+  }else assert.equal(s.uploads.bySource.hidden,currentInput.original);
   assert.equal(s.uploads.byCategory.hidden??0,currentInput.evidence.inputVerdicts.hidden);
   assert.equal(s.uploads.byCategory['time-machine']??0,currentInput.evidence.inputVerdicts['time-machine']);
   assert.equal(s.uploads.byCategory.unknown??0,currentInput.evidence.inputVerdicts['unknown-mixed']+currentInput.evidence.pending);

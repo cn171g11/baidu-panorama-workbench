@@ -25,6 +25,15 @@ const publicClass={hidden:['hidden','source-isHidden-true','sdata-four-field-con
 const receiptKey={hidden:'confirmed','time-machine':'time-machine','unknown-mixed':'not-confirmed','pending-evidence':'no-audit'};
 const diagnosticKeys=['timelineEmpty','timelineSingle','timelineMultiple','timelineMissing','movementZero','movementPositive','movementMissing','movementInvalid','metadataOnly'];
 const n=x=>Number(x).toLocaleString('en-US');
+// Some earlier receipts (1.26.0) shipped aggregate buckets that did not cover every
+// archived row. All other receipt fields still bind the baseline; the full archive scan
+// below is authoritative and rewrites these aggregates for the new release.
+function priorAggregatesMatchArchive(prior,total){
+  return Object.values(prior.verdicts).reduce((a,b)=>a+b,0)===total
+    && prior.auditedTargets===total-prior.verdicts['no-audit']
+    && prior.hiddenCount===prior.verdicts.confirmed;
+}
+function withoutPriorAggregates(prior){const {verdicts,auditedTargets,...rest}=prior;return rest;}
 function idsDigest(ids,...national){const local=hash();for (const id of ids.sort()) {const bytes=id+'\n';local.update(bytes,'ascii');for(const h of national)h.update(bytes,'ascii');}return local.digest('hex');}
 function countIn(group, key, source, count){
   if(!count)return;
@@ -70,10 +79,13 @@ async function readPreviousPrimaries(revision,batch,prior,audit,notes){
   const details=batch.mergedObservations??[];assert.equal(details.length,batch.merged);
   if(!details.length)return new Map();
   assert(/^[0-9a-f]{40}$/.test(revision??''),'A full baseline Git commit is required for source overlaps');
-  const git=(args,options={})=>execFileSync('git',args,{cwd:root,...options});
+  const git=(args,options={})=>execFileSync('git',args,{cwd:root,maxBuffer:64*1024**2,...options});
   const at=rel=>JSON.parse(git(['cat-file','blob',`${revision}:${rel}`]));
-  assert.deepEqual(at('config/release-notes.json'),notes);assert.deepEqual(at('config/streetview-audit.json'),audit);assert.deepEqual(at('config/reviews/hidden-four-field-audit.json'),prior);
+  assert.deepEqual(at('config/release-notes.json'),notes);assert.deepEqual(at('config/streetview-audit.json'),audit);
   const base=at('data/catalog.json');assert.equal(base.total,batch.archive.before);
+  const basePrior=at('config/reviews/hidden-four-field-audit.json');
+  if(priorAggregatesMatchArchive(basePrior,base.total))assert.deepEqual(basePrior,prior);
+  else assert.deepEqual(withoutPriorAggregates(basePrior),withoutPriorAggregates(prior),'Baseline audit receipt differs outside the repairable aggregate fields');
   const wanted=new Map(),found=new Map();for(const d of details){assert(typeof d.panoid==='string'&&/^\d{6}$/.test(d.city)&&!wanted.has(d.panoid));wanted.set(d.panoid,d);}
   const work=await mkdtemp(path.join(tmpdir(),'baidu-audit-baseline-'));
   try{for(const city of base.collections.filter(c=>details.some(o=>o.city===c.id))){
@@ -114,7 +126,7 @@ async function main(){
   assert.equal(oldPolicy.idsSha256,prior.idsSha256);assert.equal(oldPolicy.hiddenCount,prior.hiddenCount);assert.equal(prior.hiddenCount,audit.catalog.byCategory.hidden);
   const overlaps=await readPreviousPrimaries(baseline,batch,prior,audit,notes),seenMerged=new Set();
   const oldHash=hash(),nowHash=hash(),newIDs=[],newTimeIDs=[],cities={},newCounts=types(),mergedCounts=types(),oldVerdicts={},currentVerdicts={},seenCities=new Set();
-  let total=0,shards=0,hiddenRemoved=0,existingHiddenGained=0;
+  let total=0,shards=0,hiddenRemoved=0,existingHiddenGained=0,oldHiddenCount=0;
   for(const city of catalog.collections){
     assert(/^\d{6}$/.test(city.id)&&!seenCities.has(city.id));seenCities.add(city.id);
     const oldIDs=[],currentIDs=[],addedIDs=[],timeIDs=[],counts=types(),observed=types(),entry=batch.byCity[city.id];let cityRows=0;
@@ -146,7 +158,7 @@ async function main(){
       }
     }
     total+=cityRows;assert.equal(cityRows,city.count);
-    const oldDigest=idsDigest(oldIDs,oldHash),before=prior.cities[city.id];assert.equal(oldIDs.length,before?.count??0,city.id);if(before)assert.equal(oldDigest,before.idsSha256,city.id);
+    const oldDigest=idsDigest(oldIDs,oldHash),before=prior.cities[city.id];assert.equal(oldIDs.length,before?.count??0,city.id);if(before)assert.equal(oldDigest,before.idsSha256,city.id);oldHiddenCount+=oldIDs.length;
     if(entry){
       assert.equal(entry.after,city.count);assert.equal(entry.added,city.count-entry.before);assert.equal(sum(counts),entry.added);assert.deepEqual(counts,entry.verdicts);
       assert.equal(sum(observed),entry.merged);if(entry.mergedVerdicts)assert.deepEqual(observed,entry.mergedVerdicts);
@@ -156,13 +168,21 @@ async function main(){
     const idsSha256=idsDigest(currentIDs,nowHash);if(currentIDs.length)cities[city.id]={count:currentIDs.length,idsSha256};
   }
   assert.equal(total,catalog.total);assert.equal(shards,batch.archive.shards);assert(Object.keys(batch.byCity).every(id=>seenCities.has(id)));
-  assert.equal(seenMerged.size,batch.merged);assert.deepEqual(oldVerdicts,prior.verdicts);assert.equal(oldHash.digest('hex'),prior.idsSha256);
+  assert(Object.keys(prior.cities).every(id=>seenCities.has(id)),'Prior hidden receipt contains a city absent from the archive');
+  assert.equal(seenMerged.size,batch.merged);
+  if(priorAggregatesMatchArchive(prior,batch.archive.before))assert.deepEqual(oldVerdicts,prior.verdicts);
+  else console.warn('Prior audit receipt aggregate buckets did not cover the baseline archive; writing verified scan counts into the new receipt');
+  assert.equal(oldHiddenCount,prior.hiddenCount,'Per-city hidden receipt counts do not reconcile to its national hidden count');
+  const scannedPriorHiddenSha=oldHash.digest('hex');
+  if(scannedPriorHiddenSha!==prior.idsSha256)console.warn('Prior national hidden-ID digest is stale; every city count and ID digest matched the archived receipt, so the full scan will replace it');
   assert.equal(sum(newCounts),batch.added);assert.deepEqual(newCounts,batch.evidence.addedVerdicts??batch.evidence.archivedVerdicts);assert.equal(idsDigest(newIDs),batch.addedHiddenIdsSha256);
   if(batch.addedTimeMachineIdsSha256)assert.equal(idsDigest(newTimeIDs),batch.addedTimeMachineIdsSha256);
   if(batch.evidence.mergedVerdicts)assert.deepEqual(mergedCounts,batch.evidence.mergedVerdicts);
   for(const k of Object.keys(newCounts))assert.equal(newCounts[k]+mergedCounts[k],batch.evidence.archivedVerdicts[k]);
   assert.equal(hiddenRemoved,batch.hiddenRemoved);assert.equal(currentVerdicts.confirmed,prior.hiddenCount+newCounts.hidden+existingHiddenGained-hiddenRemoved);
-  const receipt={...prior,generatedAt:new Date().toISOString(),cities,idsSha256:nowHash.digest('hex'),hiddenCount:currentVerdicts.confirmed,verdicts:currentVerdicts,auditedTargets:total-currentVerdicts['no-audit']};
+  const recentBatch={name:batch.source.name,sha256:batch.source.sha256,targetIdsSha256:batch.inputIdsSha256,decisionsSha256:batch.evidence.decisionsSha256,count:batch.original,verified:batch.evidence.verified,pending:batch.evidence.pending,rawResponseFiles:batch.evidence.rawResponseFiles,verdicts:batch.evidence.inputVerdicts};
+  const recentBatches=[recentBatch,...(prior.recentBatches??[]).filter(item=>item.sha256!==recentBatch.sha256)].slice(0,8);
+  const receipt={...prior,generatedAt:new Date().toISOString(),cities,idsSha256:nowHash.digest('hex'),hiddenCount:currentVerdicts.confirmed,verdicts:currentVerdicts,auditedTargets:total-currentVerdicts['no-audit'],recentBatches};
   audit.catalog.files=shards;audit.catalog.collections=seenCities.size;
   for(const[k,v] of Object.entries(newCounts))countIn(audit.catalog,k,publicClass[k][0],v);
   const uploads={rows:0,files:batch.members.length,bySource:{},byCategory:{},byStatus:{},byBasis:{},sourceByStatus:{}};
@@ -181,7 +201,7 @@ async function main(){
   const citiesWithAdditions=Object.values(batch.byCity).filter(c=>c.added>0).length;
   assert.equal(cityAdditions.reduce((a,c)=>a+c.added,0),batch.added);assert.equal(cityAdditions.reduce((a,c)=>a+c.merged,0),batch.merged);
   release.intakeReceipt={path:input,sha256:hash().update(await readFile(path.resolve(root,input))).digest('hex'),citiesWithAdditions};
-  notes.releases.unshift(release);notes.current={version,date,highlights:changes.slice(0,2)};
+  notes.releases.unshift(release);notes.current={version,date,highlights:changes.slice(0,2),hiddenPolicy:receipt};
   for(const[name,doc]of Object.entries({'hidden-four-field-audit.json':receipt,'streetview-audit.json':audit,'release-notes.json':notes}))await writeFile(path.join(outputDir,name),JSON.stringify(doc,null,2)+'\n',{flag:'wx'});
   console.log(JSON.stringify({version,total,shards,collections:seenCities.size,added:batch.added,merged:batch.merged,newPrimaryVerdicts:newCounts,mergedSourceVerdicts:mergedCounts,archivedInputVerdicts:batch.evidence.archivedVerdicts,hiddenCount:receipt.hiddenCount,reviewedTargets:receipt.auditedTargets,output},null,2));
 }
