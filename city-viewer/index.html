@@ -30,6 +30,7 @@
       <a class="button nav-link" href="./report.html">数据报告</a>
       <button class="button" id="open-support" type="button" aria-haspopup="dialog" title="查看支持与赞赏方式">支持项目</button>
       <button class="button" id="open-import" type="button">导入</button>
+      <a class="button nav-link related-site-link" id="open-related-site" href="https://cnexploring.cn/streetview?mode=baidu" target="_blank" rel="noopener noreferrer" title="在新标签页打开外部街景站点">相关站点 ↗</a>
     </nav>
     <div id="extra-filters" class="extra-filters" hidden>
       <label class="toolbar-field"><span>道路</span><input id="road-filter" type="search" placeholder="道路名称"></label>
@@ -92,6 +93,14 @@
       <progress id="import-progress" class="import-progress" max="1" hidden></progress>
       <div class="dialog-actions"><button class="button button-quiet" id="clear-local" type="button">删除本地导入</button><span class="action-spacer"></span><button class="button button-quiet" id="cancel-import" type="button">取消</button><button class="button button-primary" id="confirm-import" type="button">验证并导入</button></div>
     </div>
+  </dialog>
+  <dialog id="related-site-dialog" class="related-site-dialog" aria-labelledby="related-site-title" aria-describedby="related-site-description">
+    <form method="dialog" class="dialog-head"><h2 id="related-site-title">相关街景站点</h2><button class="icon-button" value="cancel" aria-label="关闭相关站点说明">×</button></form>
+    <div class="dialog-content related-site-content">
+      <p id="related-site-description">这是一个外部站点链接，将在新标签页打开，不属于本项目页面。</p>
+      <a class="button button-primary related-site-link" href="https://cnexploring.cn/streetview?mode=baidu" target="_blank" rel="noopener noreferrer">打开外部街景站点</a>
+    </div>
+    <form method="dialog" class="dialog-actions"><span class="action-spacer"></span><button class="button button-quiet" value="cancel">留在本站</button></form>
   </dialog>
   <dialog id="support-dialog" class="support-dialog" aria-labelledby="support-title" aria-describedby="support-thanks">
     <form method="dialog" class="dialog-head"><h2 id="support-title">感谢支持百度街景工作台</h2><button class="icon-button" value="cancel" aria-label="关闭支持窗口">×</button></form>

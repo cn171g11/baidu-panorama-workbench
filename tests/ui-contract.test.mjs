@@ -137,3 +137,23 @@ test('support dialog thanks users, links the repository and shows the reward cod
   assert.equal(privateName.test('reward-qr.png'), false, '赞赏二维码不得被隐私文件名规则排除');
   assert.doesNotMatch(html, /tencent|qqpano|qq\.com/i);
 });
+
+test('related external site dialog shows once and links safely', async () => {
+  const html = await read('city-viewer/index.html');
+  const app = await read('city-viewer/js/app.js');
+  const css = await read('city-viewer/css/viewer.css');
+  assert.match(html, /<dialog id="related-site-dialog" class="related-site-dialog" aria-labelledby="related-site-title" aria-describedby="related-site-description">/);
+  assert.match(html, /id="open-related-site" href="https:\/\/cnexploring\.cn\/streetview\?mode=baidu" target="_blank" rel="noopener noreferrer"/);
+  assert.match(html, /<form method="dialog" class="dialog-actions">[^\n]*留在本站/);
+  assert.match(html, /href="https:\/\/cnexploring\.cn\/streetview\?mode=baidu" target="_blank" rel="noopener noreferrer"/);
+  assert.match(html, /打开外部街景站点/);
+  assert.match(app, /RELATED_SITE_DIALOG_KEY = 'baidu-panorama-workbench:related-site-dialog:v1'/);
+  assert.match(app, /localStorage\.getItem\(RELATED_SITE_DIALOG_KEY\) !== 'shown'/);
+  assert.match(app, /localStorage\.setItem\(RELATED_SITE_DIALOG_KEY, 'shown'\)/);
+  assert.match(app, /dialog\.showModal\(\);\s*rememberRelatedSiteDialog\(\)/);
+  assert.match(app, /initRelatedSiteDialog\(\);\s*initSupportDialog\(\);/);
+  assert.match(app, /navigator\.webdriver/);
+  assert.match(app, /function showRelatedSiteDialog\(\)/);
+  assert.match(css, /\.related-site-dialog::backdrop/);
+  assert.match(css, /@media\(max-width:680px\)/);
+});

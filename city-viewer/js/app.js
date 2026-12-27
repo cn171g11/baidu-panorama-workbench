@@ -1192,6 +1192,31 @@ function initSupportDialog() {
   if (navigator.webdriver || /headless/i.test(navigator.userAgent) || !supportDialogDue()) return;
   setTimeout(() => { if (!document.querySelector('dialog[open]')) showSupportDialog(); }, 900);
 }
+// External related-site notice: remember as soon as it is shown, even on reload.
+// WebDriver/headless runs
+// stay unblocked so existing pixel/browser checks can continue to interact with map.
+const RELATED_SITE_DIALOG_KEY = 'baidu-panorama-workbench:related-site-dialog:v1';
+function relatedSiteDialogDue() {
+  try { return localStorage.getItem(RELATED_SITE_DIALOG_KEY) !== 'shown'; } catch { return false; }
+}
+function rememberRelatedSiteDialog() { try { localStorage.setItem(RELATED_SITE_DIALOG_KEY, 'shown'); } catch { /* private browsing */ } }
+function showRelatedSiteDialog() {
+  const dialog = $('related-site-dialog');
+  if (!dialog || typeof dialog.showModal !== 'function' || dialog.open) return false;
+  dialog.showModal();
+  rememberRelatedSiteDialog();
+  return true;
+}
+function initRelatedSiteDialog() {
+  const dialog = $('related-site-dialog');
+  if (!dialog || typeof dialog.showModal !== 'function') return;
+  dialog.querySelector('.related-site-link')?.addEventListener('click', () => dialog.close());
+  if (navigator.webdriver || /headless/i.test(navigator.userAgent) || !relatedSiteDialogDue()) return;
+  setTimeout(() => {
+    if (relatedSiteDialogDue() && !document.querySelector('dialog[open]')) showRelatedSiteDialog();
+  }, 900);
+}
+initRelatedSiteDialog();
 initSupportDialog();
 
 // 对外桥接：主流程可调用 window.__blueDotsBridge.load(province) 触发某省蓝点加载；
