@@ -31,11 +31,11 @@ test('Binzhou hidden audit records preserve sourceType, timeLine, verification a
    assert.equal(a?.policy,'sdata-four-field-2026-12-06');
    assert.equal(m.sourceType,a.result==='confirmed'?'hidden':a.result==='time-machine'?'time-machine':'unknown');
    assert.equal(m.isHidden===true,a.result==='confirmed');};
-  let old=0,added1125=0,hidden=0,timeMachine=0,audited=0,timeline=0,hasOldObservation=false,first,intakeAdded17=0;
+  let old=0,added1125=0,added1228=0,hidden=0,timeMachine=0,audited=0,timeline=0,hasOldObservation=false,first,intakeAdded17=0;
      const added={1130:0,1202:0,1204:0},merged={1130:0,1202:0,1204:0};
  const intake=await recentIntakes(city);
  for(const file of city.files)for await(const {row} of streamRows('data/'+file)){
-   const {added:isNew,historicObservations}=intake.observe(row);if(isNew){if(row[9]?.extra?.sourceBatch==='baidu-crawler-20261217')intakeAdded17++;continue;}
+    const {added:isNew,historicObservations}=intake.observe(row);if(isNew){if(row[9]?.extra?.sourceBatch==='baidu-crawler-20261217')intakeAdded17++;if(row[9]?.extra?.sourceBatch==='baidu-supplement-20261228')added1228++;continue;}
    const m=row[9];
    if(m?.extra?.sourceBatch==='baidu-crawler-20261217')continue;
     for(const observation of historicObservations)for(const k of [1130,1202,1204]){
@@ -47,7 +47,7 @@ test('Binzhou hidden audit records preserve sourceType, timeLine, verification a
      const a=m.extra.hiddenAudit;assert.equal(a?.policy,'sdata-four-field-2026-12-06');
      assert.equal(m.sourceType,a.result==='confirmed'?'hidden':a.result==='time-machine'?'time-machine':'unknown');
      assert.equal(m.isHidden===true,a.result==='confirmed');added1125++;continue;}
-    if(m?.extra?.sourceBatch==='baidu-crawler-20261220-21')continue;
+       if(['baidu-crawler-20261220-21','baidu-supplement-20261229-location-correction'].includes(m?.extra?.sourceBatch))continue;
     first??=m;old++;hidden+=Number(m?.isHidden===true);timeMachine+=Number(m?.sourceType==='time-machine');audited+=Number(!!m?.extra?.mobilityAudit);timeline+=Number(m?.extra?.mobilityAudit?.evidence==='timeline-only');
    assert.notEqual(m?.extra?.mobilityAudit?.evidence,'direct-links');if(historicObservations.some(o=>o?.variant))hasOldObservation=true;
  }
@@ -57,7 +57,7 @@ test('Binzhou hidden audit records preserve sourceType, timeLine, verification a
    assert.deepEqual([old,added1125,audited,timeline,hasOldObservation],[57530,expectedAdded,7439,427,true]);
  assert(hidden>0&&timeMachine>0);
  for(const k of [1130,1202,1204])assert.deepEqual([added[k],merged[k]],[expected[k].added,expected[k].merged]);
-   assert.equal(city.count,old+added1125+added[1130]+added[1202]+added[1204]+intake.finish()+39);assert(first.verification);assert(Array.isArray(first.timeLine));assert(Number.isFinite(first.x));assert.equal(first.source,'baidu');
+     assert.equal(added1228,95);assert.equal(city.count,old+added1125+added[1130]+added[1202]+added[1204]+intake.finish()+39);assert(first.verification);assert(Array.isArray(first.timeLine));assert(Number.isFinite(first.x));assert.equal(first.source,'baidu');
 });
 
 test('hidden audit precedence does not collapse time-machine records into hidden',()=>{

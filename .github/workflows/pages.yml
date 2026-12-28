@@ -1,4 +1,4 @@
-name: Deploy Baidu panorama workbench
+name: Deploy Baidu data report and redirects
 
 on:
   push:
@@ -32,22 +32,8 @@ jobs:
         run: npm run validate
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
-      - name: Build selected Baidu city shards for same-origin Pages publication
-        run: npm run build:pages
-      - name: Verify large browser-local import, cancellation, and persistence
-        run: node --max-old-space-size=128 tools/browser_local_import_check.mjs --site-root dist/pages --count 37855 --browser /usr/bin/google-chrome --report dist/local-import-ci.json
-      - name: Verify browser interactions using an unpublished empty-data fixture
-        run: node --max-old-space-size=128 tools/browser_smoke.mjs --site-root dist/pages --ui-fixture --low-memory --browser /usr/bin/google-chrome
-      - name: Verify visible loading, cancellation and retry in a synthetic browser fixture
-        run: node --max-old-space-size=128 tools/browser_loading_check.mjs --browser /usr/bin/google-chrome --result-dir dist/city-loading-ci
-      - name: Verify real Baidu county shards and metadata in Chromium
-        run: node --max-old-space-size=128 tools/browser_county_check.mjs --site-root dist/pages --browser /usr/bin/google-chrome --city 371600
-      - name: Exercise county selectors in all 34 province-level regions
-        run: node --max-old-space-size=128 tools/browser_province_counties.mjs --site-root dist/pages --browser /usr/bin/google-chrome --result-dir dist/province-counties-ci
-      - name: Verify OSM blue-dot county filtering and pixel rendering
-        run: node --max-old-space-size=128 tools/browser_blue_check.mjs --site-root dist/pages --browser /usr/bin/google-chrome --province 山西省 --city 阳泉市 --county 盂县 --result-dir dist/blue-browser-check
-      - name: Verify versioned release notes and blue-dot report totals
-        run: node --max-old-space-size=128 tools/browser_report_check.mjs --site-root dist/pages --browser /usr/bin/google-chrome --result-dir dist/report-browser-check
+      - name: Build only the data report and legacy redirects
+        run: node tools/build_report_pages.mjs --output dist/pages
       - name: Upload only the verified public site
         uses: actions/upload-pages-artifact@v3
         with:
@@ -65,7 +51,7 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Deploy the Baidu-only website
+      - name: Deploy the report-only site
         id: deployment
         uses: actions/deploy-pages@v4
         with:

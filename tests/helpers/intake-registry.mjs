@@ -8,7 +8,7 @@ import { categoryFor } from '../../city-viewer/js/classification.js';
 import { mcToBd09 } from '../../tools/crawler_bd09mc.mjs';
 
 const ZIP8='baidu-crawler-20261208', TXT8='baidu-sdata-list-20261208', ZIP9='baidu-crawler-20261209', ZIP11='baidu-crawler-20261211';
-const ZIP13='baidu-crawler-20261213', ZIP14='baidu-crawler-20261214', ZIP16='baidu-crawler-20261216', ZIP17='baidu-crawler-20261217', ZIP20='baidu-crawler-20261220-21';
+const ZIP13='baidu-crawler-20261213', ZIP14='baidu-crawler-20261214', ZIP16='baidu-crawler-20261216', ZIP17='baidu-crawler-20261217', ZIP20='baidu-crawler-20261220-21',ZIP22='baidu-supplement-20261228',ZIP29='baidu-supplement-20261229-location-correction';
 const policy='sdata-four-field-2026-12-06', shaPattern=/^[a-f0-9]{64}$/;
 const counts=()=>({hidden:0,'time-machine':0,unknown:0});
 const json=async name=>JSON.parse(await readFile(new URL('../../data/imports/'+name+'.json',import.meta.url),'utf8'));
@@ -31,7 +31,7 @@ const originalSets={
 export async function recentIntakes(city) {
   const [registry,r8,memberships]=await Promise.all(['source-summary','intake-1208','existing-ids'].map(json));
   const sources=new Map(), seen=new Map(), perBatch=new Map();
-  const batches=[ZIP8,TXT8,ZIP9,ZIP11,ZIP13,ZIP14,ZIP16,ZIP17,ZIP20];
+  const batches=[ZIP8,TXT8,ZIP9,ZIP11,ZIP13,ZIP14,ZIP16,ZIP17,ZIP20,ZIP22,ZIP29];
   for(const f of registry.files.filter(f=>batches.includes(f.sourceBatch))){
     assert.match(f.sha256,shaPattern);const key=f.name+'@'+f.sha256;
     assert(!sources.has(key),'duplicate registered source: '+key);sources.set(key,f);
@@ -52,7 +52,7 @@ export async function recentIntakes(city) {
   assert.equal(Boolean(r16),[...sources.values()].some(f=>f.sourceBatch===ZIP16),'12.16 receipt and registered members must appear together');
   assert.equal(Boolean(r17),[...sources.values()].some(f=>f.sourceBatch===ZIP17),'12.17 receipt and registered members must appear together');
   assert.equal(Boolean(r20),[...sources.values()].some(f=>f.sourceBatch===ZIP20),'12.20/21 receipt and registered members must appear together');
-  const s8=r8.byCity[city.id],s9=r9?.byCity[city.id],s11=r11?.byCity[city.id],s13=r13?.byCity[city.id],s14=r14?.byCity[city.id],s16=r16?.byCity[city.id],s17=r17?.byCity[city.id],s20=r20?.byCity[city.id];
+  const s8=r8.byCity[city.id],s9=r9?.byCity[city.id],s11=r11?.byCity[city.id],s13=r13?.byCity[city.id],s14=r14?.byCity[city.id],s16=r16?.byCity[city.id],s17=r17?.byCity[city.id],s20=r20?.byCity[city.id];let laterPrimaryAdded=0;
   const merged11=new Map((r11?.mergedObservations??[]).map(d=>[d.panoid,d]));
   const merged16=new Map((r16?.mergedObservations??[]).map(d=>[d.panoid,d]));
   if(r11){
@@ -69,7 +69,7 @@ export async function recentIntakes(city) {
     const sourceId=obs?.sourceId??m?.sourceId, f=sources.get(sourceId);
     if(!f){assert(!batches.includes(x?.sourceBatch),'unregistered intake source: '+sourceId);return false;}
     const batch=f.sourceBatch,id=row[0],kind=obs?'merged':'added',rows=get(batch,kind);
-     if(batch===ZIP20)return false;
+      if(batch===ZIP20||batch===ZIP22||batch===ZIP29)return false;
     const detail=batch===ZIP11?merged11.get(id):batch===ZIP16?merged16.get(id):null;
     if(batch===ZIP11||batch===ZIP16){assert.equal(!!detail,!!obs,id+' '+batch+' membership kind');if(detail){assert.equal(detail.city,city.id);assert.equal(detail.sourceId,sourceId);assert.equal(detail.sourceRecordIndex,x?.sourceRecordIndex);assert.equal(detail.rawSha256,obs.rawSha256);}}
     assert(!seen.has(id),'repeated recent intake membership: '+id);seen.set(id,batch);
@@ -117,10 +117,11 @@ export async function recentIntakes(city) {
      rows.set(id,{type,...(batch===ZIP13||batch===ZIP14||batch===ZIP16||batch===ZIP17?{receiptVerdict:x.classificationPending?'pending-evidence':type==='unknown'?'unknown-mixed':type}:{}),source:f.name,index:x.sourceRecordIndex??x.sourceLine,raw:(batch===ZIP14||batch===ZIP16||batch===ZIP17)?null:raw});return true;
   }
   return {
-    observe(row){
-      const recent=new Set();for(const obs of row[9]?.observations??[])if(record(row,obs))recent.add(obs);
-      const historicObservations=(row[9]?.observations??[]).filter(o=>!recent.has(o));
-      let historicRow=row;const detail=merged11.get(row[0])??merged16.get(row[0]);
+     observe(row){
+       const recent=new Set();for(const obs of row[9]?.observations??[]){const variant=obs?.variant,meta=Array.isArray(variant)?variant[9]:variant;const latePrimary=[ZIP22,ZIP29].includes(meta?.extra?.sourceBatch);if(record(row,obs)||latePrimary)recent.add(obs);}
+       const allObservations=row[9]?.observations??[],historicObservations=allObservations.filter(o=>!recent.has(o));
+       let historicRow=row;if(historicObservations.length!==allObservations.length){historicRow=structuredClone(row);if(historicObservations.length)historicRow[9].observations=historicObservations;else delete historicRow[9].observations;}
+       const detail=merged11.get(row[0])??merged16.get(row[0]);
       if(detail){
         assert.equal(detail.city,city.id);const o=row[9].observations.at(-1);assert(recent.has(o)&&o.sourceId===detail.sourceId);assert.equal(recent.size,1);
         const m=row[9],x=m.extra,v=o.variant[9].extra,p=detail.previous,c=detail.current;
@@ -136,7 +137,7 @@ export async function recentIntakes(city) {
         assert.equal(hash(JSON.stringify(stable(ownerSource))),detail.primaryOriginalRecordSha256);
         if(!p.audited)assert.equal(hash(JSON.stringify(historicRow)),detail.primaryPreviousRowSha256,'Historical primary changed beyond the allowed audit overlay');
       }
-      return {added:record(row,null),historicObservations,historicRow};
+       const addedPrimary=record(row,null),latePrimary=[ZIP22,ZIP29].includes(row[9]?.extra?.sourceBatch);if(!addedPrimary&&latePrimary)laterPrimaryAdded++;return {added:addedPrimary||latePrimary,historicObservations,historicRow};
     },
     finish(){
        const z=get(ZIP8,'added'),t=get(TXT8,'added'),n=get(ZIP9,'added'),latest=get(ZIP11,'added'),newest=get(ZIP13,'added'),newest14=get(ZIP14,'added'),newest16=get(ZIP16,'added'),newest17=get(ZIP17,'added'),newest20=get(ZIP20,'added');
@@ -169,15 +170,15 @@ export async function recentIntakes(city) {
       if(s9){assert.equal(idHash([...n].filter(([,r])=>r.type==='hidden').map(([id])=>id)),s9.addedHiddenIdsSha256);assert.equal(s9.before+s9.added,s9.after);}
       if(s11){
         for(const [type,k]of [['hidden','addedHiddenIdsSha256'],['time-machine','addedTimeMachineIdsSha256']])assert.equal(idHash([...latest].filter(([,r])=>r.type===type).map(([id])=>id)),s11[k]);
-         assert.equal(s11.before+s11.added,s11.after);assert.equal(s11.after+(s13?.added??0)+(s14?.added??0)+(s16?.added??0)+(s17?.added??0),city.count-(s20?.added??0));
+          assert.equal(s11.before+s11.added,s11.after);assert.equal(s11.after+(s13?.added??0)+(s14?.added??0)+(s16?.added??0)+(s17?.added??0)+laterPrimaryAdded,city.count-(s20?.added??0));
       }
-        if(s8){assert.equal(s8.previousArchive+s8.added,s8.archive);assert.equal(s8.archive+(s9?.added??0)+(s11?.added??0)+(s13?.added??0)+(s14?.added??0)+(s16?.added??0)+(s17?.added??0),city.count-(s20?.added??0));}
-        if(s9)assert.equal(s9.after+(s11?.added??0)+(s13?.added??0)+(s14?.added??0)+(s16?.added??0)+(s17?.added??0),city.count-(s20?.added??0));
-         if(s13){assert.equal(s13.before+s13.added,s13.after);assert.equal(s13.after+(s14?.added??0)+(s16?.added??0)+(s17?.added??0),city.count-(s20?.added??0));}
-         if(s14){assert.equal(s14.before+s14.added,s14.after);assert.equal(s14.after+(s16?.added??0)+(s17?.added??0),city.count-(s20?.added??0));}
-         if(s16){assert.equal(s16.before+s16.added,s16.after);assert.equal(s16.after+(s17?.added??0),city.count-(s20?.added??0));}
-         if(s17){assert.equal(s17.before+s17.added,s17.after);assert.equal(s17.after+(s20?.added??0),city.count);}
-      return added;
+        if(s8){assert.equal(s8.previousArchive+s8.added,s8.archive);assert.equal(s8.archive+(s9?.added??0)+(s11?.added??0)+(s13?.added??0)+(s14?.added??0)+(s16?.added??0)+(s17?.added??0)+laterPrimaryAdded,city.count-(s20?.added??0));}
+        if(s9)assert.equal(s9.after+(s11?.added??0)+(s13?.added??0)+(s14?.added??0)+(s16?.added??0)+(s17?.added??0)+laterPrimaryAdded,city.count-(s20?.added??0));
+         if(s13){assert.equal(s13.before+s13.added,s13.after);assert.equal(s13.after+(s14?.added??0)+(s16?.added??0)+(s17?.added??0)+laterPrimaryAdded,city.count-(s20?.added??0));}
+         if(s14){assert.equal(s14.before+s14.added,s14.after);assert.equal(s14.after+(s16?.added??0)+(s17?.added??0)+laterPrimaryAdded,city.count-(s20?.added??0));}
+         if(s16){assert.equal(s16.before+s16.added,s16.after);assert.equal(s16.after+(s17?.added??0)+laterPrimaryAdded,city.count-(s20?.added??0));}
+          if(s17){assert.equal(s17.before+s17.added,s17.after);assert.equal(s17.after+(s20?.added??0)+laterPrimaryAdded,city.count);}
+       return added+laterPrimaryAdded;
     }
   };
 }

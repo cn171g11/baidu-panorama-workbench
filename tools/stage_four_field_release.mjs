@@ -56,6 +56,7 @@ function oldCell(row) {
     const key=k==='confirmed'?'hidden':k==='time-machine'?'time-machine':'unknown-mixed';
     return [...publicClass[key],src];
   }
+  if((src==='unknown'||src==='missing')&&m?.isHidden!==true)return ['unknown','unknown','insufficient-evidence',src];
   assert(src==='regular' && !m.isHidden && !m.extra?.manualReview && !m.extra?.classificationBasis && !m.extra?.sourceBatch && m.extra?.originalRecord,`Cannot safely migrate this unaudited historical primary: ${row[0]}`);
   return ['regular','regular-confirmed','regular-unverified-source',src];
 }
@@ -66,7 +67,8 @@ function adjustCell(group,[category,status,basis,source],delta){
 }
 function verifySourceAndDecision(row,batch){
   const m=row[9],x=m.extra,a=x.hiddenAudit;
-  assert.equal(x.sourceZipSha256,batch.source.sha256);assert.equal(x.sourceBatch,batch.batch);assert.equal(x.originalRecord?.isHidden,true);
+  const sourceBinding=batch.source.kind==='json-file'?x.sourceFileSha256:x.sourceZipSha256;
+  assert.equal(sourceBinding,batch.source.sha256);assert.equal(x.sourceBatch,batch.batch);assert.equal(x.originalRecord?.isHidden,true);
   assert.equal(x.originalRecord?.panoId,row[0]);
   if(x.classificationPending){assert(!a&&!m.isHidden&&m.sourceType==='unknown');return 'pending-evidence';}
   assert(a?.policy===policy&&sha256.test(x.sdataResponseSha256)&&a.providerPresent===true&&Object.hasOwn(a,'providerCode'),`Missing own-response evidence: ${row[0]}`);
@@ -79,7 +81,9 @@ async function readPreviousPrimaries(revision,batch,prior,audit,notes){
   const details=batch.mergedObservations??[];assert.equal(details.length,batch.merged);
   if(!details.length)return new Map();
   assert(/^[0-9a-f]{40}$/.test(revision??''),'A full baseline Git commit is required for source overlaps');
-  const git=(args,options={})=>execFileSync('git',args,{cwd:root,maxBuffer:64*1024**2,...options});
+   // Canonical shards are capped below 90 MiB; allow the full verified blob plus
+   // modest framing overhead instead of failing on otherwise-valid >64 MiB files.
+   const git=(args,options={})=>execFileSync('git',args,{cwd:root,maxBuffer:128*1024**2,...options});
   const at=rel=>JSON.parse(git(['cat-file','blob',`${revision}:${rel}`]));
   assert.deepEqual(at('config/release-notes.json'),notes);assert.deepEqual(at('config/streetview-audit.json'),audit);
   const base=at('data/catalog.json');assert.equal(base.total,batch.archive.before);
@@ -192,7 +196,7 @@ async function main(){
   validatePublicAudit(audit,total);assert.equal(audit.catalog.byCategory.hidden,receipt.hiddenCount);
   const changed=(batch.mergedObservations??[]).filter(d=>d.previous.category!==d.current.category);
   const changes=[`${batch.source.name} 共 ${uploads.files} 个来源文件、${n(batch.original)} 个唯一百度 panoid。${n(batch.added)} 个新主键按自身 BD-09 坐标归入 ${Object.values(batch.byCity).filter(c=>c.added>0).length} 城；${n(batch.merged)} 条追加到已有主键，不重复计点。${batch.pendingCity?`另有 ${n(batch.pendingCity)} 条未唯一命中城市面，保留原件和证据，不计入归档。`:'无城市待定记录。'}`,
-    `新增主键的四字段结论：隐藏 ${n(newCounts.hidden)}、时光机 ${n(newCounts['time-machine'])}、字段混合 ${n(newCounts['unknown-mixed'])}、缺证 ${n(newCounts['pending-evidence'])}。隐藏和时光机按国内发布策略进入查看器，混合和缺证保留在归档，不当作隐藏发布。`,
+     `新增主键的四字段结论：隐藏 ${n(newCounts.hidden)}、时光机 ${n(newCounts['time-machine'])}、字段混合 ${n(newCounts['unknown-mixed'])}、缺证 ${n(newCounts['pending-evidence'])}。记录保留在仓库归档；当前网站只展示数据报告，不托管任何街景点位分片。`,
     ...(changed.length?[`另有 ${n(changed.length)} 个既有主键按同 ID 成功响应更正分类，不计入上述新增：${changed.map(d=>`${batch.byCity[d.city].name} ${d.previous.category} → ${d.current.category}`).join('；')}。原件、坐标、日期及此前来源均保留。`]:[]),
     `归档合计 ${n(total)} 条、${seenCities.size} 个集合；${n(receipt.hiddenCount)} 条确认隐藏，已按归档实际城市核验 ID 指纹。该总量不是网站托管数量。`];
   const cityAdditions=Object.entries(batch.byCity).sort(([a],[b])=>a.localeCompare(b)).map(([id,{name,added,merged}])=>({id,name,added,merged}));

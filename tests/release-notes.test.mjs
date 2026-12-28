@@ -76,7 +76,7 @@ test('release notes are versioned, ordered, and shipped with the site', async ()
   assert.equal(intake13.evidence.pendingReasons['not-requested-after-stop:unclassified-business-error:400'],109360);
   const dec14=notes.releases.find(r=>r.version==='1.22.0');
   const intake14=JSON.parse(await readFile(path.join(root,'data/imports/intake-1214.json'),'utf8'));
-  assert.equal(notes.current.version,'1.27.0');
+  assert.equal(notes.current.version,'1.29.0');
   assert.equal(intake14.source.name,'12.14.zip');
   assert.equal(intake14.source.sha256,'610070aa1567972ce58445daf982740e0a7a4890ed3c4abd5011e7aa72e0a16d');
   assert.equal(intake14.original,72543);assert.equal(intake14.archived,72543);assert.equal(intake14.added,72543);
@@ -116,18 +116,21 @@ test('release notes are versioned, ordered, and shipped with the site', async ()
   assert.equal(notes.current.hiddenPolicy.hiddenCount,auditReceipt.hiddenCount);
   assert.equal(notes.current.hiddenPolicy.idsSha256,auditReceipt.idsSha256);
   assert.equal(notes.current.hiddenPolicy.auditedTargets,auditReceipt.auditedTargets);
-  assert.equal(auditReceipt.recentBatches[0].name,'baidu-090-0012-HD-crawler-results.zip');
-  assert.equal(auditReceipt.recentBatches[0].sha256,'a9a413619fa4ac42d85b924ed9f934c21a01ab44e526375341a13771f6826aed');
-  assert.equal(auditReceipt.recentBatches[0].count,7098);
-  assert.equal(auditReceipt.recentBatches[0].verdicts.hidden,1433);
-  assert.equal(auditReceipt.recentBatches[1].name,'12.20.zip + 12.21.zip');
+  assert.equal(auditReceipt.recentBatches[0].name,'补爬-待城市复核.json');
+  assert.equal(auditReceipt.recentBatches[0].sha256,JSON.parse(await readFile(path.join(root,'data/imports/intake-1229.json'),'utf8')).source.sha256);
+   assert.equal(auditReceipt.recentBatches[0].count,162);
+   const currentIntake=JSON.parse(await readFile(path.join(root,'data/imports/intake-1229.json'),'utf8'));
+
+   assert.equal(auditReceipt.recentBatches[0].verdicts.hidden,currentIntake.evidence.inputVerdicts.hidden);
+   assert.equal(auditReceipt.recentBatches[1].name,'补爬.json');assert.equal(auditReceipt.recentBatches[1].sha256,'257acc1468c598fb108a6ebfec9d3f4687b578d4147def9d0b8a73e4899f6089');assert.equal(auditReceipt.recentBatches[1].count,526531);
+   assert.deepEqual(auditReceipt.recentBatches[1].verdicts,{hidden:115837,'time-machine':7719,'unknown-mixed':258995,'pending-evidence':143980});
+  assert.equal(auditReceipt.recentBatches[2].name,'baidu-090-0012-HD-crawler-results.zip');
   assert.equal(policy.version,'1.11.0'); assert.deepEqual(policy.cityAdditions,[]);
   assert.equal(policy.hiddenPolicy.hiddenCount,344388); assert.equal(policy.hiddenPolicy.changed,265060);
   assert.equal(policy.hiddenPolicy.idsSha256,'8fb69883b7a5c40ac635bddb2e177128d070da6da650f425ea27930d201518d8');
   assert.equal(policy.auditCounts.catalog.byCategory.hidden,policy.hiddenPolicy.hiddenCount);
-    const newestReceipt=JSON.parse(await readFile(path.join(root,'data/imports/intake-1222.json'),'utf8'));
-    assert.equal(auditReceipt.hiddenCount,2732077+newestReceipt.evidence.addedVerdicts.hidden+newestReceipt.existingPrimaryHiddenGained-newestReceipt.hiddenRemoved);
-    assert.equal(currentAudit.catalog.byCategory.hidden,auditReceipt.hiddenCount);
+   assert.equal(auditReceipt.hiddenCount,2807135);
+   assert.equal(currentAudit.catalog.byCategory.hidden,auditReceipt.hiddenCount);
   const fullPackage = notes.releases.find(r=>r.version==='1.12.0');
   assert.equal(fullPackage.importCounts.packageRecords,1804031);
   assert.equal(fullPackage.importCounts.uniquePanoids,1467194);
@@ -212,7 +215,7 @@ test('release notes are versioned, ordered, and shipped with the site', async ()
   assert.match(script, /loadBlueCityManifest/);
   assert.doesNotMatch(script, /blue-dots-osm\/county-matched-manifest\.json/);
   assert.doesNotMatch(script, /combinedReportTotal|national-catalog/);
-  assert.match(html, /分类分别列出/);
+  assert.match(html, /报告展示国内选定城市的归档主记录分类/);
 });
 
 test('blue-dot loader detects plain JSON as well as gzip shards', async () => {

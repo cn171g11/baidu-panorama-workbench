@@ -66,12 +66,12 @@ async function inputs(root) {
   const geometryBytes = await readFile(path.join(root, files.counties));
   return { root, cityId: HK, metadataBytes, geometryBytes, boundaryInfo: JSON.parse(metadataBytes) };
 }
-const confirmed = row => row[8] === 'baidu' && row[9]?.sourceType === 'hidden' && row[9].isHidden === true && row[9]?.extra?.sourceBatch !== 'baidu-crawler-20261217' &&
+const confirmed = row => row[8] === 'baidu' && row[9]?.sourceType === 'hidden' && row[9].isHidden === true && !['baidu-crawler-20261217', 'baidu-supplement-20261228'].includes(row[9]?.extra?.sourceBatch) &&
   row[9].extra?.hiddenAudit?.policy === 'sdata-four-field-2026-12-06' && row[9].extra.hiddenAudit.result === 'confirmed';
 async function genuineCohort() {
   const bytes = await readFile(path.join(REPO, 'data/baidu/810000/points-001.json'));
   // Keep this frozen 12.6 reviewed cohort separate from later confirmed-hidden imports.
-  const allRows = JSON.parse(bytes), rows = allRows.filter(row => confirmed(row) && row[9]?.extra?.sourceBatch !== 'baidu-crawler-20261217'), ids = rows.map(row => row[0]);
+  const allRows = JSON.parse(bytes), rows = allRows.filter(row => confirmed(row) && !['baidu-crawler-20261217', 'baidu-supplement-20261228'].includes(row[9]?.extra?.sourceBatch)), ids = rows.map(row => row[0]);
   const receipt = JSON.parse(await readFile(path.join(REPO, 'config/reviews/hidden-four-field-audit.json')));
   const allConfirmedIds = allRows.filter(row => row[8] === 'baidu' && row[9]?.sourceType === 'hidden' && row[9].isHidden === true && row[9]?.extra?.hiddenAudit?.policy === 'sdata-four-field-2026-12-06' && row[9].extra.hiddenAudit.result === 'confirmed').map(row => row[0]);
   assert.equal(verifyFourFieldCitySet(HK, allConfirmedIds, receipt), true);

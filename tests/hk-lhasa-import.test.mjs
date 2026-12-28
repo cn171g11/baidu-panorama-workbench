@@ -43,6 +43,16 @@ for(const spec of specs)test('Published-source archive '+spec.id+' supplements l
         assert.equal(spec.id,'540100');assert.equal(recent.length,1);assert.equal(normalized[9].sourceType,'regular');
         const expectedMeta={...normalized[9],sourceType:original[9].sourceType,extra:original[9].extra,observations:[...(normalized[9].observations??[]),...recent]};(original[9].isHidden===undefined?delete expectedMeta.isHidden:expectedMeta.isHidden=original[9].isHidden);
         assert.deepEqual(original,[...normalized.slice(0,9),expectedMeta],'Only the source-backed classification and observation may differ');
+      } else if(!archived&&original[9]?.extra?.hiddenAudit){
+        const audit=original[9].extra.hiddenAudit;
+        assert.equal(audit.policy,'sdata-four-field-2026-12-06');
+        assert.equal(audit.result,original[9].sourceType==='hidden'?'confirmed':original[9].sourceType==='time-machine'?'time-machine':'not-confirmed');
+        assert.equal(original[9].isHidden,audit.result==='confirmed');
+        assert.equal(audit.responseSha256,original[9].extra.sdataResponseSha256);
+        assert.match(original[9].extra.sdataResponseSha256,/^[a-f0-9]{64}$/);
+        const expectedMeta={...normalized[9],sourceType:original[9].sourceType,extra:{...normalized[9].extra,hiddenAudit:audit,sdataResponseSha256:original[9].extra.sdataResponseSha256}};
+        if(original[9].isHidden===undefined)delete expectedMeta.isHidden;else expectedMeta.isHidden=original[9].isHidden;
+        assert.deepEqual(original,[...normalized.slice(0,9),expectedMeta],'Only the same-panoid four-field classification overlay may differ from the source-backed fields');
       } else assert.deepEqual(original,normalized,'Imported source + local supplement fields must be exactly retained');
     }else local++;
   }assert(n<=75000);}

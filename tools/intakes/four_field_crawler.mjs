@@ -14,6 +14,8 @@ import { validateRows } from '../../city-viewer/js/metadata.js';
 import { convertCoordinate } from '../../city-viewer/js/coordinates.js';
 import { panoidCaptured } from '../../city-viewer/js/panoid-time.js';
 import { mergeObservation,primaryState,sourceFingerprint } from './source_observation.mjs';
+import { protectedDecision } from '../hidden_review_protections.mjs';
+import { binzhouSourceIds } from '../audit_uploaded_streetview.mjs';
 import { categoryFor } from '../../city-viewer/js/classification.js';
 import { prepareCountyMatcher } from '../counties/geometry.mjs';
 import { loadVerifiedParentComponent } from '../counties/verified-parent-component.mjs';
@@ -47,6 +49,10 @@ function baseState(){
 }
 function* entries(zipFile){
   const bytes=fs.readFileSync(zipFile);assert.equal(bytes.length,spec.zipBytes);assert.equal(hash(bytes),zipSha);
+  if(spec.sourceKind==='json-file'){
+    const records=JSON.parse(bytes.toString('utf8'));assert(Array.isArray(records),'Direct JSON intake must contain a top-level record array');
+    yield {name:zipName,bytes:bytes.length,sha256:hash(bytes),records};return;
+  }
   const e=bytes.lastIndexOf(Buffer.from('504b0506','hex'));assert(e>=0);assert.equal(bytes.readUInt16LE(e+10),memberCount);
   let p=bytes.readUInt32LE(e+16);const names=new Set();
   for(let i=0;i<memberCount;i++){
@@ -135,15 +141,17 @@ async function prepare(zipFile){
   const oldPending=new Set(spec.oldPendingCodes.flatMap(k=>load(`data/imports/intake-${k}-pending.json`).records.map(r=>r.panoid)));let merged=0;
   const db=new DatabaseSync(run+'/input.sqlite');db.exec(`PRAGMA journal_mode=OFF;PRAGMA synchronous=OFF;PRAGMA cache_size=-4096;
     CREATE TABLE input(id TEXT PRIMARY KEY,seq INTEGER UNIQUE,name TEXT,idx INTEGER,lng REAL,lat REAL,raw TEXT,owner TEXT,city TEXT,assignment TEXT,e TEXT,newrow TEXT);`);
+  let sourceIndexes=null;
+  if(spec.sourceIndicesFile){assert.equal((await fileFingerprint(spec.sourceIndicesFile)).sha256,spec.sourceIndicesSha256);sourceIndexes=new Map();for(const line of fs.readFileSync(spec.sourceIndicesFile,'utf8').split('\n'))if(line){const item=JSON.parse(line);assert(/^[\x21-\x7e]{1,256}$/.test(item.panoid)&&Number.isSafeInteger(item.sourceRecordIndex)&&item.sourceRecordIndex>0&&!sourceIndexes.has(item.panoid));sourceIndexes.set(item.panoid,item.sourceRecordIndex);}}
   const insert=db.prepare('INSERT INTO input(id,seq,name,idx,lng,lat,raw,owner) VALUES(?,?,?,?,?,?,?,?)');const members=[],ids=[];let seq=0,earliest=null,latest=null;
   for(const f of entries(zipFile)){db.exec('BEGIN');for(const [i,r]of f.records.entries()){
     assert.match(r.id,/^\d{25}[A-Za-z0-9]{2}$/);assert.equal(r.id,r.sid);assert.equal(r.id,r.panoId);assert.equal(r.source,'baidu');assert.equal(r.isHidden,true);assert.equal(r.sourceType,'hidden');
     assert.equal(r.capture,r.id.slice(10,25));const d=panoidCaptured(r.id);assert(d);if(earliest===null||d<earliest)earliest=d;if(latest===null||d>latest)latest=d;
     assert.deepEqual(mcToBd09(r.x,r.y),[r.lng,r.lat],r.id);const old=owner.get(r.id)?.city??null;if(old)merged++;assert(!oldPending.has(r.id));
-    insert.run(r.id,++seq,f.name,i+1,r.lng,r.lat,JSON.stringify(r),old);ids.push(r.id);
-  }db.exec('COMMIT');members.push({name:f.name,bytes:f.bytes,sha256:f.sha256,inputRecords:f.records.length});}
-  owners.close();assert.equal(seq,inputCount);assert.equal(merged,spec.expectedMerges);assert.equal(idDigest(ids),idSha);const mapping=await locate(db);db.close();
-  save(run+'/prepared.json',{zip:{name:zipName,sha256:zipSha,bytes:spec.zipBytes},catalogSha,baseSignature,members,inputRecords:seq,sourceIdsSha256:idSha,insideZipDuplicates:0,exactArchivePrimaryHits:merged,sourceCoordinateExactMatches:seq,sourceCaptureExactMatches:seq,encodedRangeWithoutTimezone:[earliest,latest],boundaryManifestSha256:boundarySha,mapping});
+     const sourceIndex=sourceIndexes?.get(r.id)??i+1;insert.run(r.id,++seq,f.name,sourceIndex,r.lng,r.lat,JSON.stringify(r),old);ids.push(r.id);
+  }db.exec('COMMIT');members.push({name:f.name,bytes:f.bytes,sha256:f.sha256,inputRecords:f.records.length,...(spec.sourceOrigin?{sourceOriginName:spec.sourceOrigin.name,sourceOriginSha256:spec.sourceOrigin.sha256}:{})});}
+   owners.close();assert.equal(seq,inputCount);if(sourceIndexes)assert.equal(sourceIndexes.size,seq,'Source-index sidecar count differs');assert.equal(merged,spec.expectedMerges);assert.equal(idDigest(ids),idSha);const mapping=await locate(db);db.close();
+   save(run+'/prepared.json',{zip:{name:zipName,sha256:zipSha,bytes:spec.zipBytes,kind:spec.sourceKind??'zip',...(spec.sourceOrigin?{sourceOrigin:spec.sourceOrigin}:{}),...(spec.sourceIndicesSha256?{sourceIndicesSha256:spec.sourceIndicesSha256}:{})},catalogSha,baseSignature,members,inputRecords:seq,sourceIdsSha256:idSha,insideZipDuplicates:0,exactArchivePrimaryHits:merged,sourceCoordinateExactMatches:seq,sourceCaptureExactMatches:seq,encodedRangeWithoutTimezone:[earliest,latest],boundaryManifestSha256:boundarySha,mapping});
   console.log(JSON.stringify({run,records:seq,primaryHits:merged,cities:Object.keys(mapping.byCity).length,methods:mapping.methods,earliest,latest}));
 }
 function rawFile(d){
@@ -172,9 +180,9 @@ async function verifyRevision(file){
 }
 async function bindEvidence(db){
   assert(/^[a-f0-9]{64}$/.test(spec.manifestSha)&&/^[a-f0-9]{64}$/.test(spec.decisionsSha),'Evidence handoff not pinned');const root=evidenceRoot,file=root+'/decisions.jsonl',manifest=load(root+'/manifest.json',spec.manifestSha);assert.equal(manifest.archiveSha256,zipSha);assert.equal(manifest.targetIdsSha256,idSha);assert.equal(manifest.decisionsSha256,spec.decisionsSha);const info=await fileFingerprint(file);assert.equal(manifest.decisionsSha256,info.sha256,'Decision file hash');
-  const store=db.prepare('UPDATE input SET e=? WHERE id=? AND e IS NULL');db.exec('BEGIN');let count=0;
+  const store=db.prepare('UPDATE input SET e=? WHERE id=? AND e IS NULL'),getSourceIndex=db.prepare('SELECT idx FROM input WHERE id=?');db.exec('BEGIN');let count=0;
   for await(const line of createInterface({input:fs.createReadStream(file,{encoding:'utf8'}),crlfDelay:Infinity})){assert(line&&Buffer.byteLength(line)<32768);const d=JSON.parse(line);
-    assert.match(d.panoid,/^\d{25}[A-Za-z0-9]{2}$/);assert(['verified','pending'].includes(d.status));
+     assert.match(d.panoid,/^\d{25}[A-Za-z0-9]{2}$/);assert(['verified','pending'].includes(d.status));const target=getSourceIndex.get(d.panoid);assert(target,'Evidence decision target is absent from the source roster');if(d.sourceRecordIndex!==undefined)assert.equal(target.idx,d.sourceRecordIndex,'Evidence decision source line mismatch '+d.panoid);
     if(d.status==='pending'){assert.equal(d.verdict,null);assert(typeof d.reason==='string'&&d.reason.length>0);}
     else{assert(['hidden','time-machine','unknown'].includes(d.verdict));assert(Number.isFinite(Date.parse(d.fetchedAt)));assert.equal(typeof d.providerPresent,'boolean');}
     if(d.rawShard!=null)rawFile(d);else assert.equal(d.status,'pending');
@@ -195,8 +203,10 @@ async function bindEvidence(db){
 function canonical(t,s,d){
   const raw=JSON.parse(t.raw),a=JSON.parse(t.assignment),verified=d.status==='verified',category=verified?d.verdict:'unknown';
   const assignment=a.method==='existing-owner'?{id:a.id,adcode:a.id,name:a.name,province:a.province,method:a.method,distance:null,distanceUnit:'m',source:`archive-primary-key#${baseSignature}`,spatialCheck:a.geo}: a.method==='inside-hk-reviewed-component'?{id:a.id,adcode:a.id,name:a.name,province:a.province,method:a.method,distance:0,distanceUnit:'m',source:`${a.boundaryFile}#${a.boundarySha256}; BD09->WGS84; reviewed HK component; OSM county ${a.countyId}`,administrativeArea:{source:'OpenStreetMap',match:'matched',level:'county',cityId:a.id,countyId:a.countyId,countyName:a.countyName,osmRelationId:a.hkRelationId,boundaryDate:a.boundaryDate,partialParent:{mode:'partial-native-component',receiptId:'hk-r913110-component-11-v1',parentRelationId:'913110',componentIndex:11}}}:{id:a.id,adcode:a.id,name:a.name,province:a.province,method:a.method,distance:0,distanceUnit:'m',source:`${a.boundaryFile}#${a.boundarySha256}; ${a.method==='inside-osm-parent'?'BD09->WGS84; OSM':'BD09->GCJ02; DataV'}`};
-  const extra={originalRecord:raw,sourceBatch:batch,crawlerSource:s.name,sourceZipSha256:zipSha,sourceRecordIndex:t.idx,inputCoordinateSystem:'BD-09',vehicleId:'090-'+s.name.slice(15,17)};
-  assert.match(s.name,memberPattern);assert.equal(extra.vehicleId,'090-'+memberPattern.exec(s.name)[1]);
+  const sourceIdBinding=spec.sourceKind==='json-file'?{sourceFileSha256:zipSha}:{sourceZipSha256:zipSha};
+  const vehicleId=spec.noVehicleId?null:'090-'+s.name.slice(15,17);
+   const extra={originalRecord:raw,sourceBatch:batch,crawlerSource:s.name,...sourceIdBinding,...(spec.sourceOrigin?{sourceOrigin:{name:spec.sourceOrigin.name,sha256:spec.sourceOrigin.sha256}}:{}),sourceRecordIndex:t.idx,inputCoordinateSystem:'BD-09',...(vehicleId?{vehicleId}:{})};
+  assert.match(s.name,memberPattern);if(spec.noVehicleId)assert(!Object.hasOwn(extra,'vehicleId'));else assert.equal(extra.vehicleId,'090-'+memberPattern.exec(s.name)[1]);
   if(verified){extra.hiddenAudit={policy,result:category==='hidden'?'confirmed':category==='time-machine'?'time-machine':'not-confirmed',auditedAt:d.fetchedAt,fields:d.counts,providerPresent:d.providerPresent,providerCode:d.provider};extra.sdataResponseSha256=d.responseSha256;}
   else{extra.classificationPending={policy,reason:d.reason,...(d.fetchedAt?{attemptedAt:d.fetchedAt}:{}),...(d.responseSha256?{responseSha256:d.responseSha256}:{}),...(!spec.historicalSchema?{requestCount:d.requestCount??null,lastAttemptAt:d.lastAttemptAt??null}:{})};}
   const m={source:'baidu',sourceType:category,isHidden:category==='hidden',sourceFile:s.name,sourceId:`${s.name}@${s.sha256}`,originalMetadataOnly:true,cityAssignment:assignment,links:[],extra,
@@ -218,7 +228,8 @@ async function stage(r,reuseArg=null){
   const run=runPath(r),p=load(run+'/prepared.json');assert.equal(p.sourceIdsSha256,idSha);assert(!fs.existsSync(run+'/stage'));assert(!fs.existsSync(run+'/plan.json'));
   let reuse=null;
   if(reuseArg){const prior=runPath(reuseArg);assert(spec.priorEvidence&&prior!==run&&!fs.existsSync(prior+'/applied.json'));const plan=load(prior+'/plan.json'),checked=load(prior+'/verified-stage.json');assert.equal(plan.baseCatalogSha256,catalogSha);assert.equal(checked.planSha256,(await fileFingerprint(prior+'/plan.json')).sha256);assert(checked.verified&&!checked.applied);const receipt=load(prior+'/stage/'+receiptRel),cat=load(prior+'/stage/catalog.json');assert.equal(receipt.evidence.decisionsSha256,spec.priorEvidence.decisionsSha);reuse={prior,receipt,cities:new Map(cat.collections.map(c=>[c.id,c])),files:plan.files.filter(f=>f.rel.startsWith('baidu/'))};}
-  const {catalog,validation}=baseState(),baseCount=catalog.total,descs=new Map(validation.files.map(f=>[f.path,f])),byId=new Map(catalog.collections.map(c=>[c.id,c]));
+     const {catalog,validation}=baseState(),baseCount=catalog.total,descs=new Map(validation.files.map(f=>[f.path,f])),byId=new Map(catalog.collections.map(c=>[c.id,c]));
+     const binzhouHiddenIds=spec.binzhouSource?new Set((await binzhouSourceIds(spec.binzhouSource)).ids):null;
   const db=new DatabaseSync(run+'/input.sqlite');db.exec('PRAGMA journal_mode=OFF;PRAGMA synchronous=OFF;PRAGMA cache_size=-16384;PRAGMA temp_store=FILE');
   if(spec.historicalSchema&&!db.prepare('PRAGMA table_info(input)').all().some(c=>c.name==='owner'))db.exec('ALTER TABLE input ADD COLUMN owner TEXT');const audit=await bindEvidence(db);console.log('Evidence reverified',audit);
   const src=new Map(p.members.map(s=>[s.name,{...s,sourceHidden:s.inputRecords,sourceDiagnostics:newDiagnostics(),archived:0,pendingOwner:0,verdicts:counts(),archivedVerdicts:counts(),confirmed:[],archivedConfirmed:[]}]));
@@ -254,7 +265,7 @@ async function stage(r,reuseArg=null){
     function seal(advance=false){if(!w)return;const q=w.finish(),before=descs.get(rel)?.sha256??null;if(before===null){assert(!fs.existsSync('data/'+rel));c.files.push(rel);}files.push({rel,before,after:q.sha256,bytes:q.bytes,count:q.count,bounds:q.bounds});if(advance)index++;w=null;}
     const inBounds=(b,lng,lat)=>Array.isArray(b)&&lng>=b[0]-0.05&&lng<=b[2]+0.05&&lat>=b[1]-0.05&&lat<=b[3]+0.05;
     const pendingHere=()=>[...mergedCandidates.values()].filter(v=>v.t.city===id);
-    const mergeOne=(row,raw)=>{const candidate=mergedCandidates.get(row[0]);if(!candidate)return raw;const {t,variant,sourceSha}=candidate;assert.equal(t.owner,id);const {newRaw,detail}=mergeObservation(row,raw,variant,t,sourceSha);validateRows([row]);add(duplicates,detail.duplicateKind);const cstat=byCity[id];cstat.mergedPrimaryBefore.push({panoid:t.id,...detail.previous});cstat.mergedPrimaryAfter.push({panoid:t.id,...detail.current});mergedObservations.push(detail);mergedCandidates.delete(row[0]);return newRaw;};
+     const mergeOne=(row,raw)=>{const candidate=mergedCandidates.get(row[0]);if(!candidate)return raw;const {t,variant,sourceSha}=candidate;assert.equal(t.owner,id);const protectedPrimary=Boolean(protectedDecision(row,id,binzhouHiddenIds));const {newRaw,detail}=mergeObservation(row,raw,variant,t,sourceSha,{protectedPrimary});validateRows([row]);add(duplicates,detail.duplicateKind);const cstat=byCity[id];cstat.mergedPrimaryBefore.push({panoid:t.id,...detail.previous});cstat.mergedPrimaryAfter.push({panoid:t.id,...detail.current});mergedObservations.push(detail);mergedCandidates.delete(row[0]);return newRaw;};
     let appended=false;
     function appendNew(){assert(!appended);appended=true;for(const t of rowsFor.iterate(id)){if(!w)open();const rowText=JSON.stringify(canonical(t,src.get(t.name),JSON.parse(t.e)));w.row(rowText,t.lng,t.lat);c.bounds=joinBox(c.bounds,pointBox(t.lng,t.lat));if(w.count===cap)seal(true);}}
     // A merge target may sit in any shard, not just the partially filled last one. Rewrite exactly
@@ -281,17 +292,17 @@ async function stage(r,reuseArg=null){
   }
   assert.equal(mergedCandidates.size,0,'Expected registered owner was not found in affected last shards; refusing to add a competing primary');assert.equal(mergedObservations.length,p.exactArchivePrimaryHits);
   const recorded=p.inputRecords-pending.length,merged=mergedObservations.length,publishedTotal=recorded-merged;catalog.total+=publishedTotal;catalog.updatedAt=new Date().toISOString();assert.equal(catalog.total,catalog.collections.reduce((n,c)=>n+c.count,0));
-  const sum=catalog.importSummary;for(const s of src.values()){const matched=mergedObservations.filter(o=>o.sourceFile===s.name);const exact=matched.filter(o=>o.duplicateKind==='exactDuplicates').length;sum.files.push({name:s.name,bytes:s.bytes,sha256:s.sha256,sourceBatch:batch,inputCoordinateSystem:'BD-09',sourceZip:zipName,sourceZipSha256:zipSha,inputRecords:s.inputRecords,rawRecords:s.archived,uniquePanoids:s.archived-matched.length,exactDuplicates:exact,differingDuplicates:matched.length-exact,invalidRecords:0,existingIds:matched.length,pendingRecords:s.pendingOwner});if(!spec.historicalSchema){s.added=s.archived-matched.length;s.merged=matched.length;s.exactDuplicates=exact;s.differingDuplicates=matched.length-exact;}}
+    const sum=catalog.importSummary,sourceBinding={...(spec.sourceKind==='json-file'?{sourceFile:zipName,sourceFileSha256:zipSha}:{sourceZip:zipName,sourceZipSha256:zipSha}),...(spec.sourceOrigin?{sourceOrigin:spec.sourceOrigin}:{})};for(const s of src.values()){const matched=mergedObservations.filter(o=>o.sourceFile===s.name);const exact=matched.filter(o=>o.duplicateKind==='exactDuplicates').length;sum.files.push({name:s.name,bytes:s.bytes,sha256:s.sha256,sourceBatch:batch,inputCoordinateSystem:'BD-09',...sourceBinding,inputRecords:s.inputRecords,rawRecords:s.archived,uniquePanoids:s.archived-matched.length,exactDuplicates:exact,differingDuplicates:matched.length-exact,invalidRecords:0,existingIds:matched.length,pendingRecords:s.pendingOwner});if(!spec.historicalSchema){s.added=s.archived-matched.length;s.merged=matched.length;s.exactDuplicates=exact;s.differingDuplicates=matched.length-exact;}}
   sum.sourceFiles+=src.size;sum.uniquePanoids+=publishedTotal;sum.rawRecords+=recorded;sum.exactDuplicates+=duplicates.exactDuplicates;sum.differingDuplicates+=duplicates.differingDuplicates;assert.equal(catalog.total,sum.uniquePanoids);assert.equal(sum.rawRecords,sum.uniquePanoids+sum.exactDuplicates+sum.differingDuplicates+sum.invalidRecords);assert.equal(sum.files.length,sum.sourceFiles);
   const all=[],inside=[];for(const s of src.values()){all.push(...s.confirmed);inside.push(...s.archivedConfirmed);s.confirmedIdsSha256=idDigest(s.confirmed);s.archivedConfirmedIdsSha256=idDigest(s.archivedConfirmed);delete s.confirmed;delete s.archivedConfirmed;}
   fs.writeFileSync(run+'/confirmed-ids.txt',all.sort().map(id=>id+'\n').join(''),{flag:'wx'});fs.writeFileSync(run+'/added-hidden-ids.txt',addedHidden.sort().map(id=>id+'\n').join(''),{flag:'wx'});
   const hiddenRows=db.prepare("SELECT name,idx,id,city FROM input WHERE json_extract(e,'$.status')='verified' AND json_extract(e,'$.verdict')='hidden' ORDER BY name,idx").all();
   const hiddenTsv=makeHiddenTsv(hiddenRows);fs.writeFileSync(run+'/confirmed-hidden-by-member.tsv',hiddenTsv,{flag:'wx'});
-  const receipt={schemaVersion:1,batch,source:p.zip,confirmedIndex:{encoding:'UTF-8 TSV: member, 1-based sourceRecordIndex, panoid, archive city or unassigned; ordered by member then index; LF, with header',records:hiddenRows.length,sha256:hash(hiddenTsv)},members:[...src.values()],original:p.inputRecords,archived:recorded,added:publishedTotal,merged,duplicateInInput:0,pendingCity:pending.length,
+    const receipt={schemaVersion:1,batch,source:{...p.zip,...(spec.sourceKind==='json-file'?{kind:'json-file'}:{kind:'zip'}),...(spec.sourceOrigin?{origin:spec.sourceOrigin}:{})},confirmedIndex:{encoding:'UTF-8 TSV: member, 1-based sourceRecordIndex, panoid, archive city or unassigned; ordered by member then index; LF, with header',records:hiddenRows.length,sha256:hash(hiddenTsv)},members:[...src.values()],original:p.inputRecords,archived:recorded,added:publishedTotal,merged,duplicateInInput:0,pendingCity:pending.length,
     inputIdsSha256:idSha,evidence:{...audit,policy,providerRule:'Provider field present; value unrestricted',pendingReasons,inputVerdicts:totals,archivedVerdicts:archived,outsideArchiveVerdicts:pendingClass},confirmedInputIdsSha256:idDigest(all),addedHiddenIdsSha256:idDigest(addedHidden),hiddenRemoved:mergedObservations.filter(o=>o.previous.category==='hidden'&&o.current.category!=='hidden').length,
     geographicalEvidence:{datavManifestSha256:boundarySha,methods:p.mapping.methods,strictInteriorOnly:true,prefixGuess:false},archive:{before:baseCount,after:catalog.total,collections:catalog.collections.length,shards:catalog.collections.reduce((n,c)=>n+c.files.length,0),writtenShards:files.map(f=>f.rel)},byCity};
   if(!spec.historicalSchema){Object.assign(receipt.evidence,{addedVerdicts:addedCounts,mergedVerdicts:mergedCounts});Object.assign(receipt,{...duplicates,archivedConfirmedIdsSha256:idDigest(inside),addedTimeMachineIdsSha256:idDigest(addedTime),mergedObservations,mergedExistingIdsSha256:idDigest(mergedObservations.map(o=>o.panoid)),existingPrimaryHiddenGained:mergedObservations.filter(o=>o.previous.category!=='hidden'&&o.current.category==='hidden').length,existingPrimaryTimeMachineGained:mergedObservations.filter(o=>o.previous.category!=='time-machine'&&o.current.category==='time-machine').length});}
-  const metadata={[receiptRel]:receipt,[pendingRel]:{schemaVersion:1,sourceZip:zipName,sourceZipSha256:zipSha,reason:'No unique strict city polygon or exact archive key. Not included in any collection.',datavBoundaryManifestSha256:boundarySha,records:pending},'imports/source-summary.json':{schemaVersion:1,provider:'baidu',...sum},'catalog.json':catalog};
+   const metadata={[receiptRel]:receipt,[pendingRel]:{schemaVersion:1,...sourceBinding,reason:'No unique strict city polygon or exact archive key. Not included in any collection.',datavBoundaryManifestSha256:boundarySha,records:pending},'imports/source-summary.json':{schemaVersion:1,provider:'baidu',...sum},'catalog.json':catalog};
   for(const[rel,v]of Object.entries(metadata)){const dst=`${run}/stage/${rel}`;save(dst,v);const q=await fileFingerprint(dst);files.push({rel,before:fs.existsSync('data/'+rel)?(await fileFingerprint('data/'+rel)).sha256:null,after:q.sha256,bytes:q.bytes});}
   save(run+'/plan.json',{schemaVersion:1,baseCatalogSha256:catalogSha,baseSignature,files});db.close();console.log(JSON.stringify({run,added:publishedTotal,merged,ownerPending:pending.length,types:archived,shards:files.length-4,archive:receipt.archive}));
 }
@@ -322,7 +333,7 @@ async function verify(r){
       }
       const sourceRow=t.owner?row[9].observations.at(-1).variant:row,x=m.extra;assert(!seen.has(row[0]));seen.add(row[0]);assert.equal(t.city,cid);assert.equal(a.id,cid);
       assert.deepEqual(sourceRow.slice(0,9),[original.id,original.lng,original.lat,original.roadName,original.imageDate??'',original.heading??null,false,true,'baidu']);assert.deepEqual([sourceRow[1],sourceRow[2]],mcToBd09(m.x,m.y));
-      assert.deepEqual(x.originalRecord,original);assert.equal(original.isHidden,true);assert.equal(x.sourceBatch,batch);assert.equal(x.sourceZipSha256,zipSha);assert.equal(x.sourceRecordIndex,t.idx);assert.equal(x.vehicleId,'090-'+t.name.slice(15,17));assert.equal(m.sourceId,`${s.name}@${s.sha256}`);assert.equal(m.sourceFile,s.name);
+       assert.deepEqual(x.originalRecord,original);assert.equal(original.isHidden,true);assert.equal(x.sourceBatch,batch);assert.equal(spec.sourceKind==='json-file'?x.sourceFileSha256:x.sourceZipSha256,zipSha);assert.equal(x.sourceRecordIndex,t.idx);if(spec.noVehicleId)assert(!Object.hasOwn(x,'vehicleId'));else assert.equal(x.vehicleId,'090-'+t.name.slice(15,17));assert.equal(m.sourceId,`${s.name}@${s.sha256}`);assert.equal(m.sourceFile,s.name);
       assert.equal(m.cityAssignment.adcode,cid);assert.equal(m.cityAssignment.method,a.method);assert(m.cityAssignment.source.includes(a.method==='existing-owner'?baseSignature:a.boundarySha256));if(a.method==='existing-owner')assert.deepEqual(m.cityAssignment.spatialCheck,a.geo);assert.deepEqual(m.timeLine,original.timeLine);assert.equal(m.movementCount,original.movementCount);assert.equal(m.gapId,original.gapId);
       assert.equal(categoryFor(sourceRow),d.verdict??'unknown');assert.equal(m.sourceType,d.verdict??'unknown');assert.equal(m.isHidden,d.verdict==='hidden');validateRows([row]);
       if(d.status==='verified'){assert.equal(x.hiddenAudit.policy,policy);assert.equal(x.hiddenAudit.result,d.verdict==='hidden'?'confirmed':d.verdict==='time-machine'?'time-machine':'not-confirmed');assert.deepEqual(x.hiddenAudit.fields,d.counts);assert.deepEqual(x.hiddenAudit.providerCode,d.provider);assert.equal(x.hiddenAudit.providerPresent,d.providerPresent);assert.equal(x.hiddenAudit.auditedAt,d.fetchedAt);assert.equal(x.sdataResponseSha256,d.responseSha256);assert.deepEqual(m.verification.sdataFourField,{...d.counts,policy});assert(!x.classificationPending);}
@@ -362,5 +373,5 @@ async function listHidden(zipFile){
   assert.equal(seen.size,index.size);found.sort((a,b)=>a.name<b.name?-1:a.name>b.name?1:a.idx-b.idx);const text=makeHiddenTsv(found);assert.equal(hash(text),receipt.confirmedIndex.sha256);assert.equal(found.length,receipt.confirmedIndex.records);process.stdout.write(text);
 }
 const [cmd,arg]=args;
-if(cmd==='prepare')prepare(arg);else if(cmd==='stage')await stage(arg,args[2]);else if(cmd==='verify')await verify(arg);else if(cmd==='apply')await apply(arg);else if(cmd==='list-hidden')await listHidden(arg);else throw Error('Usage: prepare ZIP | stage RUN | verify RUN | apply RUN | list-hidden ZIP');
+if(cmd==='prepare')await prepare(arg);else if(cmd==='stage')await stage(arg,args[2]);else if(cmd==='verify')await verify(arg);else if(cmd==='apply')await apply(arg);else if(cmd==='list-hidden')await listHidden(arg);else throw Error('Usage: prepare ZIP | stage RUN | verify RUN | apply RUN | list-hidden ZIP');
 }

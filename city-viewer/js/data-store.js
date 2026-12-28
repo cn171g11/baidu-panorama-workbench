@@ -19,7 +19,29 @@ function validFlatShardCount(collection, maxRows) {
   return collection.files.length === Math.ceil(collection.count / maxRows);
 }
 
+export function validateArchiveReportCatalog(catalog) {
+  if (!catalog || catalog.schemaVersion !== 1 || catalog.provider !== 'baidu' || catalog.coordinateSystem !== 'BD-09' || catalog.reportOnly !== true) throw new Error('Invalid report-only archive catalog header');
+  const scope = catalog.reportScope;
+  if (scope?.scope !== 'selected-domestic-archive-primary' || !Number.isSafeInteger(scope.sourceArchiveRows) || scope.sourceArchiveRows < 0 || !Array.isArray(scope.selectedCities) || !Array.isArray(catalog.collections) || catalog.collections.length > 10000 || !Number.isSafeInteger(catalog.total) || catalog.total < 0 || catalog.total > scope.sourceArchiveRows) throw new Error('Invalid report-only archive scope');
+  if (catalog.importSummary !== undefined || catalog.assets !== undefined) throw new Error('Report-only catalog must not include full import or asset manifests');
+  const seen = new Set(); let total = 0;
+  for (const city of catalog.collections) {
+    if (!city || !ID_PATTERN.test(city.id) || !ID_PATTERN.test(city.adcode) || isArchiveOnlyCollection(city) || seen.has(city.id) || typeof city.name !== 'string' || !city.name.trim() || typeof city.province !== 'string' || !city.province.trim() || city.coordinateSystem !== 'BD-09' || !Number.isSafeInteger(city.count) || city.count < 0 || Object.hasOwn(city, 'files') || Object.hasOwn(city, 'counties')) throw new Error('Invalid report-only collection');
+    seen.add(city.id);
+    if (city.bounds !== null && (!Array.isArray(city.bounds) || city.bounds.length !== 4 || city.bounds.some(n => !Number.isFinite(n)))) throw new Error('Invalid report-only collection bounds');
+    const counts = city.displayCounts;
+    if (!counts || ['regular','hidden','timeMachine','unknown','total'].some(key => !Number.isSafeInteger(counts[key]) || counts[key] < 0) || counts.total !== city.count || counts.regular + counts.hidden + counts.timeMachine + counts.unknown !== counts.total) throw new Error('Invalid report-only display counts');
+    const capture = city.captureSummary;
+    if (!capture || ['source','panoid','unknown','total'].some(key => !Number.isSafeInteger(capture[key]) || capture[key] < 0) || capture.total !== city.count || capture.source + capture.panoid + capture.unknown !== capture.total || !(capture.earliest === null || typeof capture.earliest === 'string') || !(capture.latest === null || typeof capture.latest === 'string')) throw new Error('Invalid report-only capture summary');
+    total += city.count;
+  }
+  if (total !== catalog.total) throw new Error('Report-only catalog total mismatch');
+  if (scope.selectedCities.length !== seen.size || new Set(scope.selectedCities).size !== seen.size || scope.selectedCities.some(id => !seen.has(id))) throw new Error('Report-only city selection mismatch');
+  return catalog;
+}
+
 function assertCatalog(catalog) {
+  if (catalog?.reportOnly === true) return validateArchiveReportCatalog(catalog);
   if (!catalog || catalog.schemaVersion !== 1 || catalog.provider !== "baidu" || catalog.coordinateSystem !== "BD-09") throw new Error("Invalid Baidu catalog header");
   validateSummary(catalog.importSummary, 'catalog.importSummary');
   if (!(catalog.updatedAt === null || (typeof catalog.updatedAt === "string" && !Number.isNaN(Date.parse(catalog.updatedAt))))) throw new Error("Invalid catalog updatedAt");

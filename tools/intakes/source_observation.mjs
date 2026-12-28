@@ -12,7 +12,7 @@ export function primaryState(row){
   return {sourceType:m.sourceType??null,isHidden:m.isHidden??null,hiddenAuditResult:result,category:categoryFor(row),audited:Boolean(a),
     receiptVerdict:!a?'no-audit':result==='confirmed'||result==='time-machine'?result:'not-confirmed'};
 }
-export function mergeObservation(row,oldRaw,variant,t,sourceSha){
+export function mergeObservation(row,oldRaw,variant,t,sourceSha,{protectedPrimary=false}={}){
   assert.equal(row[0],t.id);assert.equal(variant[0],t.id);const m=row[9],incoming=variant[9],x=incoming.extra;
   const previous=primaryState(row),beforeHash=sha(oldRaw),rawSha256=sourceFingerprint(x.originalRecord),sourceId=incoming.sourceId;
   const ownerSource=m.extra?.originalRecord??m.originalRecord??row;
@@ -20,7 +20,7 @@ export function mergeObservation(row,oldRaw,variant,t,sourceSha){
   const duplicateKind=primaryOriginalRecordSha256===rawSha256?'exactDuplicates':'differingDuplicates';
   assert(!(m.observations??[]).some(o=>o.sourceId===sourceId));
   (m.observations??=[]).push({source:t.name,sourceFile:t.name,sourceId,rawSha256,variant});
-  if(x.hiddenAudit&&(!previous.audited||previous.category!==incoming.sourceType)){
+  if(!protectedPrimary&&x.hiddenAudit&&(!previous.audited||previous.category!==incoming.sourceType)){
     m.sourceType=incoming.sourceType;m.isHidden=incoming.isHidden;m.extra??={};
     m.extra.hiddenAudit={...x.hiddenAudit,responseSha256:x.sdataResponseSha256};m.extra.sdataResponseSha256=x.sdataResponseSha256;
   }

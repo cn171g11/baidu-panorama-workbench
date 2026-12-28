@@ -80,7 +80,7 @@ test('map uses local Leaflet host dependency and public OSM, never requires tile
   assert.match(map, /convertCoordinate/);
 });
 
-test('report counts only the published catalog and uses child-path assets', async () => {
+test('report counts the archive summary and uses child-path assets', async () => {
   const html = await read('city-viewer/report.html');
   const js = await read('city-viewer/js/report.js');
   assert.match(html, /\.\/css\/app\.css/);
@@ -92,11 +92,11 @@ test('report counts only the published catalog and uses child-path assets', asyn
   assert.match(js, /uniquePanoids/);
   assert.match(js, /exactDuplicates/);
   assert.doesNotMatch(js, /loadLocalRows|localStorage/i);
-  assert.match(html, /尚无已发布点位/);
+  assert.match(html, /尚无归档点位/);
   assert.match(html, /id="report-total" data-ready="false"/);
-  // The combined street + blue total is published once the blue city manifest is verified.
+  // The combined street + compact blue city-summary total is shown after verification.
   assert.match(js, /total\.dataset\.ready\s*=\s*'true'/);
-  assert.match(js, /已发布总点位/);
+  assert.match(js, /归档汇总/);
   assert.match(js, /小蓝点/);
 });
 

@@ -1,0 +1,537 @@
+{
+  "schemaVersion": 1,
+  "batch": "baidu-supplement-20261229-location-correction",
+  "source": {
+    "name": "补爬-待城市复核.json",
+    "sha256": "58b84fd7572f795dbd102b4f2bec172b3c937928ed5f8d7d753ed5c443902202",
+    "bytes": 88631,
+    "kind": "json-file",
+    "sourceOrigin": {
+      "name": "补爬.json",
+      "sha256": "257acc1468c598fb108a6ebfec9d3f4687b578d4147def9d0b8a73e4899f6089",
+      "bytes": 286697301
+    },
+    "sourceIndicesSha256": "10a8350a974a0ba6a4cbf97beeea4f9308fc85f6b9a961aaad5cc071ef241208",
+    "origin": {
+      "name": "补爬.json",
+      "sha256": "257acc1468c598fb108a6ebfec9d3f4687b578d4147def9d0b8a73e4899f6089",
+      "bytes": 286697301
+    }
+  },
+  "confirmedIndex": {
+    "encoding": "UTF-8 TSV: member, 1-based sourceRecordIndex, panoid, archive city or unassigned; ordered by member then index; LF, with header",
+    "records": 7,
+    "sha256": "0d7a7dec7d1339f39cb2a58688d8c4d5069f964022b9f78631ce6154aeaaf024"
+  },
+  "members": [
+    {
+      "name": "补爬-待城市复核.json",
+      "bytes": 88631,
+      "sha256": "58b84fd7572f795dbd102b4f2bec172b3c937928ed5f8d7d753ed5c443902202",
+      "inputRecords": 162,
+      "sourceOriginName": "补爬.json",
+      "sourceOriginSha256": "257acc1468c598fb108a6ebfec9d3f4687b578d4147def9d0b8a73e4899f6089",
+      "sourceHidden": 162,
+      "sourceDiagnostics": {
+        "rows": 162,
+        "metadataOnly": 162,
+        "sourceHidden": 162,
+        "timelineEmpty": 0,
+        "timelineSingle": 79,
+        "timelineMultiple": 83,
+        "timelineMissing": 0,
+        "movementZero": 93,
+        "movementPositive": 69,
+        "movementMissing": 0,
+        "movementInvalid": 0
+      },
+      "archived": 162,
+      "pendingOwner": 0,
+      "verdicts": {
+        "hidden": 7,
+        "time-machine": 4,
+        "unknown-mixed": 69,
+        "pending-evidence": 82
+      },
+      "archivedVerdicts": {
+        "hidden": 7,
+        "time-machine": 4,
+        "unknown-mixed": 69,
+        "pending-evidence": 82
+      },
+      "addedVerdicts": {
+        "hidden": 7,
+        "time-machine": 4,
+        "unknown-mixed": 69,
+        "pending-evidence": 82
+      },
+      "mergedVerdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "added": 162,
+      "merged": 0,
+      "exactDuplicates": 0,
+      "differingDuplicates": 0,
+      "confirmedIdsSha256": "cf6234cd8eaf594504ad7403eff91b35c9467bec4b8bf656f2c658f937234584",
+      "archivedConfirmedIdsSha256": "cf6234cd8eaf594504ad7403eff91b35c9467bec4b8bf656f2c658f937234584"
+    }
+  ],
+  "original": 162,
+  "archived": 162,
+  "added": 162,
+  "merged": 0,
+  "duplicateInInput": 0,
+  "pendingCity": 0,
+  "inputIdsSha256": "7303b752a3228f8349ff4c1d7e6fabdcab3a6b5fc74dff0d0d1edc3915069c2f",
+  "evidence": {
+    "decisionsSha256": "5b7804916e4313c1acb4f2ec5b85ff47a2dc1c84ef307debc7a16486eb52fb3b",
+    "uniqueSourceIds": 162,
+    "rawResponseFiles": 22,
+    "verified": 80,
+    "pending": 82,
+    "policy": "sdata-four-field-2026-12-06",
+    "providerRule": "Provider field present; value unrestricted",
+    "pendingReasons": {
+      "not-requested-after-stop:transient-network-budget": 82
+    },
+    "inputVerdicts": {
+      "hidden": 7,
+      "time-machine": 4,
+      "unknown-mixed": 69,
+      "pending-evidence": 82
+    },
+    "archivedVerdicts": {
+      "hidden": 7,
+      "time-machine": 4,
+      "unknown-mixed": 69,
+      "pending-evidence": 82
+    },
+    "outsideArchiveVerdicts": {
+      "hidden": 0,
+      "time-machine": 0,
+      "unknown-mixed": 0,
+      "pending-evidence": 0
+    },
+    "addedVerdicts": {
+      "hidden": 7,
+      "time-machine": 4,
+      "unknown-mixed": 69,
+      "pending-evidence": 82
+    },
+    "mergedVerdicts": {
+      "hidden": 0,
+      "time-machine": 0,
+      "unknown-mixed": 0,
+      "pending-evidence": 0
+    }
+  },
+  "confirmedInputIdsSha256": "cf6234cd8eaf594504ad7403eff91b35c9467bec4b8bf656f2c658f937234584",
+  "addedHiddenIdsSha256": "cf6234cd8eaf594504ad7403eff91b35c9467bec4b8bf656f2c658f937234584",
+  "hiddenRemoved": 0,
+  "geographicalEvidence": {
+    "datavManifestSha256": "dc7fc43bc831068cd309d1e850a9c0f5e35c94451ca70df718c30e6a2ccf4cac",
+    "methods": {
+      "inside-osm-parent": 162
+    },
+    "strictInteriorOnly": true,
+    "prefixGuess": false
+  },
+  "archive": {
+    "before": 23028348,
+    "after": 23028510,
+    "collections": 396,
+    "shards": 683,
+    "writtenShards": [
+      "baidu/131000/points-002.json",
+      "baidu/210200/points-001.json",
+      "baidu/310000/points-005.json",
+      "baidu/320500/points-002.json",
+      "baidu/320700/points-002.json",
+      "baidu/350200/points-002.json",
+      "baidu/371400/points-002.json",
+      "baidu/440300/points-002.json",
+      "baidu/440400/points-002.json",
+      "baidu/500000/points-004.json",
+      "baidu/520500/points-001.json",
+      "baidu/533100/points-002.json",
+      "baidu/620500/points-002.json"
+    ]
+  },
+  "byCity": {
+    "131000": {
+      "name": "廊坊市",
+      "added": 1,
+      "merged": 0,
+      "verdicts": {
+        "hidden": 1,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "typeCounts": {
+        "hidden": 1,
+        "time-machine": 0,
+        "unknown": 0
+      },
+      "mergedVerdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "mergedPrimaryBefore": [],
+      "mergedPrimaryAfter": [],
+      "before": 116409,
+      "after": 116410,
+      "addedHiddenIdsSha256": "083f6c6586a27ca6367cca0da53c7f6f8e610328c731f577499de3fc5f1262c3",
+      "addedTimeMachineIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "210200": {
+      "name": "大连市",
+      "added": 66,
+      "merged": 0,
+      "verdicts": {
+        "hidden": 0,
+        "time-machine": 4,
+        "unknown-mixed": 56,
+        "pending-evidence": 6
+      },
+      "typeCounts": {
+        "hidden": 0,
+        "time-machine": 4,
+        "unknown": 62
+      },
+      "mergedVerdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "mergedPrimaryBefore": [],
+      "mergedPrimaryAfter": [],
+      "before": 18259,
+      "after": 18325,
+      "addedHiddenIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "addedTimeMachineIdsSha256": "00ed4dc56e9534290c0025498e67027e864a3a14aad39c0ded64fe411f506d94"
+    },
+    "310000": {
+      "name": "上海市",
+      "added": 20,
+      "merged": 0,
+      "verdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 20
+      },
+      "typeCounts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown": 20
+      },
+      "mergedVerdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "mergedPrimaryBefore": [],
+      "mergedPrimaryAfter": [],
+      "before": 201634,
+      "after": 201654,
+      "addedHiddenIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "addedTimeMachineIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "320500": {
+      "name": "苏州市",
+      "added": 4,
+      "merged": 0,
+      "verdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 4
+      },
+      "typeCounts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown": 4
+      },
+      "mergedVerdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "mergedPrimaryBefore": [],
+      "mergedPrimaryAfter": [],
+      "before": 134108,
+      "after": 134112,
+      "addedHiddenIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "addedTimeMachineIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "320700": {
+      "name": "连云港市",
+      "added": 1,
+      "merged": 0,
+      "verdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 1
+      },
+      "typeCounts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown": 1
+      },
+      "mergedVerdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "mergedPrimaryBefore": [],
+      "mergedPrimaryAfter": [],
+      "before": 125472,
+      "after": 125473,
+      "addedHiddenIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "addedTimeMachineIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "350200": {
+      "name": "厦门市",
+      "added": 10,
+      "merged": 0,
+      "verdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 4,
+        "pending-evidence": 6
+      },
+      "typeCounts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown": 10
+      },
+      "mergedVerdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "mergedPrimaryBefore": [],
+      "mergedPrimaryAfter": [],
+      "before": 106152,
+      "after": 106162,
+      "addedHiddenIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "addedTimeMachineIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "371400": {
+      "name": "德州市",
+      "added": 12,
+      "merged": 0,
+      "verdicts": {
+        "hidden": 1,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 11
+      },
+      "typeCounts": {
+        "hidden": 1,
+        "time-machine": 0,
+        "unknown": 11
+      },
+      "mergedVerdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "mergedPrimaryBefore": [],
+      "mergedPrimaryAfter": [],
+      "before": 109771,
+      "after": 109783,
+      "addedHiddenIdsSha256": "b940226c48512a61ae5659c64a4bcd893277177eb01c4bc5e9d29fba2c61d232",
+      "addedTimeMachineIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "440300": {
+      "name": "深圳市",
+      "added": 5,
+      "merged": 0,
+      "verdicts": {
+        "hidden": 1,
+        "time-machine": 0,
+        "unknown-mixed": 4,
+        "pending-evidence": 0
+      },
+      "typeCounts": {
+        "hidden": 1,
+        "time-machine": 0,
+        "unknown": 4
+      },
+      "mergedVerdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "mergedPrimaryBefore": [],
+      "mergedPrimaryAfter": [],
+      "before": 121732,
+      "after": 121737,
+      "addedHiddenIdsSha256": "1b4307413750bc10dee9f78da894e42f2d8300acb9db6b1c5af25ce3865d1f43",
+      "addedTimeMachineIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "440400": {
+      "name": "珠海市",
+      "added": 5,
+      "merged": 0,
+      "verdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 5,
+        "pending-evidence": 0
+      },
+      "typeCounts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown": 5
+      },
+      "mergedVerdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "mergedPrimaryBefore": [],
+      "mergedPrimaryAfter": [],
+      "before": 131281,
+      "after": 131286,
+      "addedHiddenIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "addedTimeMachineIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "500000": {
+      "name": "重庆市",
+      "added": 4,
+      "merged": 0,
+      "verdicts": {
+        "hidden": 3,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 1
+      },
+      "typeCounts": {
+        "hidden": 3,
+        "time-machine": 0,
+        "unknown": 1
+      },
+      "mergedVerdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "mergedPrimaryBefore": [],
+      "mergedPrimaryAfter": [],
+      "before": 152852,
+      "after": 152856,
+      "addedHiddenIdsSha256": "2ae7820e26054435bff61d97677e0cb88bbf333f7c1fd831b81107d917c948d4",
+      "addedTimeMachineIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "520500": {
+      "name": "毕节市",
+      "added": 25,
+      "merged": 0,
+      "verdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 25
+      },
+      "typeCounts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown": 25
+      },
+      "mergedVerdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "mergedPrimaryBefore": [],
+      "mergedPrimaryAfter": [],
+      "before": 13621,
+      "after": 13646,
+      "addedHiddenIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "addedTimeMachineIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "533100": {
+      "name": "德宏傣族景颇族自治州",
+      "added": 1,
+      "merged": 0,
+      "verdicts": {
+        "hidden": 1,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "typeCounts": {
+        "hidden": 1,
+        "time-machine": 0,
+        "unknown": 0
+      },
+      "mergedVerdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "mergedPrimaryBefore": [],
+      "mergedPrimaryAfter": [],
+      "before": 55472,
+      "after": 55473,
+      "addedHiddenIdsSha256": "6add2a699c943c22d8609bc7dd3340b494c72d194c6c2c82c0236ecdfdfaba7c",
+      "addedTimeMachineIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "620500": {
+      "name": "天水市",
+      "added": 8,
+      "merged": 0,
+      "verdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 8
+      },
+      "typeCounts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown": 8
+      },
+      "mergedVerdicts": {
+        "hidden": 0,
+        "time-machine": 0,
+        "unknown-mixed": 0,
+        "pending-evidence": 0
+      },
+      "mergedPrimaryBefore": [],
+      "mergedPrimaryAfter": [],
+      "before": 57919,
+      "after": 57927,
+      "addedHiddenIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "addedTimeMachineIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "exactDuplicates": 0,
+  "differingDuplicates": 0,
+  "archivedConfirmedIdsSha256": "cf6234cd8eaf594504ad7403eff91b35c9467bec4b8bf656f2c658f937234584",
+  "addedTimeMachineIdsSha256": "00ed4dc56e9534290c0025498e67027e864a3a14aad39c0ded64fe411f506d94",
+  "mergedObservations": [],
+  "mergedExistingIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "existingPrimaryHiddenGained": 0,
+  "existingPrimaryTimeMachineGained": 0
+}

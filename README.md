@@ -1,19 +1,19 @@
-# Baidu Street View Workbench
+# Baidu Street View Data Archive
 
-**Independent metadata store and viewer for Baidu Street View only.** The viewer is available at <https://cn171g11.github.io/baidu-panorama-workbench/city-viewer/> and the published-corpus report at <https://cn171g11.github.io/baidu-panorama-workbench/city-viewer/report.html>.
+**Independent metadata archive for Baidu Street View only.** The GitHub Pages site now retains a data-only report at <https://cn171g11.github.io/baidu-panorama-workbench/city-viewer/report.html>. The former map/workbench route redirects to <https://cnexploring.cn/streetview?mode=baidu>; the repository keeps the local viewer source code, but Pages no longer hosts map or point shards.
 
 **License: [MIT](LICENSE).** The project's own code, tools, interface and documentation are MIT-licensed; third-party material keeps its own terms (see [License](#license)).
 
-## National corpus (v1.27.0)
+## National corpus (v1.29.0)
 
-- 396 city collections and **22,580,138 unique Baidu panoids**, imported from 929 user-supplied source files containing 23,050,436 records.
+- 396 city collections and **23,028,510 unique Baidu panoids**, imported from 931 source/archive entries containing 23,576,967 archived records. The 162 IDs first held outside the city map were later strictly resolved inside SHA-pinned OSM city-parent boundaries and added by a separate correction intake.
 - Source coordinate systems are declared per import (the original 281-file corpus was confirmed by the user as **GCJ-02**). Stored coordinates are normalized to BD-09; the original files are not modified.
-- 352,145 exact duplicates and 118,153 differing duplicates are counted and deduplicated. Differing duplicates keep both source variants and their memberships in `observations`. The archive reconciles as `23,050,436 = 22,580,138 + 352,145 + 118,153 + 0 invalid`.
+- 352,145 exact duplicates and 196,312 differing duplicates are counted and deduplicated. Differing duplicates keep both source variants and their memberships in `observations`. The archive reconciles as `23,576,967 = 23,028,510 + 352,145 + 196,312 + 0 invalid`.
 - Explicit `imageDate`, `country`, links, heading, pitch, zoom, source and source extras are preserved. Where applicable, a separate display date is derived from the documented panoid encoding without overwriting a source date.
 - New crawler batches and explicitly re-audited records use the same-panoid `sdata` four-field policy; a mixed-field verdict stays `unknown` rather than being treated as hidden. Earlier history/observation labels remain in the archive as provenance and are not claimed to be new per-panoid audits. See the [hidden four-field audit receipt](<config/reviews/hidden-four-field-audit.json>).
 - No images are downloaded or stored. Panorama links open Baidu's official map viewer.
 
-The viewer serves selected Chinese street-view collections as same-origin gzip shards and verifies their byte lengths and SHA-256 hashes. The publication allow-list covers 367 domestic collections, including Hong Kong and Macao; the 28 non-China collections (97 records) and the unmatched source bucket `659900` (20,096 records) remain in the source archive but have no viewer entry, published shards or manifest URLs. Blue points are a separate layer, loaded from city-level gzip shards as soon as a city is selected. See the [publication policy](<config/pages-publication.json>), [city-level blue-dot shards](<docs/blue-city-shards.md>), [county coverage rules](<docs/county-shards.md>) and [release notes](<config/release-notes.json>).
+The data report summarizes the domestic publication allow-list of 367 collections and the independent blue-dot city totals; it does not host point shards. The 28 non-China collections and unmatched source bucket `659900` remain archive-only. Blue-dot counts in the report are city summaries without downloadable point assets. See the [publication policy](<config/pages-publication.json>), [archived blue-dot source](<data/blue-dots-osm/county-matched-manifest.json>), [county coverage rules](<docs/county-shards.md>) and [release notes](<config/release-notes.json>).
 
 ## Local verification
 
@@ -22,12 +22,10 @@ Use Node.js 24+ (the CLI and validation index use built-in `node:sqlite`; no npm
 ```powershell
 npm test
 npm run validate
-npm run build
-npm run test:browser
-npm run test:data-browser
+node tools/build_report_pages.mjs --output dist/report-preview
 ```
 
-`npm run test:browser` uses an unpublished temporary empty-data fixture for import isolation, local storage, layout and Tencent-rejection checks. `npm run test:data-browser` verifies real raw-source city loading, SHA-256, source fields, navigation and that the homepage does not download city shards.
+The Pages release path is the report-only builder above. `npm run build` and `npm run test:browser` / `npm run test:data-browser` remain optional local full-viewer development checks and are not called by the Pages workflow. `npm run test:browser` uses an unpublished temporary empty-data fixture for import isolation, local storage, layout and Tencent-rejection checks. `npm run test:data-browser` verifies real raw-source city loading, SHA-256, source fields, navigation and that the homepage does not download city shards.
 
 ## Importing more Baidu metadata
 
@@ -84,4 +82,3 @@ The MIT license does not cover, and does not grant any rights to, the following 
 - Baidu Street View panorama metadata and imagery remain subject to Baidu's own terms and applicable law. The project stores metadata only; it downloads no imagery and links to Baidu's official viewer. The license grants no permission to copy, redistribute or reuse Baidu imagery or services.
 - OpenStreetMap boundary data (`config/osm-counties/`, `config/scanner-boundaries/`) is **© OpenStreetMap contributors**, licensed under the [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/); see the [OSM copyright notice](https://www.openstreetmap.org/copyright).
 - The bundled Leaflet files under `city-viewer/vendor/leaflet/` keep their own [BSD-2-Clause license](city-viewer/vendor/leaflet/LICENSE).
-

@@ -3,57 +3,57 @@
   "scope": "canonical-and-input-rows-separate",
   "policy": "sdata-four-field-2026-12-06",
   "catalog": {
-    "rows": 22580138,
+    "rows": 23028510,
     "byCategory": {
-      "hidden": 2733453,
-      "time-machine": 135169,
-      "regular": 322599,
-      "unknown": 19388917
+      "hidden": 2807135,
+      "time-machine": 142888,
+      "regular": 322596,
+      "unknown": 19755891
     },
     "byStatus": {
-      "source-isHidden-true": 2733453,
+      "source-isHidden-true": 2807135,
       "user-confirmed-hidden": 0,
-      "time-machine-manual-confirmed": 20334,
+      "time-machine-manual-confirmed": 28053,
       "time-machine-history-only": 114835,
-      "regular-confirmed": 322599,
-      "unknown": 19388917,
+      "regular-confirmed": 322596,
+      "unknown": 19755891,
       "access-error": 0,
       "time-machine-roundtrip": 0,
       "time-machine-one-way": 0
     },
     "bySource": {
-      "hidden": 2733453,
-      "time-machine": 135394,
-      "regular": 322366,
-      "unknown": 1246549,
+      "hidden": 2807135,
+      "time-machine": 143113,
+      "regular": 322363,
+      "unknown": 1613523,
       "missing": 18142376,
       "other": 0
     },
     "byBasis": {
-      "sdata-four-field-confirmed": 2733453,
-      "sdata-four-field-time-machine": 20334,
-      "sdata-four-field-not-confirmed": 1053014,
+      "sdata-four-field-confirmed": 2807135,
+      "sdata-four-field-time-machine": 28053,
+      "sdata-four-field-not-confirmed": 1310739,
       "supp23-overlap-user-confirmed": 150995,
       "tumushuke-user-confirmed-source": 11796,
       "binzhou-user-confirmed-source": 0,
       "source-parent-history-reference": 114835,
-      "insufficient-evidence": 18335903,
+      "insufficient-evidence": 18445152,
       "user-directed-time-machine": 0,
       "alxa-user-directed-hidden-batch": 0,
       "xinxiang-user-directed-hidden": 0,
       "binzhou-official-browser": 0,
-      "regular-unverified-source": 159808
+      "regular-unverified-source": 159805
     },
     "sourceByStatus": {
       "unknown": {
-        "unknown": 1246541,
+        "unknown": 1613515,
         "time-machine-manual-confirmed": 8
       },
       "hidden": {
-        "source-isHidden-true": 2733453
+        "source-isHidden-true": 2807135
       },
       "time-machine": {
-        "time-machine-manual-confirmed": 20326,
+        "time-machine-manual-confirmed": 28045,
         "regular-confirmed": 233,
         "time-machine-history-only": 114835
       },
@@ -61,48 +61,49 @@
         "unknown": 18142376
       },
       "regular": {
-        "regular-confirmed": 322366
+        "regular-confirmed": 322363
       }
     },
     "collections": 396,
-    "files": 678
+    "files": 683
   },
   "uploads": {
-    "rows": 7098,
+    "rows": 162,
     "files": 1,
     "bySource": {
-      "hidden": 7098
+      "hidden": 162
     },
     "byCategory": {
-      "hidden": 1433,
-      "time-machine": 264,
-      "unknown": 5401
+      "hidden": 7,
+      "time-machine": 4,
+      "unknown": 151
     },
     "byStatus": {
-      "source-isHidden-true": 1433,
-      "time-machine-manual-confirmed": 264,
-      "unknown": 5401
+      "source-isHidden-true": 7,
+      "time-machine-manual-confirmed": 4,
+      "unknown": 151
     },
     "byBasis": {
-      "sdata-four-field-confirmed": 1433,
-      "sdata-four-field-time-machine": 264,
-      "sdata-four-field-not-confirmed": 5401
+      "sdata-four-field-confirmed": 7,
+      "sdata-four-field-time-machine": 4,
+      "sdata-four-field-not-confirmed": 69,
+      "insufficient-evidence": 82
     },
     "sourceByStatus": {
       "hidden": {
-        "source-isHidden-true": 1433,
-        "time-machine-manual-confirmed": 264,
-        "unknown": 5401
+        "source-isHidden-true": 7,
+        "time-machine-manual-confirmed": 4,
+        "unknown": 151
       }
     },
     "timelineEmpty": 0,
-    "timelineSingle": 3826,
-    "timelineMultiple": 3272,
+    "timelineSingle": 79,
+    "timelineMultiple": 83,
     "timelineMissing": 0,
-    "movementZero": 3930,
-    "movementPositive": 3168,
+    "movementZero": 93,
+    "movementPositive": 69,
     "movementMissing": 0,
     "movementInvalid": 0,
-    "metadataOnly": 7098
+    "metadataOnly": 162
   }
 }

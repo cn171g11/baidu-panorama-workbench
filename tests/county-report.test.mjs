@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { aggregate, countFor, filterGroups, sumCapture, countySummary, countyHref, boundaryNote, countyTableMarkup } from '../city-viewer/js/report.js';
+import { aggregate, countFor, filterGroups, sumCapture, countySummary, boundaryNote, countyTableMarkup } from '../city-viewer/js/report.js';
 
 const counts = (regular, hidden=0, timeMachine=0, unknown=0) => ({regular,hidden,timeMachine,unknown,total:regular+hidden+timeMachine+unknown});
 const capture = (source, panoid=0, unknown=0, earliest=null, latest=null) => ({source,panoid,unknown,total:source+panoid+unknown,earliest,latest});
@@ -69,16 +69,14 @@ test('report rejects corrupt county counts, classification distributions, assign
   assert.throws(()=>sumCapture([{count:2,captureSummary:capture(-1,2,1)}]),/不符/);
 });
 
-test('county links are explicit selections, optional kind is encoded, and multiple files are visible',()=>{
-  assert.equal(countyHref('371600','371602'),'./?city=371600&county=371602');
-  assert.equal(countyHref('371600','unmatched','hidden'),'./?city=371600&county=unmatched&kind=hidden');
-  assert.equal(countyHref('371600','osm-r67890','time-machine'),'./?city=371600&county=osm-r67890&kind=time-machine');
-  assert.equal(countyHref('x&city=y','q#1','a&b'),'./?city=x%26city%3Dy&county=q%231&kind=a%26b');
+test('county report remains informative without map-filter navigation',()=>{
   const city=fixture();city.counties[0].files.push('baidu/371600/counties/371602/points-002.json');
   const markup=countyTableMarkup(city);
-  assert.match(markup,/href="\.\/\?city=371600&amp;county=371602"/);
-  assert.match(markup,/county=371602&amp;kind=hidden/);
-  assert.match(markup,/county=371602&amp;kind=time-machine/);
+  assert.doesNotMatch(markup,/href="\.\/\?city=/);
+  assert.match(markup,/滨城区/);
+  assert.match(markup,/data-county="371602"/);
+  assert.match(markup,/<td class="legend-hidden">1<\/td>/);
+  assert.match(markup,/<td>4<\/td>/);
   assert.match(markup,/2 片/);
   assert.match(markup,/未归属 \/ 歧义分区（非县区）/);
   assert.match(markup,/openstreetmap\.org\/relation\/12345/);
@@ -112,7 +110,10 @@ test('report is metadata-only and preserves stable controls/time cards with name
   assert.match(js,/createElement\('details'\);countyDetails\.className='report-county-details'/);
   assert.match(js,/cell\.colSpan=11/);
   for(const id of ['report-total','summary-total','summary-regular','summary-hidden','summary-time-machine','summary-unknown','summary-blue','report-search','report-hidden-only','province-groups'])assert.match(html,new RegExp(`id="${id}"`));
-  assert.match(html,/省份、城市或县\/区/);
+  assert.match(html,/省份或城市/);
+  assert.match(html,/https:\/\/cnexploring\.cn\/streetview\?mode=baidu/);
+  assert.match(html,/target="_blank" rel="noopener noreferrer"/);
+  assert.doesNotMatch(js,/\.\/\?city=/);
   assert.match(html,/完整分类/);
   assert.match(countyTableMarkup(fixture()),/OpenStreetMap.*ODbL-1\.0/);
   assert.match(css,/\.report-page \.report-county-details/);

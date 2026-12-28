@@ -75,9 +75,6 @@ function filterGroups(groups,needle='',onlyHidden=false){
   }).filter(group=>group.cities.length);
 }
 function bar(counts){const total=counts.total||1;return `<div class="ratio-bar" role="img" aria-label="常规${counts.regular}、隐藏${counts.hidden}、时光机${counts.timeMachine}、未知${counts.unknown}、小蓝点${counts.blue||0}">${[['regular','regular'],['hidden','hidden'],['time-machine','timeMachine'],['unknown','unknown'],['blue','blue']].map(([cls,key])=>`<i class="${cls}" style="width:${100*(counts[key]||0)/total}%"></i>`).join('')}</div>`;}
-function countyHref(cityId,countyId,kind=''){
-  return `./?city=${encodeURIComponent(cityId)}&county=${encodeURIComponent(countyId)}${kind?`&kind=${encodeURIComponent(kind)}`:''}`;
-}
 function boundaryNote(item){
   const info=item.boundaryInfo||{},rejected=Array.isArray(info.rejected)?info.rejected.length:null;
   return `边界来源：${info.source||'OpenStreetMap'}（OSM） · ${info.license||info.licence||'ODbL-1.0'} · 边界快照：${info.timestamp||'未提供'} · 不可用/拒绝边界：${rejected===null?'未提供':number(rejected)}。${info.matchBasis?`匹配依据：${info.matchBasis}。`:''}坐标转换后的空间匹配，不等于官方行政归属；OSM代码可能与现行行政代码不同。`;
@@ -86,11 +83,11 @@ function countyTableMarkup(item,report=countySummary(item)){
   if(!report)return '';
   const p=report.partition;
   const rows=report.counties.map(({item:county,counts})=>{
-    const base=countyHref(item.id,county.id),capture=county.captureSummary;
+    const capture=county.captureSummary;
     const relation=/^[1-9]\d*$/.test(String(county.osmRelationId||''))?`<a href="https://www.openstreetmap.org/relation/${text(county.osmRelationId)}" target="_blank" rel="noopener noreferrer">OSM关系 ${text(county.osmRelationId)}</a>`:'';
     const identity=[county.adcode?`OSM代码 ${text(county.adcode)}`:'',relation].filter(Boolean).join(' · ');
     const label=county.kind==='unmatched'?'未归属 / 歧义分区（非县区）':text(county.name);
-    return `<tr class="report-county-row${county.kind==='unmatched'?' report-county-unmatched':''}" data-county="${text(county.id)}"><th scope="row"><a href="${text(base)}">${label}</a>${identity?`<small>${identity}</small>`:''}</th><td>${number(counts.regular)}</td><td class="legend-hidden">${counts.hidden?`<a href="${text(countyHref(item.id,county.id,'hidden'))}">${number(counts.hidden)}</a>`:'0'}</td><td>${counts.timeMachine?`<a href="${text(countyHref(item.id,county.id,'time-machine'))}">${number(counts.timeMachine)}</a>`:'0'}</td><td>${number(counts.unknown)}</td><td>${number(counts.total)}</td><td>${number(county.files.length)} 片</td><td>${number(capture.source)} / ${number(capture.panoid)} / ${number(capture.unknown)}</td><td>${text(capture.earliest||'—')} – ${text(capture.latest||'—')}</td></tr>`;
+    return `<tr class="report-county-row${county.kind==='unmatched'?' report-county-unmatched':''}" data-county="${text(county.id)}"><th scope="row">${label}${identity?`<small>${identity}</small>`:''}</th><td>${number(counts.regular)}</td><td class="legend-hidden">${number(counts.hidden)}</td><td>${number(counts.timeMachine)}</td><td>${number(counts.unknown)}</td><td>${number(counts.total)}</td><td>${number(county.files.length)} 片</td><td>${number(capture.source)} / ${number(capture.panoid)} / ${number(capture.unknown)}</td><td>${text(capture.earliest||'—')} – ${text(capture.latest||'—')}</td></tr>`;
   }).join('');
   return `<p class="report-county-note">${text(boundaryNote(item))}</p><p class="report-county-note">单一匹配 ${number(p.matched)} · 未匹配 ${number(p.unmatched)} · 歧义 ${number(p.ambiguous)} · 合计 ${number(p.total)}。三项互斥；未匹配与歧义均保留在非县区分区，不重复计入总点位。展开仅展示目录；点击县/区后才按所选分区加载点位。</p><div class="report-county-scroll"><table class="report-county-table"><caption>${text(item.name)}的 ${number(report.countyCount)} 个县/区及非县区分区（完整城市分类统计）</caption><thead><tr><th>县 / 区 / 非县区分区</th><th>常规</th><th>隐藏</th><th>时光机</th><th>未知</th><th>合计</th><th>目录分片</th><th>时间：源日期 / 编码 / 未知</th><th>日期范围</th></tr></thead><tbody>${rows}</tbody></table></div>`;
 }
@@ -112,14 +109,14 @@ if(typeof document!=='undefined')try{
   // Blue-dot resources are optional: an empty or not-yet-published site reports street
   // rows only. A manifest that exists but is malformed still fails closed below.
   const optionalManifest=async file=>{const response=await fetch(new URL(file,base),{cache:'no-store'});if(response.status===404)return null;if(!response.ok)throw Error('目录不可用：'+file);return response.json();};
-  const [catalog,blue,blueCities]=await Promise.all([loadCatalog(),optionalManifest('city-viewer/data/blue-dots/parts-manifest.json'),loadBlueCityManifest().catch(()=>null)]);
+   const [catalog,blue,blueCities]=await Promise.all([loadCatalog(),optionalManifest('city-viewer/data/blue-dots/parts-manifest.json'),loadBlueCityManifest()]);
   const published=catalog.collections.filter(item=>item.count>0);
   const groups=aggregate(published), container=document.getElementById('province-groups');
   if(groups.total.total!==catalog.total || (catalog.importSummary?.uniquePanoids!==undefined && catalog.importSummary.uniquePanoids!==catalog.total))throw Error('已发布分类与唯一点位总数不符');
   const blueTotal=blueCities?.total??0;
   if(blue){if(!Number.isSafeInteger(blue.total)||blue.total<0||!Array.isArray(blue.parts)||blueCities&&blueCities.baseTotal!==undefined&&blueCities.baseTotal!==blue.total)throw Error('小蓝点来源目录总数不符');}
   if(blueCities)mergeBlueCities(groups,blueCities);
-  const search=document.getElementById('report-search'),hiddenOnly=document.getElementById('report-hidden-only'),open=new Set(),countyOpen=new Set();let sortKey='total',descending=true;
+   const search=document.getElementById('report-search'),hiddenOnly=document.getElementById('report-hidden-only'),open=new Set(),countyOpen=new Set(),reportOnly=catalog.reportOnly===true;let sortKey='total',descending=true;
   const compare=(a,b)=>{const result=sortKey==='province'?a.name.localeCompare(b.name,'zh-CN'):a.counts[sortKey]-b.counts[sortKey];return descending?-result:result;};
   function render(){
     const provinces=filterGroups(groups.provinces,search.value,hiddenOnly.checked).sort(compare);
@@ -128,11 +125,11 @@ if(typeof document!=='undefined')try{
       details.addEventListener('toggle',()=>{if(details.open)open.add(group.name);else open.delete(group.name);});
       const heading=document.createElement('summary');heading.innerHTML=`<span class="province-name">${text(group.name)}</span><span class="province-total">${group.cities.length} 城 · 常规 ${number(group.counts.regular)} · <b class="legend-hidden">隐藏 ${number(group.counts.hidden)}</b> · 时光机 ${number(group.counts.timeMachine)} · 小蓝点 ${number(group.counts.blue)} · 合计 ${number(group.counts.total)}</span>`;
       const body=document.createElement('div');body.className='province-body';body.innerHTML=bar(group.counts);
-      const table=document.createElement('table');table.innerHTML='<thead><tr><th>地级行政区</th><th>常规</th><th>隐藏</th><th>时光机</th><th>未知</th><th>小蓝点</th><th>合计</th><th>隐藏占比</th><th>原始 / 完全重复 / 差异</th><th>时间：源日期 / 编码 / 未知</th><th>日期范围</th></tr></thead>';
+       const table=document.createElement('table');table.innerHTML=reportOnly?'<thead><tr><th>地级行政区</th><th>常规</th><th>隐藏</th><th>时光机</th><th>未知</th><th>小蓝点</th><th>合计</th><th>隐藏占比</th><th>归档主记录</th><th>时间：源日期 / 编码 / 未知</th><th>日期范围</th></tr></thead>':'<thead><tr><th>地级行政区</th><th>常规</th><th>隐藏</th><th>时光机</th><th>未知</th><th>小蓝点</th><th>合计</th><th>隐藏占比</th><th>原始 / 完全重复 / 差异</th><th>时间：源日期 / 编码 / 未知</th><th>日期范围</th></tr></thead>';
       const tbody=document.createElement('tbody');
       for(const city of [...group.cities].sort((a,b)=>compare({name:a.item.name,counts:a.counts},{name:b.item.name,counts:b.counts}))){
-        const {item,counts,countyReport}=city,summary=item.summary?.scope==='published-rows'?item.summary:{},base=item.blueOnly?'':`./?city=${encodeURIComponent(item.id)}`,tr=document.createElement('tr');tr.dataset.city=item.id;
-        tr.innerHTML=`<td>${item.blueOnly?text(item.name)+' <small>仅小蓝点</small>':`<a href="${base}">${text(item.name)}</a> <small>${text(item.adcode)}</small>`}${countyReport?'<small class="report-city-select-note">可查看全城或选择县/区</small>':''}</td><td>${number(counts.regular)}</td><td class="legend-hidden">${counts.hidden?`<a href="${base}&kind=hidden">${number(counts.hidden)}</a>`:'0'}</td><td>${counts.timeMachine?`<a href="${base}&kind=time-machine">${number(counts.timeMachine)}</a>`:'0'}</td><td>${number(counts.unknown)}</td><td>${number(counts.blue)}</td><td>${number(counts.total)}</td><td>${(100*counts.hidden/(counts.total||1)).toFixed(2)}%</td><td>${number(summary.rawRecords??item.count??0)} / ${number(summary.exactDuplicates)} / ${number(summary.differingDuplicates)}</td><td>${number(item.captureSummary?.source)} / ${number(item.captureSummary?.panoid)} / ${number(item.captureSummary?.unknown)}</td><td>${text(item.captureSummary?.earliest||'—')} – ${text(item.captureSummary?.latest||'—')}</td>`;tbody.append(tr);
+        const {item,counts,countyReport}=city,summary=item.summary?.scope==='published-rows'?item.summary:{},tr=document.createElement('tr');tr.dataset.city=item.id;
+        tr.innerHTML=`<td>${text(item.name)}${item.blueOnly?' <small>仅小蓝点</small>':` <small>${text(item.adcode)}</small>`}${countyReport?'<small class="report-city-select-note">县区目录摘要（仅统计）</small>':''}</td><td>${number(counts.regular)}</td><td class="legend-hidden">${number(counts.hidden)}</td><td>${number(counts.timeMachine)}</td><td>${number(counts.unknown)}</td><td>${number(counts.blue)}</td><td>${number(counts.total)}</td><td>${(100*counts.hidden/(counts.total||1)).toFixed(2)}%</td><td>${reportOnly?`${number(item.count)} 条`:`${number(summary.rawRecords??item.count??0)} / ${number(summary.exactDuplicates)} / ${number(summary.differingDuplicates)}`}</td><td>${number(item.captureSummary?.source)} / ${number(item.captureSummary?.panoid)} / ${number(item.captureSummary?.unknown)}</td><td>${text(item.captureSummary?.earliest||'—')} – ${text(item.captureSummary?.latest||'—')}</td>`;tbody.append(tr);
         if(countyReport){
           const row=document.createElement('tr');row.className='report-county-container';
           const cell=document.createElement('td');cell.colSpan=11;
@@ -157,9 +154,9 @@ if(typeof document!=='undefined')try{
   const dates=sumCapture(published);
   document.getElementById('overall-bar').innerHTML=bar(groups.total);
   const total=document.getElementById('report-total');
-  total.textContent=blueTotal?`已发布总点位 ${number(groups.total.total)}（街景 ${number(catalog.total)} 条 + 小蓝点 ${number(blueTotal)} 个）`:`已发布街景 ${number(catalog.total)} 条`;
+  total.textContent=blueTotal?`归档汇总 ${number(groups.total.total)}（街景 ${number(catalog.total)} 条 + 小蓝点 ${number(blueTotal)} 个）`:`归档街景 ${number(catalog.total)} 条`;
   total.dataset.ready='true';
-  document.querySelector('#report-source span:last-child').textContent=`已发布 ${number(published.length)} 个集合 · 百度街景`;
+  document.querySelector('#report-source span:last-child').textContent=`目录含 ${number(published.length)} 个集合 · 百度街景`;
   render();window.__BAIDU_WORKBENCH__=Object.freeze({provider:'baidu',ready:true,total:groups.total.total,streetTotal:catalog.total,blueTotal,collections:groups.provinces.reduce((n,g)=>n+g.cities.length,0),counts:groups.total,captureSummary:dates,source:'published-catalog-summary'});
   try{
     const base=new URL('../',location.href);
@@ -183,4 +180,4 @@ if(typeof document!=='undefined')try{
     document.getElementById('release-list').innerHTML=`<li class="release-empty">${text(error.message)}</li>`;
   }
 }catch(error){document.getElementById('report-total').textContent='目录暂不可用';document.getElementById('report-error').textContent=error.message;window.__BAIDU_WORKBENCH__=Object.freeze({provider:'baidu',ready:false,error:error.message});}
-export {aggregate,countFor,filterGroups,sumCapture,countySummary,countyHref,boundaryNote,countyTableMarkup,mergeBlueCities};
+export {aggregate,countFor,filterGroups,sumCapture,countySummary,boundaryNote,countyTableMarkup,mergeBlueCities};

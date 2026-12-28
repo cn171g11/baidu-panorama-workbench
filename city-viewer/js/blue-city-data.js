@@ -10,6 +10,19 @@ const keyPattern = /^[a-f0-9]{16}$/;
 const shaPattern = /^[a-f0-9]{64}$/;
 
 export function validateBlueCityManifest(manifest) {
+  if (manifest?.reportOnly === true) {
+    if (manifest.schemaVersion !== 1 || manifest.provider !== 'baidu' || manifest.source !== 'report-only-city-county-summary' || manifest.coordinateSystem !== 'BD09LL' || manifest.partition !== 'blue-city-report-summary-v1') throw Error('Invalid report-only blue-city summary');
+    if (!Number.isSafeInteger(manifest.total) || manifest.total < 0 || !Array.isArray(manifest.collections) || manifest.collections.length > 10000 || manifest.assets !== undefined) throw Error('Invalid report-only blue-city totals');
+    const keys = new Set(), scopes = new Set(); let total = 0;
+    for (const city of manifest.collections) {
+      if (!city || !keyPattern.test(city.key) || keys.has(city.key) || typeof city.province !== 'string' || !city.province.trim() || typeof city.name !== 'string' || !blueCityName(city.name) || !Number.isSafeInteger(city.count) || city.count < 0 || city.files !== undefined) throw Error('Invalid report-only blue-city identity/count');
+      const scope = city.province + '\0' + blueCityName(city.name);
+      if (scopes.has(scope)) throw Error('Duplicate report-only blue-city scope');
+      keys.add(city.key); scopes.add(scope); total += city.count;
+    }
+    if (total !== manifest.total) throw Error('Report-only blue-city totals do not reconcile');
+    return manifest;
+  }
   if (!manifest || manifest.schemaVersion !== 1 || manifest.provider !== 'baidu' || manifest.source !== 'github-pages' || manifest.coordinateSystem !== 'BD09MC / BD09LL' || manifest.partition !== BLUE_CITY_PARTITION) throw Error('Invalid same-origin blue-city manifest');
   if (!Number.isSafeInteger(manifest.shardMaxRows) || manifest.shardMaxRows < 1 || manifest.shardMaxRows > 25000 || !Number.isSafeInteger(manifest.total) || manifest.total < 0 || !Array.isArray(manifest.collections) || manifest.collections.length > 10000 || !manifest.assets || typeof manifest.assets !== 'object' || Array.isArray(manifest.assets)) throw Error('Invalid blue-city manifest totals');
   const keys = new Set(), scopes = new Set(), files = new Set(); let total = 0;

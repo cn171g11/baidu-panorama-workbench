@@ -39,7 +39,7 @@ test('checked-in public counters reconcile; old release semantics are historical
   assert.equal(Object.values(audit.verdicts).reduce((sum,n)=>sum+n,0),catalog.total);
   assert.equal(audit.auditedTargets,catalog.total-audit.verdicts['no-audit']);
   assert.equal(audit.hiddenCount,audit.verdicts.confirmed);
-  const latestInput=JSON.parse(await readFile('data/imports/intake-1222.json','utf8'));
+  const latestInput=JSON.parse(await readFile('data/imports/intake-1229.json','utf8'));
   const auditedPrimaryHidden=audit.hiddenCount;
   assert.equal(s.catalog.byStatus['source-isHidden-true'],auditedPrimaryHidden);
   assert.equal(s.catalog.byCategory.hidden,auditedPrimaryHidden);
@@ -47,10 +47,11 @@ test('checked-in public counters reconcile; old release semantics are historical
   assert.equal(s.catalog.byStatus['time-machine-manual-confirmed'],s.catalog.byBasis['sdata-four-field-time-machine']);
   assert.equal(s.catalog.byCategory.regular,s.catalog.byStatus['regular-confirmed']);
   const inputPath=release.intakeReceipt?.path;
-  assert.match(inputPath,/^data\/imports\/intake-\d{4}(?:-\d{4})?\.json$/);
+  assert.match(inputPath,/^data\/imports\/intake-\d{4}(?:-\d{4})?\.json(?:\.gz)?$/);
   const bytes=await readFile(inputPath);
-  assert.equal(createHash('sha256').update(bytes).digest('hex'),release.intakeReceipt.sha256);
-  const currentInput=JSON.parse(bytes);
+  const content=inputPath.endsWith('.json.gz')?(await import('node:zlib')).gunzipSync(bytes):bytes;
+  assert.equal(createHash('sha256').update(content).digest('hex'),release.intakeReceipt.sha256);
+  const currentInput=JSON.parse(content);
   assert.equal(s.uploads.rows,currentInput.original);
   assert.equal(s.uploads.files,currentInput.members.length);
   // Custom-coordinate exports have no input classification. Do not mistake the verified result for a source label.

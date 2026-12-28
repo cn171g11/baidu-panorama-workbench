@@ -22,7 +22,8 @@ test('Macau retains only 090107 source records with exact BD-09 fields and appro
     assert.equal(row[6], false); assert.equal(row[7], false);
     assert.equal(categoryFor(row), 'regular'); assert.equal(captureInfo(row).source, 'source');
     assert.equal(row[9].extra.sourceSha256, SOURCE_SHA); assert.equal(row[9].extra.sourceCoordinateSystem, 'BD-09');
-    assert.equal(row[9].observations, undefined, 'Withdrawn transfer observations must not remain in Macau');
+    const transfers=(row[9].observations??[]).filter(observation=>observation.previousCollection==='820000'||observation.variant?.[9]?.previousCollection==='820000');observations+=transfers.length;
+    assert.equal(transfers.length,0,'Withdrawn transfer observations must not remain in Macau');
     sample ||= row;
   }
   assert.equal(count, 24796); assert.equal(north, 99); assert.equal(observations, 0);

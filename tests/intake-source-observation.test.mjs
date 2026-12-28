@@ -13,7 +13,7 @@ function incoming(verified=true){
   else extra.classificationPending={reason:'no verified target'};
   return [id,101,34,'road','',null,false,true,'baidu',{sourceType:'unknown',isHidden:false,sourceId:'new@sha',extra}];
 }
-function merge(row,variant,verdict){return mergeObservation(row,JSON.stringify(row),variant,{id,name:'new',idx:8,city:'540100',e:JSON.stringify({verdict})},'memberSHA');}
+function merge(row,variant,verdict,options){return mergeObservation(row,JSON.stringify(row),variant,{id,name:'new',idx:8,city:'540100',e:JSON.stringify({verdict})},'memberSHA',options);}
 test('successful same-target observation audits an old primary but preserves original identity and source bytes',()=>{
   const v=incoming(),vWas=structuredClone(v),{row,detail}=merge(structuredClone(legacy),v,'unknown');
   assert.deepEqual(row.slice(0,9),legacy.slice(0,9));assert.deepEqual(row[9].extra.originalRecord,legacy[9].extra.originalRecord);assert.equal(row[9].extra.sourceFile,'old-js');assert(!Object.hasOwn(row[9].extra,'sourceBatch'));
@@ -27,6 +27,12 @@ test('missing evidence never demotes, promotes or claims to audit a legacy prima
 test('already audited matching primary keeps its own audit, while observation binds its own source response',()=>{
   const base=incoming();base[9].extra.sdataResponseSha256='older-response';const prior=structuredClone(base),variant=incoming();const {row,detail}=merge(base,variant,'unknown');
   assert.equal(row[9].extra.sdataResponseSha256,'older-response');assert.deepEqual(primaryState(row),primaryState(prior));assert.equal(row[9].observations[0].variant[9].extra.sdataResponseSha256,'new-response');assert.equal(detail.duplicateKind,'exactDuplicates');
+});
+test('protected primary keeps its reviewed category but records the source-specific successful audit',()=>{
+  const reviewed=structuredClone(legacy);reviewed[9].sourceType='regular';reviewed[9].extra.manualReview={policy:'fixture'};
+  const before=primaryState(reviewed),variant=incoming();const {row,detail}=merge(reviewed,variant,'unknown',{protectedPrimary:true});
+  assert.deepEqual(primaryState(row),before);assert.equal(row[9].observations[0].variant[9].extra.sdataResponseSha256,'new-response');
+  assert.equal(detail.previous.category,'regular');assert.equal(detail.current.category,'regular');assert.equal(detail.sourceVerdict,'unknown');
 });
 test('raw observation fingerprints sort object keys recursively but retain array order',()=>{
   assert.equal(sourceFingerprint({b:[3,{d:4,c:3}],a:1}),sourceFingerprint({a:1,b:[3,{c:3,d:4}]}));assert.notEqual(sourceFingerprint([1,2]),sourceFingerprint([2,1]));

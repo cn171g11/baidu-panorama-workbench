@@ -30,6 +30,9 @@ test('report structure contains cards, collapsible groups, ratio bars, filter an
   assert.match(html, /id="overall-bar"><\/div>\s*<section class="report-controls"/);
   assert.doesNotMatch(html, /id="(?:report-coverage|report-time-summary|report-county-summary|blue-dot-osm|entry-audit)"|街景入口证据审查|每个主 ID 在统计中只计一类|县\/区边界来自 OpenStreetMap/);
   assert.match(css, /province-card/); assert.match(css, /ratio-bar/); assert.match(css, /details/);
+  assert.match(html, /https:\/\/cnexploring\.cn\/streetview\?mode=baidu/);
+  assert.match(html, /target="_blank" rel="noopener noreferrer"/);
+  assert.doesNotMatch(html, /href="\.\/"/);
 });
 
 test('blue city totals merge by normalized city and preserve blue-only groups',()=>{
@@ -41,11 +44,10 @@ test('blue city totals merge by normalized city and preserve blue-only groups',(
  assert.throws(()=>mergeBlueCities(aggregate([]),{total:2,collections:[{province:'X',name:'Y',count:1}]}),/合计/);
 });
 
-test('report still renders when no blue-dot resources are published', async () => {
+test('report requires its compact blue-dot city summary instead of silently displaying zero', async () => {
   const js = await (await import('node:fs/promises')).readFile(new URL('../city-viewer/js/report.js', import.meta.url), 'utf8');
-  // Optional manifests: a 404 falls back to street-only reporting instead of failing the page.
-  assert.match(js, /status===404\)return null/);
-  assert.match(js, /loadBlueCityManifest\(\)\.catch\(\(\)=>null\)/);
-  assert.match(js, /已发布街景 \$\{number\(catalog\.total\)\} 条/);
+  assert.match(js, /loadBlueCityManifest\(\)/);
+  assert.doesNotMatch(js, /loadBlueCityManifest\(\)\.catch/);
+  assert.match(js, /归档街景 \$\{number\(catalog\.total\)\} 条/);
   assert.doesNotMatch(js, /streetview-audit|county-matched-manifest/);
 });
