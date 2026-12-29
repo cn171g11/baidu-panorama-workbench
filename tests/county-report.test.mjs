@@ -111,8 +111,8 @@ test('report is metadata-only and preserves stable controls/time cards with name
   assert.match(js,/cell\.colSpan=11/);
   for(const id of ['report-total','summary-total','summary-regular','summary-hidden','summary-time-machine','summary-unknown','summary-blue','report-search','report-hidden-only','province-groups'])assert.match(html,new RegExp(`id="${id}"`));
   assert.match(html,/省份或城市/);
-  assert.match(html,/https:\/\/cnexploring\.cn\/streetview\?mode=baidu/);
-  assert.match(html,/target="_blank" rel="noopener noreferrer"/);
+  assert.match(html,/<button\b[^>]+id="external-streetview-button"[^>]+data-url="https:\/\/cnexploring\.cn\/streetview\?mode=baidu"/);
+  assert.match(js,/window\.open\(externalStreetviewUrl,'_blank','noopener,noreferrer'\)/);
   assert.doesNotMatch(js,/\.\/\?city=/);
   assert.match(html,/完整分类/);
   assert.match(countyTableMarkup(fixture()),/OpenStreetMap.*ODbL-1\.0/);

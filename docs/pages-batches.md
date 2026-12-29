@@ -4,11 +4,21 @@
 
 [归档目录](<../data/catalog.json>)记录全部主键。自 2026-12-29 起，Pages 仅部署报告页、报告所需的分类/时间/蓝点城市摘要、根报告入口和旧路径跳转；**不托管街景或蓝点点位分片**。当前旧地图路由跳转到 <https://cnexploring.cn/streetview?mode=baidu>。报告计数依[发布配置](<../config/pages-publication.json>)选择国内集合，但不等于线上点位托管数量；仓库存档点位仍按同ID成功 `sdata` 四字段规则分类。
 
-根 `data/` 保留完整百度元数据，报告构建从主记录导出无分片摘要，不改写归档分类。`.github/workflows/pages.yml` 只调用 `tools/build_report_pages.mjs`，不再运行 `npm run build:pages` / `tools/publish_pages.mjs`，也不会托管 point shards。
+根 `data/` 保留完整百度元数据，报告构建从主记录导出无分片摘要，不改写归档分类。`.github/workflows/pages.yml` 使用 `tools/build_report_pages.mjs` 构建报告，不再运行 `npm run build:pages` / `tools/publish_pages.mjs`，也不会托管点位分片。
 
 [发布配置](<../config/pages-publication.json>) 控制实际发布城市。**历史批次（非当前快照）：** 澳门归属修正后保留24,796条；阿拉善盟、滨州、澳门112,521条已有线上验收。2026-11-19按用户无人值守请求加入香港与拉萨并用本地panoid补齐：香港403,873条、拉萨133,284条，累计5集合 / **649,678条**；全国293集合 / 19,356,607唯一ID。7个已属深圳的重复ID保留原归属。香港父界严格校验失败，完整点位暂以未匹配分片发布；拉萨采用8县区真实OSM边界。详情见 [香港拉萨导入](<hk-lhasa-import-20261119.md>) 和 [澳门修正](<macau-import-20261117.md>)。构建清单未经实际线上验收不得称为已上线。
 
-缩减清单时Pages每次部署整体替换旧快照，旧城市gzip不会残留。当前CI运行全量测试与归档校验，构建并核验报告摘要、CTA、路由跳转和精确产物白名单；不再执行国内县级街景/蓝点地图像素浏览器验收，因为当前Pages没有点位资产。海外点位及archive-only路径不得进入报告产物；海外影像入口检查已移除。
+Pages 每次部署整体替换旧快照。CI 先运行全量测试与归档校验，再对生成的报告站点运行 Chromium 验收；只有报告渲染、归档与蓝点汇总、版本公告、按钮键盘/指针操作、窄屏布局及重定向通过才上传 Pages 制品。CI 不访问外站来判定其可用性，而是让浏览器发起导航并拦截核对目标 URL。JSON 和截图单独保存为 `report-browser-evidence`，不属于公开站点。
+
+本地复现（输出目录须未使用；必要时加 `--browser` 指定 Chrome/Edge 路径）：
+
+```powershell
+node tools/build_report_pages.mjs --output dist/report-pages-local
+node tools/browser_report_check.mjs --site-root dist/report-pages-local --result-dir dist/report-browser-local
+node tools/browser_report_check.mjs --url https://cn171g11.github.io/baidu-panorama-workbench/ --result-dir dist/report-browser-live
+```
+
+本地预览验证 `404.html` 本身的跳转；线上模式还实测 GitHub Pages 对未知路径返回的自定义 404 页面。
 
 ## 历史：增加点位托管城市
 

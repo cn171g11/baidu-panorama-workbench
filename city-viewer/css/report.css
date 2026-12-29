@@ -1,3 +1,5 @@
+.topbar .report-external-cta { display:inline-flex; align-items:center; justify-content:center; gap:6px; min-height:44px; font-size:12px; }
+.topbar .report-external-cta:hover { background:#aa303b; }
 .report-page { max-width: 1180px; margin: 0 auto; padding: 22px 20px 50px; }
 .report-note { color:#8b949e; border-left:3px solid #ffd400; padding:8px 12px; background:#161b22; font-size:12px; }
 .report-fold-controls { display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:10px 0;color:#8b949e;font-size:12px; }

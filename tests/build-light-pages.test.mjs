@@ -9,6 +9,8 @@ test('Pages deploys only the report artifact and does not run the retired viewer
   const notFound = await readFile(new URL('../404.html', import.meta.url), 'utf8');
 
   assert.match(workflow, /node tools\/build_report_pages\.mjs --output dist\/pages/);
+  assert.match(workflow, /browser_report_check\.mjs --site-root dist\/pages --result-dir dist\/report-browser-check --browser \/usr\/bin\/google-chrome/);
+  assert(workflow.indexOf('browser_report_check.mjs')>workflow.indexOf('build_report_pages.mjs')&&workflow.indexOf('browser_report_check.mjs')<workflow.indexOf('upload-pages-artifact'),'The runtime report check must run on the generated artifact before upload');
   assert.doesNotMatch(workflow, /npm run build:pages/);
   assert.doesNotMatch(workflow, /tools\/publish_pages\.mjs/);
   assert.match(workflow, /path: dist\/pages/);

@@ -145,7 +145,8 @@ export async function verifyReportPages(output) {
   assert.match(rootPage, /city-viewer\/report\.html/);
   assert(!rootPage.includes(EXTERNAL), 'Root URL should open the retained data report');
   assert(mapPage.includes(EXTERNAL) && notFound.includes(EXTERNAL), 'Legacy map and unknown routes must leave this site');
-  assert(report.includes(EXTERNAL) && report.includes('target="_blank"') && report.includes('rel="noopener noreferrer"'), 'Report CTA must safely open the external street-view site');
+  const cta = [...report.matchAll(/<button\b[^>]*>/g)].map(match => match[0]).find(tag => tag.includes('id="external-streetview-button"'));
+  assert(cta && cta.includes('type="button"') && cta.includes(`data-url="${EXTERNAL}"`), 'Report must include the external street-view button');
   assert(!reportJs.includes('loadCollection'), 'Report-only bundle must not load point shards');
   assert(!reportJs.includes('./?city='), 'Report-only page must not link back to the retired map');
   const catalog = validateArchiveReportCatalog(JSON.parse(catalogText)), blue = validateBlueCityManifest(JSON.parse(blueText)), notes = JSON.parse(notesText);

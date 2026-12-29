@@ -10,7 +10,13 @@
   <link rel="stylesheet" href="./css/report.css">
 </head>
 <body>
-  <header class="topbar"><span class="brand" aria-label="百度街景数据报告"><span class="brand-mark" aria-hidden="true">B</span><span>百度街景数据报告</span></span><div class="source-state" id="report-source" role="status"><span class="state-dot"></span><span>百度元数据源：读取中</span></div><nav class="top-actions" aria-label="外部街景站点"><a class="nav-link" href="https://cnexploring.cn/streetview?mode=baidu" target="_blank" rel="noopener noreferrer">打开街景站点 ↗</a></nav></header>
+  <header class="topbar">
+    <span class="brand" aria-label="百度街景数据报告"><span class="brand-mark" aria-hidden="true">B</span><span>百度街景数据报告</span></span>
+    <div class="source-state" id="report-source" role="status"><span class="state-dot"></span><span>百度元数据源：读取中</span></div>
+    <nav class="top-actions" aria-label="外部街景站点">
+      <button class="button button-primary report-external-cta" id="external-streetview-button" type="button" data-url="https://cnexploring.cn/streetview?mode=baidu" aria-label="打开街景站点（在新标签页打开）">打开街景站点 <span aria-hidden="true">↗</span></button>
+    </nav>
+  </header>
   <main class="report-page">
     <section class="report-head"><div><p class="eyebrow">归档数据概览</p><h1 class="report-title">数据报告 · 百度街景</h1><p class="report-subtitle">报告展示国内选定城市的归档主记录分类与版本公告；蓝点仅列城市汇总，不托管点位分片。地图查看已迁至外部街景站点。</p></div><div class="report-status" id="report-total" data-ready="false">读取目录中…</div></section>
     <section class="report-status-bar" aria-label="版本信息"><span id="report-version" class="report-version" data-ready="false">版本读取中…</span><a class="nav-link" href="#release-notes">更新公告</a></section>

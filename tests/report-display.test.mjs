@@ -26,12 +26,16 @@ test('report aggregates province totals and preserves display count categories',
 test('report structure contains cards, collapsible groups, ratio bars, filter and sorting controls', async () => {
   const html = await (await import('node:fs/promises')).readFile(new URL('../city-viewer/report.html', import.meta.url), 'utf8');
   const css = await (await import('node:fs/promises')).readFile(new URL('../city-viewer/css/report.css', import.meta.url), 'utf8');
+  const js = await (await import('node:fs/promises')).readFile(new URL('../city-viewer/js/report.js', import.meta.url), 'utf8');
   assert.match(html, /summary-cards/); assert.match(html, /province-groups/); assert.match(html, /report-hidden-only/); assert.match(html, /data-sort="timeMachine"/);
   assert.match(html, /id="overall-bar"><\/div>\s*<section class="report-controls"/);
   assert.doesNotMatch(html, /id="(?:report-coverage|report-time-summary|report-county-summary|blue-dot-osm|entry-audit)"|街景入口证据审查|每个主 ID 在统计中只计一类|县\/区边界来自 OpenStreetMap/);
   assert.match(css, /province-card/); assert.match(css, /ratio-bar/); assert.match(css, /details/);
-  assert.match(html, /https:\/\/cnexploring\.cn\/streetview\?mode=baidu/);
-  assert.match(html, /target="_blank" rel="noopener noreferrer"/);
+  assert.match(html, /<button[^>]+id="external-streetview-button"[^>]+type="button"/);
+  assert.match(html, /class="button button-primary report-external-cta"/);
+  assert.match(html, /data-url="https:\/\/cnexploring\.cn\/streetview\?mode=baidu"/);
+  assert.match(js, /window\.open\(externalStreetviewUrl,'_blank','noopener,noreferrer'\)/);
+  assert.match(css, /\.topbar \.report-external-cta \{[^}]*min-height:44px/);
   assert.doesNotMatch(html, /href="\.\/"/);
 });
 
@@ -48,6 +52,7 @@ test('report requires its compact blue-dot city summary instead of silently disp
   const js = await (await import('node:fs/promises')).readFile(new URL('../city-viewer/js/report.js', import.meta.url), 'utf8');
   assert.match(js, /loadBlueCityManifest\(\)/);
   assert.doesNotMatch(js, /loadBlueCityManifest\(\)\.catch/);
+  assert.match(js, /reportOnly\?null:await optionalManifest\('city-viewer\/data\/blue-dots\/parts-manifest\.json'\)/);
   assert.match(js, /归档街景 \$\{number\(catalog\.total\)\} 条/);
   assert.doesNotMatch(js, /streetview-audit|county-matched-manifest/);
 });

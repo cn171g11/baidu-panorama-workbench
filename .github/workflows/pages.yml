@@ -34,6 +34,19 @@ jobs:
         uses: actions/configure-pages@v5
       - name: Build only the data report and legacy redirects
         run: node tools/build_report_pages.mjs --output dist/pages
+      - name: Verify rendered report, CTA button and legacy redirects in Chromium
+        id: report-runtime
+        run: node --max-old-space-size=128 tools/browser_report_check.mjs --site-root dist/pages --result-dir dist/report-browser-check --browser /usr/bin/google-chrome
+      - name: Save Chromium verification evidence
+        if: ${{ !cancelled() && (steps.report-runtime.outcome == 'success' || steps.report-runtime.outcome == 'failure') }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: report-browser-evidence
+          path: |
+            dist/report-browser-check/report.json
+            dist/report-browser-check/report-version.png
+            dist/report-browser-check/report-mobile.png
+          retention-days: 7
       - name: Upload only the verified public site
         uses: actions/upload-pages-artifact@v3
         with:

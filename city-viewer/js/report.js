@@ -105,18 +105,24 @@ function releaseCityTable(rows){
   return `<details class="report-county-details release-city-additions"><summary>按地区查看：新增 ${number(added)} 条，匹配已有 ${number(merged)} 条（${number(rows.length)} 个地区）</summary><p class="report-note">按本批街景导入结果统计。匹配已有点位只补充元数据，不计作新增；新增指归档内新收录，不是与上次线上点位总量的差值。</p><div class="report-county-scroll"><table class="report-county-table"><caption>本版各地区街景导入明细</caption><thead><tr><th scope="col">地区</th><th scope="col">新增点位</th><th scope="col">匹配已有点位</th></tr></thead><tbody>${body}</tbody></table></div></details>`;
 }
 if(typeof document!=='undefined')try{
+  const externalStreetviewButton=document.getElementById('external-streetview-button');
+  const externalStreetviewUrl='https://cnexploring.cn/streetview?mode=baidu';
+  if(!(externalStreetviewButton instanceof HTMLButtonElement)||externalStreetviewButton.dataset.url!==externalStreetviewUrl)throw Error('外部街景按钮配置不符');
+  externalStreetviewButton.addEventListener('click',()=>window.open(externalStreetviewUrl,'_blank','noopener,noreferrer'));
   const base=new URL('../',location.href);
-  // Blue-dot resources are optional: an empty or not-yet-published site reports street
-  // rows only. A manifest that exists but is malformed still fails closed below.
+  // The retired viewer may still provide the optional legacy manifest locally.
+  // The report-only site must never request one: it ships only the city summary.
   const optionalManifest=async file=>{const response=await fetch(new URL(file,base),{cache:'no-store'});if(response.status===404)return null;if(!response.ok)throw Error('目录不可用：'+file);return response.json();};
-   const [catalog,blue,blueCities]=await Promise.all([loadCatalog(),optionalManifest('city-viewer/data/blue-dots/parts-manifest.json'),loadBlueCityManifest()]);
+  const [catalog,blueCities]=await Promise.all([loadCatalog(),loadBlueCityManifest()]);
+  const reportOnly=catalog.reportOnly===true;
+  const blue=reportOnly?null:await optionalManifest('city-viewer/data/blue-dots/parts-manifest.json');
   const published=catalog.collections.filter(item=>item.count>0);
   const groups=aggregate(published), container=document.getElementById('province-groups');
   if(groups.total.total!==catalog.total || (catalog.importSummary?.uniquePanoids!==undefined && catalog.importSummary.uniquePanoids!==catalog.total))throw Error('已发布分类与唯一点位总数不符');
   const blueTotal=blueCities?.total??0;
   if(blue){if(!Number.isSafeInteger(blue.total)||blue.total<0||!Array.isArray(blue.parts)||blueCities&&blueCities.baseTotal!==undefined&&blueCities.baseTotal!==blue.total)throw Error('小蓝点来源目录总数不符');}
   if(blueCities)mergeBlueCities(groups,blueCities);
-   const search=document.getElementById('report-search'),hiddenOnly=document.getElementById('report-hidden-only'),open=new Set(),countyOpen=new Set(),reportOnly=catalog.reportOnly===true;let sortKey='total',descending=true;
+  const search=document.getElementById('report-search'),hiddenOnly=document.getElementById('report-hidden-only'),open=new Set(),countyOpen=new Set();let sortKey='total',descending=true;
   const compare=(a,b)=>{const result=sortKey==='province'?a.name.localeCompare(b.name,'zh-CN'):a.counts[sortKey]-b.counts[sortKey];return descending?-result:result;};
   function render(){
     const provinces=filterGroups(groups.provinces,search.value,hiddenOnly.checked).sort(compare);

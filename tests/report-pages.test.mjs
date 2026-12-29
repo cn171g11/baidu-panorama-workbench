@@ -19,7 +19,10 @@ test('report-only Pages artifact keeps report, removes map data, and redirects r
     'city-viewer/js/transfer.js','city-viewer/js/metadata.js','city-viewer/js/coordinates.js','city-viewer/js/panoid-time.js',
     'city-viewer/js/archive-only-collections.js','city-viewer/js/local-row-storage.js','favicon.svg',
   ];
-  for (const rel of projectFiles) await put(rel, rel.endsWith('report.html') ? '<a href="https://cnexploring.cn/streetview?mode=baidu" target="_blank" rel="noopener noreferrer">CTA</a>' : 'fixture');
+  for (const rel of projectFiles) {
+    const content = rel === 'city-viewer/report.html' ? await readFile(new URL('../' + rel, import.meta.url), 'utf8') : 'fixture';
+    await put(rel, content);
+  }
   const rows=[
     ['hidden',1,1,'','',null,false,true,'baidu',{sourceType:'hidden',isHidden:true}],
     ['regular',2,2,'','',null,false,true,'baidu',{sourceType:'regular'}],
@@ -48,7 +51,10 @@ test('report-only Pages artifact keeps report, removes map data, and redirects r
   const mapHtml = await readFile(path.join(output, 'city-viewer/index.html'), 'utf8');
   const notFoundHtml = await readFile(path.join(output, '404.html'), 'utf8');
   assert.match(rootHtml, /city-viewer\/report\.html/);
-  assert.match(reportHtml, /target="_blank" rel="noopener noreferrer"/);
+  assert.match(reportHtml, /<button[^>]+id="external-streetview-button"[^>]+type="button"[^>]+data-url="https:\/\/cnexploring\.cn\/streetview\?mode=baidu"/);
+  assert.match(reportHtml, /class="button button-primary report-external-cta"/);
   for (const html of [mapHtml, notFoundHtml]) assert.match(html, /https:\/\/cnexploring\.cn\/streetview\?mode=baidu/);
+  await writeFile(path.join(output, 'city-viewer/report.html'), reportHtml.replace('<button class="button button-primary report-external-cta"', '<a class="button button-primary report-external-cta"'));
+  await assert.rejects(verifyReportPages(output), /external street-view button/);
   await assert.rejects(buildReportPages({ root, output, commit: 'b'.repeat(40) }));
 });
